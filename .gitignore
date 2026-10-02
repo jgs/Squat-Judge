@@ -1,5 +1,12 @@
 __pycache__/
+data/
+.pytest_cache/
+.ruff_cache/
+.venv/
 .streamlit/
+node_modules/
+dist/
+coverage/
 temp.mp4
 temp_analisis.mp4
 *.npy

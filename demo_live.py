@@ -4,11 +4,10 @@ from ultralytics import YOLO
 from tensorflow.keras.models import load_model
 import pyttsx3
 import threading
-from voice_trigger import NLPVoiceAssistant
 from knowledge_base import BiomechanicsExpertSystem
 from cv_geometry import VisionMetrics
 
-print("[SYSTEM] Initializing biomechanical analysis engine...")
+print('[SISTEMA] Iniciando demostración experimental de postura. No mide velocidad de barra ni garantiza seguridad.')
 
 # --- 1. TEXT-TO-SPEECH MODULE ---
 def coach_habla(texto):
@@ -24,30 +23,28 @@ def coach_habla(texto):
     threading.Thread(target=run_tts, daemon=True).start()
 
 # --- 2. MODEL INITIALIZATION ---
-print("[MODELS] Loading YOLO pose detector...")
+print('[MODELOS] Cargando detector de postura YOLO…')
 yolo_pose = YOLO('yolov8n-pose.pt')
-print("[MODELS] Loading LSTM classifier...")
+print('[MODELOS] Cargando clasificador LSTM…')
 model_ia = load_model('modelo_squat_biomecanico.h5')
 
-print("[SYSTEM] Initializing expert system...")
+print('[SISTEMA] Iniciando reglas experimentales…')
 expert_system = BiomechanicsExpertSystem()
 
-print("[SYSTEM] Initializing vision metrics module...")
+print('[SISTEMA] Iniciando geometría de postura…')
 v_metrics = VisionMetrics(reference_width_cm=45.0)
 
 # --- 3. VOICE COMMAND INTERFACE ---
-assistant = NLPVoiceAssistant()
 print("\n" + "-" * 50)
-print("[VOICE] Waiting for voice trigger...")
-print("[VOICE] Say: 'start analysis' to begin")
+print('Inicio manual local. No se enviará audio a servicios externos.')
 print("-" * 50)
 
-if not assistant.wait_for_command(wake_word="start analysis"):
-    print("[SYSTEM] Shutdown requested.")
+if input('Pulse Intro para iniciar la cámara o escriba salir: ').lower() == 'salir':
+    print('[SISTEMA] Parada solicitada.')
     exit()
 
-print("[VOICE] Command accepted. Initializing camera feed...")
-coach_habla("System initialized.")
+print('[SISTEMA] Iniciando cámara…')
+coach_habla('Sistema iniciado.')
 
 # --- 4. CAMERA SETUP ---
 cap = cv2.VideoCapture(0)
@@ -59,7 +56,7 @@ state = "IDLE"
 best_confidence = 0.0
 initial_height = None
 lockout_frames = 0
-last_verdict = "Waiting for squat..."
+last_verdict = 'Esperando sentadilla…'
 hud_color = (255, 255, 255)
 descent_distance_cm = 0.0
 
@@ -131,7 +128,7 @@ while cap.isOpened():
                 state = "DESCENDING"
                 best_confidence = 0.0
                 hud_color = (100, 149, 237)  # Cornflower blue
-                last_verdict = "Analyzing rep..."
+                last_verdict = 'Analizando repetición…'
             
             if state == "DESCENDING":
                 # Get prediction from LSTM
@@ -166,25 +163,25 @@ while cap.isOpened():
                 diagnostico = expert_system.infer_diagnosis(facts)
 
                 if not depth_valid:
-                    last_verdict = "FAIL - High Squat (Depth)"
+                    last_verdict = 'Profundidad no reconocida (experimental)'
                     hud_color = (0, 165, 255)  # Orange for depth failure
-                    coach_habla("Squat was too high. Go deeper.")
+                    coach_habla('El clasificador no reconoce la profundidad. Revise el vídeo con el entrenador.')
                 elif not diagnostico["is_safe"]:
-                    last_verdict = "FAIL - Form Error"
+                    last_verdict = 'Revisar técnica (reglas experimentales)'
                     hud_color = (0, 0, 255)  # Red for safety failure
                     coach_habla(diagnostico["feedback"][0])
                 else:
-                    last_verdict = f"PASS ({round(best_confidence*100)}%)"
+                    last_verdict = 'Sin avisos de reglas; no garantiza seguridad'
                     hud_color = (0, 255, 0)  # Green
-                    coach_habla("Valid rep.")
+                    coach_habla('Sin avisos de reglas experimentales.')
 
     # --- HUD RENDERING ---
-    cv2.putText(frame_final, f"Reps: {rep_count}", (20, 50), cv2.FONT_HERSHEY_SIMPLEX, 1.5, (255, 255, 255), 4)
-    cv2.putText(frame_final, f"State: {state}", (20, 100), cv2.FONT_HERSHEY_SIMPLEX, 1, (255, 255, 0), 2)
-    cv2.putText(frame_final, f"Descent: {descent_distance_cm}cm", (20, 140), cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 255), 2)
+    cv2.putText(frame_final, f'Repeticiones: {rep_count}', (20, 50), cv2.FONT_HERSHEY_SIMPLEX, 1.5, (255, 255, 255), 4)
+    cv2.putText(frame_final, 'Estado: ' + {'IDLE': 'En espera', 'DESCENDING': 'Bajada'}.get(state, state), (20, 100), cv2.FONT_HERSHEY_SIMPLEX, 1, (255, 255, 0), 2)
+    cv2.putText(frame_final, 'Geometria de postura sin calibracion individual', (20, 140), cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 255), 2)
     cv2.putText(frame_final, last_verdict, (20, frame_final.shape[0] - 30), cv2.FONT_HERSHEY_SIMPLEX, 1.2, hud_color, 3)
     
-    cv2.imshow("Squat AI - Live Analysis", frame_final)
+    cv2.imshow('Sentadilla - postura experimental', frame_final)
     
     if cv2.waitKey(1) & 0xFF == ord('q'):
         break

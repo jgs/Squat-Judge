@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 140
+include = ["app.py", "server.py", "twin.py", "video_analysis.py", "video_picker.py", "calibration.py", "workflow.py", "legacy_tools.py", "tests/*.py"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

@@ -1,0 +1,41 @@
+import {describe, expect, it} from 'vitest';
+import {blankSeries, coordinates, parseNumber, resetAfterSet, scenarioRows, seriesPayload, velocities} from './utils.js';
+
+describe('Formato y contratos de registro', () => {
+  it('acepta coma decimal y rechaza entradas vacías o fuera de rango', () => {
+    expect(parseNumber('72,5', 'Carga')).toBe(72.5);
+    expect(velocities('0,60;0,56;0,52')).toEqual([.6, .56, .52]);
+    for (const value of ['', 'NaN', 'Infinity', '-1', '2,5,1']) expect(() => parseNumber(value, 'Carga')).toThrow();
+    expect(() => parseNumber('2,5', 'Repeticiones', {integer: true})).toThrow();
+  });
+  it('mantiene esfuerzo e incidencias al preparar una serie y separa valores opcionales', () => {
+    const draft = {...blankSeries(), load: '72,5', rest: '240', rpe: '8,5', pain: true, incident: 'Revisar'};
+    const payload = seriesPayload(draft, 'session', {});
+    expect(payload).toMatchObject({load: 72.5, rest: 240, rpe: 8.5, rir: null, pain: true, incident: 'Revisar', source: 'manual'});
+    expect(draft.pain).toBe(true);
+  });
+  it('no traslada mediciones ni incidencias a la siguiente serie', () => {
+    const reset = resetAfterSet({...blankSeries(), source: 'device', velocities: '0,6', pain: true, incident: 'Revisar', rpe: '9', retain_video: true});
+    expect(reset).toMatchObject({source: 'manual', velocities: '', pain: false, incident: '', rpe: '', retain_video: false});
+  });
+  it('impide guardar vídeo sin revisión vigente', () => {
+    const draft = {...blankSeries(), source: 'video'};
+    for (const workspace of [{}, {analysis: {analysis_id: 'a'}, dirty: true}, {analysis: {analysis_id: 'a'}, used: true}]) expect(() => seriesPayload(draft, 's', workspace)).toThrow();
+    expect(seriesPayload(draft, 's', {video: {token: 'v'}, analysis: {analysis_id: 'a'}})).toMatchObject({analysis_id: 'a', video_token: 'v', velocities: []});
+  });
+});
+describe('Marcación y escenarios', () => {
+  it('convierte el clic en coordenadas originales y respeta límites', () => {
+    const rect = {left: 10, top: 20, width: 320, height: 180};
+    expect(coordinates(170, 110, rect, 640, 360)).toEqual({x: 320, y: 180});
+    expect(coordinates(1000, -5, rect, 640, 360)).toEqual({x: 639, y: 0});
+  });
+  it('no inventa predicción ni recuperación fuera de los datos', () => {
+    const scenarios = [{velocity: null}, {velocity: .5}];
+    expect(scenarioRows(scenarios, false, 5).every(r => r.simulated === null)).toBe(true);
+    const rows = scenarioRows(scenarios, true, 5);
+    expect(rows[0].simulated).toBeNull();
+    expect(rows[3].simulated).toBe(.525);
+    expect(rows[3].velocity).toBe(.5);
+  });
+});

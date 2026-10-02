@@ -24,22 +24,22 @@ class BiomechanicsExpertSystem:
         # Evaluate torso angle against Schoenfeld threshold
         if "torso_angle" in facts:
             if facts["torso_angle"] > self.rules["max_torso_angle"]:
-                diagnosis.append("WARNING (Schoenfeld): Excessive torso lean increases spinal shear stress.")
+                diagnosis.append('Aviso experimental: inclinación del tronco por encima del umbral. Revisar la medición y la técnica.')
                 is_safe = False
                 
         # Evaluate knee stability against Escamilla threshold
         if "knee_valgus_angle" in facts:
             if facts["knee_valgus_angle"] > self.rules["knee_valgus_threshold"]:
-                diagnosis.append("WARNING (Escamilla): Knee valgus detected - assess ACL loading.")
+                diagnosis.append('Aviso experimental: desviación de rodilla por encima del umbral. Requiere revisión humana.')
                 is_safe = False
                 
         # Validate squat depth achievement
         if "depth_achieved" in facts and not facts["depth_achieved"]:
-            diagnosis.append("TECHNICAL ALERT (Bryanton): Insufficient depth achieved for optimal posterior chain recruitment.")
+            diagnosis.append('Aviso experimental: el clasificador no reconoce profundidad suficiente; no es una medición validada.')
             is_safe = False
 
         if not diagnosis:
-            diagnosis.append("PASS: Biomechanically sound execution pattern detected.")
+            diagnosis.append('No se han superado los umbrales experimentales; esto no garantiza seguridad.')
 
         return {
             "is_safe": is_safe,
@@ -58,6 +58,6 @@ if __name__ == "__main__":
     }
     
     result = expert.infer_diagnosis(simulated_facts)
-    print("[EXPERT] Biomechanical Inference Report")
+    print('[EXPERTO] Informe experimental de reglas biomecánicas · datos simulados')
     for msg in result["feedback"]:
         print(f"  - {msg}")

@@ -13,12 +13,15 @@ class NLPVoiceAssistant:
         # Energy threshold set for high-noise environments (400 dB)
         self.recognizer.energy_threshold = 400 
         
-    def wait_for_command(self, wake_word="start analysis", language="en-US"):
+    def wait_for_command(self, wake_word="iniciar análisis", language="es-ES", allow_external=False):
         """
         Listens to microphone input until wake word is detected.
         Returns True on successful command recognition, False on abort.
         """
-        print(f"[ASR] Listening for command: '{wake_word}'")
+        if not allow_external:
+            print('Reconocimiento de voz desactivado: requiere autorización explícita para enviar audio a Google.')
+            return False
+        print(f"[ASR] Escuchando la orden: '{wake_word}'")
         
         with sr.Microphone() as source:
             # Calibrate ambient noise baseline (1 second)
@@ -31,13 +34,13 @@ class NLPVoiceAssistant:
                     
                     # Send to Google STT API for transcription
                     text = self.recognizer.recognize_google(audio, language=language).lower()
-                    print(f"[ASR] Recognized: '{text}'")
+                    print(f"[ASR] Orden reconocida: '{text}'")
                     
                     if wake_word in text:
-                        print(f"[ASR] Command matched. Pipeline initialization starting...")
+                        print('[ASR] Orden aceptada. Iniciando análisis…')
                         return True
-                    elif "stop" in text or "exit" in text:
-                        print("[ASR] Abort command received. Shutting down.")
+                    elif "parar" in text or "salir" in text:
+                        print('[ASR] Orden de parada recibida.')
                         return False
                         
                 except sr.WaitTimeoutError:
@@ -47,10 +50,10 @@ class NLPVoiceAssistant:
                     # Audio present but unintelligible. Continue listening.
                     continue
                 except sr.RequestError as e:
-                    print(f"[ERROR] API connection failed: {e}")
+                    print(f'[ERROR] No se pudo conectar al servicio de voz: {e}')
                     return False
 
 # --- Testing the module independently ---
 if __name__ == "__main__":
     assistant = NLPVoiceAssistant()
-    assistant.wait_for_command(wake_word="start analysis", language="en-US")
+    assistant.wait_for_command(wake_word='iniciar análisis', language='es-ES')

@@ -1,0 +1,325 @@
+"""Modelo interpretable y almacenamiento local del gemelo de sentadilla."""
+import copy
+import hashlib
+import json
+import math
+import os
+from datetime import datetime, timezone
+from pathlib import Path
+from statistics import mean
+from uuid import uuid4
+
+SCHEMA = 1
+VARIANTS = ['Barra alta', 'Barra baja', 'Frontal', 'Con pausa']
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def identifier():
+    return uuid4().hex
+
+
+def empty(mode='real'):
+    return dict(schema=SCHEMA, mode=mode, athlete={'name': '', 'weight': 75},
+                sessions=[], sets=[], decisions=[], models=[], comparisons=[],
+                rules={'loss': 20.0, 'step': 2.5, 'max_change': 5.0})
+
+
+def finite(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
+
+
+def validate(data, mode):
+    if not isinstance(data, dict) or data.get('schema') != SCHEMA or data.get('mode') != mode:
+        raise ValueError('Formato o modo incompatible. Los datos reales y sintéticos se importan por separado.')
+    for key in ('sessions', 'sets', 'decisions', 'models'):
+        if not isinstance(data.get(key), list):
+            raise ValueError('Historial incompleto.')
+        ids = [item.get('id') for item in data[key]]
+        if None in ids or len(ids) != len(set(ids)):
+            raise ValueError('Identificadores ausentes o duplicados.')
+    session_ids = {s['id'] for s in data['sessions']}
+    for session in data['sessions']:
+        if session.get('variant') not in VARIANTS:
+            raise ValueError('Variante desconocida.')
+        datetime.fromisoformat(session['date'])
+        if not isinstance(session.get('context'), str) or not session['context'].strip() or not isinstance(session.get('notes'), str):
+            raise ValueError('Sesión sin contexto comparable o notas.')
+    for record in data['sets']:
+        if record.get('session_id') not in session_ids or record.get('status') not in ('planned', 'done'):
+            raise ValueError('Serie sin sesión o estado válido.')
+        for key in ('load', 'rest', 'reps'):
+            if not finite(record.get(key)) or record[key] < 0:
+                raise ValueError('Carga, descanso o repeticiones no válidos.')
+        if record['reps'] < 1 or int(record['reps']) != record['reps']:
+            raise ValueError('Repeticiones no válidas.')
+        if record.get('source') not in ('manual', 'video', 'device', 'synthetic'):
+            raise ValueError('Procedencia desconocida.')
+        if (mode == 'demo') != (record['source'] == 'synthetic'):
+            raise ValueError('No se permite mezclar registros sintéticos y reales.')
+        if any(not finite(v) or v <= 0 for v in record.get('velocities', [])):
+            raise ValueError('Velocidades no válidas.')
+        if record.get('rpe') is not None and not 1 <= record['rpe'] <= 10:
+            raise ValueError('RPE fuera de rango.')
+        if record.get('rir') is not None and not 0 <= record['rir'] <= 10:
+            raise ValueError('RIR fuera de rango.')
+        if record.get('quality') not in ('valid', 'invalid') or not isinstance(record.get('pain'), bool) or not isinstance(record.get('incident'), str):
+            raise ValueError('Calidad, dolor o incidencia no válidos.')
+        datetime.fromisoformat(record['created'])
+        if record.get('video_hash') and (not isinstance(record['video_hash'], str) or len(record['video_hash']) != 64 or any(c not in '0123456789abcdef' for c in record['video_hash'])):
+            raise ValueError('Huella de vídeo inválida.')
+        if record['source'] == 'manual' and record.get('velocities'):
+            raise ValueError('No se admiten velocidades manuales sin procedencia medida.')
+        if record['source'] == 'device' and not record.get('device'):
+            raise ValueError('Falta el dispositivo de medición.')
+        if record['source'] == 'video':
+            evidence = record.get('evidence')
+            if not isinstance(evidence, dict) or not evidence.get('video_hash') or not evidence.get('timing'):
+                raise ValueError('Medición de vídeo sin trazabilidad.')
+            validate_reference(evidence.get('reference'))
+            recalculated = analyse(evidence['points'], evidence['intervals'], evidence['calibration'], True)
+            if recalculated['velocities'] != record['velocities'] or any(not r['valid'] for r in recalculated['rows']):
+                raise ValueError('Las velocidades no coinciden con la anotación de vídeo.')
+    if not isinstance(data.get('athlete'), dict):
+        raise ValueError('Perfil ausente.')
+    if not isinstance(data['athlete'].get('name'), str) or not finite(data['athlete'].get('weight')) or data['athlete']['weight'] <= 0:
+        raise ValueError('Perfil no válido.')
+    rules = data.get('rules', {})
+    if not all(finite(rules.get(k)) for k in ('loss', 'step', 'max_change')):
+        raise ValueError('Reglas no válidas.')
+    if not 5 <= rules['loss'] <= 50 or not 0 < rules['step'] <= rules['max_change'] <= 5:
+        raise ValueError('Reglas fuera de los límites del prototipo.')
+    sets = {s['id']: s for s in data['sets']}
+    for model in data['models']:
+        check_model(model, sets, mode)
+    for d in data['decisions']:
+        if d.get('after_set') not in sets or d.get('outcome_id') not in (None, *sets):
+            raise ValueError('Decisión con referencias inválidas.')
+        if not finite(d.get('load')) or d['load'] < 0 or not finite(d.get('rest')) or d['rest'] < 0:
+            raise ValueError('Decisión inválida.')
+        if d.get('action') not in ('Aceptar', 'Modificar', 'Rechazar') or not isinstance(d.get('note'), str):
+            raise ValueError('Acción inválida.')
+        datetime.fromisoformat(d['created'])
+        recommendation = d.get('recommendation', {})
+        check_model(recommendation.get('model', {}), sets, mode)
+        if recommendation.get('action') not in ('Revisión humana', 'Mantener', 'Reducir', 'Aumentar'):
+            raise ValueError('Recomendación inválida.')
+        for key in ('predicted', 'observed', 'actual_load', 'actual_rest'):
+            if key not in d or (d[key] is not None and (not finite(d[key]) or d[key] < 0)):
+                raise ValueError('Predicción o resultado inválido.')
+        if d['predicted'] != predict(recommendation['model'], d['load']):
+            raise ValueError('Predicción incoherente con la versión guardada.')
+        if d['outcome_id'] is not None:
+            outcome = sets[d['outcome_id']]
+            if outcome['session_id'] != sets[d['after_set']]['session_id'] or d['outcome_id'] in recommendation['model']['training_ids']:
+                raise ValueError('Resultado incompatible o incluido en el ajuste predictivo.')
+            expected = mean(outcome['velocities']) if valid(outcome, mode == 'demo') else None
+            if d['observed'] != expected or d['actual_load'] != outcome['load'] or d['actual_rest'] != outcome['rest']:
+                raise ValueError('Resultado incoherente con la serie observada.')
+    # Campo opcional para poder importar historiales anteriores sin perderlos.
+    from calibration import check_comparisons
+    check_comparisons(data)
+    return data
+
+
+def check_model(model, sets, mode):
+    if (not isinstance(model, dict) or model.get('source') != mode or
+            not isinstance(model.get('calibrated'), bool) or not isinstance(model.get('training_ids'), list) or
+            any(k not in sets for k in model['training_ids']) or not model.get('version')):
+        raise ValueError('Modelo sin trazabilidad válida.')
+    if model['calibrated']:
+        if not all(finite(model.get(k)) for k in ('slope', 'intercept', 'min_load', 'max_load')) or model['slope'] >= 0:
+            raise ValueError('Parámetros del modelo inválidos.')
+
+
+class Store:
+    def __init__(self, path, mode):
+        self.path, self.mode = Path(path), mode
+
+    def read(self):
+        if not self.path.exists():
+            return empty(self.mode)
+        return validate(json.loads(self.path.read_text(encoding='utf-8')), self.mode)
+
+    def write(self, data):
+        validate(data, self.mode)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        temporary = self.path.with_suffix('.tmp')
+        temporary.write_text(json.dumps(data, ensure_ascii=False, allow_nan=False, indent=2), encoding='utf-8')
+        os.replace(temporary, self.path)
+
+
+def valid(record, synthetic=False):
+    return (record.get('status') == 'done' and record.get('quality') == 'valid'
+            and record.get('source') in (('synthetic',) if synthetic else ('device', 'video'))
+            and bool(record.get('velocities'))
+            and len(record['velocities']) == record['reps']
+            and all(finite(v) and v > 0 for v in record['velocities'])
+            and not record.get('pain') and not record.get('incident'))
+
+
+def loss(velocities):
+    return 100 * (1 - velocities[-1] / max(velocities)) if velocities else None
+
+
+def fit(data, session):
+    comparable = {s['id'] for s in data['sessions'] if
+                  (s['variant'], s['context']) == (session['variant'], session['context'])}
+    rows = [r for r in data['sets'] if r['session_id'] in comparable and valid(r, data['mode'] == 'demo')]
+    model = dict(id=identifier(), created=now(), variant=session['variant'], context=session['context'],
+                 training_ids=[r['id'] for r in rows], count=len(rows), calibrated=False,
+                 source=data['mode'], slope=None, intercept=None, references=[])
+    loads = sorted({r['load'] for r in rows})
+    model['references'] = [{'load': load, 'velocity': mean(mean(r['velocities']) for r in rows if r['load'] == load),
+                            'n': sum(r['load'] == load for r in rows)} for load in loads]
+    if len(rows) >= 6 and len(loads) >= 3:
+        xs, ys = [r['load'] for r in rows], [mean(r['velocities']) for r in rows]
+        mx, my = mean(xs), mean(ys)
+        slope = sum((x-mx)*(y-my) for x, y in zip(xs, ys)) / sum((x-mx)**2 for x in xs)
+        if slope < 0:
+            model.update(calibrated=True, slope=slope, intercept=my-slope*mx,
+                         min_load=min(xs), max_load=max(xs))
+    digest = json.dumps({k: v for k, v in model.items() if k not in ('id', 'created')}, sort_keys=True)
+    model['version'] = 'lineal-v1-' + hashlib.sha256(digest.encode()).hexdigest()[:12]
+    return model
+
+
+def predict(model, load):
+    if not model['calibrated'] or not model['min_load'] <= load <= model['max_load']:
+        return None
+    velocity = model['intercept'] + model['slope'] * load
+    return velocity if velocity > 0 else None
+
+
+def fatigue(record, previous=None):
+    reasons = []
+    if record.get('velocities') and record.get('quality') == 'valid':
+        reasons.append(f"Pérdida de velocidad: {loss(record['velocities']):.1f} %".replace('.', ','))
+    if record.get('rpe') is not None:
+        reasons.append(f"RPE declarado: {record['rpe']:g}".replace('.', ','))
+    if previous and valid(record) and valid(previous) and record['load'] == previous['load']:
+        change = 100 * (mean(record['velocities']) / mean(previous['velocities']) - 1)
+        reasons.append(f"Evolución a la misma carga: {change:+.1f} %".replace('.', ','))
+    return reasons
+
+
+def recommend(record, model, rules, synthetic=False):
+    result = dict(id=identifier(), created=now(), model=copy.deepcopy(model), rules=copy.deepcopy(rules),
+                  action='Revisión humana', load=None, rest=None, reasons=[],
+                  limitations=['Reglas experimentales; recuperación sin calibrar; decisión del atleta o entrenador.'])
+    if record.get('pain') or record.get('incident'):
+        result['reasons'] = ['Dolor o incidencia técnica: revisar antes de decidir. No aumentar la carga.']
+        return result
+    if not valid(record, synthetic):
+        result['reasons'] = ['Datos insuficientes o inválidos: no se emite un ajuste automático.']
+        return result
+    vl = loss(record['velocities'])
+    result.update(action='Mantener', load=record['load'], rest=180,
+                  reasons=fatigue(record))
+    step = min(rules['step'], rules['max_change'], 5)
+    if vl >= rules['loss'] or (record.get('rpe') or 0) >= 9 or record.get('rir') == 0:
+        result.update(action='Reducir', load=max(0, record['load']-step), rest=240)
+        result['reasons'].append('Se supera el umbral de pérdida o esfuerzo alto declarado.')
+    elif model['calibrated'] and vl < 10 and record.get('rpe') is not None and record['rpe'] <= 7 and predict(model, record['load']+step) is not None:
+        result.update(action='Aumentar', load=record['load']+step)
+        result['reasons'].append('Modelo calibrado, esfuerzo bajo y pérdida inferior al 10 %.')
+    else:
+        result['reasons'].append('No hay evidencia suficiente para aumentar.')
+    return result
+
+
+def decide(data, record, recommendation, action, load, rest, note):
+    if any(d['after_set'] == record['id'] for d in data['decisions']):
+        raise ValueError('Esta serie ya tiene una decisión registrada.')
+    d = dict(id=identifier(), created=now(), after_set=record['id'], recommendation=copy.deepcopy(recommendation),
+             action=action, load=load, rest=rest, note=note,
+             predicted=predict(recommendation['model'], load), outcome_id=None, observed=None,
+             actual_load=None, actual_rest=None)
+    data['decisions'].append(d)
+    return d
+
+
+def add_set(data, record):
+    # Enlazar solo la siguiente serie realizada de la misma sesión, antes de reajustar.
+    if record['status'] == 'done':
+        previous = [r for r in data['sets'] if r['session_id'] == record['session_id'] and r['status'] == 'done']
+        if previous:
+            for d in data['decisions']:
+                if d['after_set'] == previous[-1]['id'] and d['outcome_id'] is None:
+                    d.update(outcome_id=record['id'], actual_load=record['load'], actual_rest=record['rest'],
+                             observed=mean(record['velocities']) if valid(record, data['mode'] == 'demo') else None)
+    data['sets'].append(record)
+
+
+def validation(data):
+    errors = []
+    for d in data['decisions']:
+        model = d['recommendation']['model']
+        if (d['predicted'] is not None and d['observed'] is not None and
+                d['outcome_id'] not in model['training_ids'] and
+                d['actual_load'] == d['load'] and d['actual_rest'] == d['rest']):
+            errors.append(abs(d['predicted']-d['observed']))
+    return {'n': len(errors), 'mae': mean(errors) if errors else None, 'synthetic': data['mode'] == 'demo'}
+
+
+def validate_reference(reference):
+    """Procedencia opcional para compatibilidad con anotaciones históricas."""
+    if reference is None:
+        return
+    if (not isinstance(reference, dict) or reference.get('method') not in ('measured', 'manufacturer')
+            or not isinstance(reference.get('description'), str) or not reference['description'].strip()):
+        raise ValueError('Referencia sin verificar: mida la longitud o identifique una ficha del modelo exacto. Una escala supuesta no es una medición.')
+    if reference.get('original_timing') is not True:
+        raise ValueError('Confirme que el vídeo conserva el tiempo original, sin cámara lenta ni aceleración.')
+
+
+def analyse(points, intervals, calibration, temporal_valid):
+    if not temporal_valid or not calibration or not finite(calibration.get('meters')) or calibration['meters'] <= 0:
+        raise ValueError('Sin calibración espacial y temporal válida: no hay resultados en m/s.')
+    pixels = abs(calibration['y2']-calibration['y1'])
+    if not finite(pixels) or pixels < 10:
+        raise ValueError('Referencia espacial demasiado corta o inválida.')
+    points = sorted(points, key=lambda p: p['time'])
+    if len(points) < 2 or any(not finite(p[k]) for p in points for k in ('time', 'y')) or any(p['time'] < 0 for p in points):
+        raise ValueError('Puntos insuficientes o inválidos.')
+    if any(b['time'] <= a['time'] for a, b in zip(points, points[1:])):
+        raise ValueError('Marcas temporales duplicadas o no crecientes.')
+    indexed = {p['frame']: p for p in points}
+    velocities, rows, previous_end = [], [], -1
+    for interval in intervals:
+        start, bottom, end = (indexed.get(interval[k]) for k in ('start', 'bottom', 'end'))
+        if any(p is None for p in (start, bottom, end)):
+            raise ValueError('Marque inicio, fondo y final de cada repetición.')
+        if not previous_end <= start['time'] < bottom['time'] < end['time']:
+            raise ValueError('Intervalos solapados o fases fuera de orden.')
+        previous_end = end['time']
+        segment = [p for p in points if start['time'] <= p['time'] <= end['time']]
+        if any(not p.get('valid', True) for p in segment):
+            rows.append({'repetition': len(rows)+1, 'valid': False, 'reason': 'Oclusión o seguimiento deficiente'})
+            continue
+        if bottom['y'] <= start['y'] or bottom['y'] <= end['y']:
+            raise ValueError('La bajada debe aumentar Y y la subida disminuir Y.')
+        velocity = (bottom['y']-end['y']) * calibration['meters']/pixels / (end['time']-bottom['time'])
+        velocities.append(velocity)
+        rows.append({'repetition': len(rows)+1, 'valid': True, 'velocity': velocity})
+    if not velocities:
+        raise ValueError('No hay repeticiones válidas.')
+    fastest = max(velocities)
+    for row in rows:
+        if row['valid']:
+            row['loss'] = 100*(1-row['velocity']/fastest)
+    return {'velocities': velocities, 'rows': rows, 'loss': loss(velocities)}
+
+
+def demo():
+    data = empty('demo')
+    data['athlete']['name'] = 'Atleta de demostración'
+    session = dict(id=identifier(), date='2026-10-02', variant=VARIANTS[0], context='Demostración', notes='Datos sintéticos')
+    data['sessions'].append(session)
+    for load in (60, 70, 80, 60, 70, 80):
+        data['sets'].append(dict(id=identifier(), created=now(), session_id=session['id'], status='done',
+                                load=load, rest=180, reps=3, rpe=7, rir=3, pain=False, incident='',
+                                source='synthetic', quality='valid', velocities=[1-load*.006, .98-load*.006, .96-load*.006]))
+    return data
