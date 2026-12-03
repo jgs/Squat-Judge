@@ -1,3 +1,4 @@
+// Preferencias de lectura (texto grande, contraste alto, guía) guardadas solo en este navegador.
 export const defaultPreferences = {largeText: false, highContrast: false, guided: true};
 
 export function readPreferences() {

@@ -1,3 +1,4 @@
+// Pasos de la revisión de un vídeo y su estado, calculados a partir del borrador de trabajo.
 export function reviewSteps(workspace) {
   const w = workspace || {};
   return [

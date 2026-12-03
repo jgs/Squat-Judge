@@ -38,16 +38,19 @@ DEPTH_LOCK = threading.Lock()
 
 
 class Payload(BaseModel):
+    """Base de los cuerpos de petición: rechaza campos desconocidos."""
     model_config = ConfigDict(extra='forbid', allow_inf_nan=False)
 
 
 class Profile(Payload):
+    """Perfil del atleta."""
     name: str = Field(max_length=120)
     weight: float = Field(gt=0, le=500)
     notes: str = Field(default='', max_length=5000)
 
 
 class Session(Payload):
+    """Sesión de entrenamiento nueva."""
     date: date
     exercise: Literal['Sentadilla', 'Press banca', 'Peso muerto'] = DEFAULT_EXERCISE
     variant: str = Field(min_length=1, max_length=60)
@@ -56,6 +59,7 @@ class Session(Payload):
 
 
 class Series(Payload):
+    """Serie planificada o realizada, con su procedencia."""
     session_id: str
     status: Literal['planned', 'done'] = 'done'
     load: float = Field(ge=0, le=1000)
@@ -77,6 +81,7 @@ class Series(Payload):
 
 
 class Decision(Payload):
+    """Decisión humana sobre la siguiente serie."""
     after_set: str
     model_version: str
     action: Literal['Aceptar', 'Modificar', 'Rechazar']
@@ -86,11 +91,13 @@ class Decision(Payload):
 
 
 class Rules(Payload):
+    """Reglas ajustables de la recomendación."""
     loss: float = Field(ge=5, le=50)
     step: Literal[2.5, 5.0]
 
 
 class Point(Payload):
+    """Posición de la barra anotada en un fotograma."""
     frame: int = Field(ge=0)
     x: float = Field(ge=0)
     y: float = Field(ge=0)
@@ -98,12 +105,14 @@ class Point(Payload):
 
 
 class Interval(Payload):
+    """Fotogramas de inicio, punto de giro y final de una repetición."""
     start: int = Field(ge=0)
     bottom: int = Field(ge=0)
     end: int = Field(ge=0)
 
 
 class Tracking(Payload):
+    """Tramo y punto inicial para proponer el seguimiento de la barra."""
     start: int = Field(ge=0, strict=True)
     end: int = Field(ge=0, strict=True)
     x: float = Field(ge=0)
@@ -111,18 +120,21 @@ class Tracking(Payload):
 
 
 class Calibration(Payload):
+    """Referencia vertical de longitud conocida para pasar de píxeles a metros."""
     y1: float = Field(ge=0)
     y2: float = Field(ge=0)
     meters: float = Field(gt=0, le=20)
 
 
 class VideoReference(Payload):
+    """Procedencia declarada de la referencia espacial y del tiempo del vídeo."""
     method: Literal['measured', 'manufacturer', 'assumed']
     description: str = Field(min_length=1, max_length=2000)
     original_timing: bool = False
 
 
 class Analysis(Payload):
+    """Anotación completa de un vídeo para calcular velocidades."""
     points: list[Point] = Field(max_length=18000)
     intervals: list[Interval] = Field(max_length=100)
     calibration: Calibration | None = None
@@ -132,6 +144,7 @@ class Analysis(Payload):
 
 
 class Comparison(Payload):
+    """Velocidades de un dispositivo de referencia emparejadas con una serie de vídeo."""
     set_id: str
     velocities: list[float] = Field(max_length=100)
     device: str = Field(max_length=2000)
@@ -142,10 +155,12 @@ class Comparison(Payload):
 
 
 def store_for(mode):
+    """Almacén JSON del modo indicado, en data/ o en la carpeta que señale GEMELO_DATA_DIR."""
     return Store(Path(os.environ.get('GEMELO_DATA_DIR', ROOT / 'data')) / f'{mode}.json', mode)
 
 
 def read_data(mode):
+    """Lee el historial del modo; la primera vez que se abre la demostración genera sus datos sintéticos."""
     store = store_for(mode)
     data = store.read()
     if mode == 'demo' and not data['sessions']:
@@ -155,10 +170,12 @@ def read_data(mode):
 
 
 def revision(data):
+    """Huella del historial. El navegador la devuelve al guardar para detectar cambios hechos desde otra pestaña."""
     return hashlib.sha256(json.dumps(data, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
 
 def session_for(data, session_id):
+    """Sesión con ese identificador, o un error claro si ya no existe."""
     session = next((s for s in data['sessions'] if s['id'] == session_id), None)
     if not session:
         raise ValueError('Seleccione una sesión existente.')
@@ -166,11 +183,16 @@ def session_for(data, session_id):
 
 
 def check_revision(request, data):
+    """Rechaza la escritura (409) si el historial cambió desde que el navegador lo leyó."""
     if request.headers.get('if-match') != revision(data):
         raise HTTPException(409, 'El historial ha cambiado. Actualice los datos antes de volver a guardar; su borrador se conserva.')
 
 
 def bundle(data, session_id=None):
+    """Todo lo que la interfaz necesita en una sola respuesta: historial, modelo, recomendación, escenarios y validación.
+
+    Se recalcula en cada lectura a partir del historial guardado; nada de esto se almacena aparte.
+    """
     session = next((s for s in data['sessions'] if s['id'] == session_id), None)
     records = [r for r in data['sets'] if session and r['session_id'] == session['id'] and r['status'] == 'done']
     model = fit(data, session) if session else None
@@ -200,6 +222,7 @@ def bundle(data, session_id=None):
 
 
 def expire_videos(app):
+    """Cierra y olvida los vídeos de trabajo que llevan media hora sin usarse."""
     for token, video in list(app.state.videos.items()):
         if time.monotonic()-video['touched'] > VIDEO_TTL:
             video['reader'].close()
@@ -207,6 +230,7 @@ def expire_videos(app):
 
 
 def owned_video(request, mode, token):
+    """Vídeo de trabajo de este navegador y modo; otro navegador no puede verlo ni usarlo."""
     expire_videos(request.app)
     video = request.app.state.videos.get(token)
     if not video or (video['owner'], video['mode']) != (request.state.owner, mode):
@@ -216,6 +240,7 @@ def owned_video(request, mode, token):
 
 
 def create_app():
+    """Construye la aplicación FastAPI: seguridad local, mensajes de error en castellano, rutas de la API e interfaz compilada."""
     @asynccontextmanager
     async def lifespan(app):
         async def sweep():
@@ -246,6 +271,7 @@ def create_app():
 
     @app.middleware('http')
     async def local_access(request, call_next):
+        """Solo atiende peticiones del propio equipo y asigna a cada navegador un espacio de trabajo por cookie."""
         host = request.url.hostname
         origin = request.headers.get('origin')
         try:
@@ -268,6 +294,7 @@ def create_app():
 
     @app.exception_handler(RequestValidationError)
     async def invalid_payload(request, error):
+        """Traduce los errores de validación de formularios a una frase con los campos afectados."""
         labels = {'load': 'carga', 'reps': 'repeticiones', 'rest': 'descanso', 'weight': 'masa corporal', 'name': 'nombre',
                   'session_id': 'sesión', 'date': 'fecha', 'variant': 'variante', 'exercise': 'ejercicio', 'context': 'grupo comparable',
                   'source': 'procedencia', 'quality': 'calidad', 'velocities': 'velocidades', 'mode': 'modo',
@@ -277,6 +304,7 @@ def create_app():
 
     @app.exception_handler(ValueError)
     async def invalid_data(request, error):
+        """Devuelve como 422 los errores de datos, con el mensaje en castellano que los explica."""
         if isinstance(error, (json.JSONDecodeError, UnicodeError)):
             # El texto del analizador llega en inglés y no ayuda a recuperar el archivo.
             return JSONResponse({'detail': 'El historial local está dañado o no es un JSON válido. Conserve una copia del archivo y restaure una exportación anterior.'}, status_code=422)
@@ -284,20 +312,24 @@ def create_app():
 
     @app.exception_handler(OSError)
     async def storage_error(request, error):
+        """Fallo de disco al leer o guardar: se avisa sin detalles internos."""
         return JSONResponse({'detail': 'No se pudo leer o guardar el archivo local. Conserve sus datos y revise los permisos del directorio.'}, status_code=500)
 
     @app.exception_handler(KeyError)
     @app.exception_handler(TypeError)
     async def incomplete_data(request, error):
+        """Historial con campos ausentes o de tipo inesperado."""
         return JSONResponse({'detail': 'Datos incompletos o incompatibles. Conserve el historial antes de repararlo.'}, status_code=422)
 
     @app.get('/api/{mode}/state')
     def state(mode: Mode, session_id: str | None = None):
+        """Estado completo para pintar la interfaz."""
         with LOCK:
             return bundle(read_data(mode), session_id)
 
     @app.put('/api/{mode}/profile')
     def profile(mode: Mode, payload: Profile, request: Request):
+        """Guarda el perfil del atleta."""
         with LOCK:
             data = read_data(mode)
             check_revision(request, data)
@@ -307,6 +339,7 @@ def create_app():
 
     @app.post('/api/{mode}/sessions')
     def sessions(mode: Mode, payload: Session, request: Request):
+        """Crea una sesión tras comprobar ejercicio, variante y contexto."""
         with LOCK:
             data = read_data(mode)
             check_revision(request, data)
@@ -322,6 +355,7 @@ def create_app():
 
     @app.put('/api/{mode}/rules')
     def rules(mode: Mode, payload: Rules, request: Request):
+        """Guarda las reglas; el cambio máximo de carga queda fijo en 5 kg."""
         with LOCK:
             data = read_data(mode)
             check_revision(request, data)
@@ -331,6 +365,11 @@ def create_app():
 
     @app.post('/api/{mode}/sets')
     def sets(mode: Mode, payload: Series, request: Request):
+        """Registra una serie.
+
+        Si procede de vídeo, exige que la medición revisada sea de ese mismo vídeo y no se haya usado ya. Al
+        guardar una serie realizada se enlaza con la decisión anterior y se reajusta el modelo.
+        """
         with LOCK:
             data = read_data(mode)
             check_revision(request, data)
@@ -377,6 +416,7 @@ def create_app():
 
     @app.post('/api/{mode}/decisions')
     def decisions(mode: Mode, payload: Decision, request: Request):
+        """Registra la decisión sobre la siguiente serie; solo antes de realizarla y con el modelo vigente."""
         with LOCK:
             data = read_data(mode)
             check_revision(request, data)
@@ -399,6 +439,7 @@ def create_app():
 
     @app.post('/api/{mode}/comparisons')
     def comparisons(mode: Mode, payload: Comparison, request: Request):
+        """Guarda una comparación entre el vídeo y un dispositivo de referencia."""
         with LOCK:
             data = read_data(mode)
             check_revision(request, data)
@@ -412,12 +453,14 @@ def create_app():
 
     @app.get('/api/{mode}/export')
     def export(mode: Mode):
+        """Descarga el historial del modo como JSON (sin vídeos)."""
         with LOCK:
             return Response(json.dumps(read_data(mode), ensure_ascii=False, allow_nan=False, indent=2),
                             media_type='application/json', headers={'Content-Disposition': f'attachment; filename="gemelo-{mode}.json"'})
 
     @app.post('/api/{mode}/import')
     def import_data(mode: Mode, request: Request, payload: dict):
+        """Sustituye el historial por uno importado y validado, dejando antes una copia del actual."""
         if payload.get('confirmed') is not True or not isinstance(payload.get('data'), dict):
             raise ValueError('Revise el archivo y confirme la sustitución del historial de este modo.')
         with LOCK:
@@ -435,6 +478,7 @@ def create_app():
 
     @app.post('/api/{mode}/videos')
     def upload_video(mode: Mode, request: Request, file: UploadFile = File(...), session_id: str = Form(...)):
+        """Carga un vídeo de trabajo en memoria temporal (máximo 100 MB y dos por navegador)."""
         content = file.file.read(MAX_VIDEO+1)
         file.file.close()
         if len(content) > MAX_VIDEO:
@@ -460,6 +504,7 @@ def create_app():
 
     @app.get('/api/{mode}/videos/{token}/frame/{index}')
     def frame(mode: Mode, token: str, index: int, request: Request):
+        """Fotograma del vídeo de trabajo como JPEG."""
         with LOCK:
             video = owned_video(request, mode, token)
             image = video['reader'].frame(index)
@@ -470,12 +515,14 @@ def create_app():
 
     @app.get('/api/{mode}/videos/{token}/media')
     def media(mode: Mode, token: str, request: Request):
+        """Vídeo de trabajo completo, para reproducirlo en el navegador."""
         with LOCK:
             video = owned_video(request, mode, token)
             return FileResponse(video['reader'].path, media_type='video/mp4')
 
     @app.delete('/api/{mode}/videos/{token}')
     def release(mode: Mode, token: str, request: Request):
+        """Libera un vídeo de trabajo."""
         with LOCK:
             video = owned_video(request, mode, token)
             video['reader'].close()
@@ -484,6 +531,7 @@ def create_app():
 
     @app.post('/api/{mode}/videos/{token}/analysis')
     def analysis(mode: Mode, token: str, payload: Analysis, request: Request):
+        """Calcula las velocidades a partir de la anotación revisada y deja la medición lista para registrar la serie."""
         with LOCK:
             video = owned_video(request, mode, token)
             if video.get('used_for_set'):
@@ -521,6 +569,7 @@ def create_app():
 
     @app.post('/api/{mode}/videos/{token}/tracking')
     def tracking(mode: Mode, token: str, payload: Tracking, request: Request):
+        """Propone el recorrido de la barra entre dos fotogramas a partir de un punto marcado; la persona lo revisa."""
         with LOCK:
             video = owned_video(request, mode, token)
             if video.get('used_for_set'):
@@ -529,6 +578,7 @@ def create_app():
 
     @app.get('/api/{mode}/sets/{set_id}/video')
     def saved_video(mode: Mode, set_id: str):
+        """Vídeo que la persona eligió conservar junto a una serie."""
         with LOCK:
             record = next((r for r in read_data(mode)['sets'] if r['id'] == set_id), None)
             if not record or not re.fullmatch(r'[a-f0-9]{64}', record.get('video_hash', '')):
@@ -540,6 +590,7 @@ def create_app():
 
     @app.post('/api/live/depth')
     def live_depth(files: list[UploadFile] = File(...), timestamps: str = Form(...), side: str = Form(...)):
+        """Lectura experimental de profundidad a partir de cinco imágenes del fondo de una repetición de la webcam."""
         try:
             if len(files) != 5:
                 raise ValueError('Seleccione cinco fotogramas del fondo.')
@@ -562,6 +613,7 @@ def create_app():
 
     @app.post('/api/live/pose')
     def live_pose(file: UploadFile = File(...)):
+        """Articulaciones de un fotograma de la webcam (YOLOv8n Pose en un proceso aparte)."""
         try:
             content = file.file.read(MAX_FRAME + 1)
             if len(content) > MAX_FRAME:
@@ -578,6 +630,7 @@ def create_app():
     @app.post('/api/lift/evaluate')
     def evaluate_lift_rules(file: UploadFile = File(...), exercise: str = Form(...), start: float = Form(0), end: float | None = Form(None),
                             confirmed: bool = Form(False)):
+        """Lectura experimental de postura en press banca o peso muerto sobre un vídeo."""
         try:
             if exercise not in ('Press banca', 'Peso muerto'):
                 raise ValueError('Seleccione press banca o peso muerto.')
@@ -598,6 +651,7 @@ def create_app():
     @app.post('/api/depth/evaluate')
     def evaluate_depth(file: UploadFile = File(...), start: float = Form(0), end: float | None = Form(None), confirmed: bool = Form(False),
                        compare_candidate: bool = Form(False), decision_mode: str = Form('sequence')):
+        """Lectura experimental de profundidad de una sentadilla grabada; puede abstenerse."""
         try:
             if not confirmed:
                 raise ValueError('Confirme el plano lateral y una repetición completa antes de evaluar.')

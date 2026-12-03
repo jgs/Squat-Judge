@@ -1,3 +1,5 @@
+// Utilidades compartidas: formato numérico y de fechas en castellano, lectura tolerante de entradas,
+// llamadas a la API local y construcción del borrador de una serie.
 export const number = (value, digits = 2) => value == null ? 'Datos insuficientes' : new Intl.NumberFormat('es-ES', {maximumFractionDigits: digits, minimumFractionDigits: digits}).format(value);
 export const decimal = value => value == null ? '' : String(value).replace('.', ',');
 export const today = () => new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Madrid'}).format(new Date());

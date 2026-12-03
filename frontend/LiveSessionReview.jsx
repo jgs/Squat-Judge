@@ -1,3 +1,4 @@
+// Avisos de calidad de la captura en directo y resumen exportable de la sesión de webcam.
 import {sessionExport} from './liveSession.js';
 
 export function LiveCaptureFeedback({quality,running}){

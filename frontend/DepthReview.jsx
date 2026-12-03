@@ -1,3 +1,5 @@
+// «Evaluar sentadilla» con un vídeo: envía el clip al clasificador local de profundidad y presenta el resultado
+// con prudencia (favorable solo si las comprobaciones cruzadas no lo contradicen; si no, dudoso o no evaluable).
 import {useEffect, useRef, useState} from 'react';
 import {parseNumber, request} from './utils.js';
 import Icon from './Icon.jsx';

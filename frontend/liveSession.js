@@ -1,3 +1,4 @@
+// Calidad del seguimiento en directo y exportación del resumen de una sesión de webcam.
 const valid=p=>Array.isArray(p) && p.length===4 && p.every(Number.isFinite) && p[3]>=.5 && p[0]>=0 && p[0]<=1 && p[1]>=0 && p[1]<=1;
 export function trackingFeedback(points,side,people=1){
   if(people>1)return {usable:false,title:'Una persona por toma',hint:'Encuadra solo al atleta para mantener su seguimiento.'};

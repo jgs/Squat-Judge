@@ -1,3 +1,5 @@
+// Webcam en directo: envía fotogramas al detector local, dibuja las articulaciones, cuenta repeticiones con
+// reglas geométricas (liveSquat.js) y, al acabar cada una, pide una lectura experimental de profundidad.
 import {useEffect, useRef, useState} from 'react';
 import {request} from './utils.js';
 import {initialSquat, updateSquat, calibrateStanding} from './liveSquat.js';

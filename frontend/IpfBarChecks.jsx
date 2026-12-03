@@ -1,3 +1,4 @@
+// Tabla de comprobaciones de la trayectoria de la barra frente a la referencia IPF (ipfChecks.js).
 import {barRuleChecks} from './ipfChecks.js';
 
 const STATE = {ok: 'Correcto', warn: 'Revisar', unknown: 'Sin datos claros'};

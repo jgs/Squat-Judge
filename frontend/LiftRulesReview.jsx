@@ -1,3 +1,4 @@
+// Lectura experimental de postura en press banca y peso muerto sobre un vídeo, con sus avisos y límites.
 import {useEffect, useRef, useState} from 'react';
 import {parseNumber, request} from './utils.js';
 import Icon from './Icon.jsx';

@@ -1,3 +1,4 @@
+// Tarjeta «Tu siguiente paso»: muestra en qué punto de la revisión del vídeo está el borrador.
 import {reviewSteps} from './reviewGuide.js';
 
 export default function ReviewGuide({workspace}) {

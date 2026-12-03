@@ -1,3 +1,4 @@
+// Compara el ritmo medido en el vídeo (tempo.js) con el que la persona dice haber percibido.
 import {useEffect, useState} from 'react';
 import {number} from './utils.js';
 import {phaseTimings, tempoFeedback} from './tempo.js';

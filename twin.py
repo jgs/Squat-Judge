@@ -21,32 +21,44 @@ CONCENTRIC_FIRST = {'Peso muerto'}
 
 
 def exercise_of(session):
+    """Ejercicio de una sesión; las sesiones antiguas sin ese campo son de sentadilla."""
     return session.get('exercise', DEFAULT_EXERCISE)
 
 
 def concentric_first(session):
+    """Indica si en el ejercicio de la sesión la barra sube antes de bajar (peso muerto)."""
     return exercise_of(session) in CONCENTRIC_FIRST
 
 
 def now():
+    """Fecha y hora actuales en UTC, en formato ISO, para sellar registros."""
     return datetime.now(timezone.utc).isoformat()
 
 
 def identifier():
+    """Identificador aleatorio de 32 caracteres hexadecimales."""
     return uuid4().hex
 
 
 def empty(mode='real'):
+    """Historial vacío con el perfil y las reglas por defecto del modo indicado («real» o «demo»)."""
     return dict(schema=SCHEMA, mode=mode, athlete={'name': '', 'weight': 75},
                 sessions=[], sets=[], decisions=[], models=[], comparisons=[],
                 rules={'loss': 20.0, 'step': 2.5, 'max_change': 5.0})
 
 
 def finite(value):
+    """Verdadero solo para números reales finitos; descarta booleanos, NaN e infinitos."""
     return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
 
 
 def validate(data, mode):
+    """Comprueba el historial completo antes de leerlo, guardarlo o importarlo y lo devuelve.
+
+    Revisa sesiones, series, modelos y decisiones; recalcula las velocidades de vídeo a partir de su anotación y
+    las predicciones a partir del modelo guardado, de modo que un archivo editado a mano no pase por bueno.
+    Lanza ValueError con un mensaje en castellano que la interfaz muestra tal cual.
+    """
     if not isinstance(data, dict) or data.get('schema') != SCHEMA or data.get('mode') != mode:
         raise ValueError('Formato o modo incompatible. Los datos reales y sintéticos se importan por separado.')
     for key in ('sessions', 'sets', 'decisions', 'models'):
@@ -146,6 +158,7 @@ def validate(data, mode):
 
 
 def check_model(model, sets, mode):
+    """Exige que un modelo guardado sea trazable: mismo modo, versión, series de ajuste existentes y pendiente negativa."""
     if (not isinstance(model, dict) or model.get('source') != mode or
             not isinstance(model.get('calibrated'), bool) or not isinstance(model.get('training_ids'), list) or
             any(k not in sets for k in model['training_ids']) or not model.get('version')):
@@ -156,15 +169,18 @@ def check_model(model, sets, mode):
 
 
 class Store:
+    """Archivo JSON de un modo («real» o «demo»). Valida al leer y al escribir, y escribe de forma atómica."""
     def __init__(self, path, mode):
         self.path, self.mode = Path(path), mode
 
     def read(self):
+        """Devuelve el historial validado, o uno vacío si el archivo aún no existe."""
         if not self.path.exists():
             return empty(self.mode)
         return validate(json.loads(self.path.read_text(encoding='utf-8')), self.mode)
 
     def write(self, data):
+        """Valida y guarda. Escribe primero en un temporal y lo renombra, para no dejar un archivo a medias."""
         validate(data, self.mode)
         self.path.parent.mkdir(parents=True, exist_ok=True)
         temporary = self.path.with_suffix('.tmp')
@@ -173,6 +189,11 @@ class Store:
 
 
 def valid(record, synthetic=False):
+    """Indica si una serie sirve para ajustar y validar el modelo.
+
+    Debe estar realizada, marcada como válida, con una velocidad medida por repetición (dispositivo o vídeo; en
+    la demostración, sintética) y sin dolor ni incidencia declarados.
+    """
     return (record.get('status') == 'done' and record.get('quality') == 'valid'
             and record.get('source') in (('synthetic',) if synthetic else ('device', 'video'))
             and bool(record.get('velocities'))
@@ -182,10 +203,17 @@ def valid(record, synthetic=False):
 
 
 def loss(velocities):
+    """Pérdida de velocidad de la serie en porcentaje: última repetición frente a la más rápida."""
     return 100 * (1 - velocities[-1] / max(velocities)) if velocities else None
 
 
 def fit(data, session):
+    """Ajusta la recta carga-velocidad del atleta para sesiones comparables a la indicada.
+
+    Son comparables las sesiones con el mismo ejercicio, variante y contexto. El modelo solo queda calibrado con
+    al menos seis series válidas en tres cargas distintas y pendiente negativa (a más carga, menos velocidad).
+    La versión es una huella del contenido: mismos datos, misma versión.
+    """
     comparable = {s['id'] for s in data['sessions'] if
                   (exercise_of(s), s['variant'], s['context']) == (exercise_of(session), session['variant'], session['context'])}
     rows = [r for r in data['sets'] if r['session_id'] in comparable and valid(r, data['mode'] == 'demo')]
@@ -208,6 +236,7 @@ def fit(data, session):
 
 
 def predict(model, load):
+    """Velocidad media esperada a una carga, o None si el modelo no está calibrado o la carga queda fuera de lo observado."""
     if not model['calibrated'] or not model['min_load'] <= load <= model['max_load']:
         return None
     velocity = model['intercept'] + model['slope'] * load
@@ -215,6 +244,7 @@ def predict(model, load):
 
 
 def fatigue(record, previous=None, synthetic=False):
+    """Frases legibles sobre la fatiga de una serie: pérdida de velocidad, RPE y cambio frente a la serie anterior a igual carga."""
     reasons = []
     if record.get('velocities') and record.get('quality') == 'valid':
         reasons.append(f"Pérdida de velocidad: {loss(record['velocities']):.1f} %".replace('.', ','))
@@ -227,6 +257,12 @@ def fatigue(record, previous=None, synthetic=False):
 
 
 def recommend(record, model, rules, synthetic=False):
+    """Propuesta para la siguiente serie a partir de reglas visibles; nunca decide por la persona.
+
+    Con dolor, incidencia o datos insuficientes pide revisión humana y no propone carga. En otro caso propone
+    mantener, reducir (pérdida de velocidad o esfuerzo alto) o aumentar (modelo calibrado y esfuerzo bajo), y
+    guarda junto a la propuesta el modelo y las reglas usados para poder auditarla después.
+    """
     result = dict(id=identifier(), created=now(), model=copy.deepcopy(model), rules=copy.deepcopy(rules),
                   action='Revisión humana', load=None, rest=None, reasons=[],
                   limitations=['Reglas experimentales; recuperación sin calibrar; decisión del atleta o entrenador.'])
@@ -252,6 +288,7 @@ def recommend(record, model, rules, synthetic=False):
 
 
 def decide(data, record, recommendation, action, load, rest, note):
+    """Registra la decisión humana tras una serie, con la predicción hecha en ese momento. Solo una por serie."""
     if any(d['after_set'] == record['id'] for d in data['decisions']):
         raise ValueError('Esta serie ya tiene una decisión registrada.')
     d = dict(id=identifier(), created=now(), after_set=record['id'], recommendation=copy.deepcopy(recommendation),
@@ -263,6 +300,7 @@ def decide(data, record, recommendation, action, load, rest, note):
 
 
 def add_set(data, record):
+    """Añade una serie y, si es realizada, la enlaza como resultado de la decisión pendiente de la serie anterior."""
     # Enlazar solo la siguiente serie realizada de la misma sesión, antes de reajustar.
     if record['status'] == 'done':
         previous = [r for r in data['sets'] if r['session_id'] == record['session_id'] and r['status'] == 'done']
@@ -275,6 +313,11 @@ def add_set(data, record):
 
 
 def validation(data):
+    """Error absoluto medio de las predicciones previas frente a lo observado.
+
+    Solo cuentan decisiones cuya serie siguiente aplicó la carga y el descanso decididos y no formaba parte del
+    ajuste del modelo que predijo: así la comparación es prospectiva y no se evalúa con sus propios datos.
+    """
     errors = []
     for d in data['decisions']:
         model = d['recommendation']['model']
@@ -346,6 +389,7 @@ def analyse(points, intervals, calibration, temporal_valid, concentric_first=Fal
 
 
 def demo():
+    """Historial sintético de demostración: tres sesiones (press banca, peso muerto y sentadilla) con seis series cada una."""
     data = empty('demo')
     data['athlete']['name'] = 'Atleta de demostración'
     # La sentadilla queda la última: es la sesión que abre la interfaz y la que recorre la demostración.

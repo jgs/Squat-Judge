@@ -1,3 +1,4 @@
+// Iconos del menú dibujados como trazos SVG, sin dependencias externas.
 const paths = {
   overview: ['M3 3h7v7H3z', 'M14 3h7v7h-7z', 'M3 14h7v7H3z', 'M14 14h7v7h-7z'],
   video: ['M3 5h13v14H3z', 'm16 10 5-3v10l-5-3', 'm8 9 4 3-4 3z'],

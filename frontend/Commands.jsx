@@ -1,3 +1,5 @@
+// Comandos por voz o texto: interpreta una instrucción en castellano y la convierte en una acción revisable
+// sobre el borrador. Nada se guarda sin que la persona pulse el botón de aplicar.
 import {useEffect, useRef, useState} from 'react';
 import {respond} from './dialogue.js';
 

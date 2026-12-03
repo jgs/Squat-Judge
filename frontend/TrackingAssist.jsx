@@ -1,3 +1,5 @@
+// Asistente de seguimiento de la barra: la persona marca un punto, el servidor propone el recorrido y cada
+// propuesta se acepta o se corrige a mano antes de usarse.
 import {useEffect, useRef, useState} from 'react';
 import {ReviewState} from './ReviewState.jsx';
 import {number, parseNumber, request} from './utils.js';
