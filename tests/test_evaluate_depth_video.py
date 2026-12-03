@@ -196,3 +196,15 @@ def test_lying_person_is_not_evaluated_as_a_squat():
     assert not_upright(lying.reshape(20, 132), [1280, 720]) is True
     assert not_upright(pose(.1), [720, 1280]) is False  # de pie: hombros por encima de las caderas
     assert not_upright(lying.reshape(20, 132), None) is False
+
+
+def test_cross_check_reports_agreement_without_changing_the_verdict():
+    from evaluate_depth_video import cross_check, depth_class
+    assert [depth_class(score, .6) for score in (.9, .6, .5, .4, .1)] == ['valid', 'valid', 'uncertain', 'invalid', 'invalid']
+    bottom = dict(observed_joint_relation='hip_below_knee')
+    assert cross_check('valid', 'valid', 'bottom_features', bottom)['agreement'] == 'agree'
+    assert cross_check('valid', 'invalid', 'bottom_features', bottom)['agreement'] == 'disagree'
+    assert cross_check('valid', 'uncertain', 'complete_sequence', bottom)['agreement'] == 'inconclusive'
+    unavailable = cross_check('invalid', None, 'bottom_features', None)
+    assert unavailable['agreement'] == 'unavailable' and unavailable['joint_relation'] is None
+    assert all(cross_check(a, b, 'bottom_features', bottom)['competition_valid'] is None for a in ('valid', 'invalid') for b in ('valid', 'invalid', None))

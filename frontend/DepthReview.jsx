@@ -3,6 +3,21 @@ import {parseNumber, request} from './utils.js';
 import Icon from './Icon.jsx';
 import LiveSquat from './LiveSquat.jsx';
 
+const READING = {valid: 'profundidad suficiente', invalid: 'profundidad insuficiente', uncertain: 'no concluyente'};
+const RELATION = {hip_below_knee: 'el centro de la cadera queda por debajo del de la rodilla', near_level: 'los centros de cadera y rodilla quedan casi a la misma altura', hip_above_knee: 'el centro de la cadera queda por encima del de la rodilla'};
+
+// Segunda lectura informativa: hace visible si las señales coinciden; nunca cambia el resultado principal.
+export function CrossCheck({check}) {
+  const basis = check.secondary_basis === 'bottom_features' ? 'el modelo del punto más bajo' : 'el modelo del recorrido completo';
+  const text = check.agreement === 'agree' ? `Segunda lectura: ${basis} coincide (${READING[check.secondary]}).`
+    : check.agreement === 'disagree' ? `Las lecturas no coinciden: ${basis} indica ${READING[check.secondary]}. Revisa el punto más bajo antes de sacar conclusiones.`
+      : check.agreement === 'inconclusive' ? `Segunda lectura: ${check.secondary === 'uncertain' ? `${basis} no es concluyente` : 'la lectura principal no es concluyente'}.`
+        : 'Segunda lectura no disponible para este clip.';
+  return <section className={`cross-check${check.agreement === 'disagree' ? ' comparison-disagreement' : ''}`} aria-label="Comprobación cruzada"><h4>Comprobación cruzada</h4><p>{text}</p>
+    {RELATION[check.joint_relation] && <p>Referencia IPF (cadera por debajo de la parte superior de la rodilla): en el fondo observado, {RELATION[check.joint_relation]}. Son centros articulares estimados, no las superficies que mira un juez.</p>}
+    <small>Información para tu revisión. No cambia el resultado ni sustituye a un juez.</small></section>;
+}
+
 export function depthTitle(result) {
   if (result?.task === 'rehab26_correct_vs_explicit_shallow') {
     if (result.class_prediction === 'correct_reference') return 'Recorrido compatible con la referencia académica';
@@ -109,7 +124,8 @@ export default function DepthReview() {
     message.lang = 'es-ES'; message.voice = voice; synth.cancel(); synth.speak(message);
   }
   const currentStep = result ? 2 : file ? 1 : 0;
-  const positive = result?.label?.includes('«válida»') || result?.class_prediction === 'correct_reference';
+  const contradicted = result?.cross_check?.agreement === 'disagree';
+  const positive = !contradicted && (result?.label?.includes('«válida»') || result?.class_prediction === 'correct_reference');
   const modeTabs = <div className="actions depth-mode-tabs" role="group" aria-label="Modo de entrada"><button aria-pressed={inputMode === 'video'} disabled={busy || recording} onClick={() => setInputMode('video')}>Vídeo y grabación</button><button aria-pressed={inputMode === 'live'} disabled={busy || recording} onClick={() => {closeCamera(); setInputMode('live');}}>Webcam en directo</button></div>;
   if (inputMode === 'live') return <section className="depth-review">{modeTabs}<LiveSquat/></section>;
   return <section className="depth-review">{modeTabs}
@@ -132,8 +148,9 @@ export default function DepthReview() {
       </div>}
       {busy && <div className="analysis-progress" role="status"><strong>Analizando la postura y el recorrido</strong><p>Puede tardar varios minutos. El resultado aparecerá aquí al terminar.</p></div>}
       {error && <p role="alert" className="notice danger">{error}</p>}
-      {result && <section className={`depth-result ${positive ? 'result-positive' : 'result-review'}`} role="status"><p className="eyebrow">RESULTADO DEL ANÁLISIS</p><h3>{depthTitle(result)}</h3><p>{result.status === 'No evaluable' ? result.reason : 'Estimación automática de profundidad. Confírmala revisando el punto más bajo del vídeo.'}</p><button type="button" onClick={speak}>Escuchar resultado</button>
+      {result && <section className={`depth-result ${positive ? 'result-positive' : 'result-review'}`} role="status"><p className="eyebrow">RESULTADO DEL ANÁLISIS</p><h3>{depthTitle(result)}</h3><p>{result.status === 'No evaluable' ? result.reason : contradicted ? 'Los dos modelos locales se contradicen en este clip. Tómalo como dudoso y revisa el punto más bajo del vídeo.' : 'Estimación automática de profundidad. Confírmala revisando el punto más bajo del vídeo.'}</p><button type="button" onClick={speak}>Escuchar resultado</button>
         {Number.isFinite(result.bottom?.timestamp_seconds) && <section aria-label="Punto más bajo observado"><h4>Punto más bajo observado · {result.bottom.timestamp_seconds.toLocaleString('es-ES', {maximumFractionDigits: 2})} s</h4><p>Instante localizado por la posición de la cadera, con fotogramas vecinos para reducir el ruido.</p><button type="button" onClick={() => {if (preview.current) {preview.current.pause(); preview.current.currentTime = result.bottom.timestamp_seconds;}}}>Ir al punto más bajo</button>{!result.bottom.fully_observed_interior && <p>Hay pérdidas de seguimiento durante el movimiento; el fondo real podría no haberse observado.</p>}<small>{result.decision_basis === 'bottom_features' ? 'Esta valoración utiliza solo la postura del fondo. El resto del vídeo localiza el instante y comprueba el seguimiento.' : 'Este marcador localiza el fondo. La clasificación actual sigue usando el recorrido completo; los centros articulares no son las superficies anatómicas de la IPF.'}</small></section>}
+        {result.cross_check && <CrossCheck check={result.cross_check}/>}
         <details><summary>Datos del análisis y límites del modelo</summary><p>{result.status}</p><p>{result.reason}</p>{result.quality && <p>{result.task === 'bottom_standard_vs_shallow' ? 'Modelo del punto más bajo: postura estática en el fondo observado. Experimental.' : result.task === 'rehab26_correct_vs_explicit_shallow' ? 'Referencia REHAB26: sentadilla sin barra. Candidata experimental v5.' : result.quality.scale_normalized ? 'Modelo v4: escala del cuerpo normalizada.' : 'Modelo anterior: escala del cuerpo sin normalizar.'}</p>}<p>El modelo compara con etiquetas del conjunto de entrenamiento; no mide directamente las superficies anatómicas que especifica la IPF ni comprueba todos los criterios arbitrales.</p><p>Lado seguido: {result.quality?.visible_side === 'left' ? 'izquierdo' : result.quality?.visible_side === 'right' ? 'derecho' : 'No disponible'}.</p><p>No se ha guardado el vídeo ni añadido datos a la calibración del atleta.</p></details>
         {result.quality?.scale_normalized && !result.task && !result.comparison && <div className="comparison-entry"><p>Contrasta esta repetición con la candidata entrenada con las nuevas fuentes.</p><button type="button" disabled={busy} onClick={() => evaluate(true)}>Comparar con candidata nueva</button><small>Comparación experimental sobre la misma postura. No cambia el modelo principal.</small></div>}
         {result.comparison && <section className="model-comparison" aria-label="Comparación experimental de modelos"><p className="eyebrow">CANDIDATA MIXTA · EXPERIMENTAL</p><h4>{({standard_reference: 'Recorrido estándar según las referencias académicas', shallow_reference: 'Posible recorrido superficial según las referencias académicas', uncertain: 'No concluyente'})[result.comparison.class_prediction] || 'Comparación no disponible'}</h4>

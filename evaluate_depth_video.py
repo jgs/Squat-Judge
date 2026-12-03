@@ -62,6 +62,28 @@ def not_upright(raw, size):
     return bool(seen.sum() >= 5 and np.percentile(rise[seen]/torso[seen], 90) < .6)
 
 
+def depth_class(score, threshold):
+    return 'valid' if score >= threshold else 'invalid' if score <= .4 else 'uncertain'
+
+
+def cross_check(primary, secondary, secondary_basis, bottom):
+    """Segunda lectura informativa: nunca cambia la etiqueta principal ni actúa como veto.
+
+    El veto por desacuerdo entre modelos se evaluó y se descartó (docs/MODELO.md); aquí solo se hace visible la
+    coincidencia o la discrepancia para orientar la revisión humana del punto más bajo.
+    """
+    relation = bottom.get('observed_joint_relation') if isinstance(bottom, dict) else None
+    if secondary is None:
+        agreement = 'unavailable'
+    elif 'uncertain' in (primary, secondary):
+        agreement = 'inconclusive'
+    else:
+        agreement = 'agree' if primary == secondary else 'disagree'
+    return dict(primary=primary, secondary=secondary, secondary_basis=secondary_basis, agreement=agreement,
+                joint_relation=relation, competition_valid=None,
+                scope='Lectura informativa de un segundo modelo local y de los centros articulares estimados; no es un veto ni mide las superficies anatómicas IPF.')
+
+
 def evaluate(args):
     result = {'status': 'No evaluable', 'competition_valid': None, 'experimental': True}
     if not (args.target_confirmed and args.side_view and args.bottom_visible):
@@ -156,7 +178,15 @@ def evaluate(args):
             score, bottom_contract = predict_bottom(raw, extraction['upright_size'], bottom, bottom_model)
         except (OSError, ValueError, KeyError) as error:
             return dict(result, reason=str(error))
+        secondary = None
+        try:
+            other = load_network(model_path, architecture.get('units'), dimensions)(sequence[None, ...], training=False).numpy()[0]
+            if other.shape == (2,) and np.isfinite(other).all():
+                secondary = depth_class(float(other[1]), threshold)
+        except Exception:  # la segunda lectura es opcional: su fallo no invalida la principal
+            secondary = None
         return dict(result, status='Resultado experimental del punto más bajo; revisión humana necesaria',
+                    cross_check=cross_check(depth_class(score, .6), secondary, 'complete_sequence', bottom),
                     label='Compatible con la clase «válida» del conjunto local' if score >= .6 else
                           'Compatible con la clase «inválida» del conjunto local' if score <= .4 else 'No concluyente',
                     task='bottom_standard_vs_shallow', decision_basis='bottom_features', bottom=bottom,
@@ -187,6 +217,14 @@ def evaluate(args):
                 extraction=extraction,
                 model_sha256=contract['model_sha256'], athlete_disjoint=False,
                 reason='Sin validación por atleta ni revisión independiente de etiquetas; no certifica profundidad IPF.')
+    if not rehab and isinstance(bottom, dict) and 'timestamp_seconds' in bottom:
+        secondary = None
+        try:
+            bottom_model = getattr(args, 'bottom_model', None) or Path(__file__).parent/'data/models/depth-bottom-v1-20261026/classifier.npz'
+            secondary = depth_class(predict_bottom(raw, extraction['upright_size'], bottom, bottom_model)[0], .6)
+        except Exception:  # la segunda lectura es opcional
+            secondary = None
+        response['cross_check'] = cross_check(depth_class(float(scores[1]), threshold), secondary, 'bottom_features', bottom)
     if getattr(args, 'compare_candidate', False):
         if contract['features'] == NORMALIZED_SIDE_CONTRACT:
             primary = 'standard_reference' if float(scores[1]) >= threshold else 'shallow_reference' if float(scores[1]) <= .4 else 'uncertain'

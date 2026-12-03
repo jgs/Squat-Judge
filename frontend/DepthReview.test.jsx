@@ -1,10 +1,23 @@
 import {afterEach, beforeEach, describe, expect, it, vi} from 'vitest';
 import {cleanup, render, screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import DepthReview, {depthTitle} from './DepthReview.jsx';
+import DepthReview, {CrossCheck, depthTitle} from './DepthReview.jsx';
 
 beforeEach(() => {URL.createObjectURL = vi.fn(() => 'blob:local-test'); URL.revokeObjectURL = vi.fn();});
 afterEach(() => {cleanup(); vi.unstubAllGlobals();});
+describe('Comprobación cruzada', () => {
+  it('distingue coincidencia, discrepancia y falta de segunda lectura sin emitir un veredicto propio', () => {
+    const {rerender, container} = render(<CrossCheck check={{agreement: 'agree', secondary: 'valid', secondary_basis: 'bottom_features', joint_relation: 'hip_below_knee'}}/>);
+    expect(screen.getByText('Segunda lectura: el modelo del punto más bajo coincide (profundidad suficiente).')).toBeTruthy();
+    expect(screen.getByText(/el centro de la cadera queda por debajo del de la rodilla/)).toBeTruthy();
+    rerender(<CrossCheck check={{agreement: 'disagree', secondary: 'invalid', secondary_basis: 'complete_sequence', joint_relation: 'near_level'}}/>);
+    expect(screen.getByText(/Las lecturas no coinciden: el modelo del recorrido completo indica profundidad insuficiente/)).toBeTruthy();
+    expect(container.querySelector('.comparison-disagreement')).toBeTruthy();
+    rerender(<CrossCheck check={{agreement: 'unavailable', secondary: null, secondary_basis: 'bottom_features', joint_relation: null}}/>);
+    expect(screen.getByText('Segunda lectura no disponible para este clip.')).toBeTruthy();
+    expect(screen.queryByText(/Referencia IPF/)).toBeNull();
+  });
+});
 describe('Evaluación directa de profundidad', () => {
   it('permite seleccionar una valoración estática del fondo y envía el método a la API', async () => {
     const fetch = vi.fn(async () => ({ok: true, json: async () => ({label: 'No concluyente',

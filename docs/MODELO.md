@@ -148,6 +148,14 @@ Desde la raíz del proyecto:
 py -3.12 evaluate_depth_video.py "mi-sentadilla.mp4" --start 0 --end 4 --target-confirmed --side-view --bottom-visible --decision-mode bottom
 ```
 
+### Comprobación cruzada visible · 3 de diciembre de 2026
+
+Cada evaluación devuelve ahora `cross_check`: la lectura del otro modelo local sobre la misma postura (el del punto más bajo cuando decide el recorrido completo, y al revés) y la relación entre los centros articulares de cadera y rodilla en el fondo observado. La interfaz lo muestra como «Comprobación cruzada» junto a la referencia del criterio IPF.
+
+**No es un veto.** El veto por desacuerdo entre v4 y la mixta se contrastó el 26 de octubre y se descartó porque eliminaba las 37 lecturas positivas de CFRep. Aquí la etiqueta principal no cambia: si las dos lecturas se contradicen, la tarjeta deja de mostrarse como resultado favorable y pide revisar el punto más bajo. Si la segunda lectura falla, se omite sin afectar a la principal.
+
+Comprobación con vídeos públicos sin etiqueta (prueba de humo, no validación): en una sentadilla lateral limpia las dos lecturas coinciden en las dos repeticiones probadas; en un plano oblicuo cercano al corte y en una pantalla partida con dos personas, que la aplicación no detecta por sí sola, las dos lecturas se contradicen y la interfaz lo señala. Son cuatro clips: indican que el aviso aparece donde conviene dudar, no cuánto acierta.
+
 ## Representación e integración
 
 MediaPipe entrega X dividida por el ancho e Y dividida por el alto. Compararlas directamente deforma la geometría cuando cambia la proporción de la imagen. La nueva preparación utiliza las dimensiones reales y orientadas del extractor para expresar ambos ejes en la misma unidad de píxel, centra la cadera y normaliza la escala con el torso.
