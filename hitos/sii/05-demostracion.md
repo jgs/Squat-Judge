@@ -8,7 +8,7 @@ Se elige este escenario porque funciona sin descargar modelos ni depender de cá
 
 ## Preparación
 
-Requisitos básicos: Python 3.11+, Node 22.12+, dependencias del proyecto. La primera instalación necesita acceso a los registros de paquetes; después el recorrido funciona localmente.
+Requisitos básicos: Python 3.11+, Node 22.12+, dependencias del proyecto. La primera instalación necesita acceso a los registros de paquetes; después el recorrido funciona localmente. La forma corta es `python iniciar.py --demo`, que instala lo que falte, compila la interfaz y arranca esta demostración; los pasos equivalentes a mano son:
 
 ```powershell
 python -m pip install -r requirements.txt
