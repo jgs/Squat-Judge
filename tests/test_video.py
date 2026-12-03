@@ -32,6 +32,26 @@ def test_index_once_cache_reuses_frames_and_keeps_copies_private(video_bytes):
         reader.frame(5)
 
 
+def test_consecutive_reads_skip_seeking_and_match_random_access(video_bytes, monkeypatch):
+    forward, random = VideoFrames(video_bytes, max_cache_bytes=1), VideoFrames(video_bytes, max_cache_bytes=1)
+    try:
+        forward.frame(2)
+        seeks = []
+        capture = forward.capture
+        monkeypatch.setattr(forward, 'capture', type('Spy', (), {
+            'set': lambda self, *a: seeks.append(a) or capture.set(*a), 'read': lambda self: capture.read(),
+            'get': lambda self, *a: capture.get(*a), 'release': lambda self: capture.release()})())
+        consecutive = [forward.frame(index) for index in range(3, 8)]
+        assert seeks == []  # del 3 al 7 se lee seguido, sin buscar
+        for index, frame in zip(range(3, 8), consecutive):
+            assert np.array_equal(frame, random.frame(index))
+        assert np.array_equal(forward.frame(4), random.frame(4))  # volver atrás sí busca, con el mismo resultado
+        assert len(seeks) == 1
+    finally:
+        forward.close()
+        random.close()
+
+
 def test_oversized_frame_not_cached_and_invalid_indices_rejected(video_bytes):
     reader = VideoFrames(video_bytes, max_cache_bytes=1)
     try:

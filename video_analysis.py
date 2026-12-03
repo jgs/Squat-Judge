@@ -20,6 +20,7 @@ class VideoFrames:
         self.capture = cv2.VideoCapture(str(self.path))
         self.times, self.cache = [], OrderedDict()
         self.max_cache_bytes, self.cache_bytes, self.decoded_frames = max_cache_bytes, 0, 0
+        self._next = None  # fotograma que devolvería la siguiente lectura sin buscar
         try:
             self.rotation = configure_orientation(self.capture)
             last = -1
@@ -50,7 +51,14 @@ class VideoFrames:
             self.cache.move_to_end(index)
             return self.cache[index].copy()
         ok = False
-        if self.capture.set(cv2.CAP_PROP_POS_FRAMES, index):
+        if self._next == index:
+            # Lectura consecutiva: se evita una búsqueda por fotograma, que obliga a decodificar desde el fotograma
+            # clave anterior. La marca temporal se comprueba igual que tras una búsqueda.
+            ok, frame = self.capture.read()
+            self.decoded_frames += int(ok)
+            ok = ok and math.isclose(self.capture.get(cv2.CAP_PROP_POS_MSEC)/1000, self.times[index], abs_tol=1e-6, rel_tol=0)
+        self._next = None
+        if not ok and self.capture.set(cv2.CAP_PROP_POS_FRAMES, index):
             ok, frame = self.capture.read()
             self.decoded_frames += int(ok)
             position = self.capture.get(cv2.CAP_PROP_POS_FRAMES)
@@ -70,6 +78,7 @@ class VideoFrames:
                 timestamp = self.capture.get(cv2.CAP_PROP_POS_MSEC)/1000
                 if not ok or not math.isclose(timestamp, self.times[position], abs_tol=1e-6, rel_tol=0):
                     raise ValueError('La búsqueda no coincide con las marcas temporales originales. No se puede usar este fotograma.')
+        self._next = index+1
         frame = upright_frame(frame, self.rotation)
         while self.cache and self.cache_bytes+frame.nbytes > self.max_cache_bytes:
             _, discarded = self.cache.popitem(last=False)
