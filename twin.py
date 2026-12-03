@@ -214,13 +214,13 @@ def predict(model, load):
     return velocity if velocity > 0 else None
 
 
-def fatigue(record, previous=None):
+def fatigue(record, previous=None, synthetic=False):
     reasons = []
     if record.get('velocities') and record.get('quality') == 'valid':
         reasons.append(f"Pérdida de velocidad: {loss(record['velocities']):.1f} %".replace('.', ','))
     if record.get('rpe') is not None:
         reasons.append(f"RPE declarado: {record['rpe']:g}".replace('.', ','))
-    if previous and valid(record) and valid(previous) and record['load'] == previous['load']:
+    if previous and valid(record, synthetic) and valid(previous, synthetic) and record['load'] == previous['load']:
         change = 100 * (mean(record['velocities']) / mean(previous['velocities']) - 1)
         reasons.append(f"Evolución a la misma carga: {change:+.1f} %".replace('.', ','))
     return reasons

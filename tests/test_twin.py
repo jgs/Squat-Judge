@@ -185,3 +185,12 @@ def test_duplicate_or_negative_video_timestamps_rejected():
     points[0]['time'] = -1
     with pytest.raises(ValueError):
         analyse(points, intervals, calibration, True)
+
+
+def test_same_load_evolution_is_also_reported_with_synthetic_data():
+    from twin import fatigue
+    first, second = (dict(status='done', quality='valid', source='synthetic', load=60, reps=2, velocities=v, pain=False, incident='')
+                     for v in ([.5, .5], [.45, .45]))
+    assert any('Evolución a la misma carga: -10,0 %' in reason for reason in fatigue(second, first, synthetic=True))
+    # Sin indicarlo, los registros sintéticos siguen sin contar como medición real.
+    assert not any('Evolución' in reason for reason in fatigue(second, first))

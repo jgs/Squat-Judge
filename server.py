@@ -194,7 +194,7 @@ def bundle(data, session_id=None):
         recalibrate = False
     return dict(data=data, revision=revision(data), variants=VARIANTS, exercises=EXERCISES, model=model,
                 recommendation=recommendation, wizard=calibration_status(data, session),
-                fatigue=fatigue(latest, records[-2] if len(records) > 1 else None) if latest else [],
+                fatigue=fatigue(latest, records[-2] if len(records) > 1 else None, data['mode'] == 'demo') if latest else [],
                 validation=validation(data), measurement_groups=[dict(device=d, protocol=p, report=measurement_report(data, device=d, protocol=p)) for d, p in groups],
                 recalibrate=recalibrate, scenarios=scenarios)
 
