@@ -14,6 +14,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+TIMEOUT, FIRST_TIMEOUT = 25, 90  # segundos de espera por fotograma: normal y tras arrancar el proceso
 MAX_FRAME = 300_000
 YOLO_MODEL = ROOT / 'yolov8n-pose.pt'
 YOLO_SHA256 = 'c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212'
@@ -115,12 +116,15 @@ class LivePose:
             raise BlockingIOError('El detector está ocupado. Pruebe de nuevo en unos instantes.')
         try:
             self.touched = time.monotonic()
-            if not self.process or self.process.poll() is not None:
+            fresh = not self.process or self.process.poll() is not None
+            if fresh:
                 self._close()
                 self._start()
             self.process.stdin.write(base64.b64encode(content) + b'\n')
             self.process.stdin.flush()
-            response = self.responses.get(timeout=25)
+            # El primer fotograma incluye la carga del detector (PyTorch o MediaPipe), que en frío puede
+            # superar con holgura el tiempo normal de respuesta; se le concede más margen solo esa vez.
+            response = self.responses.get(timeout=FIRST_TIMEOUT if fresh else TIMEOUT)
             if response is None:
                 raise RuntimeError('worker closed')
             result = json.loads(response)
