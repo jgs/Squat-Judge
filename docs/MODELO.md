@@ -156,6 +156,28 @@ Cada evaluación devuelve ahora `cross_check`: la lectura del otro modelo local 
 
 Comprobación con vídeos públicos sin etiqueta (prueba de humo, no validación): en una sentadilla lateral limpia las dos lecturas coinciden en las dos repeticiones probadas; en un plano oblicuo cercano al corte y en una pantalla partida con dos personas, que la aplicación no detecta por sí sola, las dos lecturas se contradicen y la interfaz lo señala. Son cuatro clips: indican que el aviso aparece donde conviene dudar, no cuánto acierta.
 
+### Press banca y peso muerto frente a la referencia IPF · 3 de diciembre de 2026
+
+Se añaden dos lecturas experimentales para los otros dos levantamientos. Ninguna usa un modelo entrenado: son reglas geométricas con cortes propios del prototipo, que no figuran en el reglamento. No oyen las órdenes del juez y no certifican el levantamiento (`competition_valid` siempre vacío).
+
+**Trayectoria revisada de la barra** (`frontend/ipfChecks.js`, en «Análisis de series»). Con los puntos que la persona ya ha revisado y los tiempos originales del vídeo:
+
+| Ejercicio | Qué pide la IPF | Qué se comprueba |
+| --- | --- | --- |
+| Press banca | Barra inmóvil en el pecho antes de «Press» | Tiempo que la barra permanece quieta en el pecho: 0,30 s o más se da por pausa, menos de 0,15 s se señala como «toca y sube» |
+| Press banca y peso muerto | La barra no baja durante la subida | Mayor bajada de la barra en la fase de subida; se señala si supera el 5 % del recorrido |
+| Press banca | Brazos bloqueados e inmóviles hasta «Rack» | Tiempo que la barra queda quieta tras el final de la subida, si hay puntos posteriores |
+| Peso muerto | Mantener el bloqueo hasta «Tierra» | Tiempo que la barra permanece quieta en lo alto |
+
+**Postura** (`lift_rules.py`, en «Evaluar sentadilla → Press banca y peso muerto», con MediaPipe Holistic):
+
+- Peso muerto: ángulos de rodilla y de cadera del perfil visible en el punto más alto. 165° o más en ambos se lee como bloqueo observado, menos de 155° en alguno como bloqueo incompleto y el resto como no concluyente. Informa también del tiempo que ambos se mantienen extendidos.
+- Press banca: elevación de la cadera respecto al hombro, en longitudes de tronco, entre la postura apoyada que domina el clip y su nivel alto sostenido. Hasta 0,08 se lee como sin elevación apreciable, desde 0,18 como cadera que se eleva y el resto como no concluyente. Mide el centro articular de la cadera, no el contacto del glúteo con el banco.
+
+Se abstiene si la persona no está tumbada (banca) o de pie (peso muerto), si el plano es frontal, si las articulaciones no se siguen en al menos el 80 % (banca) o el 70 % (peso muerto) de los fotogramas, si el tronco mide menos de 60 píxeles o si su longitud varía demasiado.
+
+Prueba de humo con diez vídeos públicos sin etiqueta, que no se redistribuyen: de seis pesos muertos, cuatro dan bloqueo observado, uno queda no concluyente porque el clip termina antes del bloqueo y uno no es evaluable por oclusión. De cuatro press banca, uno se evalúa sin elevación apreciable, uno no es evaluable por tamaño, uno por oclusión con ayudantes delante y uno porque la persona aparece de pie en el tramo. **No hay ningún vídeo real con glúteos despegados ni con bloqueo incompleto etiquetado**: esos casos solo están cubiertos con posturas sintéticas en las pruebas. Los cortes no están validados.
+
 ## Representación e integración
 
 MediaPipe entrega X dividida por el ancho e Y dividida por el alto. Compararlas directamente deforma la geometría cuando cambia la proporción de la imagen. La nueva preparación utiliza las dimensiones reales y orientadas del extractor para expresar ambos ejes en la misma unidad de píxel, centra la cadera y normaliza la escala con el torso.

@@ -65,3 +65,10 @@ input[type=date]:focus{outline:3px solid #448dba;outline-offset:3px}
 .dialogue{list-style:none;margin:.2rem 0 .8rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;max-height:15rem;overflow:auto;display:grid;gap:.45rem}.dialogue li{max-width:46rem}.dialogue .from-user{color:var(--muted)}.dialogue .from-assistant{border-left:3px solid #448dba;padding-left:.6rem}.high-contrast .dialogue .from-assistant{border-left-color:#005fcc}
 .review-state{margin:1rem 0;padding:1rem 1rem .4rem;border:1px solid var(--line);border-radius:8px;background:#fafbfc}.review-state .evaluation-steps{margin-bottom:.7rem}.review-state .evaluation-steps li{align-items:flex-start}.review-state .evaluation-steps small{font-weight:400;margin-top:.15rem}.review-state>p{font-size:.82rem;margin:.4rem 0 .6rem}.high-contrast .review-state{border:2px solid #555;background:#fff}@media(max-width:700px){.review-state .evaluation-steps{grid-template-columns:1fr}}
 .cross-check{border-top:1px solid var(--line);margin-top:1rem;padding-top:.9rem}.cross-check h4{margin:0 0 .4rem}.cross-check p{font-size:.85rem;margin:.35rem 0}.cross-check.comparison-disagreement{border-left:3px solid #ad853c;padding-left:.9rem;background:#fbf6e9;border-radius:6px;padding:.9rem}
+
+/* Referencia IPF en la trayectoria */
+.ipf-bar-checks ul{list-style:none;padding:0;margin:.25rem 0 .75rem;display:grid;gap:.4rem}
+.ipf-check{padding:.5rem .75rem;border-left:4px solid var(--border,#c9c9c9);background:rgba(127,127,127,.06);border-radius:4px}
+.ipf-check.ipf-ok{border-left-color:#2e7d32}
+.ipf-check.ipf-warn{border-left-color:#b26a00}
+.ipf-rep h4{margin:.5rem 0 .25rem}

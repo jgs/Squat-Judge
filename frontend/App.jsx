@@ -6,6 +6,7 @@ import DepthReview from './DepthReview.jsx';
 import Icon from './Icon.jsx';
 import TrackingAssist from './TrackingAssist.jsx';
 import TempoReview from './TempoReview.jsx';
+import IpfBarChecks from './IpfBarChecks.jsx';
 import InteractionPreferences, {readPreferences} from './InteractionPreferences.jsx';
 import ReviewGuide from './ReviewGuide.jsx';
 import {blankSeries, coordinates, dateLabel, decimal, exerciseOf, number, parseNumber, phaseLabels, request, resetAfterSet, scenarioRows, seriesPayload, sessionName, today, velocities} from './utils.js';
@@ -208,7 +209,7 @@ function NewSession({exercises, create}) {
     <div className="grid three"><Field label="Fecha de la sesión" type="date" value={draft.date} onChange={date => patch({date})} required/>
       <Select label="Ejercicio" value={draft.exercise} onChange={exercise => patch({exercise, variant: exercises[exercise][0]})}>{names.map(v => <option key={v}>{v}</option>)}</Select>
       <Select label="Variante" value={draft.variant} onChange={variant => patch({variant})}>{exercises[draft.exercise].map(v => <option key={v}>{v}</option>)}</Select></div>
-    {draft.exercise !== 'Sentadilla' && <small>El registro, el modelo carga-velocidad y la medición de la barra funcionan con este ejercicio. La evaluación de profundidad y la webcam son solo para sentadilla.</small>}
+    {draft.exercise !== 'Sentadilla' && <small>El registro, el modelo carga-velocidad y la medición de la barra funcionan con este ejercicio. La evaluación de profundidad y la webcam son solo para sentadilla; la postura de este ejercicio se valora en «Evaluar sentadilla», pestaña «Press banca y peso muerto».</small>}
     <Field label="Grupo de técnica y equipamiento comparable" value={draft.context} onChange={context => patch({context})} required help="Abra un nuevo grupo si cambia la técnica o el equipamiento."/>
     <Notes value={draft.notes} onChange={notes => patch({notes})}/><button className="primary">Crear sesión</button></form></details>;
 }
@@ -304,7 +305,7 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
     patch({frame, cursor: point ? {x: point.x, y: point.y} : position, visible: point?.valid ?? true});
   };
   return <><p>Anotación manual y seguimiento visual asistido revisable. Cámara fija, barra visible y referencia vertical medida en el mismo plano. No se infieren ángulos ni profundidad.</p><div className="actions"><button onClick={back}>Volver al registro de la serie</button>{video && <button onClick={release}>Cambiar vídeo y liberar la caché</button>}</div>
-    {exercise !== 'Sentadilla' ? <Notice kind="warning"><strong>{exercise}: solo se mide la barra.</strong> {phases.concentricFirst ? 'La barra sube primero: marque el inicio de la subida, el bloqueo y un punto posterior. La velocidad se calcula del inicio al bloqueo.' : 'Marque el inicio de la bajada, el contacto con el pecho y el final de la subida. La velocidad se calcula del pecho al final.'} Medir la velocidad no juzga la validez del levantamiento (pausa, bloqueo o contacto con el banco); esa revisión sigue siendo humana.</Notice> : <Notice kind="warning"><strong>Validez de la sentadilla: revisión humana necesaria.</strong> El clasificador anterior está bloqueado por incompatibilidad de entradas. La versión experimental analiza el lado visible del cuerpo y sigue pendiente de validación con atletas independientes; todavía no emite juicios automáticos desde esta pantalla. Medir la velocidad de la barra no confirma profundidad ni validez en competición. Para revisar profundidad, el pliegue de cadera y la parte superior de la rodilla deben verse de lado.</Notice>}
+    {exercise !== 'Sentadilla' ? <Notice kind="warning"><strong>{exercise}: solo se mide la barra.</strong> {phases.concentricFirst ? 'La barra sube primero: marque el inicio de la subida, el bloqueo y un punto posterior. La velocidad se calcula del inicio al bloqueo.' : 'Marque el inicio de la bajada, el contacto con el pecho y el final de la subida. La velocidad se calcula del pecho al final.'} Bajo el ritmo verá las señales de la referencia IPF que se leen en la trayectoria (pausa, bajadas de la barra y bloqueo mantenido). La postura se valora en «Evaluar sentadilla», pestaña «Press banca y peso muerto». La decisión sobre la validez sigue siendo humana.</Notice> : <Notice kind="warning"><strong>Validez de la sentadilla: revisión humana necesaria.</strong> El clasificador anterior está bloqueado por incompatibilidad de entradas. La versión experimental analiza el lado visible del cuerpo y sigue pendiente de validación con atletas independientes; todavía no emite juicios automáticos desde esta pantalla. Medir la velocidad de la barra no confirma profundidad ni validez en competición. Para revisar profundidad, el pliegue de cadera y la parte superior de la rodilla deben verse de lado.</Notice>}
     {guided && <ReviewGuide workspace={w}/>}
     <details className="card"><summary>Cómo grabar con el móvil y preparar la referencia</summary>
       <ol><li>Apoye el móvil en un soporte estable, fuera del recorrido. No hace falta un trípode.</li>
@@ -352,7 +353,7 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
           <p>Pérdida de la última repetición válida: {number(w.analysis.result.loss, 1)} %.</p><ReviewState current={w.reviewed && !w.dirty ? 1 : 0} note={w.dirty ? 'Has cambiado puntos o fases después de calcular. Vuelve a calcular antes de revisar.' : w.reviewed ? 'Falta guardarla: pulsa «Confirmar revisión y registrar serie» y después «Guardar serie» en la sesión.' : 'Estas velocidades son un cálculo a partir de tus marcas. Compruébalas y marca la casilla de revisión para poder continuar.'}/>
           <Check label="He revisado trayectoria, fases y todas las repeticiones" checked={w.reviewed} onChange={reviewed => patch({reviewed})}/>
           <button className="primary" disabled={!frameReady || !w.reviewed || !w.analysis.analysis_id || w.dirty} onClick={confirm}>Confirmar revisión y registrar serie</button></>}
-      </section><TempoReview key={`tempo-${video.token}`} points={w.points} intervals={w.intervals} video={video} originalTiming={reference.original_timing} invalid={w.invalid} settings={w.tempo || {}} onSettings={tempo => patch({tempo})} concentricFirst={phases.concentricFirst}/></>}
+      </section><TempoReview key={`tempo-${video.token}`} points={w.points} intervals={w.intervals} video={video} originalTiming={reference.original_timing} invalid={w.invalid} settings={w.tempo || {}} onSettings={tempo => patch({tempo})} concentricFirst={phases.concentricFirst}/><IpfBarChecks points={w.points} intervals={w.intervals} video={video} exercise={exercise} ready={!!reference.original_timing && !w.invalid}/></>}
   </>;
 }
 function Trajectory({points, times}) {

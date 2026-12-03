@@ -2,6 +2,7 @@ import {useEffect, useRef, useState} from 'react';
 import {parseNumber, request} from './utils.js';
 import Icon from './Icon.jsx';
 import LiveSquat from './LiveSquat.jsx';
+import LiftRulesReview from './LiftRulesReview.jsx';
 
 const READING = {valid: 'profundidad suficiente', invalid: 'profundidad insuficiente', uncertain: 'no concluyente'};
 const RELATION = {hip_below_knee: 'el centro de la cadera queda por debajo del de la rodilla', near_level: 'los centros de cadera y rodilla quedan casi a la misma altura', hip_above_knee: 'el centro de la cadera queda por encima del de la rodilla'};
@@ -126,8 +127,9 @@ export default function DepthReview() {
   const currentStep = result ? 2 : file ? 1 : 0;
   const contradicted = result?.cross_check?.agreement === 'disagree';
   const positive = !contradicted && (result?.label?.includes('«válida»') || result?.class_prediction === 'correct_reference');
-  const modeTabs = <div className="actions depth-mode-tabs" role="group" aria-label="Modo de entrada"><button aria-pressed={inputMode === 'video'} disabled={busy || recording} onClick={() => setInputMode('video')}>Vídeo y grabación</button><button aria-pressed={inputMode === 'live'} disabled={busy || recording} onClick={() => {closeCamera(); setInputMode('live');}}>Webcam en directo</button></div>;
+  const modeTabs = <div className="actions depth-mode-tabs" role="group" aria-label="Modo de entrada"><button aria-pressed={inputMode === 'video'} disabled={busy || recording} onClick={() => setInputMode('video')}>Vídeo y grabación</button><button aria-pressed={inputMode === 'live'} disabled={busy || recording} onClick={() => {closeCamera(); setInputMode('live');}}>Webcam en directo</button><button aria-pressed={inputMode === 'lift'} disabled={busy || recording} onClick={() => {closeCamera(); setInputMode('lift');}}>Press banca y peso muerto</button></div>;
   if (inputMode === 'live') return <section className="depth-review">{modeTabs}<LiveSquat/></section>;
+  if (inputMode === 'lift') return <section className="depth-review">{modeTabs}<LiftRulesReview/></section>;
   return <section className="depth-review">{modeTabs}
     <ol className="evaluation-steps" aria-label="Pasos de evaluación">{['Prepara el vídeo', 'Revisa la repetición', 'Consulta el resultado'].map((step, index) => <li key={step} className={index < currentStep ? 'done' : index === currentStep ? 'current' : ''} aria-current={index === currentStep ? 'step' : undefined}><span className="step-number">{index < currentStep ? <Icon name="check" size={15}/> : index + 1}</span><span>{step}</span></li>)}</ol>
     <div className="evaluation-layout"><section className="card evaluation-media">

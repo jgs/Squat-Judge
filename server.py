@@ -24,7 +24,7 @@ from calibration import add_comparison, calibration_status, measurement_report
 from twin import (DEFAULT_EXERCISE, EXERCISES, VARIANTS, Store, add_set, analyse, concentric_first, decide, demo, fatigue, fit,
                   identifier, now, predict, recommend, validate, validate_reference, validation)
 from video_analysis import VideoFrames
-from depth_service import evaluate_clip
+from depth_service import evaluate_clip, evaluate_lift
 from bar_tracking import track_bar
 from live_pose import detector as live_detector, bottom_detector, MAX_FRAME
 from live_depth import evaluate_live_bottom, yolo_bottom_detector
@@ -562,6 +562,26 @@ def create_app():
                 raise HTTPException(409, str(error)) from error
             except RuntimeError as error:
                 raise HTTPException(503, str(error)) from error
+        finally:
+            file.file.close()
+
+    @app.post('/api/lift/evaluate')
+    def evaluate_lift_rules(file: UploadFile = File(...), exercise: str = Form(...), start: float = Form(0), end: float | None = Form(None),
+                            confirmed: bool = Form(False)):
+        try:
+            if exercise not in ('Press banca', 'Peso muerto'):
+                raise ValueError('Seleccione press banca o peso muerto.')
+            if not confirmed:
+                raise ValueError('Confirme el plano lateral y una repetición completa antes de evaluar.')
+            content = file.file.read(MAX_VIDEO + 1)
+            if len(content) > MAX_VIDEO:
+                raise HTTPException(413, 'El límite local es 100 MB por vídeo.')
+            if not DEPTH_LOCK.acquire(blocking=False):
+                raise HTTPException(409, 'Ya hay una repetición en análisis. Espere a que termine.')
+            try:
+                return evaluate_lift(content, start, end, confirmed, exercise)
+            finally:
+                DEPTH_LOCK.release()
         finally:
             file.file.close()
 

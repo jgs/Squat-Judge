@@ -98,3 +98,44 @@ def evaluate_clip(content, start, end, confirmed, compare_candidate=False, decis
         result.update(competition_valid=None, experimental=True, interval=dict(start=start, end=stop),
                       retained_video=False)
         return result
+
+
+def evaluate_lift(content, start, end, confirmed, exercise):
+    """Señales de postura de press banca o peso muerto frente a la referencia IPF; nunca certifica."""
+    if exercise not in ('Press banca', 'Peso muerto'):
+        raise ValueError('Seleccione press banca o peso muerto.')
+    if not confirmed:
+        raise ValueError('Revise que hay una sola repetición completa, un atleta y un plano lateral.')
+    if not math.isfinite(start) or start < 0 or (end is not None and (not math.isfinite(end) or end <= start)):
+        raise ValueError('Inicio y final deben delimitar una repetición completa en segundos.')
+    reader = VideoFrames(content)
+    try:
+        duration = reader.times[-1]
+    finally:
+        reader.close()
+    stop = duration if end is None else end
+    if not start < stop or stop > duration + .1 or stop - start > 60 or duration > 120:
+        raise ValueError('Seleccione una repetición de hasta 60 segundos, dentro de un clip de hasta dos minutos.')
+    temporary_root = ROOT / 'data/runtime/depth-jobs'
+    temporary_root.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='gemelo-lift-', dir=temporary_root) as directory:
+        video = Path(directory) / 'repeticion.mp4'
+        output = Path(directory) / 'resultado.json'
+        video.write_bytes(content)
+        command = [*depth_python(), str(ROOT / 'lift_rules.py'), str(video), '--exercise', exercise,
+                   '--start', str(start), '--end', str(stop), '--output', str(output)]
+        pose_python = os.environ.get('SQUAT_POSE_PYTHON')
+        if pose_python:
+            command += ['--pose-python', pose_python]
+        try:
+            environment = dict(os.environ, TMP=directory, TEMP=directory, TMPDIR=directory)
+            completed = subprocess.run(command, cwd=ROOT, capture_output=True, timeout=360, env=environment)
+            if completed.returncode or not output.is_file():
+                raise ValueError('El entorno de análisis de postura no pudo procesar el vídeo. Revise la instalación aislada de MediaPipe.')
+            result = json.loads(output.read_text(encoding='utf-8'))
+        except subprocess.TimeoutExpired as error:
+            raise ValueError('El análisis superó el tiempo disponible. Pruebe un clip más corto.') from error
+    if not isinstance(result, dict) or result.get('competition_valid') is not None or result.get('status') not in ('Evaluado', 'No evaluable'):
+        raise ValueError('Respuesta incompatible del análisis de postura.')
+    result.update(competition_valid=None, experimental=True, exercise=exercise, interval=dict(start=start, end=stop), retained_video=False)
+    return result
