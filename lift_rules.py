@@ -95,6 +95,9 @@ def press_events(raw, times, size):
     still = before[y[before] <= np.nanmin(y[before]) + margin]
     moving = after[y[after] <= y[chest] - margin]
     events = dict(chest_time=float(times[chest]))
+    up = after[y[after] <= np.nanmin(y[before]) + margin]
+    if len(up):
+        events['lockout_time'] = float(times[up[0]])
     if len(still):
         events['descent_start_time'] = float(times[still[-1]])
     if len(moving):
@@ -198,15 +201,25 @@ def bench_hips(raw, times, size):
         return _abstain('El vídeo parece grabado desde los pies o la cabeza del banco. La cadera se valora de lado, a la altura del banco.', 'frontal_view')
     if float(np.std(lengths))/torso > .15:
         return _abstain('El seguimiento del tronco cambia demasiado entre fotogramas para valorar la cadera.', 'unstable_tracking')
+    # Un salto del seguimiento (el cuerpo aparece del revés o el tronco cambia de tamaño de golpe) no es una postura.
+    along = hip[:, 0]-shoulder[:, 0]
+    steady = good & (np.sign(along) == np.sign(np.median(along[good]))) & (np.abs(np.hypot(*(shoulder-hip).T)/torso-1) <= .12)
     # Altura de la cadera sobre el hombro: cancela el movimiento de cámara. Positivo = la cadera sube.
-    height = _smooth(np.where(good, shoulder[:, 1]-hip[:, 1], np.nan)) / torso
+    height = _smooth(np.where(steady, shoulder[:, 1]-hip[:, 1], np.nan)) / torso
     valid = np.flatnonzero(np.isfinite(height))
     if len(valid) < 10:
         return _abstain('La postura se pierde demasiadas veces para valorar la cadera.', 'unstable_tracking')
     # Referencia: la postura apoyada que domina el clip. Elevación: nivel sostenido, no un fotograma suelto.
     rise = height - float(np.percentile(height[valid], 20))
-    lift = float(np.percentile(rise[valid], 95))
-    peak = int(valid[np.argmin(np.abs(rise[valid]-lift))])
+    # Lo que se valora es la repetición: colocarse y hacer el puente antes de bajar la barra no cuenta.
+    events = press_events(raw, times, size)
+    moments = np.asarray(times, float)
+    start, stop = events.get('descent_start_time'), events.get('lockout_time')
+    stop = moments[-1] if stop is None else stop+.3
+    during = valid[(moments[valid] >= start-1.) & (moments[valid] <= stop)] if start is not None else valid
+    during = during if len(during) >= 5 else valid
+    lift = float(np.percentile(rise[during], 95))
+    peak = int(during[np.argmin(np.abs(rise[during]-lift))])
     reading = 'hips_lift' if lift >= HIP_LIFTS else 'hips_stay' if lift <= HIP_STAYS else 'uncertain'
     label = {'hips_lift': 'La cadera se eleva', 'hips_stay': 'Sin elevación apreciable de la cadera', 'uncertain': 'No concluyente'}[reading]
     percent = round(lift*100)
@@ -216,7 +229,7 @@ def bench_hips(raw, times, size):
     oblique = dict(view_note='El plano es oblicuo, no lateral: la medida de la cadera es menos fiable.') if width > OBLIQUE else {}
     return dict(status='Evaluado', exercise='Press banca', reading=reading, label=label, detail=detail, **oblique,
                 hip_rise=round(lift, 3), peak_time=float(times[peak]), thresholds=dict(stays=HIP_STAYS, lifts=HIP_LIFTS),
-                events=press_events(raw, times, size),
+                events=events,
                 rule='Reglamento IPF: cabeza, hombros y glúteos en contacto con el banco y pies apoyados durante todo el levantamiento.',
                 competition_valid=None, experimental=True, scope=SCOPE)
 

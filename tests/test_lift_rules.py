@@ -171,3 +171,25 @@ def test_peso_muerto_ignora_el_gesto_de_colocarse_antes_del_despegue():
     hip = np.concatenate([np.full(20, 100.), hip])
     result = rules.deadlift_lockout(*standing_lift(hip_y, knee, hip))
     assert result['reading'] == 'locked' and result['top_time'] > 3
+
+
+def bench_rep(lifted, flipped=()):
+    """Seis segundos de banca: la barra baja y sube entre los fotogramas 60 y 90. lifted y flipped son rangos de fotogramas."""
+    out = []
+    for i in range(120):
+        wrist = 200 + 80*max(0, 1-abs(i-75)/15)
+        up = 30 if lifted[0] <= i < lifted[1] else 0
+        hip = (80, 240) if any(a <= i < b for a, b in flipped) else (320, 300-up)
+        out.append({11: (200, 300), 15: (200, wrist), 23: hip, 25: (410, 290)})
+    return rules.bench_hips(pose(out), np.arange(120)/20, SIZE)
+
+
+def test_press_banca_no_cuenta_el_puente_de_colocacion_antes_de_bajar_la_barra():
+    before = bench_rep((5, 30))
+    assert before['reading'] == 'hips_stay' and 3 <= before['events']['descent_start_time'] < before['events']['lockout_time'] <= 4.6
+    during = bench_rep((62, 88))
+    assert during['reading'] == 'hips_lift' and 3 < during['peak_time'] < 4.5
+
+
+def test_press_banca_ignora_fotogramas_en_que_el_seguimiento_da_la_vuelta_al_cuerpo():
+    assert bench_rep((0, 0), flipped=[(70, 76)])['reading'] == 'hips_stay'
