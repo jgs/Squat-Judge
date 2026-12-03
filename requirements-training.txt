@@ -3,3 +3,5 @@ tensorflow==2.21.0
 numpy==1.26.4
 h5py==3.14.0
 scikit-learn==1.6.1
+# El evaluador importa OpenCV para leer el vídeo; versión compatible con numpy 1.26.
+opencv-python==4.11.0.86

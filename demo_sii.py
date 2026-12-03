@@ -155,7 +155,13 @@ def main():
     manifest = prepare_demo(destination)
     print(f'Paquete de prueba: {destination}\nVídeo: {manifest["video"]}', flush=True)
     if args.check:
-        report = verify_demo(manifest)
+        try:
+            report = verify_demo(manifest)
+        except (ImportError, RuntimeError) as error:
+            if 'httpx' not in str(error):
+                raise
+            raise SystemExit('La comprobación automática necesita las dependencias de desarrollo: '
+                             'python -m pip install -r requirements-dev.txt') from error
         print(f'Comprobaciones aprobadas: {len(report["checks"])}. Informe: {destination / "verificacion.json"}')
         return
     if args.prepare_only:

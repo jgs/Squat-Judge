@@ -56,3 +56,28 @@ def test_session_dated_at_the_end_of_the_calendar_keeps_history_readable(tmp_pat
         view = client.get('/api/real/state', params={'session_id': sid})
         assert view.status_code == 200, view.text
         assert view.json()['model']['calibrated'] and view.json()['recalibrate'] is False
+
+
+def test_launcher_explains_busy_port_and_missing_build(tmp_path, monkeypatch):
+    import socket
+    import sys
+
+    import pytest
+
+    import app as launcher
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as busy:
+        busy.bind(('127.0.0.1', 0))
+        busy.listen(1)
+        port = busy.getsockname()[1]
+        (tmp_path / 'dist').mkdir()
+        (tmp_path / 'dist' / 'index.html').write_text('<!doctype html>', encoding='utf-8')
+        monkeypatch.setattr(launcher, '__file__', str(tmp_path / 'app.py'))
+        monkeypatch.setattr(sys, 'argv', ['app.py', '--port', str(port)])
+        monkeypatch.setattr(launcher.uvicorn, 'run', lambda *args, **kwargs: pytest.fail('no debe arrancar con el puerto ocupado'))
+        with pytest.raises(SystemExit) as stopped:
+            launcher.main()
+        assert 'ya está en uso' in str(stopped.value) and '--port' in str(stopped.value)
+    (tmp_path / 'dist' / 'index.html').unlink()
+    with pytest.raises(SystemExit) as stopped:
+        launcher.main()
+    assert 'npm run build' in str(stopped.value)

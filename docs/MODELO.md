@@ -299,7 +299,9 @@ py -3.12 -m venv .venv-pose
 .\.venv-pose\Scripts\python.exe -m pip install -r requirements-pose.txt
 ```
 
-`SQUAT_DEPTH_PYTHON` selecciona el intérprete del clasificador y `SQUAT_POSE_PYTHON` el de extracción. El runtime local aislado está en `data/runtime/mediapipe/`. El servidor no descarga pesos automáticamente. Los artefactos incluyen pesos NPZ sin pickle, contrato con hash, manifiesto y resultados; se validan forma y finitud antes de inferir. Un contrato compatible no demuestra precisión científica.
+En Linux o macOS los mismos pasos usan `python3.12 -m venv` y `.venv-training/bin/python`; están en el [README](../README.md#qué-es-opcional). `requirements-training.txt` incluye OpenCV porque el evaluador lo importa para leer el vídeo.
+
+`SQUAT_DEPTH_PYTHON` selecciona el intérprete del clasificador y `SQUAT_POSE_PYTHON` el de extracción; si la segunda no está definida, la extracción se intenta con el intérprete del clasificador. El runtime local aislado está en `data/runtime/mediapipe/`. El servidor no descarga pesos automáticamente. Los artefactos incluyen pesos NPZ sin pickle, contrato con hash, manifiesto y resultados; se validan forma y finitud antes de inferir. Un contrato compatible no demuestra precisión científica.
 
 ## Evolución relevante y evidencias conservadas
 
