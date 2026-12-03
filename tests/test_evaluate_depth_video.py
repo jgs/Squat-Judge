@@ -7,7 +7,7 @@ import numpy as np
 import pytest
 from numpy.testing import assert_allclose
 
-from evaluate_depth_video import evaluate, frontal_view
+from evaluate_depth_video import evaluate, frontal_view, not_upright
 from visible_side import SIDE_CONTRACT
 from normalized_side import NORMALIZED_SIDE_CONTRACT
 from rehab26_dataset import REHAB_CONTRACT
@@ -186,3 +186,13 @@ def test_frontal_view_is_recognised_from_hip_separation():
     assert frontal_view(pose(.1), [720, 1280]) is False  # 72 px: de lado casi se superponen
     assert frontal_view(pose(.5), None) is False
     assert frontal_view(pose(.5, frames=3), [720, 1280]) is False  # muy pocos fotogramas para decidir
+
+
+def test_lying_person_is_not_evaluated_as_a_squat():
+    import numpy as np
+    lying = np.zeros((20, 33, 4))
+    for left, right, x in ((11, 12, .3), (23, 24, .6)):  # tronco horizontal, como en un press banca
+        lying[:, left] = lying[:, right] = [x, .5, 0, 1]
+    assert not_upright(lying.reshape(20, 132), [1280, 720]) is True
+    assert not_upright(pose(.1), [720, 1280]) is False  # de pie: hombros por encima de las caderas
+    assert not_upright(lying.reshape(20, 132), None) is False

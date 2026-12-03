@@ -45,6 +45,23 @@ def frontal_view(raw, size):
     return shoulders > .25 and hips > .2
 
 
+def not_upright(raw, size):
+    """Indica si la persona no llega a estar de pie en el clip: tumbada en un banco, por ejemplo.
+
+    Se mide cuánto del tronco (de caderas a hombros) es vertical en la imagen. En doce clips reales revisados el
+    percentil 90 es de al menos 0,97 en nueve sentadillas y pesos muertos y de 0,19 como máximo en tres press banca.
+    """
+    import numpy as np
+    if not isinstance(size, (list, tuple)) or len(size) != 2 or raw.ndim != 2 or raw.shape[1] != 132:
+        return False
+    points = raw.reshape(len(raw), 33, 4)
+    x, y = points[:, :, 0]*size[0], points[:, :, 1]*size[1]
+    rise = (y[:, 23]+y[:, 24]-y[:, 11]-y[:, 12])/2
+    torso = np.hypot((x[:, 11]+x[:, 12]-x[:, 23]-x[:, 24])/2, rise)
+    seen = torso > 1
+    return bool(seen.sum() >= 5 and np.percentile(rise[seen]/torso[seen], 90) < .6)
+
+
 def evaluate(args):
     result = {'status': 'No evaluable', 'competition_valid': None, 'experimental': True}
     if not (args.target_confirmed and args.side_view and args.bottom_visible):
@@ -88,6 +105,8 @@ def evaluate(args):
         with np.load(extracted, allow_pickle=False) as archive:
             raw, times = archive['raw'].copy(), archive['timestamps'].copy()
             extraction = json.loads(str(archive['metadata']))
+    if not_upright(raw, extraction.get('upright_size')):
+        return dict(result, reason_code='not_upright', reason='La persona no aparece de pie en el clip. Este evaluador solo valora sentadillas.')
     if frontal_view(raw, extraction.get('upright_size')):
         return dict(result, reason_code='frontal_view', reason='El vídeo parece grabado de frente, de espaldas o en oblicuo. La profundidad solo se '
                     'valora de lado, con la cadera y la rodilla del mismo perfil visibles.')

@@ -39,10 +39,14 @@ function Upload({label, accept, onFile, disabled = false}) {
   return <label className={`upload ${disabled ? 'disabled' : ''}`}><span>{label}</span><small>Seleccionar archivo del equipo</small>
     <input type="file" accept={accept} disabled={disabled} aria-label={label} onChange={e => {const file = e.target.files[0]; if (file) onFile(file); e.target.value = '';}}/></label>;
 }
+const whyUncalibrated = wizard => {
+  const missing = (wizard?.checks || []).filter(([, ok]) => !ok).map(([label]) => label.toLowerCase());
+  return missing.length ? `falta ${missing.join('; ')}` : 'datos insuficientes';
+};
 function Wizard({wizard}) {
   return <section className="card"><h2>Asistente de calibración</h2><progress value={wizard.checks.filter(c => c[1]).length} max={wizard.checks.length} aria-label="Avance de calibración"/>
     <ul className="steps">{wizard.checks.map(([label, complete, tip]) => <li key={label}><span className={complete ? 'complete' : ''}>{label}</span><small>{complete ? 'Completado' : tip}</small></li>)}</ul>
-    <p>{wizard.count} series válidas · {wizard.loads} cargas distintas.</p><Notice kind={wizard.ready ? 'success' : 'info'}>{wizard.ready ? 'Recta experimental disponible dentro de las cargas observadas.' : 'Modelo sin calibrar · datos insuficientes.'}</Notice>
+    <p>{wizard.count} series válidas · {wizard.loads} cargas distintas.</p><Notice kind={wizard.ready ? 'success' : 'info'}>{wizard.ready ? 'Recta experimental disponible dentro de las cargas observadas.' : `Modelo sin calibrar · ${whyUncalibrated(wizard)}.`}</Notice>
     <small>Estos pasos habilitan el ajuste; no validan su precisión. Compare con una referencia independiente. Recuperación y RIR estimado siguen sin calibrar.</small></section>;
 }
 
@@ -368,7 +372,7 @@ function Model({snapshot, session, run, mutate}) {
   const [step, setStep] = useState(String(snapshot.data.rules.step));
   const model = snapshot.model;
   return <><h2>Modelo individual interpretable</h2><Wizard wizard={snapshot.wizard}/>{model ? <>
-    <section className="card"><h3>{model.calibrated ? 'Calibrado · experimental' : 'Modelo sin calibrar · datos insuficientes'}</h3><p>{sessionName(session)} · {session.context} · {model.count} series válidas</p><small>Versión: {model.version}</small>
+    <section className="card"><h3>{model.calibrated ? 'Calibrado · experimental' : `Modelo sin calibrar · ${whyUncalibrated(snapshot.wizard)}`}</h3><p>{sessionName(session)} · {session.context} · {model.count} series válidas</p><small>Versión: {model.version}</small>
       <p>Recta ajustada con velocidad media de cada serie, al menos seis series válidas y tres cargas distintas, con pendiente negativa. Solo interpola dentro del rango medido.</p>
       <Notice kind="warning">No se mezclan ejercicios, variantes ni grupos incompatibles. Dolor, incidencias y datos inválidos se excluyen. Los requisitos de ajuste no equivalen a validación científica.</Notice>
       <Table headers={['Carga (kg)', 'Referencia de velocidad (m/s)', 'Series']} rows={model.references.map(r => [number(r.load, 1), number(r.velocity, 3), r.n])}/>

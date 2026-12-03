@@ -111,3 +111,18 @@ El índice grande `data/datasets/discovery-expanded-20261023/hf-zip-inventory.js
 Fitness-AQA, ATG.AI, MyoMechanix, Fit3D, WAVd y partes de otros conjuntos requieren solicitud, cuenta o autorización de sus autores; no se enviaron formularios ni mensajes. MAREBox/MDL se inspeccionó en su carpeta pública, pero no se obtuvo un archivo local verificable. UI-PRMD distribuye esqueletos, Penn Action imágenes/articulaciones y Teng imágenes de técnica: no se contaron como vídeos nuevos con etiquetas de profundidad. El listado de enlaces y comprobaciones concretas se conserva en los scripts y metadatos originales.
 
 Antes de incorporar nuevos medios: verificar procedencia y condiciones, etiquetar profundidad concreta por repetición, registrar grupos de atleta/sesión, resolver discrepancias y separar fuentes/personas antes de aumentos. Un intento nulo puede serlo por otros motivos. Los casos no evaluables deben conservarse para medir cobertura, y los materiales ya observados no vuelven a ser una prueba ciega al reentrenar.
+
+## Prueba de humo con vídeos públicos · 03/12/2026
+
+Comprobación de funcionamiento, no validación. Se descargaron de forma temporal 16 clips públicos de YouTube y se usaron 3 de Instagram aportados por el autor, todos fuera del repositorio y del paquete de entrega. No tienen etiquetas ni escala medida: el diámetro del disco (450 mm) se estimó sobre la imagen, así que las velocidades solo sirven para ver que el orden de magnitud y el número de repeticiones son coherentes con lo que se ve.
+
+| Qué se probó | Clips | Resultado |
+| --- | --- | --- |
+| Seguimiento de barra y cálculo por la API, sentadilla | 2 | 3 y 4 repeticiones detectadas, las que se ven; recorridos de 0,69–0,73 m y 0,52–0,55 m |
+| Seguimiento y cálculo, press banca | 2 | 8 y 7 repeticiones; recorridos de 0,25–0,30 m |
+| Seguimiento y cálculo, peso muerto | 5 | Todas las repeticiones visibles; recorridos de 0,46–0,67 m. Uno se midió tras corregir una referencia de escala fuera del fotograma, que la API rechazó con un mensaje claro |
+| Profundidad en sentadilla lateral limpia | 1 (2 repeticiones) | Los dos modelos coinciden en «compatible con válida» |
+| Profundidad en planos oblicuos, frontales o de baja calidad | 5 | 4 abstenciones con motivo; en un oblicuo los dos modelos discrepan entre sí |
+| Entradas que no son sentadilla | 2 | El peso muerto ya se rechazaba por movimiento incompleto. El press banca recibía una etiqueta: se añadió la abstención `not_upright` |
+
+Cambios derivados: abstención cuando la persona no llega a estar de pie (el percentil 90 de la verticalidad del tronco fue ≥ 0,97 en nueve clips de pie y ≤ 0,19 en tres de press banca; corte en 0,6) y mensaje de modelo sin calibrar que nombra el requisito que falta. Límites observados que siguen abiertos: una pantalla partida con dos personas no se detecta y depende de la confirmación «un atleta» de quien revisa; en planos oblicuos cercanos al corte los dos modelos de profundidad pueden discrepar; a 720p el seguimiento agota el límite de tiempo por tramo hacia los 100 fotogramas y hay que encadenar tramos.
