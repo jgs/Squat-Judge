@@ -127,7 +127,9 @@ def test_analysis_round_trip_preserves_form_and_saves_reviewed_result(tmp_path, 
     sid = json.loads((tmp_path / 'real.json').read_text(encoding='utf-8'))['sessions'][0]['id']
     work = work_data()
     app.session_state['test_video_work'] = work
-    state = app.session_state.filtered_state
+    # Streamlit reciente envuelve session_state en AppTest; el estado filtrado
+    # sigue disponible en el objeto interno.
+    state = getattr(app, '_session_state', app.session_state).filtered_state
     prepare_analysis(state, 'real', sid, 'test_video_work', work, 'a'*64)
     for key, value in state.items():
         app.session_state[key] = value
