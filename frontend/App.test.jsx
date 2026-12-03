@@ -120,6 +120,51 @@ describe('Navegación React y borradores', () => {
     await user.type(screen.getByLabelText('Carga aplicada (kg)'), '5');
     expect(screen.queryByRole('group', {name: 'Estado de la serie'})).toBeNull();
   });
+  it('devuelve el foco al botón pulsado cuando termina la operación', async () => {
+    // El navegador retira el foco de un control que queda deshabilitado; aquí se reproduce durante la petición.
+    vi.stubGlobal('fetch', vi.fn(async (_url, options) => {
+      if (options?.method === 'PUT') document.activeElement.blur();
+      return {ok: true, json: async () => options?.method === 'PUT' ? {saved: true} : fixture()};
+    }));
+    const user = userEvent.setup();
+    render(<App/>);
+    await screen.findByText('Perfil individual');
+    const save = screen.getByRole('button', {name: 'Guardar perfil individual'});
+    await user.click(save);
+    await screen.findByText('Perfil guardado.');
+    await waitFor(() => expect(document.activeElement).toBe(save));
+  });
+  it('permite recorrer con el teclado las tablas que no caben a lo ancho', async () => {
+    const data = fixture();
+    data.data.sets = [{id: 'a', session_id: 's', status: 'done', load: 60, reps: 3, rest: 180, velocities: [], source: 'manual', quality: 'valid', pain: false, incident: ''}];
+    vi.stubGlobal('fetch', vi.fn(async () => ({ok: true, json: async () => data})));
+    const user = userEvent.setup();
+    render(<App/>);
+    await screen.findByText('Perfil individual');
+    await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s'));
+    await user.click(screen.getByRole('button', {name: /Sesión actual/}));
+    const region = screen.getByRole('region', {name: /Tabla: Serie, Estado/});
+    expect(region.getAttribute('tabindex')).toBe('0');
+    region.focus();
+    expect(document.activeElement).toBe(region);
+  });
+  it('avisa antes de cerrar la pestaña solo si hay marcas de vídeo sin guardar', async () => {
+    const video = {token: 'v', name: 'serie.mp4', times: [0, .1, .2], width: 64, height: 64, hash: 'h'};
+    vi.stubGlobal('fetch', vi.fn(async (url, options) => ({ok: true, blob: async () => new Blob(), json: async () => String(url).endsWith('/videos') && options?.method === 'POST' ? video : fixture()})));
+    const closing = () => {const event = new Event('beforeunload', {cancelable: true}); window.dispatchEvent(event); return event.defaultPrevented;};
+    const user = userEvent.setup();
+    render(<App/>);
+    await screen.findByText('Perfil individual');
+    await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s'));
+    await user.click(screen.getByRole('button', {name: /Análisis de series/}));
+    expect(closing()).toBe(false);
+    await user.upload(screen.getByLabelText('Cargar vídeo lateral (máximo 100 MB)'), new File(['x'], 'serie.mp4', {type: 'video/mp4'}));
+    const image = await screen.findByAltText(/Fotograma 0 del vídeo lateral/);
+    expect(closing()).toBe(false);
+    fireEvent.load(image);
+    await user.click(screen.getByRole('button', {name: 'Guardar o corregir punto'}));
+    await waitFor(() => expect(closing()).toBe(true));
+  });
   it('muestra errores del servidor y conserva el borrador tras un guardado fallido', async () => {
     vi.stubGlobal('fetch', vi.fn(async (_url, options) => options.method === 'POST' ? {ok: false, json: async () => ({detail: 'El historial ha cambiado.'})} : {ok: true, json: async () => fixture()}));
     const user = userEvent.setup();

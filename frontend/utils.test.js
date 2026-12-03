@@ -1,5 +1,5 @@
 import {describe, expect, it} from 'vitest';
-import {blankSeries, coordinates, exerciseOf, parseNumber, phaseLabels, resetAfterSet, scenarioRows, seriesPayload, sessionName, velocities} from './utils.js';
+import {blankSeries, coordinates, dateLabel, exerciseOf, parseNumber, phaseLabels, resetAfterSet, scenarioRows, seriesPayload, sessionName, velocities} from './utils.js';
 
 describe('Ejercicios', () => {
   it('trata las sesiones antiguas como sentadilla y cambia las fases en peso muerto', () => {
@@ -48,5 +48,18 @@ describe('Marcación y escenarios', () => {
     expect(rows[0].simulated).toBeNull();
     expect(rows[3].simulated).toBe(.525);
     expect(rows[3].velocity).toBe(.5);
+  });
+});
+
+describe('Entradas tolerantes', () => {
+  it('ignora un punto y coma sobrante al final de las velocidades y sigue rechazando huecos intermedios', () => {
+    expect(velocities('0,60;0,56; ')).toEqual([.6, .56]);
+    expect(velocities(' 0,60 ; 0,56 ;')).toEqual([.6, .56]);
+    expect(() => velocities('0,60;;0,56')).toThrow('número válido');
+  });
+  it('muestra tal cual una fecha que el navegador no sabe leer en lugar de fallar', () => {
+    expect(dateLabel('2026-10-02')).toBe('02/10/2026');
+    expect(dateLabel('20261002')).toBe('20261002');
+    expect(dateLabel('2026-W40-5T10:00:00')).toBe('2026-W40-5T10:00:00');
   });
 });

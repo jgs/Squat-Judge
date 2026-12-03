@@ -1,8 +1,14 @@
 export const number = (value, digits = 2) => value == null ? 'Datos insuficientes' : new Intl.NumberFormat('es-ES', {maximumFractionDigits: digits, minimumFractionDigits: digits}).format(value);
 export const decimal = value => value == null ? '' : String(value).replace('.', ',');
 export const today = () => new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Madrid'}).format(new Date());
-export const dateLabel = value => new Intl.DateTimeFormat('es-ES', {timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit',
-  ...(value.length > 10 ? {hour: '2-digit', minute: '2-digit'} : {})}).format(new Date(value.length === 10 ? `${value}T12:00:00` : value));
+export const dateLabel = value => {
+  const parsed = new Date(String(value).length === 10 ? `${value}T12:00:00` : value);
+  // Un historial importado puede traer una fecha que el servidor acepta y el navegador no sabe leer:
+  // se muestra tal cual en lugar de dejar la pantalla en blanco.
+  if (Number.isNaN(parsed.getTime())) return String(value);
+  return new Intl.DateTimeFormat('es-ES', {timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit',
+    ...(String(value).length > 10 ? {hour: '2-digit', minute: '2-digit'} : {})}).format(parsed);
+};
 export function parseNumber(value, label, {min = 0, max = Infinity, integer = false} = {}) {
   const raw = String(value).trim();
   if (!/^[+-]?\d+(?:[.,]\d+)?$/.test(raw)) throw new Error(`${label}: introduzca un número válido con coma decimal.`);
@@ -10,7 +16,8 @@ export function parseNumber(value, label, {min = 0, max = Infinity, integer = fa
   if (!Number.isFinite(parsed) || parsed < min || parsed > max || (integer && !Number.isInteger(parsed))) throw new Error(`${label}: valor fuera de rango.`);
   return parsed;
 }
-export const velocities = text => text.trim() ? text.split(';').map(x => parseNumber(x, 'Velocidad', {min: Number.MIN_VALUE, max: 5})) : [];
+// Un punto y coma sobrante al final («0,60;0,56;») no es un dato: se ignora en lugar de rechazar toda la lista.
+export const velocities = text => text.trim() ? text.trim().replace(/;\s*$/, '').split(';').map(x => parseNumber(x, 'Velocidad', {min: Number.MIN_VALUE, max: 5})) : [];
 export const blankSeries = () => ({status: 'done', load: '60', reps: '3', rest: '180', rpe: '', rir: '', pain: false, incident: '', notes: '', source: 'manual', device: '', velocities: '', quality: 'valid', plan_id: '', retain_video: false});
 export const resetAfterSet = draft => ({...draft, status: 'done', source: 'manual', velocities: '', pain: false, incident: '', notes: '', rpe: '', rir: '', plan_id: '', retain_video: false});
 export function seriesPayload(draft, sessionId, workspace) {

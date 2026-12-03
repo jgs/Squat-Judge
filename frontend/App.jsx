@@ -33,7 +33,7 @@ function Notice({children, kind = 'info'}) { return <div className={`notice ${ki
 function Metric({label, children}) { return <div className="metric"><small>{label}</small><strong>{children}</strong></div>; }
 function Table({headers, rows, caption}) {
   if (!rows.length) return <Notice>No hay observaciones disponibles.</Notice>;
-  return <div className="table-scroll"><table>{caption && <caption>{caption}</caption>}<thead><tr>{headers.map(h => <th key={h} scope="col">{h}</th>)}</tr></thead>
+  return <div className="table-scroll" tabIndex="0" role="region" aria-label={caption || `Tabla: ${headers.join(', ')}`}><table>{caption && <caption>{caption}</caption>}<thead><tr>{headers.map(h => <th key={h} scope="col">{h}</th>)}</tr></thead>
     <tbody>{rows.map((row, i) => <tr key={i}>{row.map((cell, j) => <td key={j}>{cell}</td>)}</tr>)}</tbody></table></div>;
 }
 function Upload({label, accept, onFile, disabled = false}) {
@@ -93,7 +93,24 @@ export default function App() {
       .catch(e => {if (e.name !== 'AbortError') setError(e.message);});
     return () => controller.abort();
   }, [api, sid]);
+  const focusBeforeBusy = useRef(null);
+  useEffect(() => {
+    // Al bloquear el formulario durante una operación, el navegador retira el foco del control pulsado.
+    // Se devuelve a ese control al terminar para no obligar a recorrer la página otra vez con el teclado.
+    const element = focusBeforeBusy.current;
+    if (busy || !element) return;
+    focusBeforeBusy.current = null;
+    if (element.isConnected && !element.disabled && (!document.activeElement || document.activeElement === document.body)) element.focus({preventScroll: true});
+  }, [busy]);
+  useEffect(() => {
+    // Las marcas sobre el vídeo viven solo en esta pestaña: se avisa antes de cerrarla o recargarla.
+    if (!Object.values(work).some(w => w?.points?.length && !w.used)) return undefined;
+    const warn = event => {event.preventDefault(); event.returnValue = '';};
+    window.addEventListener('beforeunload', warn);
+    return () => window.removeEventListener('beforeunload', warn);
+  }, [work]);
   const run = async (operation, success = '') => {
+    if (document.activeElement && document.activeElement !== document.body) focusBeforeBusy.current = document.activeElement;
     setBusy(true); setError(''); setMessage('');
     try {await operation(); if (success) setMessage(success);} catch (e) {setError(e.message);} finally {setBusy(false);}
   };
@@ -169,7 +186,7 @@ export default function App() {
     {error && <div role="alert" className="notice danger">{error}<button onClick={() => run(() => refresh())} disabled={busy}>Actualizar datos</button></div>}
     {message && <div role="status" className="notice success">{message}</div>}
     {busy && <div role="status" className="loading">Procesando en este equipo…</div>}
-    {!data ? <Notice>Conectando con el servidor local…</Notice> : <fieldset className="content-fieldset" disabled={busy}>
+    {!data ? <Notice>Conectando con el servidor local…</Notice> : <fieldset className="content-fieldset" disabled={busy} aria-busy={busy}>
       {section === 'Evaluar sentadilla' && <DepthReview/>}
       {section === 'Resumen' && <><div className="metrics"><Metric label="Estado del bucle">{data.decisions.length ? 'Registrando decisiones y resultados' : data.sets.some(s => s.status === 'done') ? 'Solo monitorizando' : 'Sin calibrar'}</Metric><Metric label="Modelo de la sesión">{snapshot.model?.calibrated ? 'Calibrado · experimental' : 'Modelo sin calibrar'}</Metric><Metric label="Sesiones registradas">{number(data.sessions.length, 0)}</Metric></div>
         <section className="session-intro"><h2>{data.athlete.name ? `Sesión de ${data.athlete.name}` : session ? 'Continúa tu sesión' : 'Prepara tu primera sesión'}</h2><p>{session ? `${dateLabel(session.date)} · ${sessionName(session)} · ${session.context}` : 'Guarda tu perfil y crea una sesión para empezar.'}</p>
@@ -462,7 +479,8 @@ function Complementary({run, weight}) {
   const [load, setLoad] = useState('100'), [reps, setReps] = useState('1'), [gender, setGender] = useState('men'), [country, setCountry] = useState('all-spain');
   useEffect(() => () => {if (image) URL.revokeObjectURL(image);}, [image]);
   return <details className="card"><summary>Herramientas complementarias de la aplicación original</summary><Notice>Postura experimental: sus puntos no son la trayectoria de la barra y no calibran el gemelo.</Notice>
-    <Upload label="Fotografía para visualizar postura localmente (opcional)" accept=".jpg,.jpeg,.png" onFile={file => run(async () => {const body = new FormData(); body.append('file', file); const response = await fetch('/api/posture', {method: 'POST', body}); if (!response.ok) throw new Error((await response.json()).detail); setImage(URL.createObjectURL(await response.blob()));})}/>
+    <Upload label="Fotografía para visualizar postura localmente (opcional)" accept=".jpg,.jpeg,.png" onFile={file => run(async () => {const body = new FormData(); body.append('file', file); let response; try {response = await fetch('/api/posture', {method: 'POST', body});} catch {throw new Error('No se pudo conectar con el servidor local. Compruebe que esté en marcha.');}
+      if (!response.ok) {let detail; try {detail = (await response.json()).detail;} catch { /* Error sin cuerpo JSON. */ } throw new Error(typeof detail === 'string' ? detail : 'No se pudo procesar la fotografía. Compruebe que el servidor local esté en marcha.');} setImage(URL.createObjectURL(await response.blob()));})}/>
     {image && <img className="posture" src={image} alt="Puntos de postura estimados; revise oclusiones y perspectiva"/>}
     <h3>Referencia competitiva opcional</h3><div className="grid"><Field label="Carga para referencia competitiva (kg)" value={load} onChange={setLoad}/><Field label="Repeticiones para estimar 1RM" value={reps} onChange={setReps}/></div>
     <p>1RM estimado por Epley: {epley(load, reps) == null ? 'Datos insuficientes' : `${number(epley(load, reps), 1)} kg`}. Esta estimación no interviene en las recomendaciones.</p>
