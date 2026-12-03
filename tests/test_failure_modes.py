@@ -29,3 +29,30 @@ def test_damaged_history_file_is_explained_and_other_mode_keeps_working(tmp_path
         assert 'dañado' in response.json()['detail'] and 'Expecting' not in response.json()['detail']
         assert (tmp_path / 'real.json').read_text(encoding='utf-8') == '{esto no es json'
         assert api.get('/api/demo/state').status_code == 200
+
+
+def test_malformed_origin_is_rejected_as_foreign(tmp_path, monkeypatch):
+    monkeypatch.setenv('GEMELO_DATA_DIR', str(tmp_path))
+    with TestClient(create_app(), raise_server_exceptions=False) as client:
+        response = client.get('/api/real/state', headers={'Origin': 'http://[::1'})
+        assert response.status_code == 403
+        assert 'acceso local' in response.json()['detail']
+
+
+def test_session_dated_at_the_end_of_the_calendar_keeps_history_readable(tmp_path, monkeypatch):
+    monkeypatch.setenv('GEMELO_DATA_DIR', str(tmp_path))
+    with TestClient(create_app(), raise_server_exceptions=False) as client:
+        def revision():
+            return client.get('/api/real/state').json()['revision']
+        created = client.post('/api/real/sessions', json=dict(date='9999-12-20', variant='Barra alta', context='Habitual'),
+                              headers={'If-Match': revision()})
+        assert created.status_code == 200, created.text
+        sid = created.json()['id']
+        for load in (60, 70, 80, 60, 70, 80):
+            saved = client.post('/api/real/sets', headers={'If-Match': revision()}, json=dict(
+                session_id=sid, load=load, reps=3, rest=180, rpe=7, source='device', device='Transductor de prueba',
+                velocities=[1-load*.006, .98-load*.006, .96-load*.006]))
+            assert saved.status_code == 200, saved.text
+        view = client.get('/api/real/state', params={'session_id': sid})
+        assert view.status_code == 200, view.text
+        assert view.json()['model']['calibrated'] and view.json()['recalibrate'] is False

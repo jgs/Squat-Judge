@@ -187,11 +187,16 @@ def bundle(data, session_id=None):
     dates = [date.fromisoformat(s['date'][:10]) for s in data['sessions']
              if model and any(r['session_id'] == s['id'] and r['id'] in model['training_ids'] for r in data['sets'])]
     groups = sorted({(c['device'], c['protocol']) for c in data.get('comparisons', [])})
+    try:
+        recalibrate = bool(dates and date.today() >= min(dates)+timedelta(weeks=4))
+    except OverflowError:
+        # Una fecha de sesión al final del calendario no debe impedir abrir el historial.
+        recalibrate = False
     return dict(data=data, revision=revision(data), variants=VARIANTS, exercises=EXERCISES, model=model,
                 recommendation=recommendation, wizard=calibration_status(data, session),
                 fatigue=fatigue(latest, records[-2] if len(records) > 1 else None) if latest else [],
                 validation=validation(data), measurement_groups=[dict(device=d, protocol=p, report=measurement_report(data, device=d, protocol=p)) for d, p in groups],
-                recalibrate=bool(dates and date.today() >= min(dates)+timedelta(weeks=4)), scenarios=scenarios)
+                recalibrate=recalibrate, scenarios=scenarios)
 
 
 def expire_videos(app):
@@ -243,7 +248,12 @@ def create_app():
     async def local_access(request, call_next):
         host = request.url.hostname
         origin = request.headers.get('origin')
-        if host not in ('127.0.0.1', 'localhost', '::1', 'testserver') or (origin and urlparse(origin).hostname not in ('127.0.0.1', 'localhost', '::1', 'testserver')):
+        try:
+            origin_host = urlparse(origin).hostname if origin else None
+        except ValueError:
+            # Un origen mal formado no es local: se rechaza igual que uno ajeno.
+            origin_host = ''
+        if host not in ('127.0.0.1', 'localhost', '::1', 'testserver') or (origin and origin_host not in ('127.0.0.1', 'localhost', '::1', 'testserver')):
             return JSONResponse({'detail': 'Esta aplicación solo admite acceso local desde este equipo.'}, status_code=403)
         owner = request.cookies.get('gemelo_workspace', '')
         new = not re.fullmatch(r'[a-f0-9]{32}', owner)
