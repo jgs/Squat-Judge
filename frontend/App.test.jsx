@@ -103,6 +103,21 @@ describe('Navegación React y borradores', () => {
     await user.click(screen.getByRole('button', {name: /Sesión actual/}));
     expect(screen.getByLabelText('Carga aplicada (kg)').value).toBe('72,5');
   });
+  it('en el historial indica a qué sesión pertenece cada serie y numera dentro de cada sesión', async () => {
+    const data = fixture();
+    data.data.sessions.push({id: 't', date: '2026-10-05', variant: 'Barra alta', context: 'Habitual', notes: ''});
+    const serie = (id, session_id, load) => ({id, session_id, load, reps: 3, rest: 180, status: 'done', velocities: [], source: 'manual', quality: 'valid'});
+    data.data.sets = [serie('a', 's', 80), serie('b', 's', 85), serie('c', 't', 90)];
+    vi.stubGlobal('fetch', vi.fn(async () => ({ok: true, json: async () => data})));
+    const user = userEvent.setup(); render(<App/>);
+    await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).not.toBe(''));
+    await user.click(screen.getByRole('button', {name: /Historial y validación/}));
+    expect(screen.getByText(/series de todas las sesiones guardadas/)).toBeTruthy();
+    const rows = screen.getByRole('columnheader', {name: 'Sesión'}).closest('table').querySelectorAll('tbody tr');
+    expect([...rows].map(row => row.children[1].textContent)).toEqual(['1', '2', '1']);
+    expect(rows[2].children[0].textContent).toMatch(/2026|oct|10/);
+    expect(rows[0].children[0].textContent).not.toBe(rows[2].children[0].textContent);
+  });
   it('marca la serie como guardada y deja claro que el formulario es un borrador nuevo', async () => {
     vi.stubGlobal('fetch', vi.fn(async (_url, options) => ({ok: true, json: async () => options?.method === 'POST' ? {id: 'nueva', session_id: 's', load: 80, reps: 3, rest: 180, status: 'done', velocities: []} : fixture()})));
     const user = userEvent.setup();

@@ -1,3 +1,10 @@
+// Pantalla principal de la aplicación. Este archivo contiene, por orden:
+//   · piezas de formulario reutilizables (Field, Check, Select, Notes, Notice, Metric, Table, Upload);
+//   · App: carga el estado desde la API local, guarda los borradores de cada sesión y decide qué pantalla se ve;
+//   · las pantallas y sus secciones: Profile y NewSession (Resumen), SeriesForm, SeriesTable, Recommendation y
+//     DecisionForm (Sesión actual), VideoAnalysis y Trajectory (Análisis de series), Model (Gemelo digital),
+//     Scenarios (Simulación de escenarios), History y ComparisonForm (Historial y validación).
+// Los cálculos no viven aquí: el servidor devuelve modelo, recomendación y validación ya calculados (server.py, twin.py).
 import {useCallback, useEffect, useId, useRef, useState} from 'react';
 import {ReviewState} from './ReviewState.jsx';
 import {setLabel} from './dialogue.js';
@@ -275,9 +282,14 @@ export function SeriesForm({draft, patch, workspace, records, save, upload, rele
       <div className="actions"><button className="primary" type="submit">Guardar serie</button><button type="button" onClick={analyse}>Analizar el vídeo de esta serie</button></div>
     </form></section>;
 }
-function SeriesTable({records}) {
-  return <section className="card"><h2>Series de la sesión</h2><Table headers={['Serie', 'Estado', 'Carga (kg)', 'Repeticiones', 'Descanso (segundos)', 'Velocidad media (m/s)', 'Procedencia', 'Calidad', 'Revisión humana']}
-    rows={records.map((r, i) => [i+1, r.status === 'done' ? 'Realizada' : 'Planificada', number(r.load, 1), r.reps, r.rest,
+// Tabla de series. En «Sesión actual» recibe solo las de esa sesión. En el historial recibe todas y la lista
+// de sesiones: entonces añade una columna que dice a qué sesión pertenece cada una y numera dentro de ella.
+function SeriesTable({records, sessions}) {
+  const order = {};
+  const label = r => {const s = sessions.find(item => item.id === r.session_id); return s ? `${dateLabel(s.date)} · ${sessionName(s)}` : 'Sesión no disponible';};
+  return <section className="card"><h2>Series de la sesión</h2>{sessions && <p>Aquí aparecen las series de todas las sesiones guardadas; la primera columna indica a cuál pertenece cada una.</p>}
+    <Table headers={[...(sessions ? ['Sesión'] : []), 'Serie', 'Estado', 'Carga (kg)', 'Repeticiones', 'Descanso (segundos)', 'Velocidad media (m/s)', 'Procedencia', 'Calidad', 'Revisión humana']}
+    rows={records.map((r, i) => [...(sessions ? [label(r)] : []), sessions ? (order[r.session_id] = (order[r.session_id] || 0)+1) : i+1, r.status === 'done' ? 'Realizada' : 'Planificada', number(r.load, 1), r.reps, r.rest,
       r.velocities.length ? number(r.velocities.reduce((a, b) => a+b, 0)/r.velocities.length, 3) : 'Sin medición', sourceLabels[r.source], r.quality === 'valid' ? 'Válida' : 'Inválida · excluida', r.pain || r.incident ? 'Dolor o incidencia' : 'Sin incidencias declaradas'])}/></section>;
 }
 function Recommendation({snapshot, sid, run, mutate, onDecision}) {
@@ -466,7 +478,7 @@ function History({snapshot, sid, api, run, mutate, onImport}) {
       {available.length ? <ComparisonForm key={available.map(r => r.id).join(',')} records={available} save={payload => run(() => mutate('comparisons', payload), 'Referencia guardada.')}/> : <Notice>Guarde una serie completa de vídeo revisado para añadir una comparación. Cada serie se cuenta una vez.</Notice>}</section>
     <section className="card"><h3>Decisiones y resultados</h3><Table headers={['Fecha', 'Recomendación', 'Decisión', 'Carga decidida (kg)', 'Descanso decidido (s)', 'Carga aplicada (kg)', 'Descanso aplicado (s)', 'Predicción (m/s)', 'Resultado (m/s)', 'Versión']}
       rows={data.decisions.map(d => [dateLabel(d.created), d.recommendation.action, d.action, number(d.load, 1), d.rest, number(d.actual_load, 1), d.actual_rest ?? 'Pendiente', number(d.predicted, 3), number(d.observed, 3), d.recommendation.model.version])}/></section>
-    <SeriesTable records={data.sets}/>
+    <SeriesTable records={data.sets} sessions={data.sessions}/>
     {attached.length > 0 && <section className="card"><h3>Revisar vídeo conservado</h3><Select label="Vídeo adjunto de una serie" value={selectedVideo} onChange={id => {setSelectedVideo(id); setVideoError(false);}}><option value="">Seleccione una serie</option>{attached.map(r => <option key={r.id} value={r.id}>{dateLabel(r.created)} · {number(r.load, 1)} kg</option>)}</Select>
       {selectedVideo && <video src={`${api}/sets/${selectedVideo}/video`} controls preload="none" onError={() => setVideoError(true)}/>} {videoError && <Notice>Archivo no disponible en este equipo o códec no reproducible en este navegador. La auditoría conserva la anotación.</Notice>}</section>}
     <details className="card"><summary>Auditoría: procedencia, calidad, anotaciones y parámetros</summary><pre>{JSON.stringify({sets: data.sets, models: data.models, decisions: data.decisions, comparisons: data.comparisons}, null, 2)}</pre></details>
