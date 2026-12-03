@@ -18,7 +18,28 @@ Todo se queda en tu ordenador: no hay cuentas y los vídeos no se suben a ningú
 
 Solo hacen falta **Python 3.11 o superior**, **Node.js 22.12 o superior** (con npm) y un navegador actual. Comprobado en Windows con Python 3.11 y Node.js 24, y en Linux con Python 3.13 y Node.js 22. La primera instalación descarga dependencias de PyPI y npm; después todo funciona en el propio equipo, sin cuentas ni servicios externos.
 
-Los comandos se ejecutan en una terminal abierta en la carpeta del proyecto (la que contiene este archivo).
+Abra una terminal en la carpeta del proyecto (la que contiene este archivo) y ejecute **un solo comando**:
+
+```bash
+python iniciar.py
+```
+
+(En Windows, si `python` no se reconoce, use `py iniciar.py`; en Linux y macOS, `python3 iniciar.py`.)
+
+La primera vez prepara todo sin pedir nada: crea el entorno `.venv`, instala las dependencias, compila la interfaz, arranca la aplicación y abre el navegador en [http://127.0.0.1:8000](http://127.0.0.1:8000). Tarda uno o dos minutos. Las veces siguientes el mismo comando arranca directamente. Deje la terminal abierta; para detener la aplicación, pulse `Ctrl+C`.
+
+| Quiero… | Comando |
+| --- | --- |
+| Abrir la aplicación | `python iniciar.py` |
+| Ver la demostración guiada con datos de ejemplo | `python iniciar.py --demo` |
+| Usar otro puerto | `python iniciar.py --port 8010` |
+| Ejecutar todas las pruebas | `python iniciar.py --pruebas` |
+| Añadir la evaluación de profundidad y la webcam (opcional, varios GB) | `python iniciar.py --profundidad` |
+
+Si falta Python o Node.js, o su versión es antigua, el comando lo dice en una frase y no instala nada a medias. El ZIP de entrega ya trae la interfaz compilada, así que desde el ZIP arranca incluso sin Node.js.
+
+<details>
+<summary>Instalación paso a paso, por si prefiere hacerlo a mano</summary>
 
 **Windows (PowerShell)**
 
@@ -42,24 +63,26 @@ npm run build
 python app.py
 ```
 
-Después abra [http://127.0.0.1:8000](http://127.0.0.1:8000) en el navegador y deje la terminal abierta. Para detener la aplicación, pulse `Ctrl+C` en esa terminal. En los arranques siguientes basta con activar el entorno y ejecutar `python app.py`.
+Después abra [http://127.0.0.1:8000](http://127.0.0.1:8000) en el navegador. En los arranques siguientes basta con activar el entorno y ejecutar `python app.py`.
+
+</details>
 
 ### Qué se ve cuando funciona
 
-- La terminal muestra `Abra http://127.0.0.1:8000 en el navegador` y, a continuación, `Uvicorn running on http://127.0.0.1:8000`.
+- La terminal muestra `Arrancando la aplicación en http://127.0.0.1:8000` y, a continuación, `Uvicorn running on http://127.0.0.1:8000`.
 - El navegador muestra la aplicación **Atleta / Barra**, con el menú a la izquierda (Resumen, Evaluar sentadilla, Sesión actual, Análisis de series, Gemelo digital, Simulación de escenarios e Historial y validación) y la pantalla **Resumen** abierta.
 - La primera vez, **Resumen** muestra una tarjeta de **Primeros pasos** y, más abajo, **Qué significa cada término** (sesión, serie, RPE, RIR…).
 - Para probarla sin datos propios, pulse **«Probar con datos de ejemplo»** en esa tarjeta o marque **«Modo demostración · datos sintéticos»** bajo el menú: aparece un aviso amarillo de demostración y tres sesiones sintéticas (press banca, peso muerto y sentadilla) con seis series cada una. En **Gemelo digital** se ve el modelo carga-velocidad calibrado y en **Sesión actual** la recomendación para la siguiente serie.
 
 ### Demostración guiada
 
-Con la instalación anterior hecha, este comando prepara un espacio aislado con datos sintéticos y un vídeo generado, sin tocar el historial real:
+Este comando prepara un espacio aislado con datos sintéticos y un vídeo generado, sin tocar el historial real:
 
 ```bash
-python demo_sii.py
+python iniciar.py --demo
 ```
 
-Imprime la ruta del vídeo `movimiento-sintetico.mp4` y arranca en [http://127.0.0.1:8001](http://127.0.0.1:8001) (otro puerto: `python demo_sii.py --port 8003`). El recorrido completo, paso a paso, está en [el guion de la demostración](hitos/sii/05-demostracion.md).
+Imprime la ruta del vídeo `movimiento-sintetico.mp4` y arranca en [http://127.0.0.1:8001](http://127.0.0.1:8001) (otro puerto: `python iniciar.py --demo --port 8003`). Con el entorno activado a mano, el equivalente es `python demo_sii.py`. El recorrido completo, paso a paso, está en [el guion de la demostración](hitos/sii/05-demostracion.md).
 
 ### Qué es opcional
 
@@ -67,51 +90,35 @@ Nada de esto es necesario para arrancar, usar el registro, el modelo carga-veloc
 
 | Función | Qué necesita | Dónde se explica |
 | --- | --- | --- |
-| Evaluación de profundidad de sentadilla y postura de press banca y peso muerto («Evaluar sentadilla») | Dos entornos aparte con Python 3.12: `.venv-training` (TensorFlow) y `.venv-pose` (MediaPipe). Los clasificadores ya están en `data/models/`; no se descarga ningún modelo al usarlos | Pasos justo debajo de esta tabla y [Modelos · Entornos opcionales](docs/MODELO.md#entornos-opcionales) |
-| Webcam en directo y detector de personas | `ultralytics` y PyTorch en el entorno principal (`requirements-webcam.txt`). El archivo `yolov8n-pose.pt` ya está en el repositorio | [Uso · Webcam](docs/USO.md#webcam-seguimiento-de-sentadillas-en-directo) |
+| Evaluación de profundidad de sentadilla y postura de press banca y peso muerto («Evaluar sentadilla») | Python 3.12 además del principal, para TensorFlow y MediaPipe. Los clasificadores ya están en `data/models/`; no se descarga ningún modelo al usarlos | `python iniciar.py --profundidad`, explicado bajo esta tabla, y [Modelos · Entornos opcionales](docs/MODELO.md#entornos-opcionales) |
+| Webcam en directo y detector de personas | `ultralytics` y PyTorch en el entorno principal (`requirements-webcam.txt`). El archivo `yolov8n-pose.pt` ya está en el repositorio | Lo instala el mismo `python iniciar.py --profundidad`; detalles en [Uso · Webcam](docs/USO.md#webcam-seguimiento-de-sentadillas-en-directo) |
 | Órdenes del juez en el audio | Entorno `.venv-voice` con `requirements-voice.txt` y una descarga única del modelo de voz (unos 500 MB) | [Uso · Instalación](docs/USO.md#instalación-y-ejecución) |
-| Pruebas automáticas | `requirements-dev.txt` | [Comprobaciones](#comprobaciones) |
+| Pruebas automáticas | `requirements-dev.txt` | `python iniciar.py --pruebas` y [Comprobaciones](#comprobaciones) |
 
-**Entornos para la evaluación de profundidad y de postura (opcional).** TensorFlow y MediaPipe van en dos entornos separados, con Python 3.12, porque sus dependencias son incompatibles entre sí. Ocupan en torno a 3 GB. Comprobado en Linux con Python 3.12: con estos pasos, «Evaluar sentadilla» procesa un vídeo de principio a fin.
-
-Windows (PowerShell):
-
-```powershell
-py -3.12 -m venv .venv-training
-.\.venv-training\Scripts\python.exe -m pip install -r requirements-training.txt
-py -3.12 -m venv .venv-pose
-.\.venv-pose\Scripts\python.exe -m pip install -r requirements-pose.txt
-$env:SQUAT_POSE_PYTHON = "$PWD\.venv-pose\Scripts\python.exe"
-python app.py
-```
-
-Linux o macOS:
+**Evaluación de profundidad, postura y webcam (opcional).** Hace falta tener instalado **Python 3.12** (en Windows queda disponible como `py -3.12`), porque TensorFlow y MediaPipe no publican paquetes para versiones más nuevas. Con eso:
 
 ```bash
-python3.12 -m venv .venv-training
-.venv-training/bin/python -m pip install -r requirements-training.txt
-python3.12 -m venv .venv-pose
-.venv-pose/bin/python -m pip install -r requirements-pose.txt
-export SQUAT_POSE_PYTHON="$PWD/.venv-pose/bin/python"
-python app.py
+python iniciar.py --profundidad
 ```
 
-La aplicación encuentra sola `.venv-training`; la variable `SQUAT_POSE_PYTHON` le indica dónde está MediaPipe y hay que definirla en la terminal desde la que se arranca. La lectura de profundidad es experimental y **no es fiable en sentadillas reales con barra**; los resultados y sus límites están en [Modelos](docs/MODELO.md).
+Crea el entorno `.venv-training` con TensorFlow, coloca MediaPipe aparte en `data/runtime/mediapipe` (sus dependencias son incompatibles con las de TensorFlow; el aviso de pip sobre `protobuf` es esperado) e instala el detector de la webcam en el entorno principal. Ocupa entre 3 y 10 GB según el sistema (en Linux, PyTorch trae además sus bibliotecas de GPU) y tarda varios minutos. No hay que definir ninguna variable: la aplicación encuentra sola esas carpetas. Comprobado en Linux con Python 3.12 en una copia limpia: después de este comando, «Evaluar sentadilla» procesa un vídeo de principio a fin y la webcam muestra las articulaciones.
+
+La lectura de profundidad es experimental y **no es fiable en sentadillas reales con barra**; los resultados y sus límites están en [Modelos](docs/MODELO.md). La instalación manual con entornos separados (`.venv-pose` y la variable `SQUAT_POSE_PYTHON`) sigue funcionando y se describe en esa misma guía.
 
 ### Problemas típicos
 
 | Síntoma | Solución |
 | --- | --- |
-| PowerShell no permite ejecutar `Activate.ps1` («la ejecución de scripts está deshabilitada») | Ejecute antes `Set-ExecutionPolicy -Scope Process RemoteSigned` (solo afecta a esa ventana), o no active el entorno y use `.\.venv\Scripts\python.exe` en lugar de `python` |
-| `python` no se reconoce o abre la tienda de Microsoft | Use `py` en Windows o `python3` en Linux y macOS para crear el entorno; una vez activado, `python` ya funciona |
-| «La interfaz todavía no está compilada» | Ejecute `npm ci` y `npm run build`, y vuelva a arrancar |
-| «El puerto 8000 ya está en uso» | La aplicación sigue abierta en otra terminal: ciérrela con `Ctrl+C`, o arranque en otro puerto con `python app.py --port 8010` y abra esa dirección |
+| PowerShell no permite ejecutar `Activate.ps1` («la ejecución de scripts está deshabilitada») | Con `python iniciar.py` no hace falta activar nada. Si instala a mano, ejecute antes `Set-ExecutionPolicy -Scope Process RemoteSigned` (solo afecta a esa ventana), o no active el entorno y use `.\.venv\Scripts\python.exe` en lugar de `python` |
+| `python` no se reconoce o abre la tienda de Microsoft | Use `py iniciar.py` en Windows o `python3 iniciar.py` en Linux y macOS |
+| «La interfaz todavía no está compilada» | Arranque con `python iniciar.py`, que la compila; a mano, `npm ci` y `npm run build` |
+| «El puerto 8000 ya está en uso» | La aplicación sigue abierta en otra terminal: ciérrela con `Ctrl+C`, o arranque en otro puerto con `python iniciar.py --port 8010` |
 | `npm ci` o `npm run build` fallan con errores de sintaxis o de versión | Compruebe `node --version`: hace falta Node.js 22.12 o superior |
-| La página carga pero muestra «No se pudo conectar con el servidor local» | La terminal de `python app.py` se ha cerrado; vuelva a ejecutarlo y pulse «Actualizar datos» |
-| La página aparece en blanco o desactualizada tras cambiar el código | Repita `npm run build`, reinicie `python app.py` y recargue el navegador |
+| La página carga pero muestra «No se pudo conectar con el servidor local» | La terminal desde la que se arrancó se ha cerrado; vuelva a ejecutar `python iniciar.py` y pulse «Actualizar datos» |
+| La página aparece en blanco o desactualizada tras cambiar el código | Detenga la aplicación, vuelva a ejecutar `python iniciar.py` (recompila si hay cambios) y recargue el navegador |
 | «Esta aplicación solo admite acceso local desde este equipo» | Abra exactamente `http://127.0.0.1:8000` o `http://localhost:8000` en el mismo equipo donde corre el servidor |
-| En «Evaluar sentadilla» aparece «El entorno de clasificación no pudo procesar el vídeo» o «No evaluable» por falta de entorno | Faltan los entornos opcionales de TensorFlow y MediaPipe, o no se ha definido `SQUAT_POSE_PYTHON` en esa terminal (apartado anterior). No afecta al resto de la aplicación |
-| `python demo_sii.py --check` o `pytest` piden `httpx` | Instale las dependencias de desarrollo: `python -m pip install -r requirements-dev.txt` |
+| En «Evaluar sentadilla» aparece «El entorno de clasificación no pudo procesar el vídeo» o «No evaluable» por falta de entorno | Faltan los entornos opcionales: ejecute `python iniciar.py --profundidad` (apartado anterior). No afecta al resto de la aplicación |
+| `python demo_sii.py --check` o `pytest` piden `httpx` | Use `python iniciar.py --pruebas`, que instala las dependencias de desarrollo, o a mano `python -m pip install -r requirements-dev.txt` |
 
 Los datos se guardan en la carpeta `data/` del proyecto (`real.json` y `demo.json`), que Git no sigue salvo los modelos. Para empezar de cero, cierre la aplicación y borre esos dos archivos.
 
@@ -124,6 +131,21 @@ Los datos se guardan en la carpeta `data/` del proyecto (`real.json` y `demo.jso
 Los pasos de instalación están en [Inicio rápido](#inicio-rápido). El servidor debe mantenerse en localhost; la aplicación no está preparada para exposición pública o varios usuarios.
 
 En **Evaluar sentadilla → Webcam en directo** se pueden visualizar articulaciones con **YOLOv8n Pose**, fases y un contador geométrico de repeticiones. La valoración del fondo mantiene Holistic por compatibilidad con el clasificador. Al completar cada repetición aparece una estimación experimental de profundidad basada en cinco imágenes del fondo observado; puede abstenerse si faltan datos. Consulte [los pasos y límites de la webcam](docs/USO.md#webcam-seguimiento-de-sentadillas-en-directo).
+
+## Mapa del código
+
+| Dónde | Qué hay |
+| --- | --- |
+| `iniciar.py` | Instala lo que falte y arranca con un solo comando |
+| `app.py`, `server.py` | Servidor local: `app.py` lo arranca y `server.py` define la API y sirve la interfaz |
+| `twin.py` | El gemelo: historial en JSON, modelo carga-velocidad, recomendación por reglas y validación |
+| `video_analysis.py`, `bar_tracking.py`, `calibration.py` | Lectura de vídeo, seguimiento de la barra y comparación con un dispositivo de referencia |
+| `depth_service.py`, `evaluate_depth_video.py`, `lift_rules.py`, `live_pose.py`, `live_depth.py` | Lecturas experimentales de profundidad y postura, en vídeo y con la webcam |
+| `frontend/` | Interfaz React: `App.jsx` reúne las pantallas; el resto son piezas de cada una, con sus pruebas al lado (`*.test.jsx`) |
+| `tests/` | Pruebas de Python |
+| `demo_sii.py`, `hitos/sii/` | Demostración guiada y materiales de la asignatura (casos de uso, diagramas, guion de evaluación) |
+| `train_*.py`, `rehab26_*.py`, `squat35_*.py`, `output/` | Entrenamiento y evaluación de los modelos de profundidad; no hacen falta para usar la aplicación |
+| `legacy/` | Prototipo anterior en Streamlit, conservado como referencia |
 
 ## Documentación
 
@@ -146,7 +168,13 @@ Las secuencias, vídeos, pesos y datos del atleta están en `data/`, excluidos d
 
 ## Comprobaciones
 
-Con el entorno activado, los mismos comandos sirven en PowerShell y en Linux o macOS:
+Un solo comando instala las dependencias de desarrollo y ejecuta todas las comprobaciones, una detrás de otra:
+
+```bash
+python iniciar.py --pruebas
+```
+
+Equivale a estos comandos con el entorno activado, que sirven igual en PowerShell y en Linux o macOS:
 
 ```bash
 python -m pip install -r requirements-dev.txt
@@ -158,8 +186,8 @@ npm run build
 python demo_sii.py --check
 ```
 
-Resultado esperado: todas las pruebas de `pytest` y de `npm test` aprobadas, `All checks passed!` en Ruff, ninguna salida de error en el lint, la compilación terminada y `Comprobaciones aprobadas: 27` en la demostración. Una de las pruebas Python (`test_old_judge_stops_before_loading_incompatible_lstm`) revisa el prototipo histórico de `legacy/` y necesita además `ultralytics` (`requirements-webcam.txt`); sin ese paquete opcional falla solo esa prueba.
+Resultado esperado: todas las pruebas de `pytest` y de `npm test` aprobadas, `All checks passed!` en Ruff, ninguna salida de error en el lint, la compilación terminada, `Comprobaciones aprobadas: 27` en la demostración y, al final, `Todas las comprobaciones han pasado`. Una de las pruebas Python revisa el prototipo histórico de `legacy/` y necesita el paquete opcional `ultralytics`; si no está instalado, esa prueba se omite y `pytest` lo indica como `1 skipped`.
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **322 pruebas Python y 115 de interfaz aprobadas** (321 Python si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.
+Últimas baterías verificadas: **330 pruebas Python y 117 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.

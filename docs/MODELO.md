@@ -290,7 +290,7 @@ La candidata queda disponible para investigación: la corrección del lienzo est
 
 ## Entornos opcionales
 
-TensorFlow y MediaPipe se ejecutan en procesos separados por sus requisitos de protobuf. En Windows se utiliza Python 3.12 para esta rama:
+TensorFlow y MediaPipe se ejecutan en procesos separados por sus requisitos de protobuf. La forma corta, con Python 3.12 instalado, es `python iniciar.py --profundidad`: crea `.venv-training`, instala MediaPipe aislado en `data/runtime/mediapipe/` (los procesos de extracción añaden esa carpeta a su ruta de importación) y el detector de la webcam en el entorno principal, sin variables de entorno. La alternativa manual, con dos entornos, en Windows:
 
 ```powershell
 py -3.12 -m venv .venv-training
@@ -299,7 +299,7 @@ py -3.12 -m venv .venv-pose
 .\.venv-pose\Scripts\python.exe -m pip install -r requirements-pose.txt
 ```
 
-En Linux o macOS los mismos pasos usan `python3.12 -m venv` y `.venv-training/bin/python`; están en el [README](../README.md#qué-es-opcional). `requirements-training.txt` incluye OpenCV porque el evaluador lo importa para leer el vídeo.
+En Linux o macOS los mismos pasos usan `python3.12 -m venv` y `.venv-training/bin/python`; y hay que definir `SQUAT_POSE_PYTHON` con la ruta del intérprete de `.venv-pose` en la terminal desde la que se arranca. `requirements-training.txt` incluye OpenCV porque el evaluador lo importa para leer el vídeo.
 
 `SQUAT_DEPTH_PYTHON` selecciona el intérprete del clasificador y `SQUAT_POSE_PYTHON` el de extracción; si la segunda no está definida, la extracción se intenta con el intérprete del clasificador. El runtime local aislado está en `data/runtime/mediapipe/`. El servidor no descarga pesos automáticamente. Los artefactos incluyen pesos NPZ sin pickle, contrato con hash, manifiesto y resultados; se validan forma y finitud antes de inferir. Un contrato compatible no demuestra precisión científica.
 

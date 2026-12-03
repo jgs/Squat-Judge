@@ -4,7 +4,13 @@ Los comandos se ejecutan desde la raíz del proyecto. La evaluación de profundi
 
 ## Instalación y ejecución
 
-Python 3.11 o superior y Node.js 22.12 o superior (verificado con Python 3.11 y Node.js 24). Desde la carpeta del proyecto, en PowerShell:
+Python 3.11 o superior y Node.js 22.12 o superior (verificado con Python 3.11 y Node.js 24). La forma corta es un solo comando desde la carpeta del proyecto, que instala lo que falte, compila la interfaz, arranca y abre el navegador:
+
+```bash
+python iniciar.py
+```
+
+`python iniciar.py --demo` abre la demostración guiada, `--pruebas` ejecuta todas las comprobaciones y `--profundidad` añade los entornos opcionales. Los pasos equivalentes a mano, en PowerShell:
 
 ```powershell
 python -m venv .venv
@@ -172,6 +178,8 @@ Implementado: registro, persistencia, vídeo opcional, anotación/calibración p
 Experimental o pendiente: seguimiento automático fiable de barra, validación independiente de medición, validación prospectiva del modelo con deportistas reales, recuperación calibrada, RIR estimado validado, modelo físico del cuerpo, soporte multiusuario y cifrado. Las herramientas YOLO/LSTM históricas no son evidencias de esas capacidades.
 
 ## Pruebas y comprobaciones
+
+`python iniciar.py --pruebas` instala las dependencias de desarrollo y ejecuta todo lo siguiente (salvo `compileall`) más el recorrido automático de la demostración. A mano:
 
 ```powershell
 python -m pip install -r requirements-dev.txt
