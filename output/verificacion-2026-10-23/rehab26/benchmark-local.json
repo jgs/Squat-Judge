@@ -1,0 +1,649 @@
+{
+  "scope": "Seguimiento local Holistic 0.10.21 y controles actuales de segmento; comparación de desarrollo",
+  "labels": "Anotación REHAB26 correcta vs explícitamente superficial; no etiquetas IPF",
+  "subjects": 1,
+  "repetitions": 37,
+  "athlete_disjoint_from_legacy_training": "No verificable: el entrenamiento legado carece de identidades",
+  "summaries": {
+    "v3": {
+      "total": 37,
+      "model_inferences": 37,
+      "decisive": 7,
+      "uncertain": 30,
+      "not_evaluable": 0,
+      "coverage": 0.1891891891891892,
+      "correct_decisive": 6,
+      "selective_accuracy": 0.8571428571428571,
+      "false_accept": 0,
+      "false_reject": 1,
+      "binary_metrics_on_inferred_only": {
+        "n": 37,
+        "true_invalid": 6,
+        "false_accept": 0,
+        "false_reject": 31,
+        "true_valid": 0,
+        "accuracy": 0.16216216216216217,
+        "invalid_count": 6,
+        "valid_count": 31,
+        "threshold": 0.9699823260307313
+      }
+    },
+    "v4": {
+      "total": 37,
+      "model_inferences": 37,
+      "decisive": 35,
+      "uncertain": 2,
+      "not_evaluable": 0,
+      "coverage": 0.9459459459459459,
+      "correct_decisive": 30,
+      "selective_accuracy": 0.8571428571428571,
+      "false_accept": 0,
+      "false_reject": 5,
+      "binary_metrics_on_inferred_only": {
+        "n": 37,
+        "true_invalid": 6,
+        "false_accept": 0,
+        "false_reject": 6,
+        "true_valid": 25,
+        "accuracy": 0.8378378378378378,
+        "invalid_count": 6,
+        "valid_count": 31,
+        "threshold": 0.6
+      }
+    }
+  },
+  "observations": [
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:91-154",
+      "source_label": 1,
+      "score": 0.8120515942573547,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:166-223",
+      "source_label": 1,
+      "score": 0.8569933176040649,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:230-294",
+      "source_label": 1,
+      "score": 0.8999935984611511,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:801-855",
+      "source_label": 0,
+      "score": 0.01073618046939373,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:1174-1220",
+      "source_label": 1,
+      "score": 0.6502842307090759,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:1227-1272",
+      "source_label": 1,
+      "score": 0.8669654130935669,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:1484-1530",
+      "source_label": 1,
+      "score": 0.7629523873329163,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:1536-1582",
+      "source_label": 1,
+      "score": 0.6634982228279114,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:1588-1635",
+      "source_label": 1,
+      "score": 0.8320879340171814,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:1864-1921",
+      "source_label": 1,
+      "score": 0.1634097546339035,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:2090-2145",
+      "source_label": 0,
+      "score": 0.025104055181145668,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:2475-2526",
+      "source_label": 1,
+      "score": 0.7130990028381348,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:2533-2578",
+      "source_label": 1,
+      "score": 0.8518449664115906,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:2752-2800",
+      "source_label": 1,
+      "score": 0.6871479749679565,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:2814-2860",
+      "source_label": 1,
+      "score": 0.590366542339325,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:2875-2925",
+      "source_label": 1,
+      "score": 0.721098780632019,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:3147-3193",
+      "source_label": 0,
+      "score": 0.007740026339888573,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:3578-3630",
+      "source_label": 1,
+      "score": 0.45002180337905884,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam3:3639-3694",
+      "source_label": 1,
+      "score": 0.554570198059082,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:9148-9190",
+      "source_label": 1,
+      "score": 0.7257304787635803,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:9198-9237",
+      "source_label": 1,
+      "score": 0.5417748689651489,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:9244-9283",
+      "source_label": 1,
+      "score": 0.6126683354377747,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:9421-9457",
+      "source_label": 0,
+      "score": 0.011568254791200161,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:9596-9639",
+      "source_label": 1,
+      "score": 0.7402120232582092,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:9645-9691",
+      "source_label": 1,
+      "score": 0.8228992819786072,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:9808-9849",
+      "source_label": 1,
+      "score": 0.8837909698486328,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:9856-9897",
+      "source_label": 1,
+      "score": 0.8469489216804504,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:9904-9946",
+      "source_label": 1,
+      "score": 0.8701075911521912,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:10074-10108",
+      "source_label": 0,
+      "score": 0.04781365767121315,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:10252-10294",
+      "source_label": 1,
+      "score": 0.6758678555488586,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:10302-10345",
+      "source_label": 1,
+      "score": 0.8444797396659851,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:10491-10531",
+      "source_label": 1,
+      "score": 0.8550878167152405,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:10537-10579",
+      "source_label": 1,
+      "score": 0.8104042410850525,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:10586-10627",
+      "source_label": 1,
+      "score": 0.8936852812767029,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:10779-10812",
+      "source_label": 0,
+      "score": 0.016421953216195107,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:10946-10984",
+      "source_label": 1,
+      "score": 0.8176860809326172,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v3",
+      "clip": "ex6_Vasil_cam1:10990-11032",
+      "source_label": 1,
+      "score": 0.9096945524215698,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:91-154",
+      "source_label": 1,
+      "score": 0.9995145797729492,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:166-223",
+      "source_label": 1,
+      "score": 0.9995204210281372,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:230-294",
+      "source_label": 1,
+      "score": 0.9996144771575928,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:801-855",
+      "source_label": 0,
+      "score": 0.0002312477008672431,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:1174-1220",
+      "source_label": 1,
+      "score": 0.999504804611206,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:1227-1272",
+      "source_label": 1,
+      "score": 0.999479353427887,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:1484-1530",
+      "source_label": 1,
+      "score": 0.9994491934776306,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:1536-1582",
+      "source_label": 1,
+      "score": 0.9991125464439392,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:1588-1635",
+      "source_label": 1,
+      "score": 0.9994744658470154,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:1864-1921",
+      "source_label": 1,
+      "score": 0.021910985931754112,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:2090-2145",
+      "source_label": 0,
+      "score": 0.00023659128055442125,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:2475-2526",
+      "source_label": 1,
+      "score": 0.9995346069335938,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:2533-2578",
+      "source_label": 1,
+      "score": 0.9994588494300842,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:2752-2800",
+      "source_label": 1,
+      "score": 0.1706065684556961,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:2814-2860",
+      "source_label": 1,
+      "score": 0.0015906562330201268,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:2875-2925",
+      "source_label": 1,
+      "score": 0.4101473093032837,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:3147-3193",
+      "source_label": 0,
+      "score": 0.0001556201750645414,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:3578-3630",
+      "source_label": 1,
+      "score": 0.0008595751714892685,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam3:3639-3694",
+      "source_label": 1,
+      "score": 0.006356840953230858,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:9148-9190",
+      "source_label": 1,
+      "score": 0.996434211730957,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:9198-9237",
+      "source_label": 1,
+      "score": 0.9730231761932373,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:9244-9283",
+      "source_label": 1,
+      "score": 0.9853264093399048,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:9421-9457",
+      "source_label": 0,
+      "score": 0.0006443940219469368,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:9596-9639",
+      "source_label": 1,
+      "score": 0.9848721027374268,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:9645-9691",
+      "source_label": 1,
+      "score": 0.9890643954277039,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:9808-9849",
+      "source_label": 1,
+      "score": 0.9988616704940796,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:9856-9897",
+      "source_label": 1,
+      "score": 0.9983921647071838,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:9904-9946",
+      "source_label": 1,
+      "score": 0.9985463619232178,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:10074-10108",
+      "source_label": 0,
+      "score": 0.56038898229599,
+      "prediction": null,
+      "status": "uncertain"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:10252-10294",
+      "source_label": 1,
+      "score": 0.9943894743919373,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:10302-10345",
+      "source_label": 1,
+      "score": 0.997421145439148,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:10491-10531",
+      "source_label": 1,
+      "score": 0.9986898303031921,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:10537-10579",
+      "source_label": 1,
+      "score": 0.9983435869216919,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:10586-10627",
+      "source_label": 1,
+      "score": 0.9987558126449585,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:10779-10812",
+      "source_label": 0,
+      "score": 0.34964799880981445,
+      "prediction": 0,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:10946-10984",
+      "source_label": 1,
+      "score": 0.99846351146698,
+      "prediction": 1,
+      "status": "decisive"
+    },
+    {
+      "version": "v4",
+      "clip": "ex6_Vasil_cam1:10990-11032",
+      "source_label": 1,
+      "score": 0.9990991353988647,
+      "prediction": 1,
+      "status": "decisive"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+DOSSIER DOCUMENTAL SII · VERSIÓN 2
+
+Abrir index.html con un navegador. La lectura de las páginas y las imágenes
+no requiere conexión a Internet ni servidor. Se incluyen fuentes Markdown,
+Mermaid y generadores, diagramas SVG, wireframes y plantillas de registro.
+
+El ZIP de este dossier no es una copia completa de la aplicación. Para ejecutar
+la demostración S12 se necesita el repositorio completo y sus dependencias,
+tal como indica el README del proyecto. El esqueleto S09 está incluido como
+prototipo separado, pero también requiere las dependencias Python indicadas.
+
+La versión previa se conserva en versiones/v1-previa-revision/. Su fecha es la
+de conservación en esta conversación, no una fecha anterior a la programación.
+
+Los registros de evaluación están vacíos o marcados como previstos. No hay
+participantes, resultados, consentimiento o aprobaciones docentes inventados.
+El material se ha preparado con asistencia de IA; no debe presentarse como
+prueba de autoría del alumno ni de cumplimiento de las restricciones de la
+asignatura. Consultar 06-requisitos.html y 09-entrega-revisiones.html.

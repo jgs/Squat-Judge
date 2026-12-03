@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-10-23",
+  "note": "Revisiones consultadas después de la descarga desde main. La identidad exacta de los vídeos descargados queda fijada por SHA-256 en inventario.json.",
+  "repositories": [
+    {
+      "repo": "RanGlad12/ATG.AI",
+      "sha": "f83cf06050415ff68cbe5bedb851a755255d743c",
+      "date": "2022-12-21T08:02:56Z"
+    },
+    {
+      "repo": "Piras2024/Motion-Mentor_Master-Thesis-Project",
+      "sha": "7501cc60e1ec4f39ab34ab27002ac876d5015924",
+      "date": "2026-07-16T23:36:24Z"
+    },
+    {
+      "repo": "Pradnya1208/Squats-angle-detection-using-OpenCV-and-mediapipe_v1",
+      "sha": "e4d33bdcaf8a06a6916195ebf7a9ab458ff200d4",
+      "date": "2022-01-03T07:39:58Z"
+    },
+    {
+      "repo": "NgoQuocBao1010/Exercise-Correction",
+      "sha": "202a0a802d8d2e3ea42f00e6a8c47da9cafc09d7",
+      "date": "2025-05-19T14:47:07Z"
+    },
+    {
+      "repo": "rohanx01/Squat-Analysis-Model",
+      "sha": "49db5ea81034f22b9d46df6123098e0e80b81c34",
+      "date": "2024-07-18T10:09:45Z"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 1570" role="img" aria-label="Secuencia · decisión y resultado futuro">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1418" height="1568" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">Secuencia · decisión y resultado futuro</text>
+<rect x="25" y="82" width="230" height="62" rx="9"/>
+<text x="140.0" y="120.0" text-anchor="middle" class="">
+<tspan x="140.0" dy="0">Persona</tspan>
+</text>
+<path class="life" d="M140 145 V1500"/>
+<rect x="305" y="82" width="230" height="62" rx="9"/>
+<text x="420.0" y="120.0" text-anchor="middle" class="">
+<tspan x="420.0" dy="0">React / navegador</tspan>
+</text>
+<path class="life" d="M420 145 V1500"/>
+<rect x="585" y="82" width="230" height="62" rx="9"/>
+<text x="700.0" y="120.0" text-anchor="middle" class="">
+<tspan x="700.0" dy="0">FastAPI local</tspan>
+</text>
+<path class="life" d="M700 145 V1500"/>
+<rect x="865" y="82" width="230" height="62" rx="9"/>
+<text x="980.0" y="120.0" text-anchor="middle" class="">
+<tspan x="980.0" dy="0">OpenCV / motor</tspan>
+</text>
+<path class="life" d="M980 145 V1500"/>
+<rect x="1145" y="82" width="230" height="62" rx="9"/>
+<text x="1260.0" y="120.0" text-anchor="middle" class="">
+<tspan x="1260.0" dy="0">Historial JSON</tspan>
+</text>
+<path class="life" d="M1260 145 V1500"/>
+<polyline class="line" points="140,198 420,198"/>
+<text x="280.0" y="173" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">Consultar recomendación de</tspan>
+<tspan x="280.0" dy="24">la serie</tspan>
+</text>
+<polyline class="line" points="420,283 700,283"/>
+<text x="560.0" y="258" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">GET state de la sesión</tspan>
+</text>
+<polyline class="line" points="700,368 980,368"/>
+<text x="840.0" y="343" text-anchor="middle" class="small">
+<tspan x="840.0" dy="0">Ajustar modelo y preparar</tspan>
+<tspan x="840.0" dy="24">recomendación</tspan>
+</text>
+<polyline class="line" points="700,453 420,453" style="stroke-dasharray:5 4"/>
+<text x="560.0" y="428" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">Motivos, límites y versión</tspan>
+</text>
+<polyline class="line" points="140,538 420,538"/>
+<text x="280.0" y="513" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">Aceptar, modificar o</tspan>
+<tspan x="280.0" dy="24">rechazar</tspan>
+</text>
+<polyline class="line" points="420,623 700,623"/>
+<text x="560.0" y="598" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">POST decisions + versión +</tspan>
+<tspan x="560.0" dy="24">If-Match</tspan>
+</text>
+<polyline class="line" points="700,708 1260,708"/>
+<text x="980.0" y="683" text-anchor="middle" class="small">
+<tspan x="980.0" dy="0">Conservar decisión y predicción previa</tspan>
+</text>
+<polyline class="line" points="700,793 420,793" style="stroke-dasharray:5 4"/>
+<text x="560.0" y="768" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">Decisión y siguiente</tspan>
+<tspan x="560.0" dy="24">borrador</tspan>
+</text>
+<polyline class="line" points="140,878 420,878"/>
+<text x="280.0" y="853" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">Registrar siguiente serie</tspan>
+<tspan x="280.0" dy="24">realizada</tspan>
+</text>
+<polyline class="line" points="420,963 700,963"/>
+<text x="560.0" y="938" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">POST sets + If-Match</tspan>
+</text>
+<polyline class="line" points="700,1048 980,1048"/>
+<text x="840.0" y="1023" text-anchor="middle" class="small">
+<tspan x="840.0" dy="0">Enlazar resultado antes de</tspan>
+<tspan x="840.0" dy="24">reajustar modelo</tspan>
+</text>
+<polyline class="line" points="700,1133 1260,1133"/>
+<text x="980.0" y="1108" text-anchor="middle" class="small">
+<tspan x="980.0" dy="0">Persistir resultado y modelo actualizado</tspan>
+</text>
+<polyline class="line" points="700,1218 420,1218" style="stroke-dasharray:5 4"/>
+<text x="560.0" y="1193" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">Historial y validación</tspan>
+<tspan x="560.0" dy="24">actualizados</tspan>
+</text>
+<polyline class="line" points="140,1303 420,1303"/>
+<text x="280.0" y="1278" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">Exportar historial del modo</tspan>
+<tspan x="280.0" dy="24">seleccionado</tspan>
+</text>
+<polyline class="line" points="420,1388 700,1388"/>
+<text x="560.0" y="1363" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">GET export</tspan>
+</text>
+<polyline class="line" points="700,1473 420,1473" style="stroke-dasharray:5 4"/>
+<text x="560.0" y="1448" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">JSON para descarga local</tspan>
+</text>
+<text x="710" y="1542" text-anchor="middle" class="small">
+<tspan x="710" dy="0">Las series planificadas y otras sesiones no cierran la decisión. No se reconstruyen predicciones retrospectivas.</tspan>
+</text>
+</svg>

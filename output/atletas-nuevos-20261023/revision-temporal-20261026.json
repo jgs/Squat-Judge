@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-26",
+  "prior_review_preserved": true,
+  "source_result_sha256": "ca0cb8db70a9f2f67f06e91a4713ade231a7e180ac9be75df72d45e40e441bac",
+  "records": [
+    {
+      "participant_group": "nihar-15",
+      "review_kind": "assistant_temporal_visual_inspection_not_independent_expert",
+      "original_provisional_reference": "shallow_reference",
+      "new_depth_label": null,
+      "standing_to_standing_visible_in_sampled_rgb": true,
+      "finding": "Landmarks deviate from the visible joints or collapse near the bottom despite some high visibility values",
+      "evidence": "nihar-15-revision-20261026.jpg",
+      "conclusion": "Tracking needs review. This does not establish true anatomical depth or independently confirm a false positive.",
+      "training_approved": false
+    },
+    {
+      "participant_group": "nihar-16",
+      "review_kind": "assistant_temporal_visual_inspection_not_independent_expert",
+      "original_provisional_reference": "shallow_reference",
+      "new_depth_label": null,
+      "standing_to_standing_visible_in_sampled_rgb": true,
+      "finding": "Landmarks deviate from the visible joints or collapse near the bottom despite some high visibility values",
+      "evidence": "nihar-16-revision-20261026.jpg",
+      "conclusion": "Tracking needs review. This does not establish true anatomical depth or independently confirm a false positive.",
+      "training_approved": false
+    },
+    {
+      "participant_group": "nihar-10",
+      "review_kind": "assistant_temporal_visual_inspection_not_independent_expert",
+      "original_provisional_reference": "shallow_reference",
+      "new_depth_label": null,
+      "standing_to_standing_visible_in_sampled_rgb": true,
+      "finding": "Landmarks deviate from the visible joints or collapse near the bottom despite some high visibility values",
+      "evidence": "nihar-10-revision-20261026.jpg",
+      "conclusion": "Tracking needs review. This does not establish true anatomical depth or independently confirm a false positive.",
+      "training_approved": false
+    },
+    {
+      "participant_group": "nihar-17",
+      "review_kind": "assistant_temporal_visual_inspection_not_independent_expert",
+      "original_provisional_reference": null,
+      "new_depth_label": null,
+      "standing_to_standing_visible_in_sampled_rgb": true,
+      "finding": "Landmarks deviate from the visible joints or collapse near the bottom despite some high visibility values",
+      "evidence": "nihar-17-revision-20261026.jpg",
+      "conclusion": "Tracking needs review. This does not establish true anatomical depth or independently confirm a false positive.",
+      "training_approved": false
+    }
+  ],
+  "independent_review_validated": false,
+  "training_approved": false
+}

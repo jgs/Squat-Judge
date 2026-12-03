@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1340" role="img" aria-label="Flujo principal y recuperación">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1318" height="1338" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">Flujo principal y recuperación</text>
+<rect x="410" y="95" width="420" height="84" rx="9"/>
+<text x="620.0" y="144.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">Elegir modo y sesión</tspan>
+</text>
+<rect x="410" y="220" width="420" height="84" rx="9"/>
+<text x="620.0" y="269.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">Cargar vídeo y elegir textura</tspan>
+</text>
+<rect x="410" y="345" width="420" height="84" rx="9"/>
+<text x="620.0" y="394.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">Solicitar seguimiento local</tspan>
+</text>
+<rect x="410" y="470" width="420" height="84" rx="9" style="fill:#fff4d9"/>
+<text x="620.0" y="519.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">¿Propuestas aprovechables?</tspan>
+</text>
+<rect x="910" y="470" width="350" height="84" rx="9" style="fill:#fceeea"/>
+<text x="1085.0" y="507.0" text-anchor="middle" class="">
+<tspan x="1085.0" dy="0">Corregir punto / anotar</tspan>
+<tspan x="1085.0" dy="24">manualmente</tspan>
+</text>
+<rect x="410" y="595" width="420" height="84" rx="9"/>
+<text x="620.0" y="644.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">Revisar e incorporar puntos</tspan>
+</text>
+<rect x="410" y="720" width="420" height="84" rx="9"/>
+<text x="620.0" y="757.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">Delimitar fases; confirmar referencia</tspan>
+<tspan x="620.0" dy="24">y tiempo</tspan>
+</text>
+<rect x="40" y="720" width="310" height="84" rx="9" style="fill:#edf4f1"/>
+<text x="195.0" y="757.0" text-anchor="middle" class="">
+<tspan x="195.0" dy="0">Ritmo + percepción: explicar</tspan>
+<tspan x="195.0" dy="24">coincidencia o conflicto</tspan>
+</text>
+<rect x="410" y="845" width="420" height="84" rx="9"/>
+<text x="620.0" y="894.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">Calcular y revisar velocidad</tspan>
+</text>
+<rect x="910" y="845" width="350" height="84" rx="9" style="fill:#fceeea"/>
+<text x="1085.0" y="882.0" text-anchor="middle" class="">
+<tspan x="1085.0" dy="0">Error: corregir fases, escala o</tspan>
+<tspan x="1085.0" dy="24">visibilidad</tspan>
+</text>
+<rect x="410" y="970" width="420" height="84" rx="9"/>
+<text x="620.0" y="1007.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">Guardar serie y registrar decisión</tspan>
+<tspan x="620.0" dy="24">humana</tspan>
+</text>
+<rect x="410" y="1095" width="420" height="84" rx="9"/>
+<text x="620.0" y="1132.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">Registrar siguiente serie y vincular</tspan>
+<tspan x="620.0" dy="24">resultado</tspan>
+</text>
+<rect x="410" y="1220" width="420" height="84" rx="9"/>
+<text x="620.0" y="1269.0" text-anchor="middle" class="">
+<tspan x="620.0" dy="0">Consultar historial y exportar JSON</tspan>
+</text>
+<polyline class="line" points="620,179 620,220"/>
+<polyline class="line" points="620,304 620,345"/>
+<polyline class="line" points="620,429 620,470"/>
+<polyline class="line" points="620,679 620,720"/>
+<polyline class="line" points="620,804 620,845"/>
+<polyline class="line" points="620,1054 620,1095"/>
+<polyline class="line" points="620,1179 620,1220"/>
+<polyline class="line" points="620,554 620,595"/>
+<text x="655" y="582" text-anchor="middle" class="small">
+<tspan x="655" dy="0">Sí</tspan>
+</text>
+<polyline class="line" points="830,512 910,512"/>
+<text x="870" y="499" text-anchor="middle" class="small">
+<tspan x="870" dy="0">No</tspan>
+</text>
+<polyline class="line" points="1085,470 1085,262 830,262"/>
+<polyline class="line" points="410,762 350,762"/>
+<polyline class="line" points="195,720 195,695 620,695 620,720"/>
+<text x="285" y="685" text-anchor="middle" class="small">
+<tspan x="285" dy="0">Revisar fases</tspan>
+</text>
+<polyline class="line" points="830,887 910,887"/>
+<text x="870" y="874" text-anchor="middle" class="small">
+<tspan x="870" dy="0">Error</tspan>
+</text>
+<polyline class="line" points="1085,845 1085,762 830,762"/>
+<polyline class="line" points="620,929 620,970"/>
+<text x="690" y="956" text-anchor="middle" class="small">
+<tspan x="690" dy="0">Revisado</tspan>
+</text>
+</svg>

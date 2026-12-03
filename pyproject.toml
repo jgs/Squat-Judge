@@ -4,7 +4,8 @@ pythonpath = ["."]
 
 [tool.ruff]
 line-length = 140
-include = ["app.py", "server.py", "twin.py", "video_analysis.py", "video_picker.py", "calibration.py", "workflow.py", "legacy_tools.py", "tests/*.py"]
+extend-include = ["demo_sii.py", "hitos/sii/*.py", "hitos/sii/esqueleto/*.py", "squat35_dataset.py", "train_squat35.py", "depth_comparison.py", "depth_augmentation.py", "manual_depth_review.py", "isotropic_side.py", "depth_tracking_quality.py", "depth_bottom.py", "live_pose.py", "live_depth.py"]
+include = ["rehab26_extract_local.py", "rehab26_local_benchmark.py", "rehab26_fetch.py", "rehab26_dataset.py", "rehab26_geometry.py", "train_rehab26.py", "train_rehab26_geometry.py", "benchmark_rehab26.py", "depth_motion_quality.py", "normalized_side.py", "bar_tracking.py", "depth_service.py", "video_orientation.py", "visible_side.py", "audit_depth_shortcuts.py", "verify_depth_model.py", "depth_network.py", "extract_depth_pose.py", "depth_training.py", "train_depth.py", "evaluate_depth_video.py", "pose_classifier.py", "app.py", "server.py", "twin.py", "video_analysis.py", "video_picker.py", "calibration.py", "workflow.py", "legacy_tools.py", "tests/*.py"]
 
 [tool.ruff.lint]
 select = ["E4", "E7", "E9", "F"]

@@ -1,0 +1,179 @@
+{
+  "sha": "1b65dbdab61ccee8e749247358c8bbe8b526b68b",
+  "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/trees/1b65dbdab61ccee8e749247358c8bbe8b526b68b",
+  "tree": [
+    {
+      "path": ".devcontainer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "941fcefeac61d7a7011f0c60729b14ceb7c7d7d6",
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/trees/941fcefeac61d7a7011f0c60729b14ceb7c7d7d6"
+    },
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca23151807ed9e0ad6e23eba8c4809bd9f513991",
+      "size": 1038,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/ca23151807ed9e0ad6e23eba8c4809bd9f513991"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2eea525d885d5148108f6f3a9a8613863f783d36",
+      "size": 4,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/2eea525d885d5148108f6f3a9a8613863f783d36"
+    },
+    {
+      "path": "__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "11c636f2535ec04b9122dc56ba2d5762f75e1a16",
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/trees/11c636f2535ec04b9122dc56ba2d5762f75e1a16"
+    },
+    {
+      "path": "__pycache__/helpers.cpython-311.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01fa6863c38b26eec9c0b4d9e7f6031c1639ec88",
+      "size": 5866,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/01fa6863c38b26eec9c0b4d9e7f6031c1639ec88"
+    },
+    {
+      "path": "helpers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dd4a52f1e2ece9c7b87c001203465ecd306cb93",
+      "size": 4098,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/7dd4a52f1e2ece9c7b87c001203465ecd306cb93"
+    },
+    {
+      "path": "media",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a7f1433dbb4f48abe717a8d7094a22c1fb8d55b3",
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/trees/a7f1433dbb4f48abe717a8d7094a22c1fb8d55b3"
+    },
+    {
+      "path": "media/images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d26fef66ebb5a3bd6981f1a2b02e3f6486950a7d",
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/trees/d26fef66ebb5a3bd6981f1a2b02e3f6486950a7d"
+    },
+    {
+      "path": "media/images/bad_back_squat.jpeg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d3d4ec5265169986d448800aba18e2244e9b58f",
+      "size": 8533,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/5d3d4ec5265169986d448800aba18e2244e9b58f"
+    },
+    {
+      "path": "media/images/bad_squat.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce761b178743c890a75d2ae30dd1ae8299f6e668",
+      "size": 16125,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/ce761b178743c890a75d2ae30dd1ae8299f6e668"
+    },
+    {
+      "path": "media/images/barbell_squat_perpendicular.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40255058d1cb1583794a4e067f3385dea1820901",
+      "size": 103456,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/40255058d1cb1583794a4e067f3385dea1820901"
+    },
+    {
+      "path": "media/images/good_squat.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "006a254591b1f6d79ea00c1eeaab062052a5bbc1",
+      "size": 149402,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/006a254591b1f6d79ea00c1eeaab062052a5bbc1"
+    },
+    {
+      "path": "media/images/perfect_squat.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b0459b89122eb78b910255fe76c45571e4b7da0",
+      "size": 178997,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/6b0459b89122eb78b910255fe76c45571e4b7da0"
+    },
+    {
+      "path": "media/images/squat_side_view.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5eb67b94fe4a3778e775913302ba1d23ee01f679",
+      "size": 37328,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/5eb67b94fe4a3778e775913302ba1d23ee01f679"
+    },
+    {
+      "path": "models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7ae800be8b4229396da7693e56f2363bb6b0d05a",
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/trees/7ae800be8b4229396da7693e56f2363bb6b0d05a"
+    },
+    {
+      "path": "models/pose_landmarker_lite.task",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09576a930167d58ba3cd759a1521a1f7b159b0f2",
+      "size": 5777746,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/09576a930167d58ba3cd759a1521a1f7b159b0f2"
+    },
+    {
+      "path": "packages.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f40842d5fadcc46a9d0606a6e06b32d69d1d735",
+      "size": 23,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/1f40842d5fadcc46a9d0606a6e06b32d69d1d735"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6dd429686366e815a2eb5987f01df4612ff0f45",
+      "size": 134,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/e6dd429686366e815a2eb5987f01df4612ff0f45"
+    },
+    {
+      "path": "squat_form_image.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2af012395c4402c99bc7ff58780aa5e8368306aa",
+      "size": 663797,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/2af012395c4402c99bc7ff58780aa5e8368306aa"
+    },
+    {
+      "path": "squat_form_live.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a0072ae3db6d2ebc19ece0f7e2cc5bb7e1d2152",
+      "size": 24399,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/2a0072ae3db6d2ebc19ece0f7e2cc5bb7e1d2152"
+    },
+    {
+      "path": "squat_form_live.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a59461903da09533ab20a3ce3b40fe23bce119bd",
+      "size": 1683,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/a59461903da09533ab20a3ce3b40fe23bce119bd"
+    },
+    {
+      "path": "squat_form_test.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a06b1f16cee9dfbdc977b806ca645820c5de4f0",
+      "size": 308538,
+      "url": "https://api.github.com/repos/advaithmalka/squat-form-analyzer/git/blobs/6a06b1f16cee9dfbdc977b806ca645820c5de4f0"
+    }
+  ],
+  "truncated": false,
+  "repo": "advaithmalka/squat-form-analyzer"
+}

@@ -6,6 +6,8 @@ from pathlib import Path
 
 import cv2
 
+from video_orientation import configure_orientation, upright_frame
+
 
 class VideoFrames:
     """Índice temporal único y caché limitada, exclusivos de una sesión del usuario."""
@@ -19,6 +21,7 @@ class VideoFrames:
         self.times, self.cache = [], OrderedDict()
         self.max_cache_bytes, self.cache_bytes, self.decoded_frames = max_cache_bytes, 0, 0
         try:
+            self.rotation = configure_orientation(self.capture)
             last = -1
             while True:
                 ok, _ = self.capture.read()
@@ -59,12 +62,15 @@ class VideoFrames:
             # a decodificación secuencial conserva las marcas reales del índice.
             self.capture.release()
             self.capture = cv2.VideoCapture(str(self.path))
+            if configure_orientation(self.capture) != self.rotation:
+                raise ValueError('La orientación del vídeo cambió al volver a abrirlo.')
             for position in range(index+1):
                 ok, frame = self.capture.read()
                 self.decoded_frames += int(ok)
                 timestamp = self.capture.get(cv2.CAP_PROP_POS_MSEC)/1000
                 if not ok or not math.isclose(timestamp, self.times[position], abs_tol=1e-6, rel_tol=0):
                     raise ValueError('La búsqueda no coincide con las marcas temporales originales. No se puede usar este fotograma.')
+        frame = upright_frame(frame, self.rotation)
         while self.cache and self.cache_bytes+frame.nbytes > self.max_cache_bytes:
             _, discarded = self.cache.popitem(last=False)
             self.cache_bytes -= discarded.nbytes

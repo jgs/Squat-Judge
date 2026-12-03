@@ -1,0 +1,29 @@
+{
+  "source": [
+    "https://zenodo.org/records/19550070",
+    "https://zenodo.org/records/23018128"
+  ],
+  "task": "standard_vs_explicit_shallow_not_ipf",
+  "partition": "train: p01-p04,p07-p20 excluding absent p14; val:p05,p21-p23; test:p06,p24-p29",
+  "features": "v4 normalized image xy, no source image aspect supplied",
+  "candidates": [
+    16,
+    32
+  ],
+  "seed": 20261024,
+  "max_epochs": 80,
+  "early_stopping": 10,
+  "selection": "macro source/class validation loss; zero validation shallow acceptances threshold; maximize worst-source standard recall then loss",
+  "test_policy": "first report after selecting weights and threshold, no retuning on test",
+  "production": "research only, do not replace v4 without independent barbell IPF labels",
+  "source_detector": "MediaPipe, version unspecified by publisher",
+  "balance_sources": true,
+  "evaluation_scope": "development/regression only: both test sets observed before this second design; no new blind accuracy claim",
+  "motivation": "Reduce domination by participants with many repetitions; training-only monotonic time variation; no inferred labels from new videos",
+  "balance_participants": false,
+  "temporal_warp": true,
+  "selection_policy": "Architecture, epoch and threshold from validation only; compare existing mixed candidate afterwards on already-seen regression sets",
+  "augmentation": "Shared-joint monotonic time interpolation increments uniform 0.8..1.2, endpoints retained; horizontal mirroring inherited",
+  "ablation": "ritmo",
+  "design_note": "Separate effects of participant balancing and time augmentation; already observed regression set, no blind-test claim"
+}

@@ -1,0 +1,149 @@
+{
+  "sha": "0826a6e6e6a2ec85c6883f55b4870ed90ca58922",
+  "url": "https://api.github.com/repos/shong/squatcheck-v2/git/trees/0826a6e6e6a2ec85c6883f55b4870ed90ca58922",
+  "tree": [
+    {
+      "path": ".DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a05cd349e5d6549b0e304df4e0cefe7855f91ffe",
+      "size": 6148,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/a05cd349e5d6549b0e304df4e0cefe7855f91ffe"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a8f38654a2597d671351fc2f021df37e376be19",
+      "size": 13,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/7a8f38654a2597d671351fc2f021df37e376be19"
+    },
+    {
+      "path": "bodypix",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1b5d5d20cf1b9a6f4e357b7ea69ad3bb36666f10",
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/trees/1b5d5d20cf1b9a6f4e357b7ea69ad3bb36666f10"
+    },
+    {
+      "path": "bodypix/group1-shard1of2.wasm",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2022b6dc6919c57ae0edfc16d8cb94b704ecc017",
+      "size": 4194304,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/2022b6dc6919c57ae0edfc16d8cb94b704ecc017"
+    },
+    {
+      "path": "bodypix/group1-shard2of2.wasm",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6efb366747c46a90169495e5ad014163edb685d",
+      "size": 2652864,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/d6efb366747c46a90169495e5ad014163edb685d"
+    },
+    {
+      "path": "bodypix/model-stride16.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1568453faba800498c71726177d4425901c6c8ee",
+      "size": 59367,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/1568453faba800498c71726177d4425901c6c8ee"
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7312be4e377550c52482b41ff1e41d4d866f3042",
+      "size": 93667,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/7312be4e377550c52482b41ff1e41d4d866f3042"
+    },
+    {
+      "path": "model",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "06e2621c1b320de7942dcd9495fac88d7b2c889a",
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/trees/06e2621c1b320de7942dcd9495fac88d7b2c889a"
+    },
+    {
+      "path": "model/group1-shard1of3.wasm",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3918b5b2a3996bf6ba22c20015cd87f1d63b94d7",
+      "size": 4194304,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/3918b5b2a3996bf6ba22c20015cd87f1d63b94d7"
+    },
+    {
+      "path": "model/group1-shard2of3.wasm",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8f04d09735145ca7f0b7117629619c72d38ac95b",
+      "size": 4194304,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/8f04d09735145ca7f0b7117629619c72d38ac95b"
+    },
+    {
+      "path": "model/group1-shard3of3.wasm",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f4563ed3957112c9c927a3f45378681b6d73608e",
+      "size": 4088504,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/f4563ed3957112c9c927a3f45378681b6d73608e"
+    },
+    {
+      "path": "model/model.json",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c5721b6a37b41260e28430c8e27adc5aaa43f895",
+      "size": 168154,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/c5721b6a37b41260e28430c8e27adc5aaa43f895"
+    },
+    {
+      "path": "samples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aeb3cfe61e960317c42f8ecd35261d026e3e8635",
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/trees/aeb3cfe61e960317c42f8ecd35261d026e3e8635"
+    },
+    {
+      "path": "samples/first-rep.meta.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dde4067e554e978f72ab56d91b33b5befcd98ca",
+      "size": 79,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/5dde4067e554e978f72ab56d91b33b5befcd98ca"
+    },
+    {
+      "path": "samples/first-rep.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "945373a6b67a646d6f278db42e7ef1cd6d7c154c",
+      "size": 1777492,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/945373a6b67a646d6f278db42e7ef1cd6d7c154c"
+    },
+    {
+      "path": "samples/five-squats.meta.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dde4067e554e978f72ab56d91b33b5befcd98ca",
+      "size": 79,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/5dde4067e554e978f72ab56d91b33b5befcd98ca"
+    },
+    {
+      "path": "samples/five-squats.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b05de0a348fe7fa4ca57d4550d644b062b42745",
+      "size": 10023958,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/0b05de0a348fe7fa4ca57d4550d644b062b42745"
+    },
+    {
+      "path": "samples/regression-one-squat.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9f1d0ea0f487f27562fda478c1fb97436e391ff",
+      "size": 3531509,
+      "url": "https://api.github.com/repos/shong/squatcheck-v2/git/blobs/f9f1d0ea0f487f27562fda478c1fb97436e391ff"
+    }
+  ],
+  "truncated": false,
+  "repo": "shong/squatcheck-v2"
+}

@@ -10,7 +10,7 @@ export function parseNumber(value, label, {min = 0, max = Infinity, integer = fa
   if (!Number.isFinite(parsed) || parsed < min || parsed > max || (integer && !Number.isInteger(parsed))) throw new Error(`${label}: valor fuera de rango.`);
   return parsed;
 }
-export const velocities = text => text.trim() ? text.split(';').map(x => parseNumber(x, 'Velocidad', {min: Number.MIN_VALUE})) : [];
+export const velocities = text => text.trim() ? text.split(';').map(x => parseNumber(x, 'Velocidad', {min: Number.MIN_VALUE, max: 5})) : [];
 export const blankSeries = () => ({status: 'done', load: '60', reps: '3', rest: '180', rpe: '', rir: '', pain: false, incident: '', notes: '', source: 'manual', device: '', velocities: '', quality: 'valid', plan_id: '', retain_video: false});
 export const resetAfterSet = draft => ({...draft, status: 'done', source: 'manual', velocities: '', pain: false, incident: '', notes: '', rpe: '', rir: '', plan_id: '', retain_video: false});
 export function seriesPayload(draft, sessionId, workspace) {
@@ -49,4 +49,14 @@ export async function request(url, {method = 'GET', body, revision, signal} = {}
     throw new Error(typeof detail === 'string' ? detail : 'No se pudo completar la operación. Compruebe que el servidor local esté en marcha.');
   }
   try {return await response.json();} catch {throw new Error('No se recibió una respuesta válida del servidor local.');}
+}
+
+// Las sesiones anteriores a la ampliación no guardan ejercicio: son de sentadilla.
+export const exerciseOf = session => session?.exercise || 'Sentadilla';
+export const sessionName = session => `${exerciseOf(session)} · ${session.variant}`;
+// Fases que se marcan en el vídeo. En el peso muerto la barra sube primero y el punto de giro es el bloqueo.
+export function phaseLabels(exercise) {
+  if (exercise === 'Peso muerto') return {concentricFirst: true, turn: 'Bloqueo', start: 'Inicio de subida', bottom: 'Bloqueo / final de subida', end: 'Final de bajada o del intervalo'};
+  const turn = exercise === 'Press banca' ? 'Pecho' : 'Fondo';
+  return {concentricFirst: false, turn, start: 'Inicio de bajada', bottom: `${turn} / inicio de subida`, end: 'Final de subida'};
 }

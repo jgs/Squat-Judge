@@ -1,0 +1,5 @@
+{
+  "integrity_checks": 5048,
+  "passed": true,
+  "scope": "File pairing, hashes, timings and finite outputs; not pose/depth accuracy."
+}

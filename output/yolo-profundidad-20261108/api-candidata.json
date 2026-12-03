@@ -1,0 +1,46 @@
+{
+  "physical_webcam_tested": false,
+  "production_default_changed": false,
+  "results": [
+    {
+      "case_id": "pedro-Caso-01",
+      "status_code": 200,
+      "result": {
+        "experimental": true,
+        "competition_valid": null,
+        "retained_frames": false,
+        "method": "yolo_bottom_five_observations",
+        "task": "bottom_standard_vs_shallow",
+        "reason": "Versi\u00f3n YOLO experimental. No certifica profundidad IPF ni la validez completa del intento.",
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999986671230492,
+        "joint_center_depth_ratio": -0.23514223219987385,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "title": "Profundidad suficiente seg\u00fan el modelo",
+        "bottom_seconds": 6.549999999999996,
+        "support_frames": 5
+      }
+    },
+    {
+      "case_id": "pedro-Caso-05",
+      "status_code": 200,
+      "result": {
+        "experimental": true,
+        "competition_valid": null,
+        "retained_frames": false,
+        "method": "yolo_bottom_five_observations",
+        "task": "bottom_standard_vs_shallow",
+        "reason": "Versi\u00f3n YOLO experimental. No certifica profundidad IPF ni la validez completa del intento.",
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999971507764983,
+        "joint_center_depth_ratio": -0.06535839382414695,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "title": "Profundidad suficiente seg\u00fan el modelo",
+        "bottom_seconds": 7.140999999999996,
+        "support_frames": 5
+      }
+    }
+  ]
+}

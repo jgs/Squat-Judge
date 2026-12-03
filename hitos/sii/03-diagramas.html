@@ -1,0 +1,55 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S05 · Diagramas y trazabilidad · V2</title>
+<style>body{font:17px/1.65 system-ui,sans-serif;background:#f3f4f2;color:#24343e;max-width:1320px;margin:auto;padding:30px 24px}h1{font-size:38px}h2{font-size:26px}a{color:#28536b}nav{display:flex;gap:14px;flex-wrap:wrap}section{margin:36px 0;background:white;padding:24px;border:1px solid #cbd4d8;border-radius:7px}figure{margin:24px 0}figcaption{font-size:14px;color:#52666f}img{display:block;width:100%;height:auto;border:1px solid #dfe5e8}.note{padding:15px 20px;border-left:4px solid #b79a62;background:#fffaf0}.sources{font-size:14px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:10px;text-align:left;border:1px solid #cbd4d8}code{background:#e9eff1;padding:3px}@media print{body{background:white;padding:0;max-width:none;font-size:11px}nav{display:none}section{break-before:page;border:0;margin:0;padding:0}figure+figure{break-before:page}figure{break-inside:avoid;margin:0}h2{font-size:20px}img{max-height:235mm;object-fit:contain}a{color:inherit}}</style></head><body>
+<p><a href="index.html">← Dossier de hitos</a></p><h1>Diagramas de interacción · V2</h1>
+<p>22/10/2026 · Nueve diagramas vectoriales, sin conexión y con fuentes editables. Las secuencias largas se dividen en láminas para mejorar su lectura e impresión. Pulse una imagen para ampliarla.</p>
+<p class="note">La <a href="versiones/v1-previa-revision/03-diagramas.html">versión previa</a> se conserva. Esta revisión refleja el código actual; no acredita diseño anterior a programar ni aprobación docente. Consulte <a href="02-casos-de-uso.html">los casos descritos</a> y <a href="06-requisitos.html">la matriz de requisitos</a>.</p>
+<nav aria-label="Catálogo de diagramas">
+<a href="#casos">D01 · Actores y nueve casos de uso</a>
+<a href="#flujo">D02 · Flujo y recuperación</a>
+<a href="#vision">D03 · Secuencia de vídeo y medición</a>
+<a href="#decision">D04 · Decisión y resultado futuro</a>
+<a href="#arquitectura">D05 · Arquitectura y fronteras</a>
+<a href="#fusion">D06 · Fusión y política de conflicto</a>
+<a href="#estados">D07 · Estados e invalidaciones</a>
+<a href="#comandos">D08 · Comandos en el contexto del vídeo</a>
+<a href="#datos">D09 · Conservación y exportación</a>
+</nav><section><h2>Cobertura de la demo S12</h2><table><thead><tr><th>Tramo</th><th>Casos</th><th>Wireframes</th><th>Diagramas</th></tr></thead><tbody>
+<tr><td>Preparación y órdenes</td><td>CU01, CU02</td><td>W01, W02</td><td>D01, D05, D08</td></tr>
+<tr><td>Vídeo, propuestas y revisión</td><td>CU04</td><td>W04</td><td>D02, D03, D07</td></tr>
+<tr><td>Fases, tiempo y percepción</td><td>CU05, CU06</td><td>W05, W06</td><td>D03, D06, D08</td></tr>
+<tr><td>Decisión y resultado posterior</td><td>CU07</td><td>W07</td><td>D02, D04</td></tr>
+<tr><td>Historial y exportación</td><td>CU08</td><td>W07</td><td>D04, D09</td></tr>
+<tr><td>Adaptación y ayuda</td><td>CU09</td><td>W08</td><td>D01, D05, D08</td></tr>
+<tr><td>Profundidad opcional, fuera de demo básica</td><td>CU03</td><td>W03</td><td>D01, D05</td></tr>
+</tbody></table></section>
+<section id="casos"><h2>D01 · Actores y nueve casos de uso</h2><p>Incluye preferencias y guía. Ambos roles operan el sistema para un atleta local. CU03 es opcional.</p>
+<figure><a href="diagramas/casos-de-uso.svg"><img src="diagramas/casos-de-uso.svg" alt="D01 · Actores y nueve casos de uso. Incluye preferencias y guía. Ambos roles operan el sistema para un atleta local. CU03 es opcional."></a><figcaption>Incluye preferencias y guía. Ambos roles operan el sistema para un atleta local. CU03 es opcional.</figcaption></figure>
+<p class="sources"><a href="diagramas/casos-de-uso.mmd">Fuente Mermaid</a> · <a href="diagramas/casos-de-uso.svg">Secuencia o figura completa en SVG</a></p></section>
+<section id="flujo"><h2>D02 · Flujo y recuperación</h2><p>Del vídeo a la decisión y la siguiente serie. Se puede corregir textura o continuar con marcas manuales sin reiniciar.</p>
+<figure><a href="diagramas/flujo.svg"><img src="diagramas/flujo.svg" alt="D02 · Flujo y recuperación. Del vídeo a la decisión y la siguiente serie. Se puede corregir textura o continuar con marcas manuales sin reiniciar."></a><figcaption>Del vídeo a la decisión y la siguiente serie. Se puede corregir textura o continuar con marcas manuales sin reiniciar.</figcaption></figure>
+<p class="sources"><a href="diagramas/flujo.mmd">Fuente Mermaid</a> · <a href="diagramas/flujo.svg">Secuencia o figura completa en SVG</a></p></section>
+<section id="vision"><h2>D03 · Secuencia de vídeo y medición</h2><p>Token privado, propuestas pendientes, revisión, cálculo y guardado con revisión del historial. Mensajes numerados.</p>
+<figure><a href="diagramas/secuencia-vision-1.svg"><img src="diagramas/secuencia-vision-1.svg" alt="D03 · Secuencia de vídeo y medición. Lámina 1 de 2. La numeración de mensajes continúa entre láminas."></a><figcaption>Lámina 1 de 2. La numeración de mensajes continúa entre láminas.</figcaption></figure>
+<figure><a href="diagramas/secuencia-vision-2.svg"><img src="diagramas/secuencia-vision-2.svg" alt="D03 · Secuencia de vídeo y medición. Lámina 2 de 2. La numeración de mensajes continúa entre láminas."></a><figcaption>Lámina 2 de 2. La numeración de mensajes continúa entre láminas.</figcaption></figure>
+<p class="sources"><a href="diagramas/secuencia-vision.mmd">Fuente Mermaid</a> · <a href="diagramas/secuencia-vision.svg">Secuencia o figura completa en SVG</a></p></section>
+<section id="decision"><h2>D04 · Decisión y resultado futuro</h2><p>La siguiente serie se enlaza antes de reajustar el modelo. La predicción previa permanece inalterada.</p>
+<figure><a href="diagramas/secuencia-decision-1.svg"><img src="diagramas/secuencia-decision-1.svg" alt="D04 · Decisión y resultado futuro. Lámina 1 de 2. La numeración de mensajes continúa entre láminas."></a><figcaption>Lámina 1 de 2. La numeración de mensajes continúa entre láminas.</figcaption></figure>
+<figure><a href="diagramas/secuencia-decision-2.svg"><img src="diagramas/secuencia-decision-2.svg" alt="D04 · Decisión y resultado futuro. Lámina 2 de 2. La numeración de mensajes continúa entre láminas."></a><figcaption>Lámina 2 de 2. La numeración de mensajes continúa entre láminas.</figcaption></figure>
+<p class="sources"><a href="diagramas/secuencia-decision.mmd">Fuente Mermaid</a> · <a href="diagramas/secuencia-decision.svg">Secuencia o figura completa en SVG</a></p></section>
+<section id="arquitectura"><h2>D05 · Arquitectura y fronteras</h2><p>Distingue navegador, servidor, memoria, preferencias, temporales y datos persistentes. El clasificador es opcional.</p>
+<figure><a href="diagramas/arquitectura.svg"><img src="diagramas/arquitectura.svg" alt="D05 · Arquitectura y fronteras. Distingue navegador, servidor, memoria, preferencias, temporales y datos persistentes. El clasificador es opcional."></a><figcaption>Distingue navegador, servidor, memoria, preferencias, temporales y datos persistentes. El clasificador es opcional.</figcaption></figure>
+<p class="sources"><a href="diagramas/arquitectura.mmd">Fuente Mermaid</a> · <a href="diagramas/arquitectura.svg">Secuencia o figura completa en SVG</a></p></section>
+<section id="fusion"><h2>D06 · Fusión y política de conflicto</h2><p>Distingue voz/texto alternativos, contexto visual compartido y comparación tardía de tiempos con percepción declarada.</p>
+<figure><a href="diagramas/fusion.svg"><img src="diagramas/fusion.svg" alt="D06 · Fusión y política de conflicto. Distingue voz/texto alternativos, contexto visual compartido y comparación tardía de tiempos con percepción declarada."></a><figcaption>Distingue voz/texto alternativos, contexto visual compartido y comparación tardía de tiempos con percepción declarada.</figcaption></figure>
+<p class="sources"><a href="diagramas/fusion.mmd">Fuente Mermaid</a> · <a href="diagramas/fusion.svg">Secuencia o figura completa en SVG</a></p></section>
+<section id="estados"><h2>D07 · Estados e invalidaciones</h2><p>Modelo conceptual del borrador. Diferencia propuesta, anotación revisada, cálculo, confirmación y serie guardada.</p>
+<figure><a href="diagramas/estados.svg"><img src="diagramas/estados.svg" alt="D07 · Estados e invalidaciones. Modelo conceptual del borrador. Diferencia propuesta, anotación revisada, cálculo, confirmación y serie guardada."></a><figcaption>Modelo conceptual del borrador. Diferencia propuesta, anotación revisada, cálculo, confirmación y serie guardada.</figcaption></figure>
+<p class="sources"><a href="diagramas/estados.mmd">Fuente Mermaid</a> · <a href="diagramas/estados.svg">Secuencia o figura completa en SVG</a></p></section>
+<section id="comandos"><h2>D08 · Comandos en el contexto del vídeo</h2><p>La acción se propone y revisa; se valida el contexto antes de aplicarla. El rechazo conserva la instrucción.</p>
+<figure><a href="diagramas/secuencia-comandos.svg"><img src="diagramas/secuencia-comandos.svg" alt="D08 · Comandos en el contexto del vídeo. La acción se propone y revisa; se valida el contexto antes de aplicarla. El rechazo conserva la instrucción."></a><figcaption>La acción se propone y revisa; se valida el contexto antes de aplicarla. El rechazo conserva la instrucción.</figcaption></figure>
+<p class="sources"><a href="diagramas/secuencia-comandos.mmd">Fuente Mermaid</a> · <a href="diagramas/secuencia-comandos.svg">Secuencia o figura completa en SVG</a></p></section>
+<section id="datos"><h2>D09 · Conservación y exportación</h2><p>Las preferencias no contienen entrenamiento. El JSON exportado no incluye vídeos y puede contener datos personales.</p>
+<figure><a href="diagramas/datos.svg"><img src="diagramas/datos.svg" alt="D09 · Conservación y exportación. Las preferencias no contienen entrenamiento. El JSON exportado no incluye vídeos y puede contener datos personales."></a><figcaption>Las preferencias no contienen entrenamiento. El JSON exportado no incluye vídeos y puede contener datos personales.</figcaption></figure>
+<p class="sources"><a href="diagramas/datos.mmd">Fuente Mermaid</a> · <a href="diagramas/datos.svg">Secuencia o figura completa en SVG</a></p></section>
+<p>Regenerar SVG y esta galería: <code>python hitos/sii/generar_diagramas.py</code>. Mermaid y generador son representaciones editables; mantener ambas coherentes al cambiar el comportamiento.</p></body></html>

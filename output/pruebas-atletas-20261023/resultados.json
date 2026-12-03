@@ -1,0 +1,3679 @@
+{
+  "scope": "New source diagnostics with fixed models; publisher combined validity is not depth-only/IPF ground truth. No training.",
+  "tracking_scope": "Full-video Holistic reused for intervals; not a fresh detector per repetition in the application.",
+  "model_sha256": {
+    "v4": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+    "mixed_previous": "152427c1845c26c84e80b663b04bbe001fa97459fc8b5b1d4f013325751f9b2e",
+    "participant_only": "ef21c365837a822bc0a7b4ebf1acae7e3d07fbffce645f61986bca71f2b384d7"
+  },
+  "thresholds": {
+    "v4": 0.6,
+    "mixed_previous": 0.6,
+    "participant_only": 0.6
+  },
+  "summary": {
+    "processed": 42,
+    "expected": 42,
+    "intervals": 90,
+    "evaluable": 89,
+    "source_reference": {
+      "v4": {
+        "publisher_valid_total": 74,
+        "publisher_valid_shallow_reference": 33,
+        "publisher_combined_invalid_not_depth_truth_total": 10,
+        "publisher_combined_invalid_not_depth_truth_standard_reference": 6,
+        "publisher_combined_invalid_not_depth_truth_shallow_reference": 4,
+        "publisher_valid_standard_reference": 37,
+        "publisher_valid_uncertain": 4
+      },
+      "mixed_previous": {
+        "publisher_valid_total": 74,
+        "publisher_valid_shallow_reference": 74,
+        "publisher_combined_invalid_not_depth_truth_total": 10,
+        "publisher_combined_invalid_not_depth_truth_shallow_reference": 10
+      },
+      "participant_only": {
+        "publisher_valid_total": 74,
+        "publisher_valid_shallow_reference": 73,
+        "publisher_combined_invalid_not_depth_truth_total": 10,
+        "publisher_combined_invalid_not_depth_truth_shallow_reference": 10,
+        "publisher_valid_uncertain": 1
+      }
+    }
+  },
+  "videos": [
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.26666666666666666,
+          "end": 1.6666666666666667,
+          "raw_frames": 43,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14264751970767975,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.9740676820283078,
+            "recovery_projection_change": 0.97388301576888,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.038838908076286316,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.014753739349544048,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02603880502283573,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 1.7,
+          "end": 3.033333333333333,
+          "raw_frames": 41,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1454571634531021,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.9311687729095629,
+            "recovery_projection_change": 0.9299951849216098,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0022862497717142105,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.009642377495765686,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.016509834676980972,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 3.0666666666666664,
+          "end": 4.366666666666666,
+          "raw_frames": 40,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 40,
+            "usable_frames": 40,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14114156365394592,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.7845392161564299,
+            "recovery_projection_change": 0.7828519744462966,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.00056160130770877,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.007216562982648611,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.012497388757765293,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 4.4,
+          "end": 5.7,
+          "raw_frames": 40,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 40,
+            "usable_frames": 40,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14083120226860046,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7253834876634002,
+            "recovery_projection_change": 0.7246410127689846,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0027646624948829412,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.008256473578512669,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.017090458422899246,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 5.733333333333333,
+          "end": 7.066666666666666,
+          "raw_frames": 41,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1425451934337616,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7516915838886797,
+            "recovery_projection_change": 0.7521855939237345,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.02711479365825653,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.009196309372782707,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.019527075812220573,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 7.1,
+          "end": 8.533333333333333,
+          "raw_frames": 44,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14471489191055298,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7849877545381183,
+            "recovery_projection_change": 0.7857409660804446,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.003962255083024502,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.00817952211946249,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.017202042043209076,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 8.566666666666666,
+          "end": 9.9,
+          "raw_frames": 41,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13974031805992126,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7703897053894779,
+            "recovery_projection_change": 0.7698111290480064,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.002028716029599309,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.008837216533720493,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.017475653439760208,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 9.933333333333334,
+          "end": 11.366666666666667,
+          "raw_frames": 44,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14747749269008636,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7265093740784381,
+            "recovery_projection_change": 0.7266065293355382,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.013390965759754181,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.008969035930931568,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02111048996448517,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 11.4,
+          "end": 12.966666666666667,
+          "raw_frames": 48,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 48,
+            "usable_frames": 48,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15315812826156616,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.8181206658186495,
+            "recovery_projection_change": 0.8188509406726061,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.00500087533146143,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.008761168457567692,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.018862374126911163,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 13.0,
+          "end": 14.233333333333333,
+          "raw_frames": 38,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 38,
+            "usable_frames": 38,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1296272873878479,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.8387500771610292,
+            "recovery_projection_change": 0.8174859260699937,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9930504560470581,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.028436588123440742,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.08391072601079941,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 14.266666666666666,
+          "end": 15.466666666666667,
+          "raw_frames": 37,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 37,
+            "usable_frames": 37,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.12060628086328506,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7955984969019361,
+            "recovery_projection_change": 0.8110421390242244,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9595626592636108,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.02151910774409771,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.05145685002207756,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 15.5,
+          "end": 16.8,
+          "raw_frames": 40,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 40,
+            "usable_frames": 40,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.12971806526184082,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7679081772307326,
+            "recovery_projection_change": 0.7767035324867224,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.04507432132959366,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.010040417313575745,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.017821306362748146,
+              "result": "shallow_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 533,
+      "frames_with_pose": 533,
+      "extracted_end": 17.733333333333334
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.13333333333333333,
+          "end": 1.6,
+          "raw_frames": 45,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14559128880500793,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.7879542788758704,
+            "recovery_projection_change": 0.7870754350815075,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9960351586341858,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.01605086587369442,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.03488783910870552,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 1.6333333333333333,
+          "end": 3.033333333333333,
+          "raw_frames": 43,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15295960009098053,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7168053517801624,
+            "recovery_projection_change": 0.7172532790793738,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9495972394943237,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.014831027947366238,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.029685478657484055,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 3.0666666666666664,
+          "end": 4.5,
+          "raw_frames": 44,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1523699313402176,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7743527051490745,
+            "recovery_projection_change": 0.7741385360912597,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.4493367373943329,
+              "result": "uncertain"
+            },
+            "mixed_previous": {
+              "score": 0.01203469280153513,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.021824097260832787,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 4.533333333333333,
+          "end": 6.0,
+          "raw_frames": 45,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15171842277050018,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7587798161860276,
+            "recovery_projection_change": 0.7578792071309405,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.12523530423641205,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.00932811014354229,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.01582242175936699,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 6.033333333333333,
+          "end": 7.3999999999999995,
+          "raw_frames": 42,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 42,
+            "usable_frames": 42,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1492498219013214,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7648761937616888,
+            "recovery_projection_change": 0.7646463898341098,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.8018705248832703,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.01144904363900423,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02062593400478363,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 7.433333333333334,
+          "end": 8.9,
+          "raw_frames": 45,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14840252697467804,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7610255214704927,
+            "recovery_projection_change": 0.7601733548314429,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.5257918834686279,
+              "result": "uncertain"
+            },
+            "mixed_previous": {
+              "score": 0.008136202581226826,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.013945700600743294,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 8.933333333333334,
+          "end": 10.433333333333334,
+          "raw_frames": 46,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 46,
+            "usable_frames": 46,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1438853144645691,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.764864442523009,
+            "recovery_projection_change": 0.7640003965626689,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.6744478940963745,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.008985619992017746,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.01565030962228775,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 10.466666666666667,
+          "end": 12.0,
+          "raw_frames": 47,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 47,
+            "usable_frames": 47,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14781378209590912,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7652421439616004,
+            "recovery_projection_change": 0.7657625489475252,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.8809704184532166,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.009471283294260502,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.01598132587969303,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 12.033333333333333,
+          "end": 13.6,
+          "raw_frames": 48,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 48,
+            "usable_frames": 48,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1447141468524933,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.704801596019986,
+            "recovery_projection_change": 0.7035156706489768,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.44477689266204834,
+              "result": "uncertain"
+            },
+            "mixed_previous": {
+              "score": 0.006878250278532505,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.011214393191039562,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 13.633333333333333,
+          "end": 15.233333333333333,
+          "raw_frames": 49,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 49,
+            "usable_frames": 49,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14523489773273468,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7550231280849095,
+            "recovery_projection_change": 0.754556379941309,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9072620868682861,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.009571366012096405,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.01550987083464861,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 15.266666666666666,
+          "end": 17.0,
+          "raw_frames": 53,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 53,
+            "usable_frames": 53,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15039116144180298,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.6760517042820846,
+            "recovery_projection_change": 0.6750469553331828,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.1390615701675415,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.006688544526696205,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.011682946234941483,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 17.03333333333333,
+          "end": 18.733333333333334,
+          "raw_frames": 52,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 52,
+            "usable_frames": 52,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14447271823883057,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.673196616984046,
+            "recovery_projection_change": 0.6720096689660191,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.6840471029281616,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.0066444105468690395,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.009832882322371006,
+              "result": "shallow_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 579,
+      "frames_with_pose": 579,
+      "extracted_end": 19.266666666666666
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m2_9_3.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 594,
+      "frames_with_pose": 594,
+      "extracted_end": 19.766666666666666,
+      "inference_skipped": "Publisher frame segments overlap; excluded pending reconciliation"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.2,
+          "end": 1.7,
+          "raw_frames": 46,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 46,
+            "usable_frames": 46,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1714162975549698,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 1.0583998399663512,
+            "recovery_projection_change": 1.0582642116407606,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9960983991622925,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.09405265003442764,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.15167103707790375,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 1.7333333333333334,
+          "end": 3.0,
+          "raw_frames": 39,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 39,
+            "usable_frames": 39,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1611967384815216,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.8966383920822969,
+            "recovery_projection_change": 0.8970923752888543,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.009836927056312561,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.01929851807653904,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.03950958326458931,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 3.033333333333333,
+          "end": 4.233333333333333,
+          "raw_frames": 37,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 37,
+            "usable_frames": 37,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16034820675849915,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.909859383169872,
+            "recovery_projection_change": 0.9097846754728058,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9682589173316956,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.04984808340668678,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.1047833189368248,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 4.266666666666667,
+          "end": 5.7,
+          "raw_frames": 44,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16379483044147491,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.9356382367787964,
+            "recovery_projection_change": 0.935637589767833,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9937973618507385,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.016930272802710533,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.03924573212862015,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 5.733333333333333,
+          "end": 7.133333333333333,
+          "raw_frames": 43,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1652868241071701,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.8425390224595792,
+            "recovery_projection_change": 0.842747053984428,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.04194050282239914,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.013954929076135159,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.029664209112524986,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 7.166666666666667,
+          "end": 8.666666666666666,
+          "raw_frames": 46,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 46,
+            "usable_frames": 46,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17408820986747742,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.8262660762071083,
+            "recovery_projection_change": 0.8239749191772294,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.001276251394301653,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.009043829515576363,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.019164614379405975,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 8.7,
+          "end": 10.033333333333333,
+          "raw_frames": 41,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1743640899658203,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.8601916733961487,
+            "recovery_projection_change": 0.8596019667662999,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0010858315508812666,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.007412610109895468,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.013393820263445377,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 10.066666666666666,
+          "end": 11.4,
+          "raw_frames": 41,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1762283742427826,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.881477155049316,
+            "recovery_projection_change": 0.8802033379817782,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0011211150558665395,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.00840618647634983,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.015788249671459198,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 11.433333333333334,
+          "end": 12.866666666666667,
+          "raw_frames": 44,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1747351884841919,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.8238975291237798,
+            "recovery_projection_change": 0.8235674729822715,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0009917515562847257,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.00780268432572484,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.015551735647022724,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 12.9,
+          "end": 14.333333333333334,
+          "raw_frames": 44,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17194503545761108,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.9100238505862515,
+            "recovery_projection_change": 0.9095407386626103,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0009780057007446885,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.007124409545212984,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.01197867002338171,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 14.366666666666667,
+          "end": 15.5,
+          "raw_frames": 35,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 35,
+            "usable_frames": 35,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16137173771858215,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.9820533211369572,
+            "recovery_projection_change": 0.9774704140749603,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9996896982192993,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.17889614403247833,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.40618643164634705,
+              "result": "uncertain"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 516,
+      "frames_with_pose": 516,
+      "extracted_end": 17.166666666666668
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 2.0,
+          "end": 3.433333333333333,
+          "raw_frames": 44,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15225982666015625,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.687102225263662,
+            "recovery_projection_change": 0.6877640386585449,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0005876516806893051,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.014079000800848007,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.03414067253470421,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 3.466666666666667,
+          "end": 4.733333333333333,
+          "raw_frames": 39,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 39,
+            "usable_frames": 39,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14890210330486298,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.772525059321402,
+            "recovery_projection_change": 0.773372399537639,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0010875401785597205,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.014068190939724445,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02800750732421875,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 4.766666666666667,
+          "end": 6.033333333333333,
+          "raw_frames": 39,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 39,
+            "usable_frames": 39,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15643689036369324,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.669863276008275,
+            "recovery_projection_change": 0.670043184411597,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0009270532173104584,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.013844834640622139,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.025760145857930183,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 6.066666666666666,
+          "end": 7.366666666666666,
+          "raw_frames": 40,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 40,
+            "usable_frames": 40,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15590520203113556,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.9325529921207645,
+            "recovery_projection_change": 0.9325670390969808,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.07081351429224014,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.031396202743053436,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.054809365421533585,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 7.3999999999999995,
+          "end": 8.7,
+          "raw_frames": 40,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 40,
+            "usable_frames": 40,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15736940503120422,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7467826582132935,
+            "recovery_projection_change": 0.7466996289090337,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0016337314154952765,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.022361116483807564,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.044205501675605774,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 8.733333333333333,
+          "end": 10.1,
+          "raw_frames": 42,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 42,
+            "usable_frames": 42,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1598210334777832,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.6914696347324747,
+            "recovery_projection_change": 0.691449183044391,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0005492660566233099,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.016115594655275345,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.03419448062777519,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 10.133333333333333,
+          "end": 11.5,
+          "raw_frames": 42,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 42,
+            "usable_frames": 42,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15873870253562927,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7689111736019218,
+            "recovery_projection_change": 0.7688735317483958,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0006469248910434544,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.014633136801421642,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02935579977929592,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 11.533333333333333,
+          "end": 12.866666666666667,
+          "raw_frames": 41,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15741002559661865,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7586273310558721,
+            "recovery_projection_change": 0.7585553681824159,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0006525070639327168,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.018925338983535767,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.03611600026488304,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 12.9,
+          "end": 14.333333333333334,
+          "raw_frames": 44,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16002961993217468,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7588980810799091,
+            "recovery_projection_change": 0.7591569105031486,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0004750265507027507,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.016547201201319695,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.033543042838573456,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 14.366666666666667,
+          "end": 15.766666666666666,
+          "raw_frames": 43,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15854710340499878,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7357997814656158,
+            "recovery_projection_change": 0.7354443038713825,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.000532310688868165,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.019317708909511566,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.04024682193994522,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 15.799999999999999,
+          "end": 17.066666666666666,
+          "raw_frames": 39,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 39,
+            "usable_frames": 39,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1567496806383133,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7000514986480924,
+            "recovery_projection_change": 0.6999921722259679,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0007641474949195981,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.021850822493433952,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.04576735198497772,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 17.1,
+          "end": 18.466666666666665,
+          "raw_frames": 42,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 42,
+            "usable_frames": 42,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15799087285995483,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.7605923735220715,
+            "recovery_projection_change": 0.7580132488031108,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.001860900898464024,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.03940572589635849,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.08471564948558807,
+              "result": "shallow_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 575,
+      "frames_with_pose": 575,
+      "extracted_end": 19.133333333333333
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 1.3666666666666667,
+          "raw_frames": 42,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 42,
+            "usable_frames": 42,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17230024933815002,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.5995117303365506,
+            "recovery_projection_change": 0.6698861931038007,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.990996241569519,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.024073418229818344,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.022511569783091545,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 1.4,
+          "end": 3.033333333333333,
+          "raw_frames": 50,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 50,
+            "usable_frames": 50,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.18789729475975037,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.5912618520332917,
+            "recovery_projection_change": 0.5912462223011845,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9905399084091187,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.013232169672846794,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.025431178510189056,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 3.0666666666666664,
+          "end": 4.7,
+          "raw_frames": 50,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 50,
+            "usable_frames": 50,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.20244184136390686,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.6172823098600877,
+            "recovery_projection_change": 0.6171790314305119,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9573146104812622,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.01304148230701685,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02407764084637165,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 4.733333333333333,
+          "end": 6.3,
+          "raw_frames": 48,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 48,
+            "usable_frames": 48,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17333093285560608,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.6163668832945641,
+            "recovery_projection_change": 0.6169483007564465,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9738461971282959,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.012106206268072128,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.022497419267892838,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 6.333333333333333,
+          "end": 7.8999999999999995,
+          "raw_frames": 48,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 48,
+            "usable_frames": 48,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.18468382954597473,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.6515258416440035,
+            "recovery_projection_change": 0.6521068516506805,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.8959349989891052,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.011172729544341564,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.016520405188202858,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 7.933333333333334,
+          "end": 9.433333333333334,
+          "raw_frames": 46,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 46,
+            "usable_frames": 46,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19550491869449615,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.660167075134225,
+            "recovery_projection_change": 0.6608874675340648,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.951432466506958,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.012890695594251156,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.019626706838607788,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 9.466666666666667,
+          "end": 11.1,
+          "raw_frames": 50,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 50,
+            "usable_frames": 50,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19479985535144806,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.5652012450209514,
+            "recovery_projection_change": 0.564904457050829,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.7774221301078796,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.008886386640369892,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.015098084695637226,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 11.133333333333333,
+          "end": 12.733333333333333,
+          "raw_frames": 49,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 49,
+            "usable_frames": 49,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.18860259652137756,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.5848798707818379,
+            "recovery_projection_change": 0.5850416382926971,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.838417112827301,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.008992700837552547,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.014837141148746014,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 12.766666666666666,
+          "end": 14.466666666666667,
+          "raw_frames": 52,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 52,
+            "usable_frames": 52,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19899782538414001,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.6552568565449655,
+            "recovery_projection_change": 0.6568503365255285,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.5667932629585266,
+              "result": "uncertain"
+            },
+            "mixed_previous": {
+              "score": 0.009159104898571968,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.013679804280400276,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 14.5,
+          "end": 16.233333333333334,
+          "raw_frames": 53,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 53,
+            "usable_frames": 53,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2074727714061737,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.6496000355946532,
+            "recovery_projection_change": 0.6496019357861144,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.997046172618866,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.017369121313095093,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.041512660682201385,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 16.266666666666666,
+          "end": 17.9,
+          "raw_frames": 50,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 50,
+            "usable_frames": 50,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.18275567889213562,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.747881101873898,
+            "recovery_projection_change": 0.7484080048073523,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9732206463813782,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.012217341922223568,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.018548620864748955,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 17.933333333333334,
+          "end": 19.3,
+          "raw_frames": 42,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 42,
+            "usable_frames": 42,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17956005036830902,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7035688801896269,
+            "recovery_projection_change": 0.7045219100437292,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.8560417890548706,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.013787167146801949,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02378017269074917,
+              "result": "shallow_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 595,
+      "frames_with_pose": 595,
+      "extracted_end": 19.8
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat1.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 180,
+      "frames_with_pose": 180,
+      "extracted_end": 2.9833333333333334,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.26666666666666666,
+          "end": 1.7666666666666666,
+          "raw_frames": 46,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 46,
+            "usable_frames": 46,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16490396857261658,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.8396605945211556,
+            "recovery_projection_change": 0.8397641527721077,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.7911319732666016,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.012217681854963303,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.028107544407248497,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 1.8,
+          "end": 3.1333333333333333,
+          "raw_frames": 41,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1575671285390854,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.9891824736456711,
+            "recovery_projection_change": 0.9889845409459553,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9983609318733215,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.026068003848195076,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.05246904492378235,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 3.1666666666666665,
+          "end": 4.633333333333333,
+          "raw_frames": 45,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16185995936393738,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.8644233535040302,
+            "recovery_projection_change": 0.8644651708985275,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9991458654403687,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.013500143773853779,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.03449201211333275,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 4.666666666666667,
+          "end": 6.166666666666667,
+          "raw_frames": 46,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 46,
+            "usable_frames": 46,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16490843892097473,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.8909106732363271,
+            "recovery_projection_change": 0.8881923521901995,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9989540576934814,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.016946904361248016,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.048053622245788574,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 6.2,
+          "end": 8.0,
+          "raw_frames": 55,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 55,
+            "usable_frames": 55,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17037346959114075,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.8627810670904754,
+            "recovery_projection_change": 0.8630706603331983,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9710463285446167,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.00849033985286951,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.020091921091079712,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 8.033333333333333,
+          "end": 9.5,
+          "raw_frames": 45,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16139477491378784,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.8810463397178484,
+            "recovery_projection_change": 0.8811041089851042,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9862004518508911,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.010855583474040031,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.025328002870082855,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 9.533333333333333,
+          "end": 11.2,
+          "raw_frames": 51,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 51,
+            "usable_frames": 51,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16586638987064362,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.9054560252993362,
+            "recovery_projection_change": 0.9050123768444075,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.998089611530304,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.0099935382604599,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02494128607213497,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 11.233333333333333,
+          "end": 12.8,
+          "raw_frames": 48,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 48,
+            "usable_frames": 48,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1636674404144287,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.8925254060756724,
+            "recovery_projection_change": 0.8928329396156753,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9990550875663757,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.011876903474330902,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02982056885957718,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 12.833333333333334,
+          "end": 14.6,
+          "raw_frames": 54,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 54,
+            "usable_frames": 54,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17046120762825012,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.8271851471752246,
+            "recovery_projection_change": 0.8268878859686425,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.7832724452018738,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.00767346378415823,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.017644258216023445,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 14.633333333333333,
+          "end": 16.3,
+          "raw_frames": 51,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 51,
+            "usable_frames": 51,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1615317165851593,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7946453155291954,
+            "recovery_projection_change": 0.7944890896724607,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.030515410006046295,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.006168067920953035,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.012264763005077839,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 16.333333333333332,
+          "end": 18.0,
+          "raw_frames": 51,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 51,
+            "usable_frames": 51,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16074484586715698,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7869482079128358,
+            "recovery_projection_change": 0.7865683468851901,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.1918383240699768,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.006358028389513493,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.012930474244058132,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 18.03333333333333,
+          "end": 19.733333333333334,
+          "raw_frames": 52,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 52,
+            "usable_frames": 52,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15169286727905273,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.9187843870851269,
+            "recovery_projection_change": 0.9188900337267129,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9956210255622864,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.008864264003932476,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.020471690222620964,
+              "result": "shallow_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 618,
+      "frames_with_pose": 618,
+      "extracted_end": 20.566666666666666
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat2_side.mp4",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 3.9833333333333334,
+          "raw_frames": 240,
+          "publisher_combined_validity": null,
+          "boundary_source": "whole_short_clip_unconfirmed_repetition",
+          "depth_label": null,
+          "quality": {
+            "frames": 240,
+            "usable_frames": 240,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.20708724856376648,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 18,
+            "descent_projection_change": 1.180139102128019,
+            "recovery_projection_change": 0.6791311674978486,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9986255168914795,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.9999203681945801,
+              "result": "standard_reference"
+            },
+            "participant_only": {
+              "score": 0.9989539384841919,
+              "result": "standard_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 240,
+      "frames_with_pose": 240,
+      "extracted_end": 3.9833333333333334
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.43333333333333335,
+          "end": 1.9333333333333333,
+          "raw_frames": 46,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 46,
+            "usable_frames": 46,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17419308423995972,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.3958134094468775,
+            "recovery_projection_change": 0.39582880785016583,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0019150840817019343,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.0077581945806741714,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.018613681197166443,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 1.9666666666666666,
+          "end": 3.433333333333333,
+          "raw_frames": 45,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17100977897644043,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.4107237822877068,
+            "recovery_projection_change": 0.4107542856812876,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.0005453624180518091,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.006929142866283655,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.016229946166276932,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 3.466666666666667,
+          "end": 4.9,
+          "raw_frames": 44,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15776842832565308,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7567535512325332,
+            "recovery_projection_change": 0.7559917307644801,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.997736930847168,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.01380668394267559,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.03165429085493088,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 4.933333333333334,
+          "end": 6.6,
+          "raw_frames": 51,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 51,
+            "usable_frames": 51,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17316465079784393,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7752192463585572,
+            "recovery_projection_change": 0.776891353768657,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.829936146736145,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.01042843610048294,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.023537075147032738,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 6.633333333333333,
+          "end": 8.1,
+          "raw_frames": 45,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16120484471321106,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.8347872677444821,
+            "recovery_projection_change": 0.8330188100575678,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.974195122718811,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.013595335185527802,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02526872232556343,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 8.133333333333333,
+          "end": 9.666666666666666,
+          "raw_frames": 47,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 47,
+            "usable_frames": 47,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15255659818649292,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.8699741153974898,
+            "recovery_projection_change": 0.8691298412383447,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9996861219406128,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.02747378498315811,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.06447818875312805,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 9.7,
+          "end": 11.166666666666666,
+          "raw_frames": 45,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1422499418258667,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7938849866480486,
+            "recovery_projection_change": 0.7953529335171536,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9987021684646606,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.014213464222848415,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.02753804810345173,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 11.2,
+          "end": 12.666666666666666,
+          "raw_frames": 45,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15424802899360657,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.8082275317600426,
+            "recovery_projection_change": 0.8077187311834406,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9235203862190247,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.009055152535438538,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.01698964834213257,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 12.7,
+          "end": 14.299999999999999,
+          "raw_frames": 49,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 49,
+            "usable_frames": 49,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.167120561003685,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.784818089587552,
+            "recovery_projection_change": 0.7843433769387803,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.2255033701658249,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.009869766421616077,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.01838025264441967,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 14.333333333333334,
+          "end": 15.9,
+          "raw_frames": 48,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 48,
+            "usable_frames": 48,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16560354828834534,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7828199946119372,
+            "recovery_projection_change": 0.7804200214208623,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.7294319868087769,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.011061649769544601,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.024131709709763527,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 15.933333333333334,
+          "end": 17.53333333333333,
+          "raw_frames": 49,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 49,
+            "usable_frames": 49,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17712074518203735,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.46908580139617706,
+            "recovery_projection_change": 0.4689877081801106,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.000596466357819736,
+              "result": "shallow_reference"
+            },
+            "mixed_previous": {
+              "score": 0.0073969545774161816,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.01652529463171959,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 17.566666666666666,
+          "end": 19.066666666666666,
+          "raw_frames": 46,
+          "publisher_combined_validity": "no-rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 46,
+            "usable_frames": 46,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14268413186073303,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.7261887699577363,
+            "recovery_projection_change": 0.7239012935105456,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9990959167480469,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.014065941795706749,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.0273793525993824,
+              "result": "shallow_reference"
+            }
+          }
+        },
+        {
+          "start": 19.1,
+          "end": 20.566666666666666,
+          "raw_frames": 45,
+          "publisher_combined_validity": "rep",
+          "boundary_source": "publisher",
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14679381251335144,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.8623309398104154,
+            "recovery_projection_change": 0.862468254592998,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9998859167098999,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.01578471064567566,
+              "result": "shallow_reference"
+            },
+            "participant_only": {
+              "score": 0.03394188731908798,
+              "result": "shallow_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 641,
+      "frames_with_pose": 641,
+      "extracted_end": 21.333333333333332
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat4.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 150,
+      "frames_with_pose": 150,
+      "extracted_end": 4.966666666666667,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat3.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 180,
+      "frames_with_pose": 180,
+      "extracted_end": 5.966666666666667,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat5.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 155,
+      "frames_with_pose": 155,
+      "extracted_end": 5.155078003926025,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat_fail.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 180,
+      "frames_with_pose": 180,
+      "extracted_end": 5.966666666666667,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat_uni.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 210,
+      "frames_with_pose": 210,
+      "extracted_end": 6.973633333333334,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m1_6_7.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 694,
+      "frames_with_pose": 694,
+      "extracted_end": 23.1,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m3_12_0.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 565,
+      "frames_with_pose": 565,
+      "extracted_end": 18.8,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m2_8_6.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 731,
+      "frames_with_pose": 731,
+      "extracted_end": 24.333333333333332,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_w1_9_3.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 534,
+      "frames_with_pose": 534,
+      "extracted_end": 17.766666666666666,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m4_5_7.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 565,
+      "frames_with_pose": 565,
+      "extracted_end": 18.8,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_w2_5_7.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 535,
+      "frames_with_pose": 535,
+      "extracted_end": 17.8,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_w4_10_3.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 658,
+      "frames_with_pose": 658,
+      "extracted_end": 21.9,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m1_9_4.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 668,
+      "frames_with_pose": 668,
+      "extracted_end": 22.233333333333334,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m2_13_0.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 659,
+      "frames_with_pose": 659,
+      "extracted_end": 21.933333333333334,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m3_9_3.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 556,
+      "frames_with_pose": 556,
+      "extracted_end": 18.5,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m4_6_6.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 606,
+      "frames_with_pose": 606,
+      "extracted_end": 20.166666666666668,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_w1_9_3.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 522,
+      "frames_with_pose": 522,
+      "extracted_end": 17.366666666666667,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/kevinSquat.MOV",
+      "previous_duplicate": "data/video-review/external/kevinSquat.MOV",
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 96,
+      "frames_with_pose": 96,
+      "extracted_end": 3.166666666666667,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/mikeSquat.MOV",
+      "previous_duplicate": "data/video-review/external/mikeSquat.MOV",
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 115,
+      "frames_with_pose": 110,
+      "extracted_end": 3.836666666666667,
+      "inference_skipped": "Exact prior download; no new independent prediction counted"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_w2_9_3.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 562,
+      "frames_with_pose": 562,
+      "extracted_end": 18.7,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rchighangle1.mov",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 1.7650000000000001,
+          "raw_frames": 54,
+          "publisher_combined_validity": null,
+          "boundary_source": "whole_short_clip_unconfirmed_repetition",
+          "depth_label": null,
+          "quality": {
+            "frames": 54,
+            "usable_frames": 54,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23226550221443176,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.9724066651101059,
+            "recovery_projection_change": 0.963308091335542,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9994286894798279,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.9999896287918091,
+              "result": "standard_reference"
+            },
+            "participant_only": {
+              "score": 0.9997103810310364,
+              "result": "standard_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 54,
+      "frames_with_pose": 54,
+      "extracted_end": 1.7650000000000001
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_w4_12_0.mp4",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 599,
+      "frames_with_pose": 599,
+      "extracted_end": 19.933333333333334,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rchighangle2.mov",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 59,
+      "frames_with_pose": 59,
+      "extracted_end": 1.9333333333333333,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rclowangle1.mov",
+      "previous_duplicate": "data/video-review/external/rclowangle1.mov",
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 69,
+      "frames_with_pose": 69,
+      "extracted_end": 2.2666666666666666,
+      "inference_skipped": "Exact prior download; no new independent prediction counted"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rclowangle2.mov",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 90,
+      "frames_with_pose": 90,
+      "extracted_end": 2.966666666666667,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedhighangle1.mov",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "raw_frames": 61,
+          "publisher_combined_validity": null,
+          "boundary_source": "whole_short_clip_unconfirmed_repetition",
+          "depth_label": null,
+          "quality": {
+            "frames": 61,
+            "usable_frames": 61,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2361019104719162,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 1.010194706411059,
+            "recovery_projection_change": 1.0611053966470725,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9995830655097961,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.9999922513961792,
+              "result": "standard_reference"
+            },
+            "participant_only": {
+              "score": 0.9997771382331848,
+              "result": "standard_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 61,
+      "frames_with_pose": 61,
+      "extracted_end": 2.0
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedhighangle2.mov",
+      "previous_duplicate": null,
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 70,
+      "frames_with_pose": 70,
+      "extracted_end": 2.3000000000000003,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquat2.mp4",
+      "previous_duplicate": "data/video-review/external/rishiSquat2.mp4",
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 128,
+      "frames_with_pose": 128,
+      "extracted_end": 4.233333333333333,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedlowangle1.mov",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 2.765,
+          "raw_frames": 84,
+          "publisher_combined_validity": null,
+          "boundary_source": "whole_short_clip_unconfirmed_repetition",
+          "depth_label": null,
+          "quality": {
+            "frames": 84,
+            "usable_frames": 84,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23443546891212463,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 19,
+            "descent_projection_change": 1.0417845901720884,
+            "recovery_projection_change": 1.0344505211939932,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.999404788017273,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.9998809099197388,
+              "result": "standard_reference"
+            },
+            "participant_only": {
+              "score": 0.9993510842323303,
+              "result": "standard_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 84,
+      "frames_with_pose": 84,
+      "extracted_end": 2.765
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquatBB.MOV",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.49833333333333335,
+          "end": 3.2983333333333333,
+          "raw_frames": 100,
+          "publisher_combined_validity": null,
+          "boundary_source": "whole_short_clip_unconfirmed_repetition",
+          "depth_label": null,
+          "no_evaluable": "Marcas temporales incompletas o no crecientes."
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 100,
+      "frames_with_pose": 100,
+      "extracted_end": 3.2983333333333333
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquatSM.MOV",
+      "previous_duplicate": null,
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 4.800000000000001,
+          "raw_frames": 145,
+          "publisher_combined_validity": null,
+          "boundary_source": "whole_short_clip_unconfirmed_repetition",
+          "depth_label": null,
+          "quality": {
+            "frames": 145,
+            "usable_frames": 145,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19536978006362915,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 18,
+            "descent_projection_change": 1.296571643736295,
+            "recovery_projection_change": 1.1815770900413933,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.996184766292572,
+              "result": "standard_reference"
+            },
+            "mixed_previous": {
+              "score": 0.9999898672103882,
+              "result": "standard_reference"
+            },
+            "participant_only": {
+              "score": 0.9996566772460938,
+              "result": "standard_reference"
+            }
+          }
+        }
+      ],
+      "depth_label": null,
+      "raw_frames": 145,
+      "frames_with_pose": 145,
+      "extracted_end": 4.800000000000001
+    },
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/squatExample.mov",
+      "previous_duplicate": "data/video-review/external/squatExample.mov",
+      "intervals": [],
+      "depth_label": null,
+      "raw_frames": 70,
+      "frames_with_pose": 70,
+      "extracted_end": 2.3000000000000003,
+      "inference_skipped": "Non-side view; tracking diagnostic only"
+    }
+  ]
+}

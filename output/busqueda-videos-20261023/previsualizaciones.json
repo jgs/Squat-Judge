@@ -1,0 +1,1145 @@
+[
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_1.MOV",
+    "source_sha256": "5cbc002fc514b97bcb56d8c8b2ae19deced00f3b0d3a3cfaeeecef4191ad8f00",
+    "preview_file": "data/datasets/video-previews-20261023/5cbc002fc514b97bcb56.mp4",
+    "preview_sha256": "5daa1928123eeef6e69e7af0b36a46730c63a39f52e1b111477e83ed6f97d525",
+    "preview_frames": 587,
+    "preview_fps": 29.97002997002997,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_2.MOV",
+    "source_sha256": "c4aabb19481ea2387901bcaf741cbdd0c6ae2023e23fdc135eddd34eab992e28",
+    "preview_file": "data/datasets/video-previews-20261023/c4aabb19481ea2387901.mp4",
+    "preview_sha256": "6d2aac223900e0783f7a0823769825af12754ae027c745aa7f04f3b5a7af0991",
+    "preview_frames": 430,
+    "preview_fps": 29.97002997002997,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_3.MOV",
+    "source_sha256": "08008612299ce62b68af3c84610768fcb8fe707adf1217b163f1f4b92ba3a933",
+    "preview_file": "data/datasets/video-previews-20261023/08008612299ce62b68af.mp4",
+    "preview_sha256": "46e33c71f489901d83df25547c8fa0f05c98b326cd9970d01f77cccc5e959dd4",
+    "preview_frames": 639,
+    "preview_fps": 29.97002997002997,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_4.MOV",
+    "source_sha256": "5275ffa215be01d33084ad25543e99496d3ade733b6f4d45ecd907bb42b01a49",
+    "preview_file": "data/datasets/video-previews-20261023/5275ffa215be01d33084.mp4",
+    "preview_sha256": "4a1dd160194b672067a881438a80ffa90c45b00eb35deb42285105495837047a",
+    "preview_frames": 600,
+    "preview_fps": 29.97002997002997,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_5.MOV",
+    "source_sha256": "96aa295a1f87d255bf96616a459a26568bca210d1713902d819bccf1dc0ac728",
+    "preview_file": "data/datasets/video-previews-20261023/96aa295a1f87d255bf96.mp4",
+    "preview_sha256": "ccd5f48e6b84c85d13b2c1dec45352bcfb5dec96ed2388e46b5912f6ba91ad6d",
+    "preview_frames": 656,
+    "preview_fps": 29.97002997002997,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g01_c01.avi",
+    "source_sha256": "1a199bf3ad385a66505fa0864a48fb9b9f9c1edfd1306d8345729ab06742c9e0",
+    "preview_file": "data/datasets/video-previews-20261023/1a199bf3ad385a66505f.mp4",
+    "preview_sha256": "17f4596ca694908116352b5af47cc84d44ea67960722165a2abc95f17fe7ab58",
+    "preview_frames": 267,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g01_c02.avi",
+    "source_sha256": "2a741ade440f9b072bce16584b76c15c346435fdf53e38d900620572a056901e",
+    "preview_file": "data/datasets/video-previews-20261023/2a741ade440f9b072bce.mp4",
+    "preview_sha256": "4735d6be1e786ac29596dc5d51eb84f0aace71998d043ed82cfd697997843595",
+    "preview_frames": 252,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_6.MOV",
+    "source_sha256": "1a47282e31e4308b7125653e5c24624e911326e14b45d2858046f4a5192b5527",
+    "preview_file": "data/datasets/video-previews-20261023/1a47282e31e4308b7125.mp4",
+    "preview_sha256": "ae3d6933c73082ec74bcdb34f03b887e3cab28ef69b6524dc3b1db01c53462b1",
+    "preview_frames": 664,
+    "preview_fps": 29.97002997002997,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g02_c02.avi",
+    "source_sha256": "4125f79ecb7e05b83cada5efca210c78731de90a5f33b3495d174c788f33ffff",
+    "preview_file": "data/datasets/video-previews-20261023/4125f79ecb7e05b83cad.mp4",
+    "preview_sha256": "e6fc11e8ee923f7831a0f2fe70ba8cebd7733edb66b0ff6c64346a11b447dcb8",
+    "preview_frames": 57,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g02_c03.avi",
+    "source_sha256": "9144761adb133a9759fbb8563779dd09e8509334139b78e0978730911d40bca6",
+    "preview_file": "data/datasets/video-previews-20261023/9144761adb133a9759fb.mp4",
+    "preview_sha256": "196311482424e7821b9c28cf4729203f8e80cba7e45ec84fbbfeea10b8ba42f7",
+    "preview_frames": 117,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g04_c03.avi",
+    "source_sha256": "4324177b7cda96aeab3e0b07e8692a5bcd9ca4724ebd2d91a9ecef60d530ec26",
+    "preview_file": "data/datasets/video-previews-20261023/4324177b7cda96aeab3e.mp4",
+    "preview_sha256": "22402f3ef929603d85c0d22215cb8e0b5662c4c5e16943dad2ded615e9d45449",
+    "preview_frames": 88,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g04_c04.avi",
+    "source_sha256": "2615311e2b068812f7e24aea8b0483dbd966368c136d0add577c6a366d4ac9f0",
+    "preview_file": "data/datasets/video-previews-20261023/2615311e2b068812f7e2.mp4",
+    "preview_sha256": "d38ee1114c8da91b82f2b6865d3322ab80f916d6aa71a6ce5bb83600bb247a4c",
+    "preview_frames": 63,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g06_c01.avi",
+    "source_sha256": "4f699753bad8c8dbf7e95c866bea8d218726dae3d08ffa315034c84e80c91ad4",
+    "preview_file": "data/datasets/video-previews-20261023/4f699753bad8c8dbf7e9.mp4",
+    "preview_sha256": "8ed2a56155586e128c44f63d74f88cfdc973efd733e130a0fa49df135a927e1e",
+    "preview_frames": 179,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g06_c02.avi",
+    "source_sha256": "cef35cf4e978d7ec7ff10133c4a5e888de78c3dcf13dacb5b8aa4ec47862a24f",
+    "preview_file": "data/datasets/video-previews-20261023/cef35cf4e978d7ec7ff1.mp4",
+    "preview_sha256": "56a82271a26e312d297f1093d96525f24c1be751d79c83e3b1daf94edf48cc4e",
+    "preview_frames": 122,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g15_c03.avi",
+    "source_sha256": "38c8500955b0a3abd565a5f8c593ec68b40c2e644a3a41bef0a3270290749880",
+    "preview_file": "data/datasets/video-previews-20261023/38c8500955b0a3abd565.mp4",
+    "preview_sha256": "2c97f2ae7bd4f0cfd7064871cbe361edf62b21e64fb749306220d16e2c63cae4",
+    "preview_frames": 137,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g15_c04.avi",
+    "source_sha256": "35d16fe010c21597ed4f3d6b0cf3fb4f26d8e8271c50af15d1f7996356c6a696",
+    "preview_file": "data/datasets/video-previews-20261023/35d16fe010c21597ed4f.mp4",
+    "preview_sha256": "2828309b74e6e6fd7df8fecfe5d1b8c7ee1633f36bd13220de0e0b860459603e",
+    "preview_frames": 126,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/similar_dataset/squat/v_BodyWeightSquats_g22_c03.avi",
+    "source_sha256": "3e18377f2df1e2b6edff558e687420ea2d2e912d379f3388bbe9f8cbb75883e5",
+    "preview_file": "data/datasets/video-previews-20261023/3e18377f2df1e2b6edff.mp4",
+    "preview_sha256": "87bcc9ab62823a4cad255f008e5d9d666f68b4d3a536abc5754623a602c3c2a1",
+    "preview_frames": 138,
+    "preview_fps": 25.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000001.mp4",
+    "source_sha256": "149a834f1bf1ad75ecc51aa7acd345701bb557ee2c8463ade5eb097bda2167fa",
+    "preview_file": "data/datasets/video-previews-20261023/149a834f1bf1ad75ecc5.mp4",
+    "preview_sha256": "1c82534cc33e236184ed51b71636df7aeedc46753afd44385129309a525049f6",
+    "preview_frames": 459,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000000.mp4",
+    "source_sha256": "055def9d64b8b9682c4c0dde59cb3b1529d7c919c74a95fc841c55cdd97b096f",
+    "preview_file": "data/datasets/video-previews-20261023/055def9d64b8b9682c4c.mp4",
+    "preview_sha256": "39bcca4dc1464413edd9f50f466a81e36256a245e5d38f171fda944785fda544",
+    "preview_frames": 437,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000003.mp4",
+    "source_sha256": "b2e41778f1d7813e226871b2ee7aa3ad0b25726c344af1433ebe16ac022d39dc",
+    "preview_file": "data/datasets/video-previews-20261023/b2e41778f1d7813e2268.mp4",
+    "preview_sha256": "0c82cebf467c18bb900b9ceeba280343cc8012f6b1a3d3f146e7632f86fe40d2",
+    "preview_frames": 523,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000002.mp4",
+    "source_sha256": "0e508437db281a3b456fdb52ab41e3642aa66fd452f797cae5d0e9a9cd5b14ad",
+    "preview_file": "data/datasets/video-previews-20261023/0e508437db281a3b456f.mp4",
+    "preview_sha256": "51009b1def840fece8fab7751b5555e44ae21cd16b73551467f852c9ff71fe5c",
+    "preview_frames": 764,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000004.mp4",
+    "source_sha256": "1f6a9bf0ac21c79f44fc0b40148dda0d1c86ec0ff72c9c9258e008f576d7c726",
+    "preview_file": "data/datasets/video-previews-20261023/1f6a9bf0ac21c79f44fc.mp4",
+    "preview_sha256": "0043e8b52a5a2cb01e647ac2fd43b67c1aece43f275ce9329da8b4ca40722d93",
+    "preview_frames": 405,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000006.mp4",
+    "source_sha256": "26167035d92d2896f188b24453a59fdb2a47177eaf7c5847aefe57ec1c8d89f3",
+    "preview_file": "data/datasets/video-previews-20261023/26167035d92d2896f188.mp4",
+    "preview_sha256": "5a29adf24bc6b61c5913bfcc881075156b791544767f92fc6a7726b50c398d43",
+    "preview_frames": 417,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000005.mp4",
+    "source_sha256": "066ce9f5c11ca99ce08e8577792c762a05e2adccdb99e934611801f4559c6f2e",
+    "preview_file": "data/datasets/video-previews-20261023/066ce9f5c11ca99ce08e.mp4",
+    "preview_sha256": "009c4f1819513a556831c6c8ba86048b51642ce66b8df08e3d2e334be90a72ce",
+    "preview_frames": 661,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000007.mp4",
+    "source_sha256": "23a49dca7251fbb2539f1cb8053ea2603adc5e2505e28880727223ebd023235f",
+    "preview_file": "data/datasets/video-previews-20261023/23a49dca7251fbb2539f.mp4",
+    "preview_sha256": "bd7ce609cedfcc93c72720ce3a4d4342d21e7f2a5894521bc685275db3b6414a",
+    "preview_frames": 352,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000008.mp4",
+    "source_sha256": "807f94f74ec197369c8eeb1d394414dc84f728e3951d8cfddb9dcc9211772fa9",
+    "preview_file": "data/datasets/video-previews-20261023/807f94f74ec197369c8e.mp4",
+    "preview_sha256": "81f1a96605392441574a4698740ae7c3a10c522b9dd002ad5a42133b7bce6786",
+    "preview_frames": 202,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000009.mp4",
+    "source_sha256": "5994c6b47877332346a88e202388d7ab2eaf7cb251918950ab0252562c1e4e8d",
+    "preview_file": "data/datasets/video-previews-20261023/5994c6b47877332346a8.mp4",
+    "preview_sha256": "36668fc29cf89d1136a892253e8907a5272ddb865522115ffcc170c16c434a79",
+    "preview_frames": 370,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000010.mp4",
+    "source_sha256": "11169e9b30d99652d386b67f31c935920e060de299a3e296d24d906f719dd4e6",
+    "preview_file": "data/datasets/video-previews-20261023/11169e9b30d99652d386.mp4",
+    "preview_sha256": "5a4e728f764b1668886d55f9be31cf3b167eb5060cf8d73a2e3808d4c006cc4f",
+    "preview_frames": 354,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000011.mp4",
+    "source_sha256": "cd924e77535ef779f8c47ec4410da4b8301d7841fff412dfe812d3a38972462a",
+    "preview_file": "data/datasets/video-previews-20261023/cd924e77535ef779f8c4.mp4",
+    "preview_sha256": "2bfc081c17e05f830c7a72b37a807ad9efc6788e99ee9e1fc9a8cf9ac0b0eb05",
+    "preview_frames": 273,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000012.mp4",
+    "source_sha256": "f9be478c624ccd24ada177414409d95bbd5801a3a792b4f534e9a2c7365441bd",
+    "preview_file": "data/datasets/video-previews-20261023/f9be478c624ccd24ada1.mp4",
+    "preview_sha256": "d20b1e5741c1a5f004d64d30faa71eb6de5005f77ad2cf5bf61f7ea65be069a3",
+    "preview_frames": 414,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000014.mp4",
+    "source_sha256": "70802dda2b39c800b9d2a36db876fb12171591bc88b57f9f23dbd820719531cd",
+    "preview_file": "data/datasets/video-previews-20261023/70802dda2b39c800b9d2.mp4",
+    "preview_sha256": "2b06e27ca6dc5a8f764cc45a89d0e177b22168dc5a14c29b913a8928c0c3532a",
+    "preview_frames": 228,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000013.mp4",
+    "source_sha256": "b395727f03a92c2355888ff4524ef9405337c18ece400c1ee4e6fa3345bbd7ee",
+    "preview_file": "data/datasets/video-previews-20261023/b395727f03a92c235588.mp4",
+    "preview_sha256": "ce95b18532a263b8ffc591d101b3c328396a7e875e137dd5d84644880064df4d",
+    "preview_frames": 412,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000016.mp4",
+    "source_sha256": "cdb2e006311907c5b46ad1de1c486385d529648e3df58e8f7072c27c7d9e9b9f",
+    "preview_file": "data/datasets/video-previews-20261023/cdb2e006311907c5b46a.mp4",
+    "preview_sha256": "d7adffbed71418203b68303df21eb49b4d1a89cb3299711f7e5a3bf17ba17e00",
+    "preview_frames": 456,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000015.mp4",
+    "source_sha256": "af596303002fd6079f5420edb173541cc23eec2b52db4887418e4c9f46408e7e",
+    "preview_file": "data/datasets/video-previews-20261023/af596303002fd6079f54.mp4",
+    "preview_sha256": "94a23b9ff82fdfef45af75a18f44d0f41fd6fecd57d859e0ad5e4736ffdeef02",
+    "preview_frames": 689,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000017.mp4",
+    "source_sha256": "88dc5a1fee9aadcb144032d593e345bb94714735af24fb21276734334bc954cf",
+    "preview_file": "data/datasets/video-previews-20261023/88dc5a1fee9aadcb1440.mp4",
+    "preview_sha256": "6114beb9f796913d606d18caf029b144c98eb4c97654dde589577d063b07261c",
+    "preview_frames": 262,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000018.mp4",
+    "source_sha256": "c0966b0a6e6b153855401f2cc209263934401ecacd88d19b78274a05ec912c98",
+    "preview_file": "data/datasets/video-previews-20261023/c0966b0a6e6b15385540.mp4",
+    "preview_sha256": "4a6edc8ece322b4229587f8761e3cf477ee0dd141e728257cd4f83d2995ead12",
+    "preview_frames": 225,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000019.mp4",
+    "source_sha256": "73804947191dd168286699bc58a12a31319983e82be80f4a723b4eaf9be3ef3a",
+    "preview_file": "data/datasets/video-previews-20261023/73804947191dd1682866.mp4",
+    "preview_sha256": "e83d0f1c5bf3d631f0d5ad06ed0169b478ce39754367681e0e092d45e75a8b88",
+    "preview_frames": 247,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000020.mp4",
+    "source_sha256": "fd36739cf9ae1c7268cc8f183406613985ea1d11839d2109292ba080c961940b",
+    "preview_file": "data/datasets/video-previews-20261023/fd36739cf9ae1c7268cc.mp4",
+    "preview_sha256": "2cb55e356fb9ce58b3116a6051d406bda2c0bcb6be9f15ac14f110f825851ac1",
+    "preview_frames": 384,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000021.mp4",
+    "source_sha256": "4dead067db49fe42e9144d551d65e88a5d9dde954ea8cf35fab608fa44be8de6",
+    "preview_file": "data/datasets/video-previews-20261023/4dead067db49fe42e914.mp4",
+    "preview_sha256": "05c2a04b0d7c6cb5de67723eb1e3eba2c476e5f76d05af6af1c47d8afc9abc64",
+    "preview_frames": 261,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000023.mp4",
+    "source_sha256": "f69a67b8f95c17ef9d082de4260e6e752f50c9c869a201ac5c31a842fe894a10",
+    "preview_file": "data/datasets/video-previews-20261023/f69a67b8f95c17ef9d08.mp4",
+    "preview_sha256": "fdbafa6cad57dc178bd680794cde86edab90c4964fdc1b5b9c6ad077422e0124",
+    "preview_frames": 317,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000022.mp4",
+    "source_sha256": "67bb5e46bc747de9f86d6b71fc42a591b55f37f208ab712e1f0d1d9a3b43f6e0",
+    "preview_file": "data/datasets/video-previews-20261023/67bb5e46bc747de9f86d.mp4",
+    "preview_sha256": "6e2eaf1f644be8be21487d126953b3f985dd282b4014ccdf3205f83fae620a85",
+    "preview_frames": 389,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000025.mp4",
+    "source_sha256": "6d91814df8138c5d2958fdaf450c70f501dc11d5a0965c580450aa2109e76d9f",
+    "preview_file": "data/datasets/video-previews-20261023/6d91814df8138c5d2958.mp4",
+    "preview_sha256": "a535d5e5f4b5e4f7a8759b8d3f90be6b25d367a166f59e3777b4152a3a6fed3c",
+    "preview_frames": 304,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000024.mp4",
+    "source_sha256": "d66b80cbb6e978ee10983135d021adef3bdd8e91a911e1993b6c874ad5029416",
+    "preview_file": "data/datasets/video-previews-20261023/d66b80cbb6e978ee1098.mp4",
+    "preview_sha256": "c56d743ed930edb9c8a3a829da7c3ae05b6e5514d8931b9e56a3627084205a36",
+    "preview_frames": 547,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000026.mp4",
+    "source_sha256": "5832944c80f260d2ed0017c4f7d81c7e5c36ece04d6ce6b8c508b28a8cafff11",
+    "preview_file": "data/datasets/video-previews-20261023/5832944c80f260d2ed00.mp4",
+    "preview_sha256": "cd55f19b23b1827279c47447751eaea98fd838303519fbf1aa66d9648f9afcb7",
+    "preview_frames": 219,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000027.mp4",
+    "source_sha256": "334d7bd3135dfd517c5d73698ba0c3c8f32ed9408dc1d2a55e1e1834bf7adaeb",
+    "preview_file": "data/datasets/video-previews-20261023/334d7bd3135dfd517c5d.mp4",
+    "preview_sha256": "73a35720dab5632bfbcbe5ecf1125d661a1b007dc15e70494989a4d43db58e6a",
+    "preview_frames": 515,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000028.mp4",
+    "source_sha256": "757901cf52f38f7abb965f45e445c4ba34cec70de23b6c3209255aa30895f67b",
+    "preview_file": "data/datasets/video-previews-20261023/757901cf52f38f7abb96.mp4",
+    "preview_sha256": "b75966c3aaee28ecca751035e8dd3a818ccf6e819fbc823c827f6b6e34881cd4",
+    "preview_frames": 346,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000029.mp4",
+    "source_sha256": "52781a421d45e63488cd95cb42d846a8273d9169e55894a6ec13dac9e2b5b3bf",
+    "preview_file": "data/datasets/video-previews-20261023/52781a421d45e63488cd.mp4",
+    "preview_sha256": "e74ea571671c537a52f1a1a983e571f9760d8c9e6c7622c9d79d0791c4cf135d",
+    "preview_frames": 309,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000030.mp4",
+    "source_sha256": "3fa8d85129936961d2f88cd331a35f0ca0e65c640a48d406fe461e83a64c65a0",
+    "preview_file": "data/datasets/video-previews-20261023/3fa8d85129936961d2f8.mp4",
+    "preview_sha256": "0890c8c36050bc52ee04dd252cc3832ae57c7b0cb1235f03c78120dfe557ced9",
+    "preview_frames": 297,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000031.mp4",
+    "source_sha256": "3b94e45e6601fc117d9b7819e36b3b2c6a6793347227c18159705d344f5d95a4",
+    "preview_file": "data/datasets/video-previews-20261023/3b94e45e6601fc117d9b.mp4",
+    "preview_sha256": "df9f25526e4f0fedf5ac511e01c53af4cbf6ffd1d18c9a315547080a2fcb964c",
+    "preview_frames": 312,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000032.mp4",
+    "source_sha256": "f1793cde44f0fa8c114e5576d70bdd9fa733a93802bda95b6721290eb0f2bf8b",
+    "preview_file": "data/datasets/video-previews-20261023/f1793cde44f0fa8c114e.mp4",
+    "preview_sha256": "913e10c5cdd0e7d368349f91f702630473d7da7a76754d138be7267b0ebb4d83",
+    "preview_frames": 322,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000034.mp4",
+    "source_sha256": "e82a05c2051c6ea62483325ebf354dec2655b3a2e30e92b7c1aeeb661382e653",
+    "preview_file": "data/datasets/video-previews-20261023/e82a05c2051c6ea62483.mp4",
+    "preview_sha256": "69c0bfaaabe2437acf9b23007328af9bd17dfbad2503fb87206d0506b10e44c9",
+    "preview_frames": 302,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000033.mp4",
+    "source_sha256": "6e1b9f1940a8db509ac0d9730702e62ae401b4944c2db21d34736ead3d0000bd",
+    "preview_file": "data/datasets/video-previews-20261023/6e1b9f1940a8db509ac0.mp4",
+    "preview_sha256": "10a1319f87b9ea86f27aca5a5615a255409661fe31563be97ed4350b170e813e",
+    "preview_frames": 439,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000035.mp4",
+    "source_sha256": "6e585ef0bbbed18ead26b7ba51c361875a9a15a4dbc53e01d440815fe70bc00f",
+    "preview_file": "data/datasets/video-previews-20261023/6e585ef0bbbed18ead26.mp4",
+    "preview_sha256": "4e3195296a64d8f92648a5224384131cf40dc9a10860f81411bba4d5ae0f2f1f",
+    "preview_frames": 279,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000036.mp4",
+    "source_sha256": "a89b4c25720c6e104da5ef15efcf8ae7f1baff568a1132efb2b3357959418317",
+    "preview_file": "data/datasets/video-previews-20261023/a89b4c25720c6e104da5.mp4",
+    "preview_sha256": "98df854aad2b8a5fc3b14ad5698df1321d9993b37d5ad6326f951d4219bd949d",
+    "preview_frames": 201,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000037.mp4",
+    "source_sha256": "c6f7739939b61dc7905ac36400b699034e8e31824a5d3f3f882d8cfe125dd310",
+    "preview_file": "data/datasets/video-previews-20261023/c6f7739939b61dc7905a.mp4",
+    "preview_sha256": "e5ea04cb3a4d397515e0d6502072f23ce04e3a86745e14c0755bf54bbfeaff84",
+    "preview_frames": 360,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000039.mp4",
+    "source_sha256": "99953b9418c7cd8e2719e753ed4158fb0f74d96471458c2763cd35fee268042d",
+    "preview_file": "data/datasets/video-previews-20261023/99953b9418c7cd8e2719.mp4",
+    "preview_sha256": "5b070d9f1a84fa7a065a442f8d59fc6fc0a0538fd7660110a0ab4e1264aa18fa",
+    "preview_frames": 274,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000038.mp4",
+    "source_sha256": "e12c9f6407c9dccc393968b0ee5dd96e6839cbe45e9c1ba8377f3fb7c89f5e30",
+    "preview_file": "data/datasets/video-previews-20261023/e12c9f6407c9dccc3939.mp4",
+    "preview_sha256": "b9e4248414233020a4673d9097d41bcff7546a2e9be08e21671562dcd0eded09",
+    "preview_frames": 603,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000040.mp4",
+    "source_sha256": "9a14f0562cbb0212f3c97ca89f0539970c3976ee5866f629db88a5300a51cc56",
+    "preview_file": "data/datasets/video-previews-20261023/9a14f0562cbb0212f3c9.mp4",
+    "preview_sha256": "1b12ad5648a89a9140c3b6a8c71a63989e98aac4ad50166ab137aba1affe3a34",
+    "preview_frames": 253,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000041.mp4",
+    "source_sha256": "db51acdaac42554d884993b3ac4be63390070795a6888d3d11d26eba707e96c1",
+    "preview_file": "data/datasets/video-previews-20261023/db51acdaac42554d8849.mp4",
+    "preview_sha256": "3d2c540d38f64c15777e642811dd24fb8640d2fe7b0b7e84fc0acd81e50053f4",
+    "preview_frames": 329,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000042.mp4",
+    "source_sha256": "02d60ce0499dd8c6b48fdf2632dd2d4d617aded158a30c91dd4f0d84064e7196",
+    "preview_file": "data/datasets/video-previews-20261023/02d60ce0499dd8c6b48f.mp4",
+    "preview_sha256": "0ced947246fe8f17a619d0817f0a937b176dc1367c57d4818a96640c81cfdd4a",
+    "preview_frames": 518,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000044.mp4",
+    "source_sha256": "7284343f9ccb30edaa9b734ec955c76d9ddd786e8ff11164596cfe4c413c7e68",
+    "preview_file": "data/datasets/video-previews-20261023/7284343f9ccb30edaa9b.mp4",
+    "preview_sha256": "b4ba7b4f31f1b6506de9f75062a9daed4dd4bb801f4fa1e80e8a4fa4aaf8d5c7",
+    "preview_frames": 482,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000043.mp4",
+    "source_sha256": "ed66b4d294fc151f2c894d28c77b146d687c4950bbe913b66a38e03778acd2c4",
+    "preview_file": "data/datasets/video-previews-20261023/ed66b4d294fc151f2c89.mp4",
+    "preview_sha256": "8aff2e18fda3603568cafc78d102580c7502396349a58cd047d4a9bac44a46d0",
+    "preview_frames": 991,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000045.mp4",
+    "source_sha256": "18db270085c8274419fa9b5bee79fcfbe6334efb02c2d32aa63aa23a6f335f9a",
+    "preview_file": "data/datasets/video-previews-20261023/18db270085c8274419fa.mp4",
+    "preview_sha256": "d50ad29624678cc0e4d504ae23a5f03d4d359db021a8bf43dada78dcecdaaa65",
+    "preview_frames": 294,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000046.mp4",
+    "source_sha256": "4a666ddc1a7b7dde9deba17243c657f9ba17706fbb0c9f8c27fb2cba3dff70bd",
+    "preview_file": "data/datasets/video-previews-20261023/4a666ddc1a7b7dde9deb.mp4",
+    "preview_sha256": "1ba791c905b8986de26e8afb4f51253d6490b8b9ffbfd8adde69ccd0c8949050",
+    "preview_frames": 443,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000047.mp4",
+    "source_sha256": "15155278955f3e85bec0cdb2cfb1e5f3729df629805fd2679f4e041680096448",
+    "preview_file": "data/datasets/video-previews-20261023/15155278955f3e85bec0.mp4",
+    "preview_sha256": "c99a4288b082c9af04fa9f0691131c1d5061f8eda60ca6ae533a442e6702e037",
+    "preview_frames": 440,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000049.mp4",
+    "source_sha256": "aa9c2857590af1899b57aee3e1a519c996c7d30e0020b2b3dc2dec6e261a57b0",
+    "preview_file": "data/datasets/video-previews-20261023/aa9c2857590af1899b57.mp4",
+    "preview_sha256": "627a2a39312466f7814803bfd4bad39673cbb441f6f6d053b3c792d9eaf90c7f",
+    "preview_frames": 429,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000048.mp4",
+    "source_sha256": "4b787f8a21c4bc3b464a49ded5f80c859f14a73deeb4fa8744804f8722fb0e1e",
+    "preview_file": "data/datasets/video-previews-20261023/4b787f8a21c4bc3b464a.mp4",
+    "preview_sha256": "ce9bf4c9dcc815f6e4b6bcddeb45ac1e95937a5186c2f3bed52188aa2da8b207",
+    "preview_frames": 660,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000050.mp4",
+    "source_sha256": "035f46cb7c26c1ec8cc2481bf800a9cc56bb248c46cd4714bc85202d0d13c1ce",
+    "preview_file": "data/datasets/video-previews-20261023/035f46cb7c26c1ec8cc2.mp4",
+    "preview_sha256": "b082fc4e0a29dbac14e2fbd097c8d1460761748516e5cd868e3a823fd082582a",
+    "preview_frames": 361,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000051.mp4",
+    "source_sha256": "c11fe611e54dc9e5de851fec9ac411b111c96ee6d0509dbed0b3d8666c7f84a8",
+    "preview_file": "data/datasets/video-previews-20261023/c11fe611e54dc9e5de85.mp4",
+    "preview_sha256": "58dde22542035cfa012bc027b7b0d52a630ffd3d3a25c64005ceb529e5d696d2",
+    "preview_frames": 353,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000052.mp4",
+    "source_sha256": "a8780bf031291fe555e69cb73564d36eddf8541d0c3dbec1528eb95ddbf86cf8",
+    "preview_file": "data/datasets/video-previews-20261023/a8780bf031291fe555e6.mp4",
+    "preview_sha256": "250c4fb3cc01f84281b941ae2174337c93ad8a5384c612855eaac9ed95301492",
+    "preview_frames": 469,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000053.mp4",
+    "source_sha256": "a0c28209ff404c9cb9e0fbf907f219e1004919de9ff25bffe80f1da0a9afd8eb",
+    "preview_file": "data/datasets/video-previews-20261023/a0c28209ff404c9cb9e0.mp4",
+    "preview_sha256": "8ae93b3162c3a8a51c0a5541eb133d6cd434a5c31d45ba57156f85a605e74881",
+    "preview_frames": 420,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000054.mp4",
+    "source_sha256": "740bcbad7a56ec6a43d47f8e554814d165c3c26bd5f79ad369759b54335d27a0",
+    "preview_file": "data/datasets/video-previews-20261023/740bcbad7a56ec6a43d4.mp4",
+    "preview_sha256": "14e68e0d1a035d31256ea000cf89017151a7be87ce7fd0074ab48448301f421a",
+    "preview_frames": 366,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000055.mp4",
+    "source_sha256": "7fe7db983b49bca94c9b1f97efc9e7de886bb0916104268ee75b3ff43bdc5cd2",
+    "preview_file": "data/datasets/video-previews-20261023/7fe7db983b49bca94c9b.mp4",
+    "preview_sha256": "97f89247c12c7f075e56f30c29ea35b0cd89060534e21546624fcf21df3dfa9f",
+    "preview_frames": 374,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000057.mp4",
+    "source_sha256": "a9e2e0d1ac670b65321aa668c33cd929b82eb51647d08e74dc6087f5c513a8c1",
+    "preview_file": "data/datasets/video-previews-20261023/a9e2e0d1ac670b65321a.mp4",
+    "preview_sha256": "e7a30160a31b0ffe7a8b35cb12018f1a605ea53c8aab372aa869dc006ae9b8ea",
+    "preview_frames": 422,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000056.mp4",
+    "source_sha256": "7b1e7424bc5223ac5b8db35fcf04e529d7774351966cb34699fa3617df060a45",
+    "preview_file": "data/datasets/video-previews-20261023/7b1e7424bc5223ac5b8d.mp4",
+    "preview_sha256": "504d0bf68ea43cdd0c51faab8fe28146f5a9b52471afa2edf87c4ce742786ee7",
+    "preview_frames": 604,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000058.mp4",
+    "source_sha256": "32db83b73615daa1df237804ca3acab22030bc272f002f1d835120f7b87ddca9",
+    "preview_file": "data/datasets/video-previews-20261023/32db83b73615daa1df23.mp4",
+    "preview_sha256": "3194a07348ebc96e958c3b74a31164a71e87405e7b038b35bcfe6b1121419c27",
+    "preview_frames": 290,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000059.mp4",
+    "source_sha256": "b09f3a495b07bb631df70723a8987a58ddc677cd8819acce28174cc278cb3238",
+    "preview_file": "data/datasets/video-previews-20261023/b09f3a495b07bb631df7.mp4",
+    "preview_sha256": "2b586eeae38edb77ec4ba4f3ec3c30a15a6167e4f6ae43a04db5bf2d01ada6d4",
+    "preview_frames": 275,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000061.mp4",
+    "source_sha256": "f2343382fb8fee3635a90f613a5ed45e0e78ffaf578531ddbc63f842d5181fab",
+    "preview_file": "data/datasets/video-previews-20261023/f2343382fb8fee3635a9.mp4",
+    "preview_sha256": "db92b400a84d9665422ef5ed6f561a363f30edfc55a7f2ac0238e56c6d693504",
+    "preview_frames": 276,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000060.mp4",
+    "source_sha256": "d27098f11c7d8d8539c4aabe1d16ece5937ad6a63178eefc6ff49161e8da4e07",
+    "preview_file": "data/datasets/video-previews-20261023/d27098f11c7d8d8539c4.mp4",
+    "preview_sha256": "8776ea3b4689ce990918f72d7d911bb4a0c402412e76c354315a9f3e2c14592a",
+    "preview_frames": 566,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000062.mp4",
+    "source_sha256": "728899ef9e4a40b09d6a7fa3936ae5aad25c9a3d0e06d25e607b953a5fdfd2e9",
+    "preview_file": "data/datasets/video-previews-20261023/728899ef9e4a40b09d6a.mp4",
+    "preview_sha256": "036e502804405d6f71c6ba5a57f0b77a5bd74ac2ab3bd0253801e598fda8fce8",
+    "preview_frames": 419,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000063.mp4",
+    "source_sha256": "7888bb7440b58b4eee93b31c727dcde956df8177330bb33abd84205425a24db9",
+    "preview_file": "data/datasets/video-previews-20261023/7888bb7440b58b4eee93.mp4",
+    "preview_sha256": "ca6500e9885841bea2a6787dd6116c309a9f9ce99277381164a990ef0050d844",
+    "preview_frames": 403,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000064.mp4",
+    "source_sha256": "931c5407af363a2d4c95e3bf258635da154b20753509cab7898fd16a049a9855",
+    "preview_file": "data/datasets/video-previews-20261023/931c5407af363a2d4c95.mp4",
+    "preview_sha256": "cb3468be1daf7f2251c3ecd5d8b57ba0986be5646f380a997fd7d153e37e5000",
+    "preview_frames": 222,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000065.mp4",
+    "source_sha256": "2d3218c236f0f96702f96e23d33d09a69469006a019fafb20b419a3bfa90e747",
+    "preview_file": "data/datasets/video-previews-20261023/2d3218c236f0f96702f9.mp4",
+    "preview_sha256": "332752e9e4528245d67d0d33feff423bb803dc4714817f31a96b9efd36e60c2b",
+    "preview_frames": 213,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000066.mp4",
+    "source_sha256": "19d794555e422e9e2b46bcc6c046246da04af254c244a56d91a8cb1eccddaa59",
+    "preview_file": "data/datasets/video-previews-20261023/19d794555e422e9e2b46.mp4",
+    "preview_sha256": "cf24da5fc4eb2ad84f4e4ab3a6b0d5f8724e38e6cdb2f7cc87c4912e7836c145",
+    "preview_frames": 226,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000067.mp4",
+    "source_sha256": "966cb208ca0c6e9acd9595b92e9c8037106e3177cf8252619ced2cb508bce5d3",
+    "preview_file": "data/datasets/video-previews-20261023/966cb208ca0c6e9acd95.mp4",
+    "preview_sha256": "810c2641e460fcaa88c73018532430be7bf67936acb24abbd71c6a19a277e7ca",
+    "preview_frames": 339,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000068.mp4",
+    "source_sha256": "c915bf2c879e22426ed36566b68b9d0f0041bdb01c4202f23b5fdb91d3001c84",
+    "preview_file": "data/datasets/video-previews-20261023/c915bf2c879e22426ed3.mp4",
+    "preview_sha256": "a68a9fe35f0abee29ac7f54b97188fc3c43c0ec4da5ebf42a72a4e6ced451ef1",
+    "preview_frames": 500,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000069.mp4",
+    "source_sha256": "77c17973f76229b845f7d513296a970bb5145fe2800a82629d66731d0eed82bb",
+    "preview_file": "data/datasets/video-previews-20261023/77c17973f76229b845f7.mp4",
+    "preview_sha256": "5997d0e988b294ecb6b29a925094f21c67726be4b4660e501680a0638e9d261e",
+    "preview_frames": 346,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000070.mp4",
+    "source_sha256": "da9f175efdb2106f567a1dbb8062c0bc659519518d9656797fc9bdd35a4f4ded",
+    "preview_file": "data/datasets/video-previews-20261023/da9f175efdb2106f567a.mp4",
+    "preview_sha256": "346b95defd2485284c482a957902bce3f707b05ce9a19083c93d4973641eb692",
+    "preview_frames": 217,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000071.mp4",
+    "source_sha256": "b0c3cb492b7df9aed3dbd53131fbbdb6449a07cba5ef95b5c14edcd5b83b38f3",
+    "preview_file": "data/datasets/video-previews-20261023/b0c3cb492b7df9aed3db.mp4",
+    "preview_sha256": "0552db8ade4c406e64cb990a3e0b0a47307855218bec0cad1a7dc12336cfb888",
+    "preview_frames": 386,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000072.mp4",
+    "source_sha256": "9c7206ec35f45803e7f2ff96de6f1fdd28b27e38eedf066732fb75a4ad5b5bf4",
+    "preview_file": "data/datasets/video-previews-20261023/9c7206ec35f45803e7f2.mp4",
+    "preview_sha256": "75d7c9443ec00d09ccfc16ce81db9d21c814e06470ae8dd1e047d13235503362",
+    "preview_frames": 385,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000073.mp4",
+    "source_sha256": "12593bae00160e9bc0a7fcbcd36d78d25897eb3f3384636934587d0360f9f1f7",
+    "preview_file": "data/datasets/video-previews-20261023/12593bae00160e9bc0a7.mp4",
+    "preview_sha256": "b0534863559b004ced3cfe6171d5d0657fa930fc534a2ea2a8c8da2c67128dc7",
+    "preview_frames": 264,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000074.mp4",
+    "source_sha256": "56dd939d95db1ee8f4ab39b98c76eb7f14de2b4bfbd44793634cfa993d494f88",
+    "preview_file": "data/datasets/video-previews-20261023/56dd939d95db1ee8f4ab.mp4",
+    "preview_sha256": "e07e5778e304554904b72bce354159d9b3639f5662416ef19248b94bb0eca9bf",
+    "preview_frames": 429,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000075.mp4",
+    "source_sha256": "85f5b04c967d01f6c9a67902fa7fed0e71a9cea4341ee6a5c7b7f1f7c9f62a7b",
+    "preview_file": "data/datasets/video-previews-20261023/85f5b04c967d01f6c9a6.mp4",
+    "preview_sha256": "4d6bd07d34f4191996ac3e545de9dfb427653f319f226a40511ee2a350c1bea0",
+    "preview_frames": 452,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000077.mp4",
+    "source_sha256": "70dd2997e76af726c0c537c404ee611b8114a056ecbdfa704cb37d46d21a4780",
+    "preview_file": "data/datasets/video-previews-20261023/70dd2997e76af726c0c5.mp4",
+    "preview_sha256": "0d8a773a9db7cbec3bd7d3d2b184d51bac53aff40a00dc6b9df79f6235bab8ed",
+    "preview_frames": 279,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000076.mp4",
+    "source_sha256": "a674fa7293e78922ddc1aed8a9ba162151b5f897fe07afbb0f515579b1056285",
+    "preview_file": "data/datasets/video-previews-20261023/a674fa7293e78922ddc1.mp4",
+    "preview_sha256": "abe432f462937687fd447aac107117c73f88aca396d49bedb3391765d61d9829",
+    "preview_frames": 396,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000078.mp4",
+    "source_sha256": "7fd5de60e28b3e34b82129ac4f3c072da7dd11c41bc264ac1c54d50b3e2dc331",
+    "preview_file": "data/datasets/video-previews-20261023/7fd5de60e28b3e34b821.mp4",
+    "preview_sha256": "3f4cd2bd015aa70267583975284d1cebeb5a8b9d0b48eada3bd1bf28e8134e7a",
+    "preview_frames": 263,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000079.mp4",
+    "source_sha256": "29948783aca181a815af2e1d2690ad39719a6419e53dc5a7ca37148a6ef4a423",
+    "preview_file": "data/datasets/video-previews-20261023/29948783aca181a815af.mp4",
+    "preview_sha256": "a3d3cedd736daaa8957072a9383f14349304fe0755b04b5b44b4738e7f1ff180",
+    "preview_frames": 254,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000080.mp4",
+    "source_sha256": "396e164aec9a51872693d1985b4da0de99c1f479ab228bd94e2e57543d2200d7",
+    "preview_file": "data/datasets/video-previews-20261023/396e164aec9a51872693.mp4",
+    "preview_sha256": "58b4a0584d1994b27d3715d7d120fb0a4a81c7050e11340fe58c88d3072bde92",
+    "preview_frames": 576,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000081.mp4",
+    "source_sha256": "2850b566cfd5269d026e030fb5cdfc6f4556e01b59c8ab0dfb592131d5744200",
+    "preview_file": "data/datasets/video-previews-20261023/2850b566cfd5269d026e.mp4",
+    "preview_sha256": "174f740f4216781ce5eb0ef3e18c595eef40cbf801fc6aee177f194b58fd35d7",
+    "preview_frames": 550,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000082.mp4",
+    "source_sha256": "0fae665a873d39c4cdeb0947dfc65f87a1a3571810491a71ddeb87422854c998",
+    "preview_file": "data/datasets/video-previews-20261023/0fae665a873d39c4cdeb.mp4",
+    "preview_sha256": "e7b0e28e5651b24b7e316da5123880c842742927385f04065ffa66cf019f505a",
+    "preview_frames": 481,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000083.mp4",
+    "source_sha256": "fb6834e1d079db5c6d859a59c6b4ace6d1c1eaf2c42714ab13ca19f9dc6f0fa3",
+    "preview_file": "data/datasets/video-previews-20261023/fb6834e1d079db5c6d85.mp4",
+    "preview_sha256": "16f5fff330952f07115c7c4e14c558ed68bc8e6c4e3fca361fc43fdf27e045af",
+    "preview_frames": 586,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000085.mp4",
+    "source_sha256": "192a3b99fa082878a384abcf1880624c1140815f0651d2857aba8d714710eeeb",
+    "preview_file": "data/datasets/video-previews-20261023/192a3b99fa082878a384.mp4",
+    "preview_sha256": "fea172a69cbc7e882fdd6f315906fc9ed47bc19379cebd16725c1dea42032157",
+    "preview_frames": 311,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000084.mp4",
+    "source_sha256": "70885c255b8d02310190f60ee239e4d9a20e8cd842f0131216496c9a286e12fb",
+    "preview_file": "data/datasets/video-previews-20261023/70885c255b8d02310190.mp4",
+    "preview_sha256": "baff3b054352b28186b7edd18eb9f3026ab7cc375b819563a6ac27d974b7521f",
+    "preview_frames": 677,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000086.mp4",
+    "source_sha256": "85d670e4bfb90a50060a283324cad84c28e5f1800349e0a5868814e08c8b144d",
+    "preview_file": "data/datasets/video-previews-20261023/85d670e4bfb90a50060a.mp4",
+    "preview_sha256": "828fd568bfe4715fbbe46498b43cc9673a31f1643f6b6a19f321dbb584b8bb65",
+    "preview_frames": 598,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000087.mp4",
+    "source_sha256": "33c64ef5454ee1a10d9732777b35fad2ed4f236a157ab26794ab5c7414e00e2e",
+    "preview_file": "data/datasets/video-previews-20261023/33c64ef5454ee1a10d97.mp4",
+    "preview_sha256": "7e20e2da2d0df125373d836cef4b2451b102eac0b793cb58412f29d44464aac4",
+    "preview_frames": 326,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000089.mp4",
+    "source_sha256": "a61474c06d226e138c9a467e3fe676d32a8e344fd9c7ec4308a0cafdbfee1a61",
+    "preview_file": "data/datasets/video-previews-20261023/a61474c06d226e138c9a.mp4",
+    "preview_sha256": "a0d0b8fcbb615bb8cd8edd6d57545692f0241a80da1f29cc02ccd03b99f903ea",
+    "preview_frames": 249,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000088.mp4",
+    "source_sha256": "222a379997ff6e1886ba953c2b2d0a003cee2c52954a5e9d93ec5b699bdff8f6",
+    "preview_file": "data/datasets/video-previews-20261023/222a379997ff6e1886ba.mp4",
+    "preview_sha256": "2885f030ea3a44ab763aaf60e12b26002ff57159b6de0e67d6a740822a6b0143",
+    "preview_frames": 458,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000090.mp4",
+    "source_sha256": "4ac3e3f333c0b724a62abc7ac8b56b37f8d1a1b1118fad191e6a145f36b704c5",
+    "preview_file": "data/datasets/video-previews-20261023/4ac3e3f333c0b724a62a.mp4",
+    "preview_sha256": "ac5c5d412fdfd666019f8e13563bd2affa3cddebc16b6f90a71c1508782e7282",
+    "preview_frames": 353,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000091.mp4",
+    "source_sha256": "f40ca22c4447da251fae8adcedfa78232f5acf8c97c5886898f4c26a43d69c26",
+    "preview_file": "data/datasets/video-previews-20261023/f40ca22c4447da251fae.mp4",
+    "preview_sha256": "2381080c3afac6d28f63808105e6a7fd18a0769ed001e622bd63e8081bca4c83",
+    "preview_frames": 384,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000092.mp4",
+    "source_sha256": "63cadc345755332164838c374ef6533f0ac2919fa25141e42a739abddbd7f8f7",
+    "preview_file": "data/datasets/video-previews-20261023/63cadc34575533216483.mp4",
+    "preview_sha256": "b16deb4559c4185b6f83b581abfb5c9009f23c01ed872eb02cc819d0c3304f5e",
+    "preview_frames": 318,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000093.mp4",
+    "source_sha256": "ddc546a348b6f8130863a2137592187c8702ed60ce0ee6b4162da2f9a717a3e2",
+    "preview_file": "data/datasets/video-previews-20261023/ddc546a348b6f8130863.mp4",
+    "preview_sha256": "5cd3130da69aff4c93fd25c023becea7569e4b5c3651a2eb29d0631d2a13ec81",
+    "preview_frames": 354,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000094.mp4",
+    "source_sha256": "f5d9f7d001fa1c0bf8b3d1c6e1dea898108f82788a721e61ba1633eb84554897",
+    "preview_file": "data/datasets/video-previews-20261023/f5d9f7d001fa1c0bf8b3.mp4",
+    "preview_sha256": "edab885e8e3db07494a949a8406dcdcdbcbd9d702b6a0ec065b06b4f413fce4d",
+    "preview_frames": 533,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000095.mp4",
+    "source_sha256": "1d83e59b8e6800770ec51cad495ac726599aa130ba8e4c8259f54bd4ddb834c4",
+    "preview_file": "data/datasets/video-previews-20261023/1d83e59b8e6800770ec5.mp4",
+    "preview_sha256": "abcda2f3932b9c6aee698bae6c174615361ff7e7e10d04c57623de40623d2d86",
+    "preview_frames": 435,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000097.mp4",
+    "source_sha256": "582ff2f7cbbc55df6d7ba6c59d0fef0a72a52784b6896250a792975d0decc8f7",
+    "preview_file": "data/datasets/video-previews-20261023/582ff2f7cbbc55df6d7b.mp4",
+    "preview_sha256": "b2316834e01a4143253852e96340430b136875e14d374a753bf894013103df42",
+    "preview_frames": 233,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000096.mp4",
+    "source_sha256": "2b911f645c614da769fa9eb828992c59500cfa1913d5657c80128c13df8a40c6",
+    "preview_file": "data/datasets/video-previews-20261023/2b911f645c614da769fa.mp4",
+    "preview_sha256": "42d1a042c900e341324c1d4527dc66bf295ba1adbf91f00aaf2117d3ee91c614",
+    "preview_frames": 399,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000098.mp4",
+    "source_sha256": "3bd2cf405c8e8d0fc8f4db9297566f8c328c9b1e5ca419ad234f06e8ed8cd0c4",
+    "preview_file": "data/datasets/video-previews-20261023/3bd2cf405c8e8d0fc8f4.mp4",
+    "preview_sha256": "3d4f0629c5b6192cf19eb9cdd125f14f6675a881e0055ab629ec819a9b59b84f",
+    "preview_frames": 267,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/synthetic_dataset/synthetic_dataset/squat/000099.mp4",
+    "source_sha256": "9e4e1bff1a4ba0e366b03451633057c16ddca168e1c054ec5aaf9eb56254b0df",
+    "preview_file": "data/datasets/video-previews-20261023/9e4e1bff1a4ba0e366b0.mp4",
+    "preview_sha256": "0a23232b6d46ee8995e951c26f83a3c3678ae8ed913602da56de4dd405be9fe9",
+    "preview_frames": 407,
+    "preview_fps": 24.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/bright_to_dark_to_bright.mov",
+    "source_sha256": "05526cd1870928d46fc9c73ff2c54a560b1991f8e55372b83f03c8c7adc2734f",
+    "preview_file": "data/datasets/video-previews-20261023/05526cd1870928d46fc9.mp4",
+    "preview_sha256": "84968fa730d7db2281e9719455559da5faf9610893cd93b706a03b1afe441a75",
+    "preview_frames": 1210,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/heavy_occlusion.mov",
+    "source_sha256": "98a4f3093f030fb19efb1e178b27816b7a9c6dd1654b4057df2252807d892744",
+    "preview_file": "data/datasets/video-previews-20261023/98a4f3093f030fb19efb.mp4",
+    "preview_sha256": "e6a79411e716cbc5a5aa8ebccf11188a595a31768d0a4a8677ae1172aafc54ef",
+    "preview_frames": 1115,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/low_light.mov",
+    "source_sha256": "7f452598555a2593fa28f5aa5a5da65e231e694488659ad408c343946acd15b9",
+    "preview_file": "data/datasets/video-previews-20261023/7f452598555a2593fa28.mp4",
+    "preview_sha256": "1e714505c9796326de916ca64cf9b3ae55848fd55d324716b8b311555651f41c",
+    "preview_frames": 517,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/hero_clip.mov",
+    "source_sha256": "bc0626f8f637b0ad9c87e15dc7169277c69a2774b16c8f47f6c6c7b2fe8bcfd7",
+    "preview_file": "data/datasets/video-previews-20261023/bc0626f8f637b0ad9c87.mp4",
+    "preview_sha256": "cc0d4c2d98c2272c30224f817e3d2b1e878f97716c2bd3250bd4356b51d39d98",
+    "preview_frames": 845,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/occluded.mov",
+    "source_sha256": "2417b02d4d0ac71d32dd75fe1187c7e700e40205f1275c200992a8ba686a77c3",
+    "preview_file": "data/datasets/video-previews-20261023/2417b02d4d0ac71d32dd.mp4",
+    "preview_sha256": "4d7fe157dfb68f731d596d17764bcbb9874ba1781c09a302e43aac3177c851c9",
+    "preview_frames": 780,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/shallow.mov",
+    "source_sha256": "7c6dc2145539b5aff0a7bfa92eb87357005839cc35477caca8e1a5392d1bb682",
+    "preview_file": "data/datasets/video-previews-20261023/7c6dc2145539b5aff0a7.mp4",
+    "preview_sha256": "add02fb8da37d2f3dad1cde320526aace19bea6b20f81c9c467ba07d33e98766",
+    "preview_frames": 745,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/valgus_in.mov",
+    "source_sha256": "97afb73a4c3cdd7c849ddaa3e4963f9692e62d7b8b8706936b663a15f7600b13",
+    "preview_file": "data/datasets/video-previews-20261023/97afb73a4c3cdd7c849d.mp4",
+    "preview_sha256": "8852aa95de1269be43cb43245f981b73d74e429b82cfa5f558595bf3b00e2563",
+    "preview_frames": 645,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/very_dark.mov",
+    "source_sha256": "802a85a85287354b7dc0aa830d33311ae63b1e59ea3a3d5c74c80a28ded5b686",
+    "preview_file": "data/datasets/video-previews-20261023/802a85a85287354b7dc0.mp4",
+    "preview_sha256": "6df0126fe78f58eb2a4e4419fc51376b06e348a39fd1081980c113bc987692af",
+    "preview_frames": 474,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/valgus_out.mov",
+    "source_sha256": "bed498475b4f900fa756ccb9533bff0898a92e3450c07b0b538c654976b8b0ea",
+    "preview_file": "data/datasets/video-previews-20261023/bed498475b4f900fa756.mp4",
+    "preview_sha256": "5632e2705b9809ed9efbc201b4883accaee709fb5dc09187ef20caf00273a345",
+    "preview_frames": 1235,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/very_heavy_occlusion.mov",
+    "source_sha256": "c08a70e5f81b64648d721e158dc7a96695464f620844243d53d17e71b31fc2b2",
+    "preview_file": "data/datasets/video-previews-20261023/c08a70e5f81b64648d72.mp4",
+    "preview_sha256": "069ac9a04a82d05d736ec53d1635e28d70ad60a621e22e6de782bc09813f09f5",
+    "preview_frames": 542,
+    "preview_fps": 30.0,
+    "scope": "Display-only H.264 derivative, audio omitted, source unchanged. Not a new training example."
+  }
+]

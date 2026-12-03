@@ -1,0 +1,12 @@
+{
+  "scope": "New-source testing only; no training or threshold selection with these videos",
+  "models": ["v4", "mixed_previous", "participant_only"],
+  "annotation_policy": "CFRep valid repetitions satisfy the author's combined depth/full-extension criterion; invalid repetitions have no depth-only truth unless reason is independently established",
+  "unlabelled_sources": "DepthCheck and 03y contain example media, not independent depth labels. Filename fail is not a shallow label.",
+  "views": "Run tracking on all new squat videos; depth comparisons for visually reviewed side-view candidates only. Non-side views are diagnostic of view limitations, not accuracy.",
+  "segmentation": "CFRep publisher frame annotations if internally consistent; otherwise unscored automatic proposals requiring review. Other sources automatic proposals, with failures retained.",
+  "provenance": "Pinned Git revisions, byte counts, Git blob hash and local SHA256; exact duplicates and pre-existing media excluded from new-independent counts",
+  "identity": "Anonymous source identifiers do not establish distinct real people across repositories; m32 in CFRep requires identity clarification",
+  "production": "Keep current primary and optional comparison unchanged; no model trained on this batch",
+  "instagram": "Optional if necessary; public research/demo media preferred for reproducibility. No login or access-control bypass."
+}

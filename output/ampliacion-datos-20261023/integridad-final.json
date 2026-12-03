@@ -1,0 +1,35 @@
+{
+  "archives": [
+    {
+      "file": "01_Err_Shallow.zip",
+      "bytes": 32732769,
+      "md5_verified": true,
+      "sha256": "0f3d739b23dd8ecc4b052eaefdf7762f467160f60ce1d8b0647c536ff2570410"
+    },
+    {
+      "file": "00_Standard.zip",
+      "bytes": 28027541,
+      "md5_verified": true,
+      "sha256": "ea6cbd0a448e0d4aecd81fa25f57937ffe41d7b9b70413b4a39f6f88d133c7bb"
+    },
+    {
+      "file": "our-result.zip",
+      "bytes": 3106,
+      "md5_verified": true,
+      "sha256": "3e115157a8c11062506017f25e20ae3b83f8feb80fe25a549df6905eee647f1b"
+    },
+    {
+      "file": "02_Err_GoodMorning.zip",
+      "bytes": 905665,
+      "md5_verified": true,
+      "sha256": "d166f10fe6ffdfb982eb068a93780bc21cf93b1d1f60b33e9108557a6921a0f4"
+    }
+  ],
+  "video_files_verified": 7,
+  "video_bytes": 32703855,
+  "video_labels_used_for_training": false,
+  "dataset_prepared": {
+    "data\\datasets\\squat35\\prepared-v4.npz": "59966cc8ae9c9bc13a8d64d53ddccab07a5ccd047ffb4d186919781eebca83a8",
+    "data\\datasets\\squat35\\mixed-development-v4.npz": "d15fa62594bf73a1c198139ceadaea0afc301c1537cf4e315eae0c13a41eeed1"
+  }
+}

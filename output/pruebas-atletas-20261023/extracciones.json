@@ -1,0 +1,170 @@
+[
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/72070ac070bef5ead67f3093.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/c4a02a1b5cb04b8cb12cd9fa.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m2_9_3.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/99d81971b48e759179382c19.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/57f4f99ab870f95f4d2b1dcf.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/547be64e0e4e77bafe65eb78.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/83366e4107f8a29cc71ff957.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat1.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/28b18dc0fcc4090f2b7b7b35.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/c4f2fd0f82f965af12d61b68.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat2_side.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/ce77f0c72f67748bd1510f8f.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/e2bc1943e2fbd9c22d98fbce.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat4.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/69f5bf56b8611033fb953190.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat3.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/2bc3614a437b326ff0416426.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat5.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/acac6ee2b23bc8cfa2a7a13b.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat_fail.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/ad8c1038f7e918c09ed92bbf.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat_uni.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/624de502c7ba12a308cdfef9.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m1_6_7.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/a3cd5a56997c112e650bafde.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m3_12_0.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/e9942471cb738ca8cbe0a25a.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m2_8_6.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/8986b0594e5437b634c9bdd0.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_w1_9_3.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/9aadd9be9d6e21ced39bf389.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m4_5_7.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/4cd6d0e7bdd3a17034bc8c8c.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_w2_5_7.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/e8e586f0bedd5f5da1e4c14e.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_w4_10_3.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/d02c02095fc69e56d34ea881.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m1_9_4.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/fc1c4da0da466d63e91beb97.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m2_13_0.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/e1f01633e4010b63430a34b6.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m3_9_3.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/f393d8c320ee052dac929dd1.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m4_6_6.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/5632acc7bd6880c1d50433a2.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_w1_9_3.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/fe6d50c0075a4e00e5a818a8.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/kevinSquat.MOV",
+    "pose": "data/datasets/athlete-tests-20261023/poses/6f60f1e0c3eb3f64ad7f079a.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/mikeSquat.MOV",
+    "pose": "data/datasets/athlete-tests-20261023/poses/6f133258ebb1b626893d2e1e.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_w2_9_3.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/6896b22c640468309a485d75.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rchighangle1.mov",
+    "pose": "data/datasets/athlete-tests-20261023/poses/a0c4626d00b0f94b16c6f636.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_w4_12_0.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/ba899a26d5b64395a0f18d66.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rchighangle2.mov",
+    "pose": "data/datasets/athlete-tests-20261023/poses/99117a75c95520ad2669db85.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rclowangle1.mov",
+    "pose": "data/datasets/athlete-tests-20261023/poses/42b99d575766dd37c77293c7.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rclowangle2.mov",
+    "pose": "data/datasets/athlete-tests-20261023/poses/eb3ffa9e478aad2dc05350ad.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedhighangle1.mov",
+    "pose": "data/datasets/athlete-tests-20261023/poses/320b047ed5733aa196db8be7.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedhighangle2.mov",
+    "pose": "data/datasets/athlete-tests-20261023/poses/7891165627af95485c250ac8.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquat2.mp4",
+    "pose": "data/datasets/athlete-tests-20261023/poses/b3bb61d94e7391f912e7af72.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedlowangle1.mov",
+    "pose": "data/datasets/athlete-tests-20261023/poses/5113578edcec6407391f1247.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquatBB.MOV",
+    "pose": "data/datasets/athlete-tests-20261023/poses/b66ff7fc3032339b1a73e524.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquatSM.MOV",
+    "pose": "data/datasets/athlete-tests-20261023/poses/e22be9d47536f163ba04d431.npz"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/squatExample.mov",
+    "pose": "data/datasets/athlete-tests-20261023/poses/a990d1a2fa56079451c619a1.npz"
+  }
+]

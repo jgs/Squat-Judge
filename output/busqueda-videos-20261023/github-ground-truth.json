@@ -1,0 +1,192 @@
+{
+  "Bright_to_dark_to_bright.mov": {
+    "scenario_tags": ["bright_to_low_to_bright"],
+    "clahe_expected": true,
+    "of_expected": true,
+
+    "valgus_inward_intervals": [],
+    "valgus_outward_intervals": [],
+    "low_light_intervals": [[8.00, 20.06]],
+    "occluded_intervals": [],
+
+    "reps": [
+      {"index": 1, "start_sec": 0.24, "bottom_sec": 2.08, "end_sec": 3.15, "valgus": false, "shallow": false},
+      {"index": 2, "start_sec": 5.00, "bottom_sec": 6.14, "end_sec": 7.18, "valgus": false, "shallow": false},
+      {"index": 3, "start_sec": 8.16, "bottom_sec": 10.06, "end_sec": 11.05, "valgus": false, "shallow": false},
+      {"index": 4, "start_sec": 12.15, "bottom_sec": 14.05, "end_sec": 15.12, "valgus": false, "shallow": false},
+      {"index": 5, "start_sec": 17.00, "bottom_sec": 18.10, "end_sec": 19.20, "valgus": false, "shallow": false},
+      {"index": 6, "start_sec": 21.16, "bottom_sec": 23.05, "end_sec": 24.23, "valgus": false, "shallow": false},
+      {"index": 7, "start_sec": 26.16, "bottom_sec": 27.21, "end_sec": 29.10, "valgus": false, "shallow": false},
+      {"index": 8, "start_sec": 31.02, "bottom_sec": 32.20, "end_sec": 34.00, "valgus": false, "shallow": false},
+      {"index": 9, "start_sec": 35.22, "bottom_sec": 37.08, "end_sec": 38.24, "valgus": false, "shallow": false}
+    ]
+  },
+
+  "hero_clip.mov": {
+    "scenario_tags": ["Hero"],
+    "clahe_expected": false,
+    "of_expected": false,
+
+    "valgus_inward_intervals": [],
+    "valgus_outward_intervals": [],
+    "low_light_intervals": [],
+    "occluded_intervals": [],
+
+    "reps": [
+      {"index": 1, "start_sec": 0.26, "bottom_sec": 2.00, "end_sec": 3.16, "valgus": false, "shallow": false},
+      {"index": 2, "start_sec": 5.03, "bottom_sec": 6.09, "end_sec": 7.19, "valgus": false, "shallow": false},
+      {"index": 3, "start_sec": 9.15, "bottom_sec": 11.02, "end_sec": 12.11, "valgus": false, "shallow": false},
+      {"index": 4, "start_sec": 14.12, "bottom_sec": 15.22, "end_sec": 17.03, "valgus": false, "shallow": false},
+      {"index": 5, "start_sec": 19.01, "bottom_sec": 20.06, "end_sec": 21.19, "valgus": false, "shallow": false},
+      {"index": 6, "start_sec": 23.10, "bottom_sec": 24.22, "end_sec": 26.11, "valgus": false, "shallow": false}
+    ]
+  },
+
+  "low_light.mov": {
+    "scenario_tags": ["Low light"],
+    "clahe_expected": true,
+    "of_expected": true,
+
+    "valgus_inward_intervals": [],
+    "valgus_outward_intervals": [],
+    "low_light_intervals": [[0.00, 17.07]],
+    "occluded_intervals": [],
+
+    "reps": [
+      {"index": 1, "start_sec": 0.18, "bottom_sec": 2.03, "end_sec": 3.06, "valgus": false, "shallow": false},
+      {"index": 2, "start_sec": 4.01, "bottom_sec": 6.04, "end_sec": 7.16, "valgus": false, "shallow": false},
+      {"index": 3, "start_sec": 8.29, "bottom_sec": 10.13, "end_sec": 11.26, "valgus": false, "shallow": false},
+      {"index": 4, "start_sec": 13.00, "bottom_sec": 14.20, "end_sec": 15.27, "valgus": false, "shallow": false}
+    ]
+  },
+
+  "occluded.mov": {
+    "scenario_tags": ["occluded"],
+    "clahe_expected": false,
+    "of_expected": true,
+
+    "valgus_inward_intervals": [],
+    "valgus_outward_intervals": [],
+    "low_light_intervals": [],
+    "occluded_intervals": [[16.09, 17.20], [23.00, 23.19]],
+
+    "reps": [
+      {"index": 1, "start_sec": 3.03, "bottom_sec": 4.11, "end_sec": 5.19, "valgus": false, "shallow": false},
+      {"index": 2, "start_sec": 6.27, "bottom_sec": 8.11, "end_sec": 9.15, "valgus": false, "shallow": false},
+      {"index": 3, "start_sec": 10.27, "bottom_sec": 12.12, "end_sec": 13.15, "valgus": false, "shallow": false},
+      {"index": 4, "start_sec": 15.08, "bottom_sec": 16.11, "end_sec": 17.23, "valgus": false, "shallow": false},
+      {"index": 5, "start_sec": 20.26, "bottom_sec": 22.08, "end_sec": 24.00, "valgus": false, "shallow": false}
+    ]
+  },
+
+  "shallow.mov": {
+    "scenario_tags": ["shallow"],
+    "clahe_expected": false,
+    "of_expected": false,
+
+    "valgus_inward_intervals": [],
+    "valgus_outward_intervals": [],
+    "low_light_intervals": [],
+    "occluded_intervals": [],
+
+    "reps": [
+      {"index": 1, "start_sec": 6.12, "bottom_sec": 8.12, "end_sec": 9.11, "valgus": false, "shallow": false},
+      {"index": 2, "start_sec": 11.02, "bottom_sec": 12.11, "end_sec": 13.20, "valgus": false, "shallow": false},
+      {"index": 3, "start_sec": 15.00, "bottom_sec": 16.21, "end_sec": 18.06, "valgus": false, "shallow": false},
+      {"index": 4, "start_sec": 19.10, "bottom_sec": 20.14, "end_sec": 21.08, "valgus": false, "shallow": true},
+      {"index": 5, "start_sec": 22.20, "bottom_sec": 23.24, "end_sec": 24.18, "valgus": false, "shallow": true}]
+  },
+
+  "valgus_in.mov": {
+    "scenario_tags": ["Valgus in"],
+    "clahe_expected": false,
+    "of_expected": false,
+
+    "valgus_inward_intervals": [[17.29, 19.28]],
+    "valgus_outward_intervals": [],
+    "low_light_intervals": [],
+    "occluded_intervals": [],
+
+    "reps": [
+      {"index": 1, "start_sec": 2.00, "bottom_sec": 3.23, "end_sec": 6.20, "valgus": false, "shallow": false},
+      {"index": 2, "start_sec": 7.20, "bottom_sec": 9.00, "end_sec": 10.22, "valgus": false, "shallow": false},
+      {"index": 3, "start_sec": 12.07, "bottom_sec": 13.15, "end_sec": 15.14, "valgus": false, "shallow": false},
+      {"index": 4, "start_sec": 16.21, "bottom_sec": 18.00, "end_sec": 20.00, "valgus": true, "shallow": true}
+    ]
+  },
+
+  "valgus_out.mov": {
+    "scenario_tags": ["Valgus out"],
+    "clahe_expected": false,
+    "of_expected": false,
+
+    "valgus_inward_intervals": [],
+    "valgus_outward_intervals": [[16.36, 18.74],[28.15, 30.10], [33.22, 36.05]],
+    "low_light_intervals": [],
+    "occluded_intervals": [],
+
+    "reps": [
+      {"index": 1, "start_sec": 2.01, "bottom_sec": 3.07, "end_sec": 4.05, "valgus": false, "shallow": false},
+      {"index": 2, "start_sec": 7.00, "bottom_sec": 8.01, "end_sec": 9.25, "valgus": false, "shallow": false},
+      {"index": 3, "start_sec": 11.22, "bottom_sec": 13.03, "end_sec": 14.27, "valgus": false, "shallow": false},
+      {"index": 4, "start_sec": 16.20, "bottom_sec": 18.05, "end_sec": 20.29, "valgus": true, "shallow": false},
+      {"index": 5, "start_sec": 22.11, "bottom_sec": 23.14, "end_sec": 25.18, "valgus": false, "shallow": false},
+      {"index": 6, "start_sec": 27.08, "bottom_sec": 28.05, "end_sec": 30.12, "valgus": true, "shallow": false},
+      {"index": 7, "start_sec": 32.28, "bottom_sec": 34.19, "end_sec": 36.08, "valgus": true, "shallow": false}
+    ]
+  },
+  "very_dark.mov": {
+  "scenario_tags": ["very_dark"],
+  "clahe_expected": true,
+  "of_expected": true,
+
+  "valgus_inward_intervals": [],
+  "valgus_outward_intervals": [],
+  "low_light_intervals": [[0.00, 15.24]],
+  "occluded_intervals": [[0.00, 15.24]],
+
+  "reps": [
+    {"index": 1, "start_sec": 1.12, "bottom_sec": 2.16, "end_sec": 3.20, "valgus": false, "shallow": false},
+    {"index": 2, "start_sec": 4.15, "bottom_sec": 5.29, "end_sec": 7.03, "valgus": false, "shallow": false},
+    {"index": 3, "start_sec": 8.09, "bottom_sec": 9.17, "end_sec": 10.10, "valgus": false, "shallow": false},
+    {"index": 4, "start_sec": 11.29, "bottom_sec": 12.90, "end_sec": 14.20, "valgus": false, "shallow": false}
+  ]
+},
+  "heavy_occlusion.mov": {
+  "scenario_tags": ["heavy_occlusion"],
+  "clahe_expected": true,
+  "of_expected": true,
+
+  "valgus_inward_intervals": [],
+  "valgus_outward_intervals": [],
+  "low_light_intervals": [],
+  "occluded_intervals": [[21.17, 25.05], [33.16, 34.28]],
+
+  "reps": [
+    {"index": 1, "start_sec": 4.20, "bottom_sec": 6.01, "end_sec": 7.11, "valgus": false, "shallow": false},
+    {"index": 2, "start_sec": 8.00, "bottom_sec": 9.29, "end_sec": 10.29, "valgus": false, "shallow": false},
+    {"index": 3, "start_sec": 13.00, "bottom_sec": 14.70, "end_sec": 16.02, "valgus": false, "shallow": false},
+    {"index": 4, "start_sec": 18.02, "bottom_sec": 18.25, "end_sec": 20.25, "valgus": false, "shallow": false},
+    {"index": 5, "start_sec": 22.15, "bottom_sec": 23.21, "end_sec": 24.56, "valgus": false, "shallow": false},
+    {"index": 6, "start_sec": 28.20, "bottom_sec": 30.01, "end_sec": 30.28, "valgus": false, "shallow": false},
+    {"index": 7, "start_sec": 33.01, "bottom_sec": 24.07, "end_sec": 35.18, "valgus": false, "shallow": false}
+  ]
+},
+  "very_heavy_occlusion.mov": {
+  "scenario_tags": ["very_heavy_occlusion"],
+  "clahe_expected": false,
+  "of_expected": true,
+
+  "valgus_inward_intervals": [],
+  "valgus_outward_intervals": [],
+  "low_light_intervals": [],
+  "occluded_intervals": [[7.01, 11.18], [12.20, 15.07]],
+
+  "reps": [
+    {"index": 1, "start_sec": 0.05, "bottom_sec": 1.22, "end_sec": 2.25, "valgus": false, "shallow": false},
+    {"index": 2, "start_sec": 4.00, "bottom_sec": 5.20, "end_sec": 6.16, "valgus": false, "shallow": false},
+    {"index": 3, "start_sec": 8.05, "bottom_sec": 9.10, "end_sec": 10.26, "valgus": false, "shallow": false},
+    {"index": 4, "start_sec": 13.13, "bottom_sec": 14.14, "end_sec": 16.05, "valgus": false, "shallow": false}
+  ]
+}
+}

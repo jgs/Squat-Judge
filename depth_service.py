@@ -1,0 +1,94 @@
+"""Adaptador local del clasificador experimental; nunca certifica un intento."""
+import json
+import math
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+from video_analysis import VideoFrames
+
+ROOT = Path(__file__).resolve().parent
+
+
+def depth_python():
+    configured = os.environ.get('SQUAT_DEPTH_PYTHON')
+    if configured:
+        if not Path(configured).is_file():
+            raise ValueError('No se encuentra el entorno configurado del clasificador.')
+        return [configured]
+    local = ROOT / '.venv-training' / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')
+    if local.is_file():
+        return [str(local)]
+    launcher = shutil.which('py') if os.name == 'nt' else None
+    return [launcher, '-3.12'] if launcher else [sys.executable]
+
+
+def depth_model():
+    configured = os.environ.get('SQUAT_DEPTH_MODEL')
+    if not configured:
+        return ROOT / 'data/models/depth-mediapipe-v4-normalized-20261023/classifier.npz'
+    candidate = Path(configured)
+    candidate = (ROOT / candidate).resolve() if not candidate.is_absolute() else candidate.resolve()
+    if not candidate.is_relative_to((ROOT / 'data/models').resolve()) or candidate.suffix != '.npz':
+        raise ValueError('Seleccione un artefacto NPZ local dentro de data/models.')
+    return candidate
+
+
+def evaluate_clip(content, start, end, confirmed, compare_candidate=False, decision_mode='sequence'):
+    if decision_mode not in ('sequence', 'bottom'):
+        raise ValueError('Seleccione valoración por recorrido o por punto más bajo.')
+    if not confirmed:
+        raise ValueError('Revise que hay una sola repetición completa, un atleta y un plano lateral con cadera y rodilla visibles.')
+    if not math.isfinite(start) or start < 0 or (end is not None and (not math.isfinite(end) or end <= start)):
+        raise ValueError('Inicio y final deben delimitar una repetición completa en segundos.')
+    model = depth_model()
+    if not model.is_file():
+        return dict(status='No evaluable', reason='Falta el modelo experimental local. No se descargará automáticamente.', competition_valid=None, experimental=True)
+    reader = VideoFrames(content)
+    try:
+        duration = reader.times[-1]
+    finally:
+        reader.close()
+    stop = duration if end is None else end
+    if not start < stop or stop > duration + .1 or stop - start > 60 or duration > 120:
+        raise ValueError('Seleccione una repetición de hasta 60 segundos, dentro de un clip de hasta dos minutos.')
+    temporary_root = ROOT / 'data/runtime/depth-jobs'
+    temporary_root.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='gemelo-depth-', dir=temporary_root) as directory:
+        video = Path(directory) / 'repeticion.mp4'
+        output = Path(directory) / 'resultado.json'
+        video.write_bytes(content)
+        command = [*depth_python(), str(ROOT / 'evaluate_depth_video.py'), str(video), '--model', str(model),
+                   '--start', str(start), '--end', str(stop), '--target-confirmed', '--side-view', '--bottom-visible', '--output', str(output)]
+        pose_python = os.environ.get('SQUAT_POSE_PYTHON')
+        if pose_python:
+            command += ['--pose-python', pose_python]
+        if compare_candidate:
+            command += ['--compare-candidate']
+        if decision_mode == 'bottom':
+            command += ['--decision-mode', 'bottom']
+        try:
+            environment = dict(os.environ, TMP=directory, TEMP=directory, TMPDIR=directory)
+            completed = subprocess.run(command, cwd=ROOT, capture_output=True, timeout=360, env=environment)
+            if completed.returncode or not output.is_file():
+                raise ValueError('El entorno de clasificación no pudo procesar el vídeo. Revise la instalación aislada de TensorFlow y MediaPipe.')
+            result = json.loads(output.read_text(encoding='utf-8'))
+        except subprocess.TimeoutExpired as error:
+            raise ValueError('El análisis superó el tiempo disponible. Pruebe un clip más corto.') from error
+        if not isinstance(result, dict) or result.get('competition_valid') is not None:
+            raise ValueError('Respuesta incompatible del clasificador experimental.')
+        # Errores internos del ejecutable pueden contener rutas; nunca se exponen.
+        if 'model_sha256' not in result:
+            if result.get('reason_code') == 'unstable_tracking':
+                return dict(status='No evaluable', reason='El seguimiento de las articulaciones no es estable. Revisa el encuadre y la visibilidad de hombro, cadera y rodilla.',
+                            reason_code='unstable_tracking', competition_valid=None, experimental=True)
+            if result.get('reason_code') == 'incomplete_motion':
+                return dict(status='No evaluable', reason='No se aprecia una bajada y una recuperación completas. Delimita una repetición de pie a pie y revisa el seguimiento.',
+                            reason_code='incomplete_motion', competition_valid=None, experimental=True)
+            return dict(status='No evaluable', reason='No hay seguimiento o entorno suficientes para clasificar. Revise el plano lateral y la visibilidad de cadera y rodilla.', competition_valid=None, experimental=True)
+        result.update(competition_valid=None, experimental=True, interval=dict(start=start, end=stop),
+                      retained_video=False)
+        return result

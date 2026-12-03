@@ -1,0 +1,58 @@
+[
+  {
+    "route": "Resumen",
+    "heading": "Resumen",
+    "dimensions": {
+      "document": 1425,
+      "viewport": 1440
+    }
+  },
+  {
+    "route": "Sesión actual",
+    "heading": "Sesión actual",
+    "dimensions": {
+      "document": 1425,
+      "viewport": 1440
+    }
+  },
+  {
+    "route": "Análisis de series",
+    "heading": "Análisis de series",
+    "dimensions": {
+      "document": 1425,
+      "viewport": 1440
+    }
+  },
+  {
+    "route": "Gemelo digital",
+    "heading": "Gemelo digital",
+    "dimensions": {
+      "document": 1425,
+      "viewport": 1440
+    }
+  },
+  {
+    "route": "Simulación de escenarios",
+    "heading": "Simulación de escenarios",
+    "dimensions": {
+      "document": 1425,
+      "viewport": 1440
+    }
+  },
+  {
+    "route": "Historial y validación",
+    "heading": "Historial y validación",
+    "dimensions": {
+      "document": 1425,
+      "viewport": 1440
+    }
+  },
+  {
+    "route": "Evaluar sentadilla",
+    "heading": "Evaluar sentadilla",
+    "dimensions": {
+      "document": 1425,
+      "viewport": 1440
+    }
+  }
+]

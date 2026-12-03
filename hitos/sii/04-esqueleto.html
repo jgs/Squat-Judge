@@ -1,0 +1,64 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S09 · Esqueleto mínimo ejecutable</title><style>*{box-sizing:border-box}body{font:17px/1.7 system-ui,sans-serif;max-width:1080px;margin:auto;padding:36px 28px;color:#24343e;background:#f5f5f2}main{background:white;border:1px solid #d4dbdc;border-radius:7px;padding:32px}h1{font-size:34px;line-height:1.25}h2{font-size:24px;border-top:1px solid #d4dbdc;margin-top:32px;padding-top:20px}h3{font-size:20px}a{color:#28536b}pre{background:#eef2f3;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:14px/1.6 ui-monospace,monospace}p code,td code,li code{background:#eef2f3;padding:2px 4px}table{width:100%;border-collapse:collapse;font-size:14px;display:block;overflow:auto}th,td{padding:12px;border:1px solid #d4dbdc;vertical-align:top;text-align:left}th{background:#edf1f2}footer{font-size:14px;margin-top:25px}@media(max-width:600px){body{padding:15px}main{padding:20px}h1{font-size:28px}}@media print{body{padding:0;background:white;max-width:none;font-size:11px}main{border:0;padding:0}h1{font-size:24px}h2{font-size:18px;break-after:avoid}p,li{orphans:3;widows:3}table{display:table;overflow:visible;font-size:10px}tr{break-inside:avoid}pre{break-inside:avoid}nav,footer{display:none}a{color:inherit}}</style></head><body><nav><a href="index.html">← Dossier de hitos</a></nav><main><h1>S09 · Esqueleto mínimo ejecutable</h1>
+<h2>Entregable independiente</h2>
+<pre><code class="language-text">hitos/sii/esqueleto/
+  app.py        API FastAPI: estado y recepción de una entrada de texto
+  index.html    Interfaz con estado de conexión, formulario y respuesta
+</code></pre>
+<p>Desde la raíz del proyecto:</p>
+<pre><code class="language-powershell">python -m pip install -r requirements.txt
+python hitos/sii/esqueleto/app.py
+</code></pre>
+<p>Abra <code>http://127.0.0.1:8002</code>. Escriba «Abre el análisis» y pulse Enviar al servidor local. Debe aparecer la entrada recibida y el aviso de que el prototipo no interpreta comandos ni analiza vídeo. Detenga el servidor con Ctrl+C. No necesita Node, modelos, claves, micrófono o cámara.</p>
+<h2>Qué demuestra</h2>
+<ol>
+<li>Python puede arrancar el servidor y servir la interfaz.</li>
+<li>El navegador consulta <code>/api/status</code> y muestra conexión correcta.</li>
+<li>El formulario llama a <code>/api/interaction</code> y representa la respuesta.</li>
+<li>Un fallo de conexión permite reintentar sin recargar y una entrada vacía se valida.</li>
+</ol>
+<p>Los módulos de visión, voz y fusión se declaran pendientes en <code>/api/status</code>. Esta salida no se presenta como una inferencia. No se almacenan entradas ni se envían a terceros. El servidor se liga solo a <code>127.0.0.1</code>.</p>
+<h2>Relación con la aplicación completa</h2>
+<table>
+<thead>
+<tr>
+<th>Responsabilidad</th>
+<th>Esqueleto</th>
+<th>Aplicación actual</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Entrada/salida</td>
+<td>Formulario y respuesta</td>
+<td>Formularios React, vídeo, comandos y texto/voz local opcional</td>
+</tr>
+<tr>
+<td>API</td>
+<td>Dos endpoints mínimos</td>
+<td><code>server.py</code> con validación, revisión y propiedad de vídeos</td>
+</tr>
+<tr>
+<td>Visión</td>
+<td>Pendiente</td>
+<td><code>video_analysis.py</code>, <code>bar_tracking.py</code>, análisis y profundidad opcional</td>
+</tr>
+<tr>
+<td>Fusión</td>
+<td>Pendiente</td>
+<td><code>frontend/tempo.js</code> y <code>TempoReview.jsx</code></td>
+</tr>
+<tr>
+<td>Persistencia</td>
+<td>Ausente</td>
+<td><code>twin.Store</code>, historiales JSON separados por modo</td>
+</tr>
+<tr>
+<td>Bucle de decisión</td>
+<td>Pendiente</td>
+<td>Recomendación, decisión humana y siguiente serie vinculada</td>
+</tr>
+</tbody></table>
+<p>El esqueleto se ha creado ahora como ejemplo mínimo reproducible del hito. No es una copia histórica del estado de la aplicación en S09. La aplicación principal se conserva completa y mantiene su arranque mediante <code>python app.py</code>.</p>
+<h2>Evidencia de conexión</h2>
+<p>Comprobación en navegador del 22/10/2026: interfaz conectada y respuesta visible tras enviar una instrucción de prueba.</p>
+<p><img style="max-width:100%;height:auto" src="evidencias/s09-conexion.png" alt="Conexión y respuesta del esqueleto"></p>
+</main><footer>Fuente editable: <a href="04-esqueleto.md">04-esqueleto.md</a> · Versión documental del 22/10/2026</footer></body></html>

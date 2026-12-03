@@ -1,0 +1,20 @@
+{
+  "task": "standard_vs_explicit_shallow_not_ipf",
+  "training_source": "REHAB26 correct vs explicit ERR_SHALLOW_SQUAT only",
+  "source_split": "Honza/Mima/Petra train; Terka validation; Vasil development regression",
+  "external_source_excluded_from_training": "CFRep all; prior results already observed, so external development transfer rather than blind evaluation",
+  "unknown_dimensions_excluded": "All SQUAT35 sequences: original image dimensions unavailable; never guessed",
+  "static_images": "DepthCaptcha not used for temporal training or temporal inference",
+  "detector": "Local Holistic 0.10.21 for all training, validation and regression intervals; reset per repetition",
+  "representations": ["v4_image_normalized_control", "v6_isotropic_pixel_candidate"],
+  "candidates": [16, 32],
+  "seed": 20261025,
+  "max_epochs": 100,
+  "early_stopping": 12,
+  "balance_participants": true,
+  "augmentation": "Horizontal mirror only; no synthetic time or aspect augmentation",
+  "selection": "Class-balanced validation cross entropy, then standard recall with positive threshold above all shallow validation scores and at least 0.6; no source test threshold adjustment",
+  "split_safety": "Source participant and clip IDs plus exact normalized sequence fingerprints disjoint across splits; anonymous cross-source real identities not verified",
+  "production": "Preserve default v4 and old optional comparison; executable candidate contract only, no automatic promotion",
+  "limits": "Source labels are rehabilitation references, no barbell/IPF validity guarantee; all regression sources already seen in prior development"
+}

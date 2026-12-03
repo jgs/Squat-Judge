@@ -1,0 +1,7 @@
+{
+  "proposed_threshold": 0.5,
+  "case": "Invalid/51",
+  "measured_projection": 0.116,
+  "adopted": false,
+  "reason": "No resuelve la aceptación de esa etiqueta y no mide el criterio IPF"
+}

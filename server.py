@@ -21,15 +21,20 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 
 from calibration import add_comparison, calibration_status, measurement_report
-from twin import (VARIANTS, Store, add_set, analyse, decide, demo, fatigue, fit,
+from twin import (DEFAULT_EXERCISE, EXERCISES, VARIANTS, Store, add_set, analyse, concentric_first, decide, demo, fatigue, fit,
                   identifier, now, predict, recommend, validate, validate_reference, validation)
 from video_analysis import VideoFrames
+from depth_service import evaluate_clip
+from bar_tracking import track_bar
+from live_pose import detector as live_detector, bottom_detector, MAX_FRAME
+from live_depth import evaluate_live_bottom, yolo_bottom_detector
 
 ROOT = Path(__file__).resolve().parent
 Mode = Literal['real', 'demo']
 LOCK = threading.RLock()
 MAX_VIDEO = 100 * 1024 * 1024
 VIDEO_TTL = 30 * 60
+DEPTH_LOCK = threading.Lock()
 
 
 class Payload(BaseModel):
@@ -44,7 +49,8 @@ class Profile(Payload):
 
 class Session(Payload):
     date: date
-    variant: Literal['Barra alta', 'Barra baja', 'Frontal', 'Con pausa']
+    exercise: Literal['Sentadilla', 'Press banca', 'Peso muerto'] = DEFAULT_EXERCISE
+    variant: str = Field(min_length=1, max_length=60)
     context: str = Field(min_length=1, max_length=500)
     notes: str = Field(default='', max_length=5000)
 
@@ -95,6 +101,13 @@ class Interval(Payload):
     start: int = Field(ge=0)
     bottom: int = Field(ge=0)
     end: int = Field(ge=0)
+
+
+class Tracking(Payload):
+    start: int = Field(ge=0, strict=True)
+    end: int = Field(ge=0, strict=True)
+    x: float = Field(ge=0)
+    y: float = Field(ge=0)
 
 
 class Calibration(Payload):
@@ -174,7 +187,7 @@ def bundle(data, session_id=None):
     dates = [date.fromisoformat(s['date'][:10]) for s in data['sessions']
              if model and any(r['session_id'] == s['id'] and r['id'] in model['training_ids'] for r in data['sets'])]
     groups = sorted({(c['device'], c['protocol']) for c in data.get('comparisons', [])})
-    return dict(data=data, revision=revision(data), variants=VARIANTS, model=model,
+    return dict(data=data, revision=revision(data), variants=VARIANTS, exercises=EXERCISES, model=model,
                 recommendation=recommendation, wizard=calibration_status(data, session),
                 fatigue=fatigue(latest, records[-2] if len(records) > 1 else None) if latest else [],
                 validation=validation(data), measurement_groups=[dict(device=d, protocol=p, report=measurement_report(data, device=d, protocol=p)) for d, p in groups],
@@ -205,6 +218,9 @@ def create_app():
                 await asyncio.sleep(30)
                 with LOCK:
                     expire_videos(app)
+                live_detector.expire()
+                bottom_detector.expire()
+                yolo_bottom_detector.expire()
         sweeper = asyncio.create_task(sweep())
         try:
             yield
@@ -216,6 +232,9 @@ def create_app():
                 for video in app.state.videos.values():
                     video['reader'].close()
                 app.state.videos.clear()
+            live_detector.close()
+            bottom_detector.close()
+            yolo_bottom_detector.close()
 
     app = FastAPI(title='Gemelo digital de sentadilla', docs_url=None, redoc_url=None, lifespan=lifespan)
     app.state.videos = {}
@@ -240,7 +259,7 @@ def create_app():
     @app.exception_handler(RequestValidationError)
     async def invalid_payload(request, error):
         labels = {'load': 'carga', 'reps': 'repeticiones', 'rest': 'descanso', 'weight': 'masa corporal', 'name': 'nombre',
-                  'session_id': 'sesión', 'date': 'fecha', 'variant': 'variante', 'context': 'grupo comparable',
+                  'session_id': 'sesión', 'date': 'fecha', 'variant': 'variante', 'exercise': 'ejercicio', 'context': 'grupo comparable',
                   'source': 'procedencia', 'quality': 'calidad', 'velocities': 'velocidades', 'mode': 'modo',
                   'frame': 'fotograma', 'points': 'puntos', 'intervals': 'intervalos', 'calibration': 'calibración', 'meters': 'longitud'}
         fields = ', '.join(labels.get(str(e['loc'][-1]), 'campo del formulario') for e in error.errors())
@@ -248,6 +267,9 @@ def create_app():
 
     @app.exception_handler(ValueError)
     async def invalid_data(request, error):
+        if isinstance(error, (json.JSONDecodeError, UnicodeError)):
+            # El texto del analizador llega en inglés y no ayuda a recuperar el archivo.
+            return JSONResponse({'detail': 'El historial local está dañado o no es un JSON válido. Conserve una copia del archivo y restaure una exportación anterior.'}, status_code=422)
         return JSONResponse({'detail': str(error)}, status_code=422)
 
     @app.exception_handler(OSError)
@@ -280,6 +302,8 @@ def create_app():
             check_revision(request, data)
             if not payload.context.strip():
                 raise ValueError('Indique un grupo de técnica y equipamiento comparable.')
+            if payload.variant not in EXERCISES[payload.exercise]:
+                raise ValueError(f'Variante no disponible para {payload.exercise.lower()}. Elija una de la lista.')
             session = dict(id=identifier(), **payload.model_dump(mode='json'))
             session['context'] = session['context'].strip()
             data['sessions'].append(session)
@@ -471,15 +495,27 @@ def create_app():
             if calibration and max(calibration['y1'], calibration['y2']) >= video['height']:
                 raise ValueError('Referencia fuera del fotograma.')
             intervals = [i.model_dump() for i in payload.intervals]
-            result = analyse(points, intervals, calibration, True)
+            # El orden de fases lo fija el ejercicio de la sesión del vídeo, no el cliente.
+            lifts_first = concentric_first(session_for(read_data(mode), video['session_id']))
+            result = analyse(points, intervals, calibration, True, lifts_first)
             analysis_id = identifier() if all(r['valid'] for r in result['rows']) else None
             evidence = dict(video_hash=video['hash'], created=now(), timing='OpenCV POS_MSEC: marcas reales del decodificador',
                             points=points, intervals=intervals, calibration=calibration, result=result)
+            if lifts_first:
+                evidence['movement'] = 'concentric_first'
             if reference is not None:
                 evidence['reference'] = reference
             if analysis_id:
                 video.update(evidence=evidence, analysis_id=analysis_id)
             return dict(result=result, evidence=evidence, analysis_id=analysis_id)
+
+    @app.post('/api/{mode}/videos/{token}/tracking')
+    def tracking(mode: Mode, token: str, payload: Tracking, request: Request):
+        with LOCK:
+            video = owned_video(request, mode, token)
+            if video.get('used_for_set'):
+                raise ValueError('Este vídeo ya se ha registrado. Cargue el de la siguiente serie.')
+            return track_bar(video['reader'], payload.start, payload.end, payload.x, payload.y)
 
     @app.get('/api/{mode}/sets/{set_id}/video')
     def saved_video(mode: Mode, set_id: str):
@@ -491,6 +527,66 @@ def create_app():
             if not path.exists():
                 raise HTTPException(404, 'El vídeo no está disponible en este equipo. El historial conserva sus anotaciones.')
             return FileResponse(path, media_type='video/mp4')
+
+    @app.post('/api/live/depth')
+    def live_depth(files: list[UploadFile] = File(...), timestamps: str = Form(...), side: str = Form(...)):
+        try:
+            if len(files) != 5:
+                raise ValueError('Seleccione cinco fotogramas del fondo.')
+            images = [file.file.read(MAX_FRAME + 1) for file in files]
+            try:
+                times = json.loads(timestamps)
+            except (ValueError, TypeError) as error:
+                raise ValueError('Tiempos del fondo no válidos.') from error
+            if not isinstance(times, list):
+                raise ValueError('Tiempos del fondo no válidos.')
+            try:
+                return evaluate_live_bottom(images, times, side)
+            except BlockingIOError as error:
+                raise HTTPException(409, 'Ya hay una valoración del fondo en marcha.') from error
+            except RuntimeError as error:
+                raise HTTPException(503, str(error)) from error
+        finally:
+            for file in files:
+                file.file.close()
+
+    @app.post('/api/live/pose')
+    def live_pose(file: UploadFile = File(...)):
+        try:
+            content = file.file.read(MAX_FRAME + 1)
+            if len(content) > MAX_FRAME:
+                raise HTTPException(413, 'El fotograma supera los 300 kB.')
+            try:
+                return live_detector.infer(content)
+            except BlockingIOError as error:
+                raise HTTPException(409, str(error)) from error
+            except RuntimeError as error:
+                raise HTTPException(503, str(error)) from error
+        finally:
+            file.file.close()
+
+    @app.post('/api/depth/evaluate')
+    def evaluate_depth(file: UploadFile = File(...), start: float = Form(0), end: float | None = Form(None), confirmed: bool = Form(False),
+                       compare_candidate: bool = Form(False), decision_mode: str = Form('sequence')):
+        try:
+            if not confirmed:
+                raise ValueError('Confirme el plano lateral y una repetición completa antes de evaluar.')
+            if decision_mode not in ('sequence', 'bottom'):
+                raise ValueError('Método de valoración no reconocido.')
+            content = file.file.read(MAX_VIDEO + 1)
+            if len(content) > MAX_VIDEO:
+                raise HTTPException(413, 'El límite local es 100 MB por vídeo.')
+            if not DEPTH_LOCK.acquire(blocking=False):
+                raise HTTPException(409, 'Ya hay una repetición en análisis. Espere a que termine.')
+            try:
+                if decision_mode == 'bottom':
+                    return evaluate_clip(content, start, end, confirmed, decision_mode='bottom')
+                return (evaluate_clip(content, start, end, confirmed, compare_candidate=True) if compare_candidate
+                        else evaluate_clip(content, start, end, confirmed))
+            finally:
+                DEPTH_LOCK.release()
+        finally:
+            file.file.close()
 
     @app.post('/api/posture')
     async def posture(file: UploadFile = File(...)):

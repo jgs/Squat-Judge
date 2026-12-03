@@ -1,0 +1,1350 @@
+{
+  "plan": {
+    "task": "standard_vs_explicit_shallow_not_ipf",
+    "training_source": "REHAB26 correct vs explicit ERR_SHALLOW_SQUAT only",
+    "source_split": "Honza/Mima/Petra train; Terka validation; Vasil development regression",
+    "external_source_excluded_from_training": "CFRep all; prior results already observed, so external development transfer rather than blind evaluation",
+    "unknown_dimensions_excluded": "All SQUAT35 sequences: original image dimensions unavailable; never guessed",
+    "static_images": "DepthCaptcha not used for temporal training or temporal inference",
+    "detector": "Local Holistic 0.10.21 for all training, validation and regression intervals; reset per repetition",
+    "representations": [
+      "v4_image_normalized_control",
+      "v6_isotropic_pixel_candidate"
+    ],
+    "candidates": [
+      16,
+      32
+    ],
+    "seed": 20261025,
+    "max_epochs": 100,
+    "early_stopping": 12,
+    "balance_participants": true,
+    "augmentation": "Horizontal mirror only; no synthetic time or aspect augmentation",
+    "selection": "Class-balanced validation cross entropy, then standard recall with positive threshold above all shallow validation scores and at least 0.6; no source test threshold adjustment",
+    "split_safety": "Source participant and clip IDs plus exact normalized sequence fingerprints disjoint across splits; anonymous cross-source real identities not verified",
+    "production": "Preserve default v4 and old optional comparison; executable candidate contract only, no automatic promotion",
+    "limits": "Source labels are rehabilitation references, no barbell/IPF validity guarantee; all regression sources already seen in prior development"
+  },
+  "representation": "isotropic",
+  "features": {
+    "version": 6,
+    "detector": "mediapipe_holistic",
+    "landmarks": [
+      "visible_shoulder",
+      "visible_hip",
+      "visible_knee"
+    ],
+    "channels": [
+      "x",
+      "y"
+    ],
+    "coordinates": "image_normalized_then_isotropic_pixels",
+    "centering": "visible_hip_xy",
+    "window": 30,
+    "sampling": "whole_clip_uniform_relative_phase_linear",
+    "side_selection": "maximum_joint_quality_over_complete_clip_no_switching",
+    "quality": {
+      "min_visibility": 0.5,
+      "max_missing_fraction": 0.2,
+      "min_frames": 30,
+      "max_internal_gap_fraction": 0.1
+    },
+    "scale_normalization": "median_shoulder_hip_norm_of_resampled_sequence",
+    "minimum_torso_norm": 0.02,
+    "detector_version": "0.10.21",
+    "dimensions": "upright_extractor_image_width_height_required",
+    "task": "standard_vs_explicit_shallow_not_ipf"
+  },
+  "selected_units": 32,
+  "threshold": 0.6,
+  "model_sha256": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e",
+  "experiments": [
+    {
+      "units": 16,
+      "threshold": 0.6,
+      "validation": {
+        "n": 33,
+        "correct": 30,
+        "errors": 3,
+        "uncertain": 0,
+        "shallow": 3,
+        "standard": 30,
+        "false_accepts": 0,
+        "false_rejects": 3,
+        "binary_correct": 30
+      },
+      "validation_balanced_loss": 0.2202683836221695,
+      "selected_epoch": 17,
+      "epochs_run": 29
+    },
+    {
+      "units": 32,
+      "threshold": 0.6,
+      "validation": {
+        "n": 33,
+        "correct": 30,
+        "errors": 2,
+        "uncertain": 1,
+        "shallow": 3,
+        "standard": 30,
+        "false_accepts": 0,
+        "false_rejects": 2,
+        "binary_correct": 30
+      },
+      "validation_balanced_loss": 0.1566896289587021,
+      "selected_epoch": 31,
+      "epochs_run": 43
+    }
+  ],
+  "reload_max_diff": 0.0,
+  "partitions": {
+    "train": {
+      "n": 104,
+      "correct": 104,
+      "errors": 0,
+      "uncertain": 0,
+      "shallow": 14,
+      "standard": 90,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "binary_correct": 104
+    },
+    "validation": {
+      "n": 33,
+      "correct": 30,
+      "errors": 2,
+      "uncertain": 1,
+      "shallow": 3,
+      "standard": 30,
+      "false_accepts": 0,
+      "false_rejects": 2,
+      "binary_correct": 30
+    },
+    "test": {
+      "n": 36,
+      "correct": 31,
+      "errors": 4,
+      "uncertain": 1,
+      "shallow": 5,
+      "standard": 31,
+      "false_accepts": 1,
+      "false_rejects": 3,
+      "binary_correct": 32
+    }
+  },
+  "observations": [
+    {
+      "clip": "ex6_Honza_cam1:12644-12742",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9982342720031738
+    },
+    {
+      "clip": "ex6_Honza_cam1:12763-12862",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9986831545829773
+    },
+    {
+      "clip": "ex6_Honza_cam1:12895-13006",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9983004927635193
+    },
+    {
+      "clip": "ex6_Honza_cam1:13284-13356",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "score": 0.004797449801117182
+    },
+    {
+      "clip": "ex6_Honza_cam1:13660-13764",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9873908162117004
+    },
+    {
+      "clip": "ex6_Honza_cam1:13790-13891",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9987673759460449
+    },
+    {
+      "clip": "ex6_Honza_cam1:14218-14317",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9991167187690735
+    },
+    {
+      "clip": "ex6_Honza_cam1:14355-14457",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9995042085647583
+    },
+    {
+      "clip": "ex6_Honza_cam1:14492-14587",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9991641044616699
+    },
+    {
+      "clip": "ex6_Honza_cam1:14862-14947",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "score": 0.01957000233232975
+    },
+    {
+      "clip": "ex6_Honza_cam1:15291-15381",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9994180202484131
+    },
+    {
+      "clip": "ex6_Honza_cam1:15420-15517",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9992426633834839
+    },
+    {
+      "clip": "ex6_Honza_cam1:15830-15937",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9995949864387512
+    },
+    {
+      "clip": "ex6_Honza_cam1:15967-16066",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9995662569999695
+    },
+    {
+      "clip": "ex6_Honza_cam1:16102-16206",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9992740750312805
+    },
+    {
+      "clip": "ex6_Honza_cam1:16522-16599",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "score": 0.006354086101055145
+    },
+    {
+      "clip": "ex6_Honza_cam1:16957-17054",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9988456964492798
+    },
+    {
+      "clip": "ex6_Honza_cam1:17084-17187",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9993337988853455
+    },
+    {
+      "clip": "ex6_Honza_cam3:1268-1380",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9839277863502502
+    },
+    {
+      "clip": "ex6_Honza_cam3:1402-1518",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.990136981010437
+    },
+    {
+      "clip": "ex6_Honza_cam3:1744-1840",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9909713268280029
+    },
+    {
+      "clip": "ex6_Honza_cam3:177-276",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9911953210830688
+    },
+    {
+      "clip": "ex6_Honza_cam3:1872-1971",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9909142255783081
+    },
+    {
+      "clip": "ex6_Honza_cam3:1995-2101",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9909185171127319
+    },
+    {
+      "clip": "ex6_Honza_cam3:2398-2482",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "score": 0.09192764759063721
+    },
+    {
+      "clip": "ex6_Honza_cam3:2818-2919",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9903426170349121
+    },
+    {
+      "clip": "ex6_Honza_cam3:2944-3054",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9907271862030029
+    },
+    {
+      "clip": "ex6_Honza_cam3:295-398",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9913837909698486
+    },
+    {
+      "clip": "ex6_Honza_cam3:3222-3318",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9860018491744995
+    },
+    {
+      "clip": "ex6_Honza_cam3:3333-3438",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.988602340221405
+    },
+    {
+      "clip": "ex6_Honza_cam3:3458-3554",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.990980327129364
+    },
+    {
+      "clip": "ex6_Honza_cam3:3844-3916",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "score": 0.015353081747889519
+    },
+    {
+      "clip": "ex6_Honza_cam3:4296-4388",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9886733889579773
+    },
+    {
+      "clip": "ex6_Honza_cam3:4406-4514",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9880849719047546
+    },
+    {
+      "clip": "ex6_Honza_cam3:57-168",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "score": 0.9912240505218506
+    },
+    {
+      "clip": "ex6_Honza_cam3:777-873",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "score": 0.031163206323981285
+    },
+    {
+      "clip": "ex6_Mima_cam1:11113-11196",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9991611242294312
+    },
+    {
+      "clip": "ex6_Mima_cam1:11208-11282",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9981006979942322
+    },
+    {
+      "clip": "ex6_Mima_cam1:11293-11372",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9981892704963684
+    },
+    {
+      "clip": "ex6_Mima_cam1:11604-11662",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "score": 0.020805155858397484
+    },
+    {
+      "clip": "ex6_Mima_cam1:11902-11967",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9981657862663269
+    },
+    {
+      "clip": "ex6_Mima_cam1:11985-12076",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9982872605323792
+    },
+    {
+      "clip": "ex6_Mima_cam1:14383-14448",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9989400506019592
+    },
+    {
+      "clip": "ex6_Mima_cam1:14463-14533",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9991874098777771
+    },
+    {
+      "clip": "ex6_Mima_cam1:14547-14622",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9992693066596985
+    },
+    {
+      "clip": "ex6_Mima_cam1:14792-14851",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "score": 0.04575497284531593
+    },
+    {
+      "clip": "ex6_Mima_cam1:15040-15117",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9980388283729553
+    },
+    {
+      "clip": "ex6_Mima_cam1:15128-15199",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9981474876403809
+    },
+    {
+      "clip": "ex6_Mima_cam1:8998-9080",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9993314743041992
+    },
+    {
+      "clip": "ex6_Mima_cam1:9098-9169",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9989672899246216
+    },
+    {
+      "clip": "ex6_Mima_cam1:9187-9264",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9984706044197083
+    },
+    {
+      "clip": "ex6_Mima_cam1:9448-9496",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "score": 0.028228623792529106
+    },
+    {
+      "clip": "ex6_Mima_cam1:9718-9786",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9972327351570129
+    },
+    {
+      "clip": "ex6_Mima_cam1:9808-9877",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9979658126831055
+    },
+    {
+      "clip": "ex6_Mima_cam3:1183-1255",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.973940372467041
+    },
+    {
+      "clip": "ex6_Mima_cam3:1275-1345",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9863520860671997
+    },
+    {
+      "clip": "ex6_Mima_cam3:1364-1440",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9899322986602783
+    },
+    {
+      "clip": "ex6_Mima_cam3:1642-1698",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "score": 0.0395544096827507
+    },
+    {
+      "clip": "ex6_Mima_cam3:180-249",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9889330863952637
+    },
+    {
+      "clip": "ex6_Mima_cam3:1918-1978",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9760057330131531
+    },
+    {
+      "clip": "ex6_Mima_cam3:2010-2078",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9865439534187317
+    },
+    {
+      "clip": "ex6_Mima_cam3:2236-2296",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9879602193832397
+    },
+    {
+      "clip": "ex6_Mima_cam3:2316-2389",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9788987040519714
+    },
+    {
+      "clip": "ex6_Mima_cam3:2410-2485",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9703937768936157
+    },
+    {
+      "clip": "ex6_Mima_cam3:265-337",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9894200563430786
+    },
+    {
+      "clip": "ex6_Mima_cam3:3046-3110",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.6852232217788696
+    },
+    {
+      "clip": "ex6_Mima_cam3:3135-3199",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9583806395530701
+    },
+    {
+      "clip": "ex6_Mima_cam3:552-607",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "score": 0.23914963006973267
+    },
+    {
+      "clip": "ex6_Mima_cam3:76-168",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9902350902557373
+    },
+    {
+      "clip": "ex6_Mima_cam3:842-912",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9889149069786072
+    },
+    {
+      "clip": "ex6_Mima_cam3:924-992",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "score": 0.9868491888046265
+    },
+    {
+      "clip": "ex6_Petra_cam1:11563-11654",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.986952543258667
+    },
+    {
+      "clip": "ex6_Petra_cam1:11676-11768",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9979287385940552
+    },
+    {
+      "clip": "ex6_Petra_cam1:11794-11889",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9989094734191895
+    },
+    {
+      "clip": "ex6_Petra_cam1:12120-12193",
+      "person": "Petra",
+      "split": "train",
+      "label": 0,
+      "score": 0.0050641694106161594
+    },
+    {
+      "clip": "ex6_Petra_cam1:12529-12613",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9968265891075134
+    },
+    {
+      "clip": "ex6_Petra_cam1:12640-12727",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9985721111297607
+    },
+    {
+      "clip": "ex6_Petra_cam1:12928-13012",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9988685846328735
+    },
+    {
+      "clip": "ex6_Petra_cam1:13040-13134",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9982130527496338
+    },
+    {
+      "clip": "ex6_Petra_cam1:13154-13254",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9992522597312927
+    },
+    {
+      "clip": "ex6_Petra_cam1:13489-13551",
+      "person": "Petra",
+      "split": "train",
+      "label": 0,
+      "score": 0.0058902171440422535
+    },
+    {
+      "clip": "ex6_Petra_cam1:13795-13880",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9964867830276489
+    },
+    {
+      "clip": "ex6_Petra_cam1:13909-14002",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9995104074478149
+    },
+    {
+      "clip": "ex6_Petra_cam1:14239-14334",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9992793202400208
+    },
+    {
+      "clip": "ex6_Petra_cam1:14362-14458",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9987000226974487
+    },
+    {
+      "clip": "ex6_Petra_cam1:14485-14580",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9993388056755066
+    },
+    {
+      "clip": "ex6_Petra_cam1:14824-14884",
+      "person": "Petra",
+      "split": "train",
+      "label": 0,
+      "score": 0.005916282534599304
+    },
+    {
+      "clip": "ex6_Petra_cam1:15177-15268",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9981776475906372
+    },
+    {
+      "clip": "ex6_Petra_cam1:15298-15386",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9990092515945435
+    },
+    {
+      "clip": "ex6_Petra_cam3:1006-1096",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9912505149841309
+    },
+    {
+      "clip": "ex6_Petra_cam3:1117-1210",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9917032122612
+    },
+    {
+      "clip": "ex6_Petra_cam3:1603-1687",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.990018367767334
+    },
+    {
+      "clip": "ex6_Petra_cam3:1710-1800",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9894037246704102
+    },
+    {
+      "clip": "ex6_Petra_cam3:1827-1927",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9898247122764587
+    },
+    {
+      "clip": "ex6_Petra_cam3:220-303",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9914278388023376
+    },
+    {
+      "clip": "ex6_Petra_cam3:2503-2593",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9827724099159241
+    },
+    {
+      "clip": "ex6_Petra_cam3:2616-2703",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9902819395065308
+    },
+    {
+      "clip": "ex6_Petra_cam3:2886-2980",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9855028390884399
+    },
+    {
+      "clip": "ex6_Petra_cam3:3002-3096",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9882215857505798
+    },
+    {
+      "clip": "ex6_Petra_cam3:3122-3216",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9870781898498535
+    },
+    {
+      "clip": "ex6_Petra_cam3:337-428",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9905837774276733
+    },
+    {
+      "clip": "ex6_Petra_cam3:3792-3877",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9842095375061035
+    },
+    {
+      "clip": "ex6_Petra_cam3:3901-4000",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.9866499304771423
+    },
+    {
+      "clip": "ex6_Petra_cam3:94-198",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "score": 0.991981029510498
+    },
+    {
+      "clip": "ex6_Terka_cam1:10012-10059",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9969929456710815
+    },
+    {
+      "clip": "ex6_Terka_cam1:10615-10670",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9693261981010437
+    },
+    {
+      "clip": "ex6_Terka_cam1:10688-10747",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9982272982597351
+    },
+    {
+      "clip": "ex6_Terka_cam1:11080-11132",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9973279237747192
+    },
+    {
+      "clip": "ex6_Terka_cam1:11149-11198",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9853441119194031
+    },
+    {
+      "clip": "ex6_Terka_cam1:11210-11262",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9909870028495789
+    },
+    {
+      "clip": "ex6_Terka_cam1:11775-11830",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9991644620895386
+    },
+    {
+      "clip": "ex6_Terka_cam1:11846-11893",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9966028928756714
+    },
+    {
+      "clip": "ex6_Terka_cam1:8884-8943",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9972566962242126
+    },
+    {
+      "clip": "ex6_Terka_cam1:8964-9019",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9528093934059143
+    },
+    {
+      "clip": "ex6_Terka_cam1:9033-9087",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9975606203079224
+    },
+    {
+      "clip": "ex6_Terka_cam1:9321-9367",
+      "person": "Terka",
+      "split": "validation",
+      "label": 0,
+      "score": 0.005144408904016018
+    },
+    {
+      "clip": "ex6_Terka_cam1:9565-9618",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.005377261433750391
+    },
+    {
+      "clip": "ex6_Terka_cam1:9627-9674",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.056806571781635284
+    },
+    {
+      "clip": "ex6_Terka_cam1:9877-9931",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9982681274414062
+    },
+    {
+      "clip": "ex6_Terka_cam1:9942-9997",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9980428218841553
+    },
+    {
+      "clip": "ex6_Terka_cam3:104-160",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9711554646492004
+    },
+    {
+      "clip": "ex6_Terka_cam3:1232-1292",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.5226469039916992
+    },
+    {
+      "clip": "ex6_Terka_cam3:1303-1363",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9885416030883789
+    },
+    {
+      "clip": "ex6_Terka_cam3:1371-1430",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9883878827095032
+    },
+    {
+      "clip": "ex6_Terka_cam3:171-238",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9877070784568787
+    },
+    {
+      "clip": "ex6_Terka_cam3:1936-2001",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9896149635314941
+    },
+    {
+      "clip": "ex6_Terka_cam3:2013-2079",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9899908304214478
+    },
+    {
+      "clip": "ex6_Terka_cam3:2296-2355",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9778228402137756
+    },
+    {
+      "clip": "ex6_Terka_cam3:2361-2424",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9901105761528015
+    },
+    {
+      "clip": "ex6_Terka_cam3:2440-2508",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9873018264770508
+    },
+    {
+      "clip": "ex6_Terka_cam3:2754-2802",
+      "person": "Terka",
+      "split": "validation",
+      "label": 0,
+      "score": 0.010229519568383694
+    },
+    {
+      "clip": "ex6_Terka_cam3:2968-3021",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.988614559173584
+    },
+    {
+      "clip": "ex6_Terka_cam3:3033-3078",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9871140718460083
+    },
+    {
+      "clip": "ex6_Terka_cam3:33-93",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9471291303634644
+    },
+    {
+      "clip": "ex6_Terka_cam3:550-610",
+      "person": "Terka",
+      "split": "validation",
+      "label": 0,
+      "score": 0.00709561537951231
+    },
+    {
+      "clip": "ex6_Terka_cam3:855-930",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9404712915420532
+    },
+    {
+      "clip": "ex6_Terka_cam3:945-1005",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "score": 0.9619961977005005
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10074-10108",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "score": 0.06342647969722748
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10252-10294",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9927298426628113
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10302-10345",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9967190623283386
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10491-10531",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9990418553352356
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10537-10579",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9990426898002625
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10586-10627",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9987749457359314
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10779-10812",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "score": 0.016843650490045547
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10946-10984",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.998798131942749
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10990-11032",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9989383816719055
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9148-9190",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9946708083152771
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9198-9237",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.7006205320358276
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9244-9283",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.989316999912262
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9421-9457",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "score": 0.0054395743645727634
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9596-9639",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.8929445743560791
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9645-9691",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9433520436286926
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9808-9849",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9989489912986755
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9856-9897",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9989264607429504
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9904-9946",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9989721775054932
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1174-1220",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9888795614242554
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1227-1272",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9832404255867004
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1484-1530",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9773110747337341
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1536-1582",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9497367739677429
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1588-1635",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9841921329498291
+    },
+    {
+      "clip": "ex6_Vasil_cam3:166-223",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9895743727684021
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1864-1921",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.953731119632721
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2090-2145",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "score": 0.5099135637283325
+    },
+    {
+      "clip": "ex6_Vasil_cam3:230-294",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9897971153259277
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2475-2526",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9885737895965576
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2533-2578",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9809046387672424
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2752-2800",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.756811797618866
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2814-2860",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.22030964493751526
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2875-2925",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.20800527930259705
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3578-3630",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.06162375584244728
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3639-3694",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.8246957659721375
+    },
+    {
+      "clip": "ex6_Vasil_cam3:801-855",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "score": 0.8364124298095703
+    },
+    {
+      "clip": "ex6_Vasil_cam3:91-154",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "score": 0.9895821809768677
+    }
+  ],
+  "evaluation_scope": "Development/regression only; Vasil already observed, CFRep excluded from all training and model selection",
+  "production_changed": false
+}

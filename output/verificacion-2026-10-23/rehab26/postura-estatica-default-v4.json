@@ -1,0 +1,11 @@
+{
+  "case": "postura-estatica-default-v4",
+  "result": {
+    "status": "No evaluable",
+    "reason": "No se aprecia una bajada y una recuperación completas. Delimita una repetición de pie a pie y revisa el seguimiento.",
+    "reason_code": "incomplete_motion",
+    "competition_valid": null,
+    "experimental": true
+  },
+  "source": "data\\datasets\\rehab26\\probe-clips\\static-pose.mp4"
+}

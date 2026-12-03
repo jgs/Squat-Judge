@@ -1,0 +1,167 @@
+{
+  "records": [
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/Hantuch/BIOM9541-final/Documentation/WhatsApp Video 2025-10-29 at 12.28.23 PM.mp4",
+      "status": "excluded",
+      "reason": "Walking, not squatting"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/Hantuch/BIOM9541-final/Results/Deep_Side.mp4",
+      "status": "excluded",
+      "reason": "OpenSim skeleton render, not original RGB athlete video"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/Hantuch/BIOM9541-final/Results/Shallow_Side.mp4",
+      "status": "excluded",
+      "reason": "OpenSim skeleton render, not original RGB athlete video"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/first-rep.mp4",
+      "status": "unscored_actual_application_check",
+      "reason": "All three conservatively grouped as same lifter/session family; first-rep is a subset of five-squats; no expert depth labels"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/five-squats.mp4",
+      "status": "related_content_not_counted_twice",
+      "reason": "All three conservatively grouped as same lifter/session family; first-rep is a subset of five-squats; no expert depth labels"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/regression-one-squat.mp4",
+      "status": "unscored_actual_application_check",
+      "reason": "All three conservatively grouped as same lifter/session family; first-rep is a subset of five-squats; no expert depth labels"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/mmnasser2000/DepthChecker/data/squatOneRep.mov",
+      "status": "tracking_only",
+      "reason": "Pixel orientation is sideways in decoded frames; no confirmed upright lateral target; no depth inference"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+      "status": "fixed_model_cohort",
+      "reason": "Publisher participant ID, real side video, five cycles; no publisher depth ground truth"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/4921644-hd_1066_1920_25fps.mp4",
+      "status": "tracking_only",
+      "reason": "Rear view, multiple people, edited tutorial or oblique viewpoint; no independent depth labels and not confirmed for depth evaluation"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_6968938566894357765_v3.mp4",
+      "status": "tracking_only",
+      "reason": "Rear view, multiple people, edited tutorial or oblique viewpoint; no independent depth labels and not confirmed for depth evaluation"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_7296248303375633706_v3.mp4",
+      "status": "tracking_only",
+      "reason": "Rear view, multiple people, edited tutorial or oblique viewpoint; no independent depth labels and not confirmed for depth evaluation"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_7409527107392507179_v3.mp4",
+      "status": "tracking_only",
+      "reason": "Rear view, multiple people, edited tutorial or oblique viewpoint; no independent depth labels and not confirmed for depth evaluation"
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_7530268008854408462_v3.mp4",
+      "status": "tracking_only",
+      "reason": "Rear view, multiple people, edited tutorial or oblique viewpoint; no independent depth labels and not confirmed for depth evaluation"
+    }
+  ],
+  "participant_note": "20 publisher participant IDs from a new source. Blurred faces mean no global identity verification; source was not used for training or model selection.",
+  "barbell_note": "One conservatively grouped source, two cycles, not two people.",
+  "rights_note": "Nihar license file is empty; README says terms being finalized. Other sources lack explicit media permission. No training, media redistribution or downloaded code execution."
+}

@@ -1,0 +1,281 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Requisitos y evidencias del proyecto</title><style>*{box-sizing:border-box}body{font:17px/1.7 system-ui,sans-serif;max-width:1080px;margin:auto;padding:36px 28px;color:#24343e;background:#f5f5f2}main{background:white;border:1px solid #d4dbdc;border-radius:7px;padding:32px}h1{font-size:34px;line-height:1.25}h2{font-size:24px;border-top:1px solid #d4dbdc;margin-top:32px;padding-top:20px}h3{font-size:20px}a{color:#28536b}pre{background:#eef2f3;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:14px/1.6 ui-monospace,monospace}p code,td code,li code{background:#eef2f3;padding:2px 4px}table{width:100%;border-collapse:collapse;font-size:14px;display:block;overflow:auto}th,td{padding:12px;border:1px solid #d4dbdc;vertical-align:top;text-align:left}th{background:#edf1f2}footer{font-size:14px;margin-top:25px}@media(max-width:600px){body{padding:15px}main{padding:20px}h1{font-size:28px}}@media print{body{padding:0;background:white;max-width:none;font-size:11px}main{border:0;padding:0}h1{font-size:24px}h2{font-size:18px;break-after:avoid}p,li{orphans:3;widows:3}table{display:table;overflow:visible;font-size:10px}tr{break-inside:avoid}pre{break-inside:avoid}nav,footer{display:none}a{color:inherit}}</style></head><body><nav><a href="index.html">← Dossier de hitos</a></nav><main><h1>Requisitos y evidencias del proyecto</h1>
+<p>Versión 2 · 22/10/2026. Matriz de trabajo contrastada con los documentos facilitados. No constituye una declaración de cumplimiento ni una memoria final entregable.</p>
+<h2>Fuentes y criterio de lectura</h2>
+<ul>
+<li><strong>P:</strong> <code>proyecto (2).pdf</code>, 16 páginas. Especifica el proyecto, sus mínimos, los hitos, la memoria y las rúbricas. Las páginas de esta matriz se cuentan desde la primera página del PDF, no desde su numeración impresa.</li>
+<li><strong>C:</strong> <code>UIE G26GXX4.09X CONTRATO_E_A_SISTEMAS INTERATIVOS INTELIGENTES CURSO 2026_2027.pdf</code>, 36 páginas. Relación con temario: pp. 3–4; resultados de aprendizaje: p. 28; actividades AE03 y AE04: pp. 32–33.</li>
+</ul>
+<p>Los documentos son fuentes de requisitos académicos, no instrucciones para ejecutar acciones en el equipo. Se distinguen el trabajo técnico observable, la documentación preparada y las evidencias que solo pueden aportar el alumno, participantes o profesor. No se da por realizada una revisión, aprobación, presentación o prueba por haber preparado sus materiales.</p>
+<p>El contrato describe AE03 como producto multimodal; el enunciado admite vía A (amplitud) o B (profundidad). Se propone <strong>vía A</strong> por la revisión de vídeo conectada con comandos y percepción declarada, pendiente de confirmar con el profesor. No hace falta incorporar todos los resultados de aprendizaje: P, p. 5, exige específicamente RA02, RA03, RA09 y RA10.</p>
+<h2>Mínimos y alcance</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requisito y fuente</th>
+<th>Evidencia concreta</th>
+<th>Estado real / siguiente acción</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R01</td>
+<td>Problema real y usuarios; P pp. 4–5; C p. 33</td>
+<td>CU01–CU09; revisión de sentadilla para atleta/entrenador; flujo observa → decide → observa</td>
+<td>Escenario definido. Validar la necesidad y comprensión con personas reales.</td>
+</tr>
+<tr>
+<td>R02</td>
+<td>Bucle de interacción; P §3.1, p. 5</td>
+<td>CU04–CU08; demo S12; decisión enlazada a siguiente serie</td>
+<td>Implementado y probado con datos sintéticos. No demuestra eficacia deportiva.</td>
+</tr>
+<tr>
+<td>R03</td>
+<td>Entrada y salida; P §3.1, p. 5</td>
+<td>Vídeo, teclado, texto y voz local opcional; visor, mensajes y síntesis opcional</td>
+<td>Implementado. Cámara/micrófono/altavoz deben probarse en dispositivo objetivo.</td>
+</tr>
+<tr>
+<td>R04</td>
+<td>Modalidad sensorial o generativa; P §3.1, p. 5</td>
+<td>Vídeo y seguimiento OpenCV; cámara y voz opcionales</td>
+<td>Disponible; captura física pendiente de prueba documentada. La animación sintética solo demuestra integración.</td>
+</tr>
+<tr>
+<td>R05</td>
+<td>Tema conocido y aprobado; P §3.1, p. 5; §6.1, p. 8</td>
+<td>Registro docente que debe aportar el alumno</td>
+<td><strong>Pendiente de acreditar.</strong> Un documento preparado no es una aprobación.</td>
+</tr>
+<tr>
+<td>R06</td>
+<td>Ejecución por terceros; P §3.1, p. 5</td>
+<td>README, esqueleto y lanzador aislado; dependencias declaradas</td>
+<td>Arranque local verificado. Falta prueba en otro equipo limpio.</td>
+</tr>
+<tr>
+<td>R07</td>
+<td>Vía A: modalidades que se complementan, con fusión y fallos; P §3.2, p. 5; rúbrica p. 12</td>
+<td>Diagrama de fusión y política de modalidades; CU02/CU06</td>
+<td>Implementación descrita. Confirmar vía y suficiencia con el profesor.</td>
+</tr>
+<tr>
+<td>R08</td>
+<td>Alcance acotado y demo de principio a fin sin arreglar código; P §3.4, p. 6</td>
+<td><a href="05-demostracion.html">Recorrido S12</a>, lanzador, informe de 27 comprobaciones</td>
+<td>Demo sintética y ciclo API/motor verificados; ensayo presencial pendiente.</td>
+</tr>
+<tr>
+<td>R09</td>
+<td>Simulación declarada y consultada si sustituye sensores; P §3.3, p. 6</td>
+<td>Manifest e informe marcan datos sintéticos; escala y dispositivo simulados</td>
+<td>Declarado. Consultar su aceptación para el escenario final. No atribuir estas mediciones a un atleta.</td>
+</tr>
+<tr>
+<td>R10</td>
+<td>Modelos/librerías justificados, integración más allá de una llamada; P §12, pp. 15–16</td>
+<td>Seguimiento con abstención, revisión, fases, contexto, conflicto y decisión humana</td>
+<td>Cubierto técnicamente; el alumno debe explicar y justificar cada elección.</td>
+</tr>
+</tbody></table>
+<h2>Diseño, proceso y entrega</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requisito y fuente</th>
+<th>Material preparado</th>
+<th>Estado real / evidencia pendiente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R11</td>
+<td>Wireframes de casos principales; P §6.3, p. 9</td>
+<td>W01–W08, incluidas preferencias y guía</td>
+<td>Reconstrucción actual. No acredita realización en S04.</td>
+</tr>
+<tr>
+<td>R12</td>
+<td>Casos descritos, flujo y secuencia de la demo; P §6.3.1, p. 9</td>
+<td>Casos con precondiciones, errores y criterios; catálogo ampliado de diagramas</td>
+<td>Actualizados al comportamiento observado; revisar con el profesor.</td>
+</tr>
+<tr>
+<td>R13</td>
+<td>Versión inicial y final, cambios justificados; P §6.3.1 y §7, pp. 9–10</td>
+<td>Copia previa conservada y registro de cambios v2</td>
+<td>Conservación verificable a partir de esta conversación. No hay versión histórica anterior acreditada.</td>
+</tr>
+<tr>
+<td>R14</td>
+<td>Seguimiento continuo y feedback; P §6.2, pp. 8–9; C p. 33</td>
+<td>Plantilla de revisiones y cambios</td>
+<td>Completar con fechas y comentarios reales; no rellenar retrospectivamente sin evidencia.</td>
+</tr>
+<tr>
+<td>R15</td>
+<td>Esqueleto ejecutable; P §6.3, p. 9</td>
+<td>Prototipo independiente S09</td>
+<td>Verificado en navegador y API. Creado ahora, no snapshot histórico de S09.</td>
+</tr>
+<tr>
+<td>R16</td>
+<td>Prueba con usuarios; P §6.3 y §7.2, pp. 9 y 11</td>
+<td>Protocolo y registros vacíos</td>
+<td><strong>Pendiente:</strong> al menos tres personas ajenas al grupo, excluido el profesor, sesiones de 10–15 minutos.</td>
+</tr>
+<tr>
+<td>R17</td>
+<td>Tarea sin instrucciones de operación, observar sin ayudar; P §7.2, p. 11</td>
+<td>Objetivos de tarea separados del recorrido técnico S12</td>
+<td>Ejecutar, observar y registrar éxito, errores y cualquier ayuda. No usar el tutorial de botones como prueba sin instrucciones.</td>
+</tr>
+<tr>
+<td>R18</td>
+<td>Hallazgos traducidos en mejoras; P rúbrica, p. 13</td>
+<td>Tabla hallazgo → cambio → evidencia → nueva prueba</td>
+<td>Pendiente de hallazgos reales; no atribuir las mejoras actuales a usuarios no evaluados.</td>
+</tr>
+<tr>
+<td>R19</td>
+<td>Memoria de 2000–5000 palabras y apartados obligatorios; P §7.1, p. 10</td>
+<td>Lista de apartados y evidencias por reunir</td>
+<td><strong>Pendiente de redacción y autoría del alumno.</strong> El dossier técnico no sustituye la memoria.</td>
+</tr>
+<tr>
+<td>R20</td>
+<td>Código, artefactos y documentación de ejecución; P §7 y §11, pp. 10 y 15</td>
+<td>README, dependencias, fuentes, instrucciones y prueba de reproducción</td>
+<td>Revisar contenido del paquete final y verificar otro equipo. Declarar entornos/pesos opcionales.</td>
+</tr>
+<tr>
+<td>R21</td>
+<td>Entrega y calendario; P §6 y §11, pp. 8 y 15</td>
+<td>Lista de comprobación final</td>
+<td>Según el PDF: 4 de diciembre de 2026 a las 23:59, repositorio del campus; enlace GitHub o ZIP admitidos. Confirmar anuncios vigentes del profesor.</td>
+</tr>
+<tr>
+<td>R22</td>
+<td>Exposición y defensa individual; P §8.2 y §9, pp. 14–15; C p. 33</td>
+<td>Lista de comprobación de demo y preguntas de comprensión</td>
+<td>Preparación y ensayo reales pendientes. El tiempo final lo comunica el profesor; 10–15 minutos es referencia, no duración garantizada.</td>
+</tr>
+</tbody></table>
+<h2>Accesibilidad, datos y autoría</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requisito y fuente</th>
+<th>Evidencia o tratamiento</th>
+<th>Estado real / siguiente acción</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R23</td>
+<td>Accesibilidad y límites conscientes; P §7.1, p. 10; rúbrica p. 13</td>
+<td>Teclado, etiquetas, texto mayor, contraste, guía y alternativa al audio</td>
+<td>Implementado, no certificado. Falta comprobar zoom, foco, lector de pantalla y tareas con personas.</td>
+</tr>
+<tr>
+<td>R24</td>
+<td>Grabación solo de adultos con consentimiento explícito; P §4, p. 6</td>
+<td>Protocolo de evaluación y registro separado de autorización</td>
+<td>Pendiente para cualquier grabación real. Dar alternativa con clip sintético; no recolectar identidad innecesaria.</td>
+</tr>
+<tr>
+<td>R25</td>
+<td>Datos sensibles sin exposición a terceros que entrenen con ellos; P §4, p. 6</td>
+<td>Procesamiento local, fallback textual, modelo de datos y límites documentados</td>
+<td>No se usan APIs externas para estos vídeos/audio. No garantiza anonimato ni cifrado del disco. Revisar exportaciones antes de compartir.</td>
+</tr>
+<tr>
+<td>R26</td>
+<td>Incertidumbre y fallos visibles; P §4 y rúbrica, pp. 6 y 12</td>
+<td>Propuestas sin validar, abstención, errores y revisión humana</td>
+<td>Cubierto; no convertir correlación de textura en probabilidad semántica ni resultado experimental en certificación.</td>
+</tr>
+<tr>
+<td>R27</td>
+<td>Reparto real del trabajo en parejas; P §7.1/§9, pp. 10 y 15</td>
+<td>Plantilla de contribuciones con referencia a evidencias</td>
+<td>Pendiente de completar por cada integrante; no inventar nombres ni porcentajes.</td>
+</tr>
+<tr>
+<td>R28</td>
+<td>Reutilización de trabajo previo; P FAQ, p. 16</td>
+<td>Historial previo y referencias declaradas en README</td>
+<td><strong>Pendiente de permiso docente:</strong> distinguir proyecto anterior de aportación evaluable para SII.</td>
+</tr>
+<tr>
+<td>R29</td>
+<td>Restricción de uso de IA; P §6.3.1 y §10, pp. 9 y 15</td>
+<td>Procedencia explícita de este material de asistencia</td>
+<td>El enunciado restringe diseños con herramientas IA y reserva código/textos entregados al alumnado. <strong>Este material generado con asistencia no acredita cumplimiento de esa norma.</strong> Aclarar con el profesor su uso permitido; no presentarlo como autoría propia sin más.</td>
+</tr>
+</tbody></table>
+<h2>Relación con resultados de aprendizaje</h2>
+<table>
+<thead>
+<tr>
+<th>RA</th>
+<th>Aportación del proyecto</th>
+<th>Límite de la evidencia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>RA01</td>
+<td>Elección de controles tradicionales y alternativas; diseño de la revisión</td>
+<td>No sustituye explicación teórica e histórica por el alumno.</td>
+</tr>
+<tr>
+<td>RA02, obligatorio en el proyecto</td>
+<td>Modalidades compartiendo contexto, conflicto y degradación explícitos</td>
+<td>Justificación en memoria y exposición pendiente.</td>
+</tr>
+<tr>
+<td>RA03, obligatorio</td>
+<td>Arquitectura, secuencias, datos y componentes reales</td>
+<td>El alumno debe defender las decisiones; el diagrama por sí solo no lo acredita.</td>
+</tr>
+<tr>
+<td>RA04</td>
+<td>OpenCV para trayectoria y controles de abstención</td>
+<td>No es reconocimiento emocional ni detección semántica garantizada de barra.</td>
+</tr>
+<tr>
+<td>RA05</td>
+<td>Gramática de comandos y reconocimiento local opcional</td>
+<td>No conversación abierta; compatibilidad y ruido pendientes.</td>
+</tr>
+<tr>
+<td>RA06</td>
+<td>No abordado: no hay XR</td>
+<td>No se añade una experiencia ficticia para marcar todos los RA. El enunciado no exige todos.</td>
+</tr>
+<tr>
+<td>RA07</td>
+<td>Preferencias declaradas y guía según estado de tarea</td>
+<td>Adaptación explícita, sin inferir emociones ni capacidades.</td>
+</tr>
+<tr>
+<td>RA08</td>
+<td>Síntesis local y herramientas de procesamiento visual</td>
+<td>Prueba real de voz pendiente en el dispositivo objetivo.</td>
+</tr>
+<tr>
+<td>RA09, obligatorio</td>
+<td>Accesibilidad, pruebas técnicas y protocolo de usuarios</td>
+<td><strong>No completo:</strong> faltan usuarios reales y análisis de resultados.</td>
+</tr>
+<tr>
+<td>RA10, obligatorio</td>
+<td>Aplicación integrada y materiales técnicos</td>
+<td><strong>No completo como entrega:</strong> faltan memoria, revisión y demás evidencias académicas.</td>
+</tr>
+</tbody></table>
+<h2>Rúbricas que deben mantenerse separadas</h2>
+<p>P pp. 12–13: AE03 pondera seguimiento 15 %, diseño 20 %, implementación/interacción 25 %, evaluación/accesibilidad/ética 15 %, calidad/reproducibilidad 15 % y documentación/memoria 10 %. Estas son ponderaciones internas de la rúbrica; AE03 pesa el 15 % de la asignatura.</p>
+<p>P p. 14: AE04 pondera claridad 15 %, fundamentación 20 %, demo 30 %, preguntas 25 % y tiempo/reparto 10 %. AE04 pesa el 10 % de la asignatura. No se han calculado notas ni predicho una calificación.</p>
+<p>Las pruebas parciales, foros, tutorías, formularios de calidad y portafolio del contrato son actividades de la asignatura, no funcionalidades que deba incorporar esta aplicación. Tampoco se dan por completadas al actualizar el proyecto.</p>
+</main><footer>Fuente editable: <a href="06-requisitos.md">06-requisitos.md</a> · Versión documental del 22/10/2026</footer></body></html>

@@ -1,0 +1,2580 @@
+{
+  "scope": "Counter events use unchanged application logic. Interval diagnostics bypass counter to isolate depth errors; side selected by visible YOLO observations, not labels.",
+  "cases": [
+    {
+      "case_id": "pedro-Caso-08",
+      "counter_count": 0,
+      "counter_last_phase": "ascending",
+      "events": [],
+      "diagnostic_request": "pedro-Caso-08:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-11",
+      "counter_count": 0,
+      "counter_last_phase": "bottom",
+      "events": [],
+      "diagnostic_request": "pedro-Caso-11:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-09",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "pedro-Caso-09:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-01",
+      "counter_count": 1,
+      "counter_last_phase": "standing",
+      "events": [
+        {
+          "request_id": "pedro-Caso-01:counter:1",
+          "seconds": 7.449999999999993,
+          "rep": 1
+        }
+      ],
+      "diagnostic_request": "pedro-Caso-01:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-05",
+      "counter_count": 1,
+      "counter_last_phase": "standing",
+      "events": [
+        {
+          "request_id": "pedro-Caso-05:counter:1",
+          "seconds": 8.240999999999993,
+          "rep": 1
+        }
+      ],
+      "diagnostic_request": "pedro-Caso-05:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-03",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "pedro-Caso-03:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-10",
+      "counter_count": 1,
+      "counter_last_phase": "standing",
+      "events": [
+        {
+          "request_id": "pedro-Caso-10:counter:1",
+          "seconds": 7.7669999999999915,
+          "rep": 1
+        }
+      ],
+      "diagnostic_request": "pedro-Caso-10:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-06",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "pedro-Caso-06:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-04",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "pedro-Caso-04:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-07",
+      "counter_count": 1,
+      "counter_last_phase": "standing",
+      "events": [
+        {
+          "request_id": "pedro-Caso-07:counter:1",
+          "seconds": 11.69999999999999,
+          "rep": 1
+        }
+      ],
+      "diagnostic_request": "pedro-Caso-07:interval:0"
+    },
+    {
+      "case_id": "pedro-Caso-02",
+      "counter_count": 1,
+      "counter_last_phase": "standing",
+      "events": [
+        {
+          "request_id": "pedro-Caso-02:counter:1",
+          "seconds": 3.3000000000000003,
+          "rep": 1
+        }
+      ],
+      "diagnostic_request": "pedro-Caso-02:interval:0"
+    },
+    {
+      "case_id": "rehab-00",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-00:interval:0"
+    },
+    {
+      "case_id": "rehab-01",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-01:interval:0"
+    },
+    {
+      "case_id": "rehab-02",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-02:interval:0"
+    },
+    {
+      "case_id": "rehab-03",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-03:interval:0"
+    },
+    {
+      "case_id": "rehab-04",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-04:interval:0"
+    },
+    {
+      "case_id": "rehab-05",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-05:interval:0"
+    },
+    {
+      "case_id": "rehab-06",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-06:interval:0"
+    },
+    {
+      "case_id": "rehab-07",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-07:interval:0"
+    },
+    {
+      "case_id": "rehab-08",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-08:interval:0"
+    },
+    {
+      "case_id": "rehab-09",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-09:interval:0"
+    },
+    {
+      "case_id": "rehab-10",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-10:interval:0"
+    },
+    {
+      "case_id": "rehab-11",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-11:interval:0"
+    },
+    {
+      "case_id": "rehab-12",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-12:interval:0"
+    },
+    {
+      "case_id": "rehab-13",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-13:interval:0"
+    },
+    {
+      "case_id": "rehab-14",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-14:interval:0"
+    },
+    {
+      "case_id": "rehab-15",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-15:interval:0"
+    },
+    {
+      "case_id": "rehab-16",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-16:interval:0"
+    },
+    {
+      "case_id": "rehab-17",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-17:interval:0"
+    },
+    {
+      "case_id": "rehab-18",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-18:interval:0"
+    },
+    {
+      "case_id": "rehab-19",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-19:interval:0"
+    },
+    {
+      "case_id": "rehab-20",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-20:interval:0"
+    },
+    {
+      "case_id": "rehab-21",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-21:interval:0"
+    },
+    {
+      "case_id": "rehab-22",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-22:interval:0"
+    },
+    {
+      "case_id": "rehab-23",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-23:interval:0"
+    },
+    {
+      "case_id": "rehab-24",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-24:interval:0"
+    },
+    {
+      "case_id": "rehab-25",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-25:interval:0"
+    },
+    {
+      "case_id": "rehab-26",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-26:interval:0"
+    },
+    {
+      "case_id": "rehab-27",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-27:interval:0"
+    },
+    {
+      "case_id": "rehab-28",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-28:interval:0"
+    },
+    {
+      "case_id": "rehab-29",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-29:interval:0"
+    },
+    {
+      "case_id": "rehab-30",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-30:interval:0"
+    },
+    {
+      "case_id": "rehab-31",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-31:interval:0"
+    },
+    {
+      "case_id": "rehab-32",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-32:interval:0"
+    },
+    {
+      "case_id": "rehab-33",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-33:interval:0"
+    },
+    {
+      "case_id": "rehab-34",
+      "counter_count": 0,
+      "counter_last_phase": "standing",
+      "events": [],
+      "diagnostic_request": "rehab-34:interval:0"
+    },
+    {
+      "case_id": "rehab-35",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-35:interval:0"
+    },
+    {
+      "case_id": "rehab-36",
+      "counter_count": 0,
+      "counter_last_phase": "waiting",
+      "events": [],
+      "diagnostic_request": "rehab-36:interval:0"
+    }
+  ],
+  "requests": [
+    {
+      "request_id": "pedro-Caso-08:interval:0",
+      "case_id": "pedro-Caso-08",
+      "side": "right",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-010.jpg",
+          "seconds": 1.148,
+          "width": 341,
+          "height": 640,
+          "sha256": "064f86caaa30593dbc8396cea3e24a70977cd4cb6fb550d0494bc7efd6ea59c8"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-011.jpg",
+          "seconds": 1.248,
+          "width": 341,
+          "height": 640,
+          "sha256": "2ef6aa24a2e413523ece4a39eb34ccd9538d63e78dc1bc8e228801c05e2cbe63"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-012.jpg",
+          "seconds": 1.348,
+          "width": 341,
+          "height": 640,
+          "sha256": "12fbaa85ee6c7959e82ee278679077a6e0d1e47ae50d29618b71803325917a6f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-013.jpg",
+          "seconds": 1.448,
+          "width": 341,
+          "height": 640,
+          "sha256": "93524ee93e0096074a96f2fa285187298422ce6d806b67e298e827bf06a656d0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-014.jpg",
+          "seconds": 1.548,
+          "width": 341,
+          "height": 640,
+          "sha256": "c646ec8b1ba333075c1de322c5d75471d4ca76d62d7b12814c50b21c422482fa"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-11:interval:0",
+      "case_id": "pedro-Caso-11",
+      "side": "left",
+      "kind": "interval",
+      "window": null
+    },
+    {
+      "request_id": "pedro-Caso-09:interval:0",
+      "case_id": "pedro-Caso-09",
+      "side": "left",
+      "kind": "interval",
+      "window": null
+    },
+    {
+      "request_id": "pedro-Caso-01:counter:1",
+      "case_id": "pedro-Caso-01",
+      "side": "left",
+      "kind": "counter",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-009.jpg",
+          "seconds": 6.349999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "a2a1a30b34e2f1254da461ee3d44965bdc1c070ca6f765daef7edb0452f49add"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-010.jpg",
+          "seconds": 6.449999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "43ff973d9841f9049347c310622ba2c8dec960a83537daa935d6ee2d9c8386ce"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-011.jpg",
+          "seconds": 6.549999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "b95a8643f4e64f8b8cbc66a01a16d6b561d73169331a264282099d9c3288f73b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-012.jpg",
+          "seconds": 6.649999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "622bdfd4b0070410fa38abbd04846e60239438687686141163bc185f88b497dd"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-013.jpg",
+          "seconds": 6.749999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "159d5fcbda3012f4175ee8f7de537553422e4c72a6c02e488e5a3396fb1b88d9"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-01:interval:0",
+      "case_id": "pedro-Caso-01",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-009.jpg",
+          "seconds": 6.349999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "a2a1a30b34e2f1254da461ee3d44965bdc1c070ca6f765daef7edb0452f49add"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-010.jpg",
+          "seconds": 6.449999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "43ff973d9841f9049347c310622ba2c8dec960a83537daa935d6ee2d9c8386ce"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-011.jpg",
+          "seconds": 6.549999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "b95a8643f4e64f8b8cbc66a01a16d6b561d73169331a264282099d9c3288f73b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-012.jpg",
+          "seconds": 6.649999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "622bdfd4b0070410fa38abbd04846e60239438687686141163bc185f88b497dd"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-013.jpg",
+          "seconds": 6.749999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "159d5fcbda3012f4175ee8f7de537553422e4c72a6c02e488e5a3396fb1b88d9"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-05:counter:1",
+      "case_id": "pedro-Caso-05",
+      "side": "left",
+      "kind": "counter",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-011.jpg",
+          "seconds": 6.940999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "dcbc7e2f4f3a74a54b35b25568a111d2b962b72b0ff7c41d7a4b9eca6d575933"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-012.jpg",
+          "seconds": 7.040999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "db8596a9268a7be0eaeccd523e7870d8f46c13d76856a3b99c210bac307a097e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-013.jpg",
+          "seconds": 7.140999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "7f27e01e91cb883c61c596c419aaf26fb3c783ebceeceb4adb1c090c395f0a8f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-014.jpg",
+          "seconds": 7.240999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "6cdb569df35212b0aa62fca3a5fd02d8e9fe7e55a9b07a5d3124ced7c1469a3e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-015.jpg",
+          "seconds": 7.340999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "7e3cd5326bb49aba579370ec0ac5a3c1ecbf2efa66b133dbf844f4497f991702"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-05:interval:0",
+      "case_id": "pedro-Caso-05",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-011.jpg",
+          "seconds": 6.940999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "dcbc7e2f4f3a74a54b35b25568a111d2b962b72b0ff7c41d7a4b9eca6d575933"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-012.jpg",
+          "seconds": 7.040999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "db8596a9268a7be0eaeccd523e7870d8f46c13d76856a3b99c210bac307a097e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-013.jpg",
+          "seconds": 7.140999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "7f27e01e91cb883c61c596c419aaf26fb3c783ebceeceb4adb1c090c395f0a8f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-014.jpg",
+          "seconds": 7.240999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "6cdb569df35212b0aa62fca3a5fd02d8e9fe7e55a9b07a5d3124ced7c1469a3e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-015.jpg",
+          "seconds": 7.340999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "7e3cd5326bb49aba579370ec0ac5a3c1ecbf2efa66b133dbf844f4497f991702"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-03:interval:0",
+      "case_id": "pedro-Caso-03",
+      "side": "right",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-010.jpg",
+          "seconds": 7.533999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "fbcfac08eebd6a8daede834c104245bf51cdf166ec3f40e70c4654c5ad58afa4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-011.jpg",
+          "seconds": 7.633999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "d4b26370f476653c4ecc31949073b0b0f6933ee936289e72d039530cc12f3892"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-012.jpg",
+          "seconds": 7.7339999999999955,
+          "width": 640,
+          "height": 361,
+          "sha256": "6129304644513ac57d6bea33b22faff9f08a220a408075662ef0bd3ff9efe29f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-013.jpg",
+          "seconds": 7.833999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "f8fd582193d1a5b9a4639237174eb829decb8d5ffd050229b4018efbfd92228e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-014.jpg",
+          "seconds": 7.933999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "64bab6f6f4c9427f3e8e0a4f85ab115ffac21d39fa575e448fdb0867e0663cb2"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-10:counter:1",
+      "case_id": "pedro-Caso-10",
+      "side": "left",
+      "kind": "counter",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-013.jpg",
+          "seconds": 6.566999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "1a049976e0b5864c1fbf07f96dfcfa422fc11642f6f17a63fb0dbf51d42343ea"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-014.jpg",
+          "seconds": 6.666999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "be0154270a619acd327121492a6d95ffa31e1049a6baf983ae0171aea4de1ede"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-015.jpg",
+          "seconds": 6.766999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "85ed9f565fe4034d1e2ac60286f33b31b76ee7145c37bbbf5ce04bffadc542ba"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-016.jpg",
+          "seconds": 6.866999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "f102f9a851da89bd1a525f9b9f724fed9e5636489a53603068bf782ed439d108"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-017.jpg",
+          "seconds": 6.966999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "c030374cac7bfa873a1cfe8bd4b7381d87323dfbd0bf960d79afed57eed199d4"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-10:interval:0",
+      "case_id": "pedro-Caso-10",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-013.jpg",
+          "seconds": 6.566999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "1a049976e0b5864c1fbf07f96dfcfa422fc11642f6f17a63fb0dbf51d42343ea"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-014.jpg",
+          "seconds": 6.666999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "be0154270a619acd327121492a6d95ffa31e1049a6baf983ae0171aea4de1ede"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-015.jpg",
+          "seconds": 6.766999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "85ed9f565fe4034d1e2ac60286f33b31b76ee7145c37bbbf5ce04bffadc542ba"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-016.jpg",
+          "seconds": 6.866999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "f102f9a851da89bd1a525f9b9f724fed9e5636489a53603068bf782ed439d108"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-017.jpg",
+          "seconds": 6.966999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "c030374cac7bfa873a1cfe8bd4b7381d87323dfbd0bf960d79afed57eed199d4"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-06:interval:0",
+      "case_id": "pedro-Caso-06",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-016.jpg",
+          "seconds": 9.467999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "8dfca491bc813d81ccfd26b6ccbb62cb952fb0867f6869e12f3bafa9f726563e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-017.jpg",
+          "seconds": 9.567999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "911e1c3130ccbd1d977d3329673d9fb553d416919926efc31739ae19318b0c95"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-018.jpg",
+          "seconds": 9.667999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "3af118ab228dd03a8079ac3247724b9bbae78602cf2fa175a373b95ec3bc5fac"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-019.jpg",
+          "seconds": 9.767999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "44aa38feca313003b5ee81cdfac34ddebcc9c21bc72f198e30016d6bfccdd221"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-020.jpg",
+          "seconds": 9.867999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "d96f891d704a45a32f587b99c5f903c63ee46d05e584b6ccca62aef5c6d61176"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-04:interval:0",
+      "case_id": "pedro-Caso-04",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-009.jpg",
+          "seconds": 6.782999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "ae7f86955f81b5a0c94120a3520c24db78091be23124f3f91b4df66ae9e46c8c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-010.jpg",
+          "seconds": 6.8829999999999965,
+          "width": 640,
+          "height": 361,
+          "sha256": "56592dfd6c4209833760bc07bba020f105236e206358523b47f5072d360cb3ab"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-011.jpg",
+          "seconds": 6.982999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "c62f57a9d127b4f290abe9020847de6ac2cb9e7a44f6517a42c3949b2e96cdaf"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-012.jpg",
+          "seconds": 7.082999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "df61cf2d7e66a6204a26aa8869276d5e071c129090777c767895d5cbf60d2a76"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-013.jpg",
+          "seconds": 7.182999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "3d417c3b977638c09f5d375dc726c6d5462807bef54de8ed55af70fa99bef4e0"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-07:counter:1",
+      "case_id": "pedro-Caso-07",
+      "side": "left",
+      "kind": "counter",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-017.jpg",
+          "seconds": 10.499999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "320328bac363e6521815468c9371d34c7268e0ecf735c0d662eee86c7b6fe374"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-018.jpg",
+          "seconds": 10.599999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "d4e2d38c034abfad064e583d45f0630535cfb4b71513db1b427bdd2453782618"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-019.jpg",
+          "seconds": 10.699999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "527b48e3a4032c0e1cc375aace01a71f3da46b25f0560f0d84227ff3f00cbd83"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-020.jpg",
+          "seconds": 10.799999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "40ef845156eb9b2e57b6342092ef58405f424ea9f1300688d2211b1602a11368"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-021.jpg",
+          "seconds": 10.899999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "55bebddaae6bcf96deeb518575b953ceccf54dbc9fc3c39b49ac823598f7f4ae"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-07:interval:0",
+      "case_id": "pedro-Caso-07",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-017.jpg",
+          "seconds": 10.499999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "320328bac363e6521815468c9371d34c7268e0ecf735c0d662eee86c7b6fe374"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-018.jpg",
+          "seconds": 10.599999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "d4e2d38c034abfad064e583d45f0630535cfb4b71513db1b427bdd2453782618"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-019.jpg",
+          "seconds": 10.699999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "527b48e3a4032c0e1cc375aace01a71f3da46b25f0560f0d84227ff3f00cbd83"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-020.jpg",
+          "seconds": 10.799999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "40ef845156eb9b2e57b6342092ef58405f424ea9f1300688d2211b1602a11368"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-021.jpg",
+          "seconds": 10.899999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "55bebddaae6bcf96deeb518575b953ceccf54dbc9fc3c39b49ac823598f7f4ae"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-02:counter:1",
+      "case_id": "pedro-Caso-02",
+      "side": "left",
+      "kind": "counter",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-018.jpg",
+          "seconds": 1.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "a9f6a03fa8af7cbe7ba2f17c3b191f205f97ebca61d972fb9447f50bb6f8f88f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-019.jpg",
+          "seconds": 1.9000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "69958ad6ac5e04bfc52848b832c86c0f91492512cd950125cc51fda383c0cce8"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-020.jpg",
+          "seconds": 2,
+          "width": 360,
+          "height": 640,
+          "sha256": "e2945ae2d8bad6b2ce52a3f3b50cd3dcb47e68374f5bfa6e45a300fd84333ce6"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-021.jpg",
+          "seconds": 2.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "2c75176a33c0581f5543a7e5a9162e42dedf08ee712e3a5b40bc95384cdee988"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-022.jpg",
+          "seconds": 2.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "bf2692ee505136605503d79e9ae301ef73d989fe29e3e91073b67256b7b1fa80"
+        }
+      ]
+    },
+    {
+      "request_id": "pedro-Caso-02:interval:0",
+      "case_id": "pedro-Caso-02",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-018.jpg",
+          "seconds": 1.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "a9f6a03fa8af7cbe7ba2f17c3b191f205f97ebca61d972fb9447f50bb6f8f88f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-019.jpg",
+          "seconds": 1.9000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "69958ad6ac5e04bfc52848b832c86c0f91492512cd950125cc51fda383c0cce8"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-020.jpg",
+          "seconds": 2,
+          "width": 360,
+          "height": 640,
+          "sha256": "e2945ae2d8bad6b2ce52a3f3b50cd3dcb47e68374f5bfa6e45a300fd84333ce6"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-021.jpg",
+          "seconds": 2.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "2c75176a33c0581f5543a7e5a9162e42dedf08ee712e3a5b40bc95384cdee988"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-022.jpg",
+          "seconds": 2.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "bf2692ee505136605503d79e9ae301ef73d989fe29e3e91073b67256b7b1fa80"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-00:interval:0",
+      "case_id": "rehab-00",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-00-009.jpg",
+          "seconds": 3.933333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "a9f31911c5dcb4ddceca1a159166da44ed657c860997d1b4be9637b8e0e3cc7d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-00-010.jpg",
+          "seconds": 4.033333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "ebbe363d62cb358e4b84a6568357ad85868e1586088dde28c9679410c44154cd"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-00-011.jpg",
+          "seconds": 4.133333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "308c0e446723c8e26b08c42953607bfae0fd0c43d6dfa063e6f80aa3a917423c"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-00-012.jpg",
+          "seconds": 4.233333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "04fe73ee803e138b63b60bbfd4af14e3e40a47a9b5f68aea1dde8c606fbb1cfe"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-00-013.jpg",
+          "seconds": 4.333333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "25484d6035422208fa033dcfc8fe45fb3884dd44922e055e17da1b271690cac6"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-01:interval:0",
+      "case_id": "rehab-01",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-01-007.jpg",
+          "seconds": 6.233333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "4176b7a2db7ab2410ccbb1683596a63dc9e948a2ae29741858cf53aeb63a6e9a"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-01-008.jpg",
+          "seconds": 6.333333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "da810a55b83b8938ddfb085e51e8957cf1fa72635f976d78337d7f1ffa909447"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-01-009.jpg",
+          "seconds": 6.433333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "55ece820892ca361e3760105ae61151cf2be78e6c60a2846975e7dcebaf21db7"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-01-010.jpg",
+          "seconds": 6.533333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "9b19fea9e2e51c61e5d45b3d53a85a23b41f4d6a8a2c4b91ced1f85af086772e"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-01-011.jpg",
+          "seconds": 6.633333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "84179f3c3e4b6cf53796590180f8a91971b03da694be8e5e1ace1dbbe8f0eb31"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-02:interval:0",
+      "case_id": "rehab-02",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-02-008.jpg",
+          "seconds": 8.466666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "91303a12be136ab38e0900b398042b7f53beb6a7aa6225e4e39d4da337c2146c"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-02-009.jpg",
+          "seconds": 8.566666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "e5674da4e54aea26effd50093874241911c0ce77edcb81d46e212555a309fc62"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-02-010.jpg",
+          "seconds": 8.666666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "729566ec407c906f3c331646e5cf8492d17f11565a27d74f610ca2db35ee8478"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-02-011.jpg",
+          "seconds": 8.766666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "14c1a477ec12c4e70c0abf060a6c0286f800e2e9e2a9b93c25cf1d823bfc4b35"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-02-012.jpg",
+          "seconds": 8.866666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "bb1fad08977b0f0e829ada49e24e0bd2affe46588f5aadd8a743fca60f35a016"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-03:interval:0",
+      "case_id": "rehab-03",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-03-006.jpg",
+          "seconds": 27.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "2825bc0f6d5ec76d68b6b803b93084f84415b1971bcb9f042753a0b3b2c2a07e"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-03-007.jpg",
+          "seconds": 27.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "debe7b86d40b906b7a6cbad8e3e19189256e26b95ade27c660fea53ccd713d86"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-03-008.jpg",
+          "seconds": 27.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "593c0d65a4215f08d2fa3699cb0c864445e92a75e5b40b3b04388640d948a985"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-03-009.jpg",
+          "seconds": 27.599999999999998,
+          "width": 360,
+          "height": 640,
+          "sha256": "288f66c07633bae5fb59e207b8eaa4bd3c06b597276354eba73894116e0598cf"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-03-010.jpg",
+          "seconds": 27.7,
+          "width": 360,
+          "height": 640,
+          "sha256": "165d40088b225b975f8c74be13fbc3a1b6e4c791c9b3279ecfe5979af73ea478"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-04:interval:0",
+      "case_id": "rehab-04",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-04-005.jpg",
+          "seconds": 39.63333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "a7ef711954878b7c3780c9acf8bf7d055d44d3fae07714e0675f87d7ceaa0037"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-04-006.jpg",
+          "seconds": 39.733333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "e6f0dd7a915f891cb6c057737e67e1429c9b3be03507e32a51717738c9b547ee"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-04-007.jpg",
+          "seconds": 39.833333333333336,
+          "width": 360,
+          "height": 640,
+          "sha256": "b7ca3b97b0b567219e75c395979715544f40b38bfa88fc204be9ea9a2c7d75ba"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-04-008.jpg",
+          "seconds": 39.93333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "abb5bf41edb667e717cddec069ec28e459bdc0c45666b330b71ea276027e06e3"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-04-009.jpg",
+          "seconds": 40.03333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "dffc7bbb74a7f3e87ffb99a1d1a60b68bedb742da54e9f4a3b8667c54a545ed1"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-05:interval:0",
+      "case_id": "rehab-05",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-05-004.jpg",
+          "seconds": 41.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "c3fe37adf70cf157027d41792c1ba9b6e5274b40e6db83e9c58211665c0d6676"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-05-005.jpg",
+          "seconds": 41.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "f36c2c9566184a1e434fccbddbfd28503f78bca46d9a72a70efdc74413b0a7cb"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-05-006.jpg",
+          "seconds": 41.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "bb671e2f7009a0f66964356cd35a7b361496f12358b935f860b9fee9e3f78aaf"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-05-007.jpg",
+          "seconds": 41.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "65e4b3612d2a8233a883fe76681b40e6de05eb03c20214c11512bb7d3d66a220"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-05-008.jpg",
+          "seconds": 41.7,
+          "width": 360,
+          "height": 640,
+          "sha256": "53a7c07a1d7cbc7a40ec8fe6f97a86f37e008ded45bd4e86407c4fc86526f977"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-06:interval:0",
+      "case_id": "rehab-06",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-06-005.jpg",
+          "seconds": 49.96666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "9f304992a23f0fb4e1a3c2a71e15e603454d115b538327df550c56a06caeab58"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-06-006.jpg",
+          "seconds": 50.06666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "6c9a88189499c1b5fc47f0345c66b09f20b8619c3155c682417125267fbabcd6"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-06-007.jpg",
+          "seconds": 50.166666666666664,
+          "width": 360,
+          "height": 640,
+          "sha256": "3f1f6bd5cefd0037b58c8e95aeef9e3b563226b7f3d433fbdf289f452dac58b6"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-06-008.jpg",
+          "seconds": 50.266666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "a7a86378c211591ecc8ef4a7a477fddbcdacdc751aae2bafdfc60e86c3bad172"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-06-009.jpg",
+          "seconds": 50.36666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "9e0d004ed4230a09e432f2701615e8fccfd47a1c5a25be4e148823b6c76633b3"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-07:interval:0",
+      "case_id": "rehab-07",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-07-004.jpg",
+          "seconds": 51.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "45051f5f022612943e442f8a4809d8040681a66a8b5342878e7e8cbc6bba1745"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-07-005.jpg",
+          "seconds": 51.699999999999996,
+          "width": 360,
+          "height": 640,
+          "sha256": "6dc96cd3ab031ee03db83e9e3ad5a1a5ccf85e5c28ebb36eee549122bd5529c2"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-07-006.jpg",
+          "seconds": 51.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "b77a30869ad68b8377e51c710b139ea95da08faf28cfe4f914a14f64258e9e42"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-07-007.jpg",
+          "seconds": 51.9,
+          "width": 360,
+          "height": 640,
+          "sha256": "f56c3ef3be6052e7d640ef246b9d73766a12186c7b8d1b6c7abbaed535b4defb"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-07-008.jpg",
+          "seconds": 52,
+          "width": 360,
+          "height": 640,
+          "sha256": "82c8e238c458e7b434f1ae9e82fe1700a15d5e1dcebbf754220bd8c9e70a232a"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-08:interval:0",
+      "case_id": "rehab-08",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-08-005.jpg",
+          "seconds": 53.43333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "a3a7b13db53d83873272959a5ebaf4552e71035bc6361a69f5c7cf9a40b3aa64"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-08-006.jpg",
+          "seconds": 53.53333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "b4a58a29bb37b20705c314bba039589780224b828f23e7adec7c5c73665253c2"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-08-007.jpg",
+          "seconds": 53.63333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "98ddf29e99fcef0fe1a1c0dc578a99ce62834ec37dd4f0527c2f9c5b89e438de"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-08-008.jpg",
+          "seconds": 53.733333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "4261cff7bd62f92bf601f2058bc1ad91818a21a9c9f71cee0c63607a23cdfab3"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-08-009.jpg",
+          "seconds": 53.833333333333336,
+          "width": 360,
+          "height": 640,
+          "sha256": "04a0102a772f712896e1a328e50416615432b088b21808ee7474ef003f19acba"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-09:interval:0",
+      "case_id": "rehab-09",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-09-006.jpg",
+          "seconds": 62.733333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "199900fef2b29ac7ca959d1bcdefa8a9e5b7dfa1a533cdbf4b2ef2dcae2b93a4"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-09-007.jpg",
+          "seconds": 62.833333333333336,
+          "width": 360,
+          "height": 640,
+          "sha256": "7b14e1ceab9f5b92db8bcc2d062ec2b6e0f308d97b4f08d89763239d3612a81d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-09-008.jpg",
+          "seconds": 62.93333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "d0984ba09454569a88e8de216adb19e89d6ea2f6b1ecce057e61e1ad58479fa0"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-09-009.jpg",
+          "seconds": 63.03333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "1b26515333f8e9ef427ed9e010ee74e4670281cafbd47554c5f5600d13b684b0"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-09-010.jpg",
+          "seconds": 63.13333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "6bfb31fa942cf62e32f625418faa1b84f4450d270a198269d8b9cfed314005bd"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-10:interval:0",
+      "case_id": "rehab-10",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-10-006.jpg",
+          "seconds": 70.26666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "a3d5f4704ee3c29934e001ac6c120cbefcf258882d59b1730c9125f189d07cc5"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-10-007.jpg",
+          "seconds": 70.36666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "2f75d3899e10049e0ba5a6b0ec7f3c0549f041ee53715314edeef8a4c21dec06"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-10-008.jpg",
+          "seconds": 70.46666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "f5d5636f02d18b421ef90c3155c921bb97f454fb69611a5bcea881061d4f4495"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-10-009.jpg",
+          "seconds": 70.56666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "9a1c21322812540d9d226777accc50d695b8d40026c037efebdcc9c2b4ef851f"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-10-010.jpg",
+          "seconds": 70.66666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "430f77dc803d7c10e0cae7c5d83c559772d96a1093a4195c3e80bb109b025f92"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-11:interval:0",
+      "case_id": "rehab-11",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-11-006.jpg",
+          "seconds": 83.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "23e0636fdfa8284aa95351d028b12a865160de7cb7bf4750420212c6629916f7"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-11-007.jpg",
+          "seconds": 83.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "0a9c9bc53187b294a788a15d765257c4a710a5c4e061ce18c76e583855ab8679"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-11-008.jpg",
+          "seconds": 83.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "22acbf3e43692beaeb47ebf25e8e824205ccebb1a7e3862471bcfbf6c0764f30"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-11-009.jpg",
+          "seconds": 83.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "276779e99821cc71c33cae85244030fb19d42c0dd55a0c37c4e3ca500df2e1e0"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-11-010.jpg",
+          "seconds": 83.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "1a9d02a6c438b720972ac99dc2c81b0fb9e0004662ed1cd2e1bb036ed64ac0e1"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-12:interval:0",
+      "case_id": "rehab-12",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-12-004.jpg",
+          "seconds": 84.83333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "98f3b09ef2a397d97ef747936d0f8ef0286d2f03c80e1e394e94187aa578bf3c"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-12-005.jpg",
+          "seconds": 84.93333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "41bdf540180aa513919c2563b03b124f7d8d8d380579c9488f0731e6b780e662"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-12-006.jpg",
+          "seconds": 85.03333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "159bc7e8910052d73bf53d46840989bf096a9701b59f98724f565039726ff28a"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-12-007.jpg",
+          "seconds": 85.13333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "338fe998ccb4a844a67899b3a18d5205d4ccde7fb7aaf4ea8bdf2285c3f03f65"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-12-008.jpg",
+          "seconds": 85.23333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "fad5cde1f97fe23c44c200d2a9f86a221e27c0e92b08d319191abe578b70a80f"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-13:interval:0",
+      "case_id": "rehab-13",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-13-005.jpg",
+          "seconds": 92.23333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "aea3f5b6717031d1f03c622ebcc60eebaf02068ef36c40405fad1d365aa1456c"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-13-006.jpg",
+          "seconds": 92.33333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "84e7ef9a07db7d65ef8289f4dde20c8103ca522ac53baff20466c2ebec272a88"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-13-007.jpg",
+          "seconds": 92.43333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "66a4915a328beb663d94e63ea83e3e8f30303b3d687f07b2901985e2c7b10593"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-13-008.jpg",
+          "seconds": 92.53333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "f815992caa5ee6bbcee24d8805d455f3789c49605d04cd5525f2a65882cbb543"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-13-009.jpg",
+          "seconds": 92.63333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "f263a68213e6f4c64acd081a8c02e5bbcf960c62f8a2ddc04f2e15ccb484b0a1"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-14:interval:0",
+      "case_id": "rehab-14",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-14-005.jpg",
+          "seconds": 94.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "755bf7d52fb536c0d2f30315956b439777bf4e81b2c4d3454e4d3064a041754a"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-14-006.jpg",
+          "seconds": 94.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "ca383a57490235048611f37f2a5b9738e3889a2b61456abeed2701b17abf85da"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-14-007.jpg",
+          "seconds": 94.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "e717855f41bc20e1f78b7981259859b689d72752f065e0432458ba54f27bd1ff"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-14-008.jpg",
+          "seconds": 94.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "124565a2687dc66084c237d372bf36fd4bd57a413f3a0b1922689854d39d2980"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-14-009.jpg",
+          "seconds": 94.7,
+          "width": 360,
+          "height": 640,
+          "sha256": "9e61994e49e6074127da9ee55524b7a26172ba323f79eba5938c177aa0a5e737"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-15:interval:0",
+      "case_id": "rehab-15",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-15-005.jpg",
+          "seconds": 96.33333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "c68b63825e587339ed0d0955521d3911c21678b7a03775335397db2c47d1effd"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-15-006.jpg",
+          "seconds": 96.43333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "225ad8150e4f48882f74563aadbe012eb7262ed17dc31b0aef32435a892ad186"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-15-007.jpg",
+          "seconds": 96.53333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "f51ade4634e8aafb19b1004a10377df51795158116b0bb1aa50bc109bbbcc757"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-15-008.jpg",
+          "seconds": 96.63333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "197442edcfb8093fcfac74562c761dc8ca94f40ce8b6791030ce709b255d43a7"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-15-009.jpg",
+          "seconds": 96.73333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "4511fddb9e9b2f2724715cc592a888ac919da22320ff268bc13c393eb3482288"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-16:interval:0",
+      "case_id": "rehab-16",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-16-004.jpg",
+          "seconds": 105.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "3b15b0deefc8db8d0d1e1d76eaa6c43abc7f95ed1ed3cceb4fb15f140e14ea85"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-16-005.jpg",
+          "seconds": 105.39999999999999,
+          "width": 360,
+          "height": 640,
+          "sha256": "175ed07f971f1545455133bf8e11648a8bf224bfbebc68f30ee6c15d795d8d20"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-16-006.jpg",
+          "seconds": 105.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "f50d37f8e5fd59d96c386188f61b3763658131a72b8250e9c7e0adc49b2d568f"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-16-007.jpg",
+          "seconds": 105.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "70edcf3b95f766c67a577a677ca1b2ea1388669dfd32b16f2bd4170395967dd0"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-16-008.jpg",
+          "seconds": 105.7,
+          "width": 360,
+          "height": 640,
+          "sha256": "55a4b5acda22455a76a8649f4254fc2a608e4537bb27c9eb07dcbf5aadadf593"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-17:interval:0",
+      "case_id": "rehab-17",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-17-005.jpg",
+          "seconds": 119.76666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "68e9abbf7ddc41a89c8d72ad22c7e6a53981cf9a34e3531a5f012a46288509dd"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-17-006.jpg",
+          "seconds": 119.86666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "e16a285bc8ae1ff860b34b8dcd53ee3e514bbd08775f0b2f597b2a5df425a7d9"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-17-007.jpg",
+          "seconds": 119.96666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "c6d466cb5acbaa17bd0ea54e4ddeaac86834e6642eb1494ff34eb0c856fb8c9d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-17-008.jpg",
+          "seconds": 120.06666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "215cabcb77d3e002111f9168973490f999e7534309c966435bcdc9cbf895fedf"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-17-009.jpg",
+          "seconds": 120.16666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "842fa082fbad7db251a74e951c685a8d81fc8e63b9c00f5ad71926ec6d70281f"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-18:interval:0",
+      "case_id": "rehab-18",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-18-006.jpg",
+          "seconds": 121.89999999999999,
+          "width": 360,
+          "height": 640,
+          "sha256": "9690787f21050274af44fd3e6fb4148973be088c9b822af54838d5ae09f67571"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-18-007.jpg",
+          "seconds": 122,
+          "width": 360,
+          "height": 640,
+          "sha256": "a7b7d57629efe760c04d8361d79cf516732a111251df28e1ad27d88ffb0ebabe"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-18-008.jpg",
+          "seconds": 122.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "9f6efaf1906aeaadc4a442a9c5392197c9bf4a9f1d2e04098635c0473a3e1078"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-18-009.jpg",
+          "seconds": 122.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "7e783e4d50ab6b460f65afa13a07eea8d7b9f6ab37b0696b058650c71ed326f3"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-18-010.jpg",
+          "seconds": 122.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "c7b5ead93fd448878b921d40a8a37c85fd11dddfb95e4b1ea0064179ed2bacf6"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-19:interval:0",
+      "case_id": "rehab-19",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-19-005.jpg",
+          "seconds": 305.43333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "a78e986fa89bb5a7724cb660f8d0fc5669565156016777cf9af02ed5e0e4b808"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-19-006.jpg",
+          "seconds": 305.5333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "bb71a01286c4c6a885a8b09a40c2bc942c1bc9037b398510fcea5fd2bb595a7d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-19-007.jpg",
+          "seconds": 305.6333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "184b3c1a421e55fefe736512db1285805394850b9e345f906979549e1fd10605"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-19-008.jpg",
+          "seconds": 305.73333333333335,
+          "width": 360,
+          "height": 640,
+          "sha256": "d831c3f9be76145aec72e42286de7e3ee54cf640b1351e75f6a32e2aa9aab203"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-19-009.jpg",
+          "seconds": 305.8333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "377c74afe825a063a8a5299ddfba878e44bf01ed5b37a2ff4294ee9871816d23"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-20:interval:0",
+      "case_id": "rehab-20",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-20-004.jpg",
+          "seconds": 307,
+          "width": 360,
+          "height": 640,
+          "sha256": "b107cfd5df84e576cbf228ab43485d378c00b562dcb1d690baff6ee300dfb332"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-20-005.jpg",
+          "seconds": 307.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "7856aa9fa395e8c2c2036618c6f9ab6ef526e239dbbccb4a83d5089ccc3d8e1d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-20-006.jpg",
+          "seconds": 307.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "f6b1109873bb0cbaf8b9427e11fa0ed9d90befac29b5d32308decfb3184104d7"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-20-007.jpg",
+          "seconds": 307.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "28becaf266f292d74819655fb42033c4d2c886f257ff003f83d02eaa8a9be7ad"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-20-008.jpg",
+          "seconds": 307.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "078834d45f57877ec092d966264714e8868162462c33103cd28dd72f77d4f4c7"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-21:interval:0",
+      "case_id": "rehab-21",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-21-003.jpg",
+          "seconds": 308.43333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "9d42eff332a5c3a6b2010c1fe68cd734d19f3ed395de4a5422d0cf7b4fcaa4a6"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-21-004.jpg",
+          "seconds": 308.5333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "666888464f57f25856c24428e2a006377c5db30ec99d563851a1cfebc29bcbeb"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-21-005.jpg",
+          "seconds": 308.6333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "4916c82ddbe9cfd7087d57873924d28b79a068afca127bdff3463bd2efda315b"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-21-006.jpg",
+          "seconds": 308.73333333333335,
+          "width": 360,
+          "height": 640,
+          "sha256": "0b1677fdba5d71402ec43176e9d0721b27368eadeefc4b56126841d3772da569"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-21-007.jpg",
+          "seconds": 308.8333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "b7ccea35c276331602bf7ec96846a3a01af842bd4da206d48c5b9af02a0e1888"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-22:interval:0",
+      "case_id": "rehab-22",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-22-002.jpg",
+          "seconds": 314.23333333333335,
+          "width": 360,
+          "height": 640,
+          "sha256": "5786325cfd870f170820bec2f935e95613cdd248212c0482960ac80c306baf70"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-22-003.jpg",
+          "seconds": 314.3333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "585ff6c90d7ba5b3809d4fa015d83a8de09ee496eb28f34acc1a1d688b0f40b7"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-22-004.jpg",
+          "seconds": 314.43333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "d04c6496514f0148f0f58dcbd78e9e65d4401c23c69b50dbda3f476d1089cafb"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-22-005.jpg",
+          "seconds": 314.5333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "a673f27bde98a4032f1d221d65a998847828da9be0cbb70b498afc32c9252f7d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-22-006.jpg",
+          "seconds": 314.6333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "97423cdefe996593ecbe88bb567c0ba69512d0b1eaf80bebc96eec07ef3c5aed"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-23:interval:0",
+      "case_id": "rehab-23",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-23-004.jpg",
+          "seconds": 320.26666666666665,
+          "width": 360,
+          "height": 640,
+          "sha256": "99b92afe6ee073c094844811d2339811d422996d396751321a960b2fa409d55b"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-23-005.jpg",
+          "seconds": 320.3666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "ada3fc0467da5b00a11ef49ee40e78ec5e4bbfc71c98071b09602cbdf353cb72"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-23-006.jpg",
+          "seconds": 320.46666666666664,
+          "width": 360,
+          "height": 640,
+          "sha256": "f173a5b3bd294f5395c77bde35fce4d754712fba28ae7f2dfd6aab694ce8db4f"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-23-007.jpg",
+          "seconds": 320.56666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "4977925688c92cea30044ededb5b105c78d3e2f7beb37844d2f5bed7bc2754ed"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-23-008.jpg",
+          "seconds": 320.6666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "9be634d452f0416fdee44ad991c0c447e4e80f49496f85bdb3009f3af50f79a7"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-24:interval:0",
+      "case_id": "rehab-24",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-24-005.jpg",
+          "seconds": 322,
+          "width": 360,
+          "height": 640,
+          "sha256": "78f1b20a0cf79b69e559e43784bbd382fc92f93e8286b2d0ae970c3850c461a4"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-24-006.jpg",
+          "seconds": 322.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "5af7343199de22941d144c25eceb5dbd218bb56e21477725bfc922152fc64ded"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-24-007.jpg",
+          "seconds": 322.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "49ec2c7d0bcc50337bb92a3ddf40e9f050e46c591fcd2d5d783968f55ad4bb6a"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-24-008.jpg",
+          "seconds": 322.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "68815eadaf5b6fdfb59f314db68e77126ce13ffee1f567580b49f0b9ad5483ac"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-24-009.jpg",
+          "seconds": 322.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "2d69bbe58ecb2fce872106a31867b33c443fb57ab59d7cb990220dce79b4b891"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-25:interval:0",
+      "case_id": "rehab-25",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-25-004.jpg",
+          "seconds": 327.3333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "77bd7c97f9a74d6430eff2ad84edab837b8315954e9751f49a73a38a6e595a98"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-25-005.jpg",
+          "seconds": 327.43333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "59318224a732acc8f78bbb21e97368aa99c3e623f9b80dc3686b240725d5e864"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-25-006.jpg",
+          "seconds": 327.5333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "ea168d8fd420916e9c43d2e7aeb31b3ef44432554027131aa785a94a1bfb7c04"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-25-007.jpg",
+          "seconds": 327.6333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "1fd54c479ccc6b2715a884085433ad6e814a2825bcd984778538a8d6b104f02d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-25-008.jpg",
+          "seconds": 327.73333333333335,
+          "width": 360,
+          "height": 640,
+          "sha256": "0b3f5ca6da5bcf2ae5e4f1de588f6514b59e9a98b381403f32ea787118d8144b"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-26:interval:0",
+      "case_id": "rehab-26",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-26-004.jpg",
+          "seconds": 328.93333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "3266e105d779cd0e5a008544337ed16c27f87dc982833c9d83325b3ad39999e7"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-26-005.jpg",
+          "seconds": 329.0333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "eaa1daa1716f7f4b570986c60fc90a9e69ea461310f1f42fc0dc80ce104ed4d2"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-26-006.jpg",
+          "seconds": 329.1333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "75c40f0e171540f3529599f667efe1e0ed92b936cd53f4911052ef402105e45f"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-26-007.jpg",
+          "seconds": 329.23333333333335,
+          "width": 360,
+          "height": 640,
+          "sha256": "527a3116458330edccc9223cc45d3eefb82c6ce4e7722b2406dd6bec196ce35f"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-26-008.jpg",
+          "seconds": 329.3333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "3b47f70c1d74e3a13c20d900006a8cde2009d114ea4da5fff86e44759fc49550"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-27:interval:0",
+      "case_id": "rehab-27",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-27-004.jpg",
+          "seconds": 330.5333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "4b1d442f006bef3b1279c858a0e2382629d4034158519703e0dc92528f15ec24"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-27-005.jpg",
+          "seconds": 330.6333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "fb3372b3af8a5f8eea320208b5086f9d341a2d006bd5605723973a202142a052"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-27-006.jpg",
+          "seconds": 330.73333333333335,
+          "width": 360,
+          "height": 640,
+          "sha256": "99563681ab9f61b660deeab4cd8d33de4990823717973643611adb9fb0a32b3a"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-27-007.jpg",
+          "seconds": 330.8333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "8e8c82ab5e2018b0d7ea2c66466429184212ca75cfdff1b51fc190427fefbbb6"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-27-008.jpg",
+          "seconds": 330.93333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "956b74261624b57737bb501aba3e40c7ddb2c522c6845f01c7fdec7d6632abe6"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-28:interval:0",
+      "case_id": "rehab-28",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-28-003.jpg",
+          "seconds": 336.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "326bbf4c801dead236677eca8b67217362384984e6c2ea175df10bc1ff7f1f64"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-28-004.jpg",
+          "seconds": 336.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "623a594854ef1b926296ce7b2476f26c3c7a0ea7fa0924fca5323e12f9257c12"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-28-005.jpg",
+          "seconds": 336.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "780be745a9c412720b12b1a17fb09a93df1612377bc45f5e5c9e0b045f8a6e31"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-28-006.jpg",
+          "seconds": 336.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "9ce4667c37593d04cc486b61a765c0ed5681859b167036e32cc7870849038320"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-28-007.jpg",
+          "seconds": 336.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "c83f563764ee6744b81aac7a252dd3c7510fd8358acf38ad12d8d1070b17cc03"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-29:interval:0",
+      "case_id": "rehab-29",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-29-003.jpg",
+          "seconds": 342.0333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "2cf0bb0dc59defe882c8f9dbedcb181da2c3f726d6a87cf466e937a38421f9d9"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-29-004.jpg",
+          "seconds": 342.1333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "bca8e2dd718f668ce875b6253c60fa65c94a4dad61812fc763b10b8ce39ea53b"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-29-005.jpg",
+          "seconds": 342.23333333333335,
+          "width": 360,
+          "height": 640,
+          "sha256": "b6f3501e1c1718a0542e3e6de965e6c226610c4c2ac166f388a4ba517338b34d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-29-006.jpg",
+          "seconds": 342.3333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "9824fed6b0d867c2edef154f178ad57c86c804834e7e1e997faf8a9c3914e1d3"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-29-007.jpg",
+          "seconds": 342.43333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "29be7fbb1caf54b070d2ce77c224a6588d18060c29d04047454d5954ccac9ddd"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-30:interval:0",
+      "case_id": "rehab-30",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-30-004.jpg",
+          "seconds": 343.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "50f602d7ced40753e8aa04399327ae5d765bce4b25e391ac51a3992eaef1e1a3"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-30-005.jpg",
+          "seconds": 343.9,
+          "width": 360,
+          "height": 640,
+          "sha256": "fbacfd1a7b91444c6565604c74a81bc5003a08c49a7e1cce0e3d3c9461b864ba"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-30-006.jpg",
+          "seconds": 344,
+          "width": 360,
+          "height": 640,
+          "sha256": "3d54f123b1f6eb0ed956cf77bbcc3b9c485d5bacd45090c177e1c3dc14528f3f"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-30-007.jpg",
+          "seconds": 344.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "e4c823f683e871d2a7322ce0ea22532925866e34a1f16ac8e218b7ed60079cc3"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-30-008.jpg",
+          "seconds": 344.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "80a63445df8d6d7ce71303dd4b3b4096dbc8e119b743106248b84152ab713dad"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-31:interval:0",
+      "case_id": "rehab-31",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-31-004.jpg",
+          "seconds": 350.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "f806df6dcd84da751ebfc5476789fef489cbb6764bb89dae23b81cfae5373de1"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-31-005.jpg",
+          "seconds": 350.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "48d99552ca71000faf15825d6022497ddcb71c151f4df3b6bd889769a082e107"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-31-006.jpg",
+          "seconds": 350.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "a61cef3bc4b66ea737e56e9a24f0479beb6ddf3b77567fdcdd645ba6e7a6189f"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-31-007.jpg",
+          "seconds": 350.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "ed600eea5dafb597e35e4efca4bf0880647d23f08bad8c9da7c329098cc5a6fc"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-31-008.jpg",
+          "seconds": 350.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "fae2924dfda114a19f628c64f56b86a3f839a364c1099ae561b5f8d13e3fa3df"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-32:interval:0",
+      "case_id": "rehab-32",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-32-004.jpg",
+          "seconds": 351.6333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "b1a5914794c7615bfc3ea6684c7401083359e4359913c029e8fd0e6d900deb19"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-32-005.jpg",
+          "seconds": 351.73333333333335,
+          "width": 360,
+          "height": 640,
+          "sha256": "4b009288857326ac70f67aff36177169b37ef57aa4f95dd685c1a1ef08cf5bff"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-32-006.jpg",
+          "seconds": 351.8333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "18922fad6b1d16cf4fa3278934984a042a34f48a78f88bda63ec9cd0b3ba9533"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-32-007.jpg",
+          "seconds": 351.93333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "21e0573f05a4624dd56ccfb3d0a52667e2e9e8eef9c175def6a200a4eefcf6da"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-32-008.jpg",
+          "seconds": 352.0333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "bd711a3e1f9561d612dfe16b053318688d6cd13b4ad5bb387e688436a68b9123"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-33:interval:0",
+      "case_id": "rehab-33",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-33-003.jpg",
+          "seconds": 353.1666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "6e7dcca8af7db474d1b665f4941ab632a03c47376d448c4fe1d1d272cb51edec"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-33-004.jpg",
+          "seconds": 353.26666666666665,
+          "width": 360,
+          "height": 640,
+          "sha256": "395bbd45641913e2f6fc1f2f24e136046c3ab13d15eeea333a478f0fab9b1968"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-33-005.jpg",
+          "seconds": 353.3666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "a5f7d08ce2ff88bb97375f34ea196a5824841e30267301087783fe01d1ab0733"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-33-006.jpg",
+          "seconds": 353.46666666666664,
+          "width": 360,
+          "height": 640,
+          "sha256": "71113c2f865250b257dc3aa46cc8a6f2209f7ad32a22dd0a1ab3a777ceee578f"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-33-007.jpg",
+          "seconds": 353.56666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "fab5c57b1dbc539032cbb3be96be026e62409fb2d3bacf465ebf62694c91d7c3"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-34:interval:0",
+      "case_id": "rehab-34",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-34-002.jpg",
+          "seconds": 359.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "b13f93517b5a482b11832f13fa8cd0a2536c3aa9acfa05b318a1082c4ae5a78f"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-34-003.jpg",
+          "seconds": 359.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "9735e33d0ba4f21d67e437e049d630b043abb1695149b9212883b4b36c9c1609"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-34-004.jpg",
+          "seconds": 359.7,
+          "width": 360,
+          "height": 640,
+          "sha256": "310231e8d3fe3828e715612e8d07747bd698d8b2c56961b7ad83a7ece206ab57"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-34-005.jpg",
+          "seconds": 359.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "62b86631c875f2afa5a8a116b98bb3214f7430e533539a392f3434a7010ee98d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-34-006.jpg",
+          "seconds": 359.9,
+          "width": 360,
+          "height": 640,
+          "sha256": "b5871e7ce0ef2a44dc68ec9166bfa18bc8215074342aba03506c65ab57c190e2"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-35:interval:0",
+      "case_id": "rehab-35",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-35-003.jpg",
+          "seconds": 365.1666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "0b7def41a66e06643b56f3c92dee2657f47d962fe384cc55d497af8d2082f952"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-35-004.jpg",
+          "seconds": 365.26666666666665,
+          "width": 360,
+          "height": 640,
+          "sha256": "3693f4b4c84c1996a8f088eec172c83e614f0690e93e50b0473e69f5fab60941"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-35-005.jpg",
+          "seconds": 365.3666666666667,
+          "width": 360,
+          "height": 640,
+          "sha256": "8b393f3980388eaaad852a3ab29b1811a850def6339f16597832ca6eaeb7b0be"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-35-006.jpg",
+          "seconds": 365.46666666666664,
+          "width": 360,
+          "height": 640,
+          "sha256": "387676462056dba0509dd1ee8f15e91449726c5972a594b55acb58dc2bd81c9d"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-35-007.jpg",
+          "seconds": 365.56666666666666,
+          "width": 360,
+          "height": 640,
+          "sha256": "0a448e207416f353992a8bad8702d65b4863cb122703f4c1ec7042a3e00b347a"
+        }
+      ]
+    },
+    {
+      "request_id": "rehab-36:interval:0",
+      "case_id": "rehab-36",
+      "side": "left",
+      "kind": "interval",
+      "window": [
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-36-004.jpg",
+          "seconds": 366.73333333333335,
+          "width": 360,
+          "height": 640,
+          "sha256": "bc7f8c7beb5b192b95c9ef941a6130feb3a8f449e6997849add7855d479f2113"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-36-005.jpg",
+          "seconds": 366.8333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "beaeabc408525b369f2fc8b35d06cca478ee37b4d6cf6237b41e50ff464754a8"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-36-006.jpg",
+          "seconds": 366.93333333333334,
+          "width": 360,
+          "height": 640,
+          "sha256": "777154b69ac94be015e1fc4d649075611bb004ba3e1612bbcbac1b7fe09e1972"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-36-007.jpg",
+          "seconds": 367.0333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "4f130b87c9ee8640720e9efc555ef8f386b09577b8b74abef3be945418984490"
+        },
+        {
+          "file": "data\\runtime\\depth-replay-20261108\\rehab-36-008.jpg",
+          "seconds": 367.1333333333333,
+          "width": 360,
+          "height": 640,
+          "sha256": "e6ee9accaef7fca8c81253d2ad6359f4b0b10d231a0e9458777a2b5f2aa80c34"
+        }
+      ]
+    }
+  ]
+}

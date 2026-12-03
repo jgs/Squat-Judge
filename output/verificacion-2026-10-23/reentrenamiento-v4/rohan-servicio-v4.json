@@ -1,0 +1,36 @@
+{
+  "status": "Resultado experimental; revisión humana necesaria",
+  "competition_valid": null,
+  "experimental": true,
+  "label": "Compatible con la clase «válida» del conjunto local",
+  "score_valid": 0.9996103644371033,
+  "threshold": 0.6,
+  "quality": {
+    "frames": 108,
+    "usable_frames": 108,
+    "missing_fraction": 0.0,
+    "visible_side": "right",
+    "time_source": "video_timestamps",
+    "torso_scale": 0.16780444979667664,
+    "scale_normalized": true
+  },
+  "extraction": {
+    "extractor_protocol_version": 2,
+    "opencv_version": "4.11.0",
+    "mediapipe_version": "0.10.21",
+    "orientation_applied": true,
+    "rotation_degrees": 0,
+    "upright_size": [
+      608,
+      1080
+    ]
+  },
+  "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+  "athlete_disjoint": false,
+  "reason": "Sin validación por atleta ni revisión independiente de etiquetas; no certifica profundidad IPF.",
+  "interval": {
+    "start": 8.5,
+    "end": 12.1
+  },
+  "retained_video": false
+}

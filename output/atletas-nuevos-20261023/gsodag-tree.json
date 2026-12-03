@@ -1,0 +1,759 @@
+{
+  "sha": "a274f2f144e63c4f00414ae1727a4fbdfa962c36",
+  "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/a274f2f144e63c4f00414ae1727a4fbdfa962c36",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f72e36112e9c44e16890c66362978b50d99e969",
+      "size": 1365,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/8f72e36112e9c44e16890c66362978b50d99e969"
+    },
+    {
+      "path": ".idea",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bf1cb3869468dd1ccc15740ab829062abab641aa",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/bf1cb3869468dd1ccc15740ab829062abab641aa"
+    },
+    {
+      "path": ".idea/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13566b81b018ad684f3a35fee301741b2734c8f4",
+      "size": 176,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/13566b81b018ad684f3a35fee301741b2734c8f4"
+    },
+    {
+      "path": ".idea/SquatDepth.iml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8c7bf1a5255d41a5accca931eef4299a8725e48",
+      "size": 671,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/b8c7bf1a5255d41a5accca931eef4299a8725e48"
+    },
+    {
+      "path": ".idea/inspectionProfiles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "97824ec9b0149e48c91dce4fee530335b327c686",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/97824ec9b0149e48c91dce4fee530335b327c686"
+    },
+    {
+      "path": ".idea/inspectionProfiles/profiles_settings.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "105ce2da2d6447d11dfe32bfb846c3d5b199fc99",
+      "size": 174,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/105ce2da2d6447d11dfe32bfb846c3d5b199fc99"
+    },
+    {
+      "path": ".idea/misc.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b0a40e0b7c63d9ac614afbd16dc2db73213184e",
+      "size": 305,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/6b0a40e0b7c63d9ac614afbd16dc2db73213184e"
+    },
+    {
+      "path": ".idea/modules.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d402adf6577903ca33d0cc908d29925e2507387",
+      "size": 272,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/8d402adf6577903ca33d0cc908d29925e2507387"
+    },
+    {
+      "path": ".idea/vcs.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35eb1ddfbbc029bcab630581847471d7f238ec53",
+      "size": 167,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/35eb1ddfbbc029bcab630581847471d7f238ec53"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66bb426ffe6ec9f5d829fccff91afcf9f2d16810",
+      "size": 1458,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/66bb426ffe6ec9f5d829fccff91afcf9f2d16810"
+    },
+    {
+      "path": "backend",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5730084009b085a879d16ed13ea1f178ecdfc31a",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/5730084009b085a879d16ed13ea1f178ecdfc31a"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "563b8a40bf8d93e7a847da9de9fce6118bdd2429",
+      "size": 2844,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/563b8a40bf8d93e7a847da9de9fce6118bdd2429"
+    },
+    {
+      "path": "backend/squatAI",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7989938f8b468fa0125ebfde76ca7b3817a3c883",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/7989938f8b468fa0125ebfde76ca7b3817a3c883"
+    },
+    {
+      "path": "backend/squatAI/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33dde858d7db242826c2f372c2271c0f9537e74b",
+      "size": 46,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/33dde858d7db242826c2f372c2271c0f9537e74b"
+    },
+    {
+      "path": "backend/squatAI/accuracy_results.pickle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92c3c883eb886f2267599fa700ed581f787db7f2",
+      "size": 5,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/92c3c883eb886f2267599fa700ed581f787db7f2"
+    },
+    {
+      "path": "backend/squatAI/analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fdf9a77fa599c2e0c48bd9b0176c52adf82c2a0",
+      "size": 95,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/6fdf9a77fa599c2e0c48bd9b0176c52adf82c2a0"
+    },
+    {
+      "path": "backend/squatAI/backend - Shortcut.lnk",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c09093c96d124fe6a88bb6dd2ce63f172829d4a7",
+      "size": 1430,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/c09093c96d124fe6a88bb6dd2ce63f172829d4a7"
+    },
+    {
+      "path": "backend/squatAI/backend",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "870326634693eae26851db4643ca11aea37ce16f",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/870326634693eae26851db4643ca11aea37ce16f"
+    },
+    {
+      "path": "backend/squatAI/backend/accuracy_results.pickle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92c3c883eb886f2267599fa700ed581f787db7f2",
+      "size": 5,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/92c3c883eb886f2267599fa700ed581f787db7f2"
+    },
+    {
+      "path": "backend/squatAI/backend/main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c53e1ef66ec5b37aadd555f6272566610f2e389f",
+      "size": 6753,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/c53e1ef66ec5b37aadd555f6272566610f2e389f"
+    },
+    {
+      "path": "backend/squatAI/backend/results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "62d5365650b9b2b71bf3cbc8ecb4817f2b52019b",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/62d5365650b9b2b71bf3cbc8ecb4817f2b52019b"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy - old",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eb3398d01bd94178c476bfbab5d2a21d210a7600",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/eb3398d01bd94178c476bfbab5d2a21d210a7600"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy - old/Squat_CNN_LSTM_ACCURACY_20251227_115401.keras",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca0a7213b75de9e449038d1f861c8e14796ee0a5",
+      "size": 254061,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/ca0a7213b75de9e449038d1f861c8e14796ee0a5"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy - old/history_dict.pickle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "809bbfd7577f461e2a143e45a7bc608c0fa65f8b",
+      "size": 3552,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/809bbfd7577f461e2a143e45a7bc608c0fa65f8b"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy - old/mdl_wts.keras",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6a97d93d3e78c2d79ba2806bb6187c03488de9a",
+      "size": 254062,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/a6a97d93d3e78c2d79ba2806bb6187c03488de9a"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy - old/normalization_params.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9a9c64007f49c58ba8f5934027016123b79e3b4",
+      "size": 622,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/f9a9c64007f49c58ba8f5934027016123b79e3b4"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "39efe6b3a57e7c6e5c53b314ff38db4b0edc7c33",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/39efe6b3a57e7c6e5c53b314ff38db4b0edc7c33"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy/Squat_CNN_LSTM_ACCURACY_20251228_154410.keras",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc34c992fa4b9219d1cd24acdc63fd3b3f88aaeb",
+      "size": 254062,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/cc34c992fa4b9219d1cd24acdc63fd3b3f88aaeb"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy/evaluation_results.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0002cf14c8d04013827ae1376749dfd578abc907",
+      "size": 648,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/0002cf14c8d04013827ae1376749dfd578abc907"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy/history_dict.pickle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc673896f96b7f4282e29024d31b948e23282481",
+      "size": 9789,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/dc673896f96b7f4282e29024d31b948e23282481"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy/mdl_wts.keras",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cd4fc4b67cc39b12e5a02556648e0fb9d63e067",
+      "size": 254062,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/0cd4fc4b67cc39b12e5a02556648e0fb9d63e067"
+    },
+    {
+      "path": "backend/squatAI/backend/results/accuracy/normalization_params.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5194a77ade30ab922bd0b39795ec627b7bc429c",
+      "size": 622,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/a5194a77ade30ab922bd0b39795ec627b7bc429c"
+    },
+    {
+      "path": "backend/squatAI/backend/results/comfort",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "495b7c0ba5f048dbfb0072751dc192a7ba789556",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/495b7c0ba5f048dbfb0072751dc192a7ba789556"
+    },
+    {
+      "path": "backend/squatAI/backend/results/comfort/Squat_CNN_LSTM_v2_20250813_012229.keras",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbbd4354beb818a57761dcf030d1d2c9ab677cc6",
+      "size": 255598,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/dbbd4354beb818a57761dcf030d1d2c9ab677cc6"
+    },
+    {
+      "path": "backend/squatAI/backend/results/comfort/history_dict.pickle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96ff9e017e9cab61d141ad360232fd43d4750e5b",
+      "size": 5532,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/96ff9e017e9cab61d141ad360232fd43d4750e5b"
+    },
+    {
+      "path": "backend/squatAI/backend/results/comfort/mdl_wts.keras",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ba78e141dafce97e07be31bc9e02bb21e0b14f8",
+      "size": 255598,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/1ba78e141dafce97e07be31bc9e02bb21e0b14f8"
+    },
+    {
+      "path": "backend/squatAI/backend/results/comfort/normalization_params.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "357bf36d3c0fed73c136fb2bf91262dc6a5c05bb",
+      "size": 660,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/357bf36d3c0fed73c136fb2bf91262dc6a5c05bb"
+    },
+    {
+      "path": "backend/squatAI/backend/toStick.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29301349897d571a8a482ded096e70cd211ec307",
+      "size": 20278,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/29301349897d571a8a482ded096e70cd211ec307"
+    },
+    {
+      "path": "backend/squatAI/backend/toStickAcc.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f6f2632fcf11e5a7eb5fb0ab41eae52abe6f468",
+      "size": 21346,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/1f6f2632fcf11e5a7eb5fb0ab41eae52abe6f468"
+    },
+    {
+      "path": "backend/squatAI/backend/train.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb2acd152ed90a1503dc461b4b6b181fe8030160",
+      "size": 9652,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/eb2acd152ed90a1503dc461b4b6b181fe8030160"
+    },
+    {
+      "path": "backend/squatAI/datasetUpload.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ab5ca2f02ab87c8e4df2dbb352f498f358ad46b",
+      "size": 447,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/8ab5ca2f02ab87c8e4df2dbb352f498f358ad46b"
+    },
+    {
+      "path": "backend/squatAI/multi_run_optimizer_results.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "118588102f7cb48b04819b9ae965f367b67ff6aa",
+      "size": 28353,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/118588102f7cb48b04819b9ae965f367b67ff6aa"
+    },
+    {
+      "path": "backend/squatAI/slice_squat_clips.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a295ac2b24a7242f77907085f5c15d77d8f204f0",
+      "size": 2999,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/a295ac2b24a7242f77907085f5c15d77d8f204f0"
+    },
+    {
+      "path": "backend/squatAI/summary_optimizer_results.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a149eb8f4036ac27205083129a17da7bb7192250",
+      "size": 4335,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/a149eb8f4036ac27205083129a17da7bb7192250"
+    },
+    {
+      "path": "backend/squatAI/yolov8n.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0db4ca4b4d25d68a4497220353592645ca4f71bf",
+      "size": 6549796,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/0db4ca4b4d25d68a4497220353592645ca4f71bf"
+    },
+    {
+      "path": "frontend",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d0415f24b828e9c43ab1e8ac9df5293716fa0ec1",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/d0415f24b828e9c43ab1e8ac9df5293716fa0ec1"
+    },
+    {
+      "path": "frontend/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66bb426ffe6ec9f5d829fccff91afcf9f2d16810",
+      "size": 1458,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/66bb426ffe6ec9f5d829fccff91afcf9f2d16810"
+    },
+    {
+      "path": "frontend/jsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8d6842d7fad0a64e5ffa846e104342233782852",
+      "size": 77,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/b8d6842d7fad0a64e5ffa846e104342233782852"
+    },
+    {
+      "path": "frontend/next.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4678774e6d606704bce1897a5dab960cd798bf66",
+      "size": 92,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/4678774e6d606704bce1897a5dab960cd798bf66"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a7beae7c68f2dc029f89a0a3fa416f6568ab47b",
+      "size": 55336,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/2a7beae7c68f2dc029f89a0a3fa416f6568ab47b"
+    },
+    {
+      "path": "frontend/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f31deead12c994049c92d7e45a0a9499ae5210ec",
+      "size": 374,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/f31deead12c994049c92d7e45a0a9499ae5210ec"
+    },
+    {
+      "path": "frontend/postcss.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7bcb4b1ee14cd5e25078c2c934529afdd2a7df9",
+      "size": 81,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/c7bcb4b1ee14cd5e25078c2c934529afdd2a7df9"
+    },
+    {
+      "path": "frontend/public",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c88f389de09f418da376598c42e8788d4fb6d172",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/c88f389de09f418da376598c42e8788d4fb6d172"
+    },
+    {
+      "path": "frontend/public/file.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "004145cddf3f9db91b57b9cb596683c8eb420862",
+      "size": 391,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/004145cddf3f9db91b57b9cb596683c8eb420862"
+    },
+    {
+      "path": "frontend/public/globe.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "567f17b0d7c7fb662c16d4357dd74830caf2dccb",
+      "size": 1035,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/567f17b0d7c7fb662c16d4357dd74830caf2dccb"
+    },
+    {
+      "path": "frontend/public/next.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5174b28c565c285e3e312ec5178be64fbeca8398",
+      "size": 1375,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/5174b28c565c285e3e312ec5178be64fbeca8398"
+    },
+    {
+      "path": "frontend/public/vercel.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77053960334e2e34dc584dea8019925c3b4ccca9",
+      "size": 128,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/77053960334e2e34dc584dea8019925c3b4ccca9"
+    },
+    {
+      "path": "frontend/public/window.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2b2a44f6ebc70c450043c05a002e7a93ba5d651",
+      "size": 385,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/b2b2a44f6ebc70c450043c05a002e7a93ba5d651"
+    },
+    {
+      "path": "frontend/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3525d91967f8c5891724d1eed6b0975cc30b1a43",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/3525d91967f8c5891724d1eed6b0975cc30b1a43"
+    },
+    {
+      "path": "frontend/src/app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0cbfb3ea25b9663a3272bf3496ea3fc01de7dde9",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/0cbfb3ea25b9663a3272bf3496ea3fc01de7dde9"
+    },
+    {
+      "path": "frontend/src/app/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f88f07e98d8b6abd6f2ab8fa040fda842ea5141e",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/f88f07e98d8b6abd6f2ab8fa040fda842ea5141e"
+    },
+    {
+      "path": "frontend/src/app/components/1rmCalc",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b8d9f4183fe110a6dd407a6eb6ca7aab8ada5158",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/b8d9f4183fe110a6dd407a6eb6ca7aab8ada5158"
+    },
+    {
+      "path": "frontend/src/app/components/1rmCalc/RMCalc.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b058cf8727cec52997ed945f98b29a32b30446df",
+      "size": 5685,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/b058cf8727cec52997ed945f98b29a32b30446df"
+    },
+    {
+      "path": "frontend/src/app/components/barbellCalc",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2866c90bdd6b24bdae71d904d2f6c42b8cd271e8",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/2866c90bdd6b24bdae71d904d2f6c42b8cd271e8"
+    },
+    {
+      "path": "frontend/src/app/components/barbellCalc/BarbellCalc.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "172dc1d283f77f990cd7c92fd0c9189d096e2071",
+      "size": 14042,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/172dc1d283f77f990cd7c92fd0c9189d096e2071"
+    },
+    {
+      "path": "frontend/src/app/components/calculator",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1dae501f38e9b34e269add34538fcabe5d1345d2",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/1dae501f38e9b34e269add34538fcabe5d1345d2"
+    },
+    {
+      "path": "frontend/src/app/components/calculator/calculator.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "701a102fc902b60f348926cdef891f0532a99b11",
+      "size": 4548,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/701a102fc902b60f348926cdef891f0532a99b11"
+    },
+    {
+      "path": "frontend/src/app/components/header",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7256780084e02280952fadbba40dc3639c1897ae",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/7256780084e02280952fadbba40dc3639c1897ae"
+    },
+    {
+      "path": "frontend/src/app/components/header/Header.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44f39a1cd3b9faba649e98cbf0345bda1e843834",
+      "size": 2113,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/44f39a1cd3b9faba649e98cbf0345bda1e843834"
+    },
+    {
+      "path": "frontend/src/app/components/uploadForm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fca0471bcc7c6c80d5fb1ae5e5b6ff7ca0568921",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/fca0471bcc7c6c80d5fb1ae5e5b6ff7ca0568921"
+    },
+    {
+      "path": "frontend/src/app/components/uploadForm/UploadForm.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd37a380e090a9799ba87c324dd03e908ce92014",
+      "size": 13041,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/bd37a380e090a9799ba87c324dd03e908ce92014"
+    },
+    {
+      "path": "frontend/src/app/favicon.ico",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "718d6fea4835ec2d246af9800eddb7ffb276240c",
+      "size": 25931,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/718d6fea4835ec2d246af9800eddb7ffb276240c"
+    },
+    {
+      "path": "frontend/src/app/globals.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d33c96738d972e3bb8b0f0d0b7db5dc3f5c6dba3",
+      "size": 442,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/d33c96738d972e3bb8b0f0d0b7db5dc3f5c6dba3"
+    },
+    {
+      "path": "frontend/src/app/images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c8bc9e6c361e707375b7460810b7312a1d9761fe",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/c8bc9e6c361e707375b7460810b7312a1d9761fe"
+    },
+    {
+      "path": "frontend/src/app/images/SquatAIlogo \u2014 kopia.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16c34c5f37fe9f49ff30d489f137b07ff8ac2059",
+      "size": 182594,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/16c34c5f37fe9f49ff30d489f137b07ff8ac2059"
+    },
+    {
+      "path": "frontend/src/app/images/SquatAIlogo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16c34c5f37fe9f49ff30d489f137b07ff8ac2059",
+      "size": 182594,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/16c34c5f37fe9f49ff30d489f137b07ff8ac2059"
+    },
+    {
+      "path": "frontend/src/app/images/SquatAIlogoWhiteToSharpen.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73a4766cd560ddaeaa560c212cbff8de49625f43",
+      "size": 156525,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/73a4766cd560ddaeaa560c212cbff8de49625f43"
+    },
+    {
+      "path": "frontend/src/app/images/squatAIsquare.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0525e889b1f15a55a8c08f18d32d2a0b1362f2ac",
+      "size": 1311928,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/0525e889b1f15a55a8c08f18d32d2a0b1362f2ac"
+    },
+    {
+      "path": "frontend/src/app/images/squatAIwhite.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6773e9d53d7ec7e9bfb69e308cb86a8775b7116e",
+      "size": 16046,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/6773e9d53d7ec7e9bfb69e308cb86a8775b7116e"
+    },
+    {
+      "path": "frontend/src/app/layout.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bf337d3342562c52bd3c895d39bc5cd3d94beb1",
+      "size": 594,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/7bf337d3342562c52bd3c895d39bc5cd3d94beb1"
+    },
+    {
+      "path": "frontend/src/app/page.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2c61977349c4b4cf9b3cdb8c3465f008691fea5",
+      "size": 235,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/a2c61977349c4b4cf9b3cdb8c3465f008691fea5"
+    },
+    {
+      "path": "frontend/src/app/pages",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9175b1017f04a4332bba5340882ef60d0c3a651b",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/9175b1017f04a4332bba5340882ef60d0c3a651b"
+    },
+    {
+      "path": "frontend/src/app/pages/barbell",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "be83b3fd35010144ed58b0538ada257a801150bb",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/be83b3fd35010144ed58b0538ada257a801150bb"
+    },
+    {
+      "path": "frontend/src/app/pages/barbell/page.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c24b2708567e15b179d89204684ad5447fb7f09e",
+      "size": 240,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/c24b2708567e15b179d89204684ad5447fb7f09e"
+    },
+    {
+      "path": "frontend/src/app/pages/calculator",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6745598c9f244ae6b4137f8749e9124b4d760ec8",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/6745598c9f244ae6b4137f8749e9124b4d760ec8"
+    },
+    {
+      "path": "frontend/src/app/pages/calculator/page.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3f07fc9a379274545f9f3d3858f45f6cc121739",
+      "size": 230,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/b3f07fc9a379274545f9f3d3858f45f6cc121739"
+    },
+    {
+      "path": "frontend/src/app/pages/repMax",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "44a5a969114ef049c3333ab3f8a950a314103dab",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/44a5a969114ef049c3333ab3f8a950a314103dab"
+    },
+    {
+      "path": "frontend/src/app/pages/repMax/page.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc7eec05ec2a3d08f2e0bc7d77e9acb79547627c",
+      "size": 223,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/fc7eec05ec2a3d08f2e0bc7d77e9acb79547627c"
+    },
+    {
+      "path": "frontend/src/app/pages/squatAI",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3eefaee4420bb583a093c9ae4d821a51025cd211",
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/trees/3eefaee4420bb583a093c9ae4d821a51025cd211"
+    },
+    {
+      "path": "frontend/src/app/pages/squatAI/page.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd77bba8e685e75478fc2dd3dedb8fa8e4d2f0bb",
+      "size": 248,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/bd77bba8e685e75478fc2dd3dedb8fa8e4d2f0bb"
+    },
+    {
+      "path": "jsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8d6842d7fad0a64e5ffa846e104342233782852",
+      "size": 77,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/b8d6842d7fad0a64e5ffa846e104342233782852"
+    },
+    {
+      "path": "next.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4678774e6d606704bce1897a5dab960cd798bf66",
+      "size": 92,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/4678774e6d606704bce1897a5dab960cd798bf66"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a7beae7c68f2dc029f89a0a3fa416f6568ab47b",
+      "size": 55336,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/2a7beae7c68f2dc029f89a0a3fa416f6568ab47b"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f31deead12c994049c92d7e45a0a9499ae5210ec",
+      "size": 374,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/f31deead12c994049c92d7e45a0a9499ae5210ec"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7bcb4b1ee14cd5e25078c2c934529afdd2a7df9",
+      "size": 81,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/c7bcb4b1ee14cd5e25078c2c934529afdd2a7df9"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "563b8a40bf8d93e7a847da9de9fce6118bdd2429",
+      "size": 2844,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/563b8a40bf8d93e7a847da9de9fce6118bdd2429"
+    },
+    {
+      "path": "test",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/gsodag/SquatDepth/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "truncated": false,
+  "repo": "gsodag/SquatDepth"
+}

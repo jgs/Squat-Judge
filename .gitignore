@@ -3,6 +3,8 @@ data/
 .pytest_cache/
 .ruff_cache/
 .venv/
+.venv-training/
+.venv-pose/
 .streamlit/
 node_modules/
 dist/

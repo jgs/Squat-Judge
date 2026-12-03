@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 830" role="img" aria-label="Casos de uso · Atleta / Barra">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1318" height="828" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">Casos de uso · Atleta / Barra</text>
+<rect x="280" y="100" width="990" height="660" rx="12" style="fill:white;stroke-dasharray:6 4"/>
+<text x="775" y="133" text-anchor="middle" class="">
+<tspan x="775" dy="0">Sistema local: interfaz, API y persistencia</tspan>
+</text>
+<circle cx="95" cy="200" r="20" fill="white" stroke="#41535f"/>
+<path d="M95 220 V280 M60 245 H130 M95 280 L65 325 M95 280 L125 325" fill="none" stroke="#41535f" stroke-width="2"/>
+<text x="95" y="357" text-anchor="middle" class="">
+<tspan x="95" dy="0">Atleta</tspan>
+</text>
+<path d="M135 245 H220" stroke="#73838b" fill="none"/>
+<circle cx="95" cy="520" r="20" fill="white" stroke="#41535f"/>
+<path d="M95 540 V600 M60 565 H130 M95 600 L65 645 M95 600 L125 645" fill="none" stroke="#41535f" stroke-width="2"/>
+<text x="95" y="677" text-anchor="middle" class="">
+<tspan x="95" dy="0">Entrenador</tspan>
+</text>
+<path d="M135 565 H220" stroke="#73838b" fill="none"/>
+<path d="M220 190 V650" stroke="#73838b" fill="none"/>
+<path d="M220 220 H355" stroke="#9ca8af" fill="none"/>
+<ellipse cx="550" cy="220" rx="195" ry="51"/>
+<text x="550" y="217" text-anchor="middle" class="">
+<tspan x="550" dy="0">CU01 · Preparar perfil y</tspan>
+<tspan x="550" dy="24">sesión</tspan>
+</text>
+<path d="M220 155 H1000 V169" stroke="#9ca8af" fill="none"/>
+<ellipse cx="1000" cy="220" rx="195" ry="51"/>
+<text x="1000" y="217" text-anchor="middle" class="">
+<tspan x="1000" dy="0">CU02 · Preparar acciones por</tspan>
+<tspan x="1000" dy="24">voz/texto</tspan>
+</text>
+<path d="M220 370 H355" stroke="#9ca8af" fill="none"/>
+<ellipse cx="550" cy="370" rx="195" ry="51"/>
+<text x="550" y="367" text-anchor="middle" class="">
+<tspan x="550" dy="0">CU03 · Consultar profundidad</tspan>
+<tspan x="550" dy="24">opcional</tspan>
+</text>
+<path d="M220 305 H1000 V319" stroke="#9ca8af" fill="none"/>
+<ellipse cx="1000" cy="370" rx="195" ry="51"/>
+<text x="1000" y="367" text-anchor="middle" class="">
+<tspan x="1000" dy="0">CU04 · Revisar vídeo y</tspan>
+<tspan x="1000" dy="24">trayectoria</tspan>
+</text>
+<path d="M220 520 H355" stroke="#9ca8af" fill="none"/>
+<ellipse cx="550" cy="520" rx="195" ry="51"/>
+<text x="550" y="517" text-anchor="middle" class="">
+<tspan x="550" dy="0">CU05 · Delimitar fases y medir</tspan>
+<tspan x="550" dy="24">velocidad</tspan>
+</text>
+<path d="M220 455 H1000 V469" stroke="#9ca8af" fill="none"/>
+<ellipse cx="1000" cy="520" rx="195" ry="51"/>
+<text x="1000" y="517" text-anchor="middle" class="">
+<tspan x="1000" dy="0">CU06 · Contrastar ritmo y</tspan>
+<tspan x="1000" dy="24">percepción</tspan>
+</text>
+<path d="M220 670 H355" stroke="#9ca8af" fill="none"/>
+<ellipse cx="550" cy="670" rx="195" ry="51"/>
+<text x="550" y="667" text-anchor="middle" class="">
+<tspan x="550" dy="0">CU07 · Decidir y registrar</tspan>
+<tspan x="550" dy="24">siguiente serie</tspan>
+</text>
+<path d="M220 605 H1000 V619" stroke="#9ca8af" fill="none"/>
+<ellipse cx="1000" cy="670" rx="195" ry="51"/>
+<text x="1000" y="667" text-anchor="middle" class="">
+<tspan x="1000" dy="0">CU08 · Consultar historial y</tspan>
+<tspan x="1000" dy="24">exportar</tspan>
+</text>
+<text x="660" y="800" text-anchor="middle" class="small">
+<tspan x="660" dy="0">Las asociaciones expresan acceso de ambos roles. Precondiciones y alternativas: documento de casos.</tspan>
+</text>
+</svg>

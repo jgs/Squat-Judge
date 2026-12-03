@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Biblioteca completa sin predicciones embebidas",
+    "Fichero local enlazado mediante ruta relativa correcta",
+    "Revisor y evidencia obligatorios",
+    "Filtro de participantes reservados",
+    "Filtro de sintéticos independiente",
+    "Un sintético no se guarda como profundidad humana válida",
+    "Intervalo fuera del vídeo bloqueado",
+    "Observación local marcada como pendiente, sin aprobación para entrenar",
+    "Sin errores de ejecución DOM"
+  ],
+  "passed": 9,
+  "scope": "Isolated jsdom checks; no network, media playback or real annotations. Browser file preview was not tested."
+}

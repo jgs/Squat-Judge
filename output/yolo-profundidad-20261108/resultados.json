@@ -1,0 +1,3139 @@
+{
+  "protocol": {
+    "frozen_before_training": "2026-11-08",
+    "task": "REHAB26 standard versus explicitly shallow at observed bottom, not IPF certification",
+    "train_people": [
+      "Honza",
+      "Mima",
+      "Petra"
+    ],
+    "validation_people": [
+      "Terka"
+    ],
+    "test_people": [
+      "Vasil"
+    ],
+    "pedro": "external diagnostic only; already seen development sources, never train or select thresholds on these labels",
+    "detector": "YOLOv8n Pose, local frozen weights, JPEG75 maximum side640 at10Hz",
+    "features": "median five actual bottom frames, pixel geometry shoulder hip knee, side chosen by visibility without labels",
+    "training": "balanced logistic regression with standardization fit on training only",
+    "C_grid": [
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "lower_grid": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "upper_grid": [
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "validation_min_binary_coverage": 0.75,
+    "validation_min_binary_coverage_each_class": 0.5,
+    "selection": "eligible validation candidates minimize false acceptance rate, then maximize balanced(correct minus 0.5*false_rejection minus 0.2*abstention), then coverage, then smaller C",
+    "activation": "do not replace production automatically; evaluate coverage, false acceptances and false rejections against actual baseline on identical test intervals; no independent IPF claim",
+    "counter": "full source sequences separately from cropped repetition depth labels; manual observed count reported as one reviewer, no invented labels"
+  },
+  "model": {
+    "architecture": "logistic_yolo_bottom_v1",
+    "features": "yolo_median5_pixel_geometry_mirror_invariant_v1",
+    "pose_sha256": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212",
+    "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+    "threshold": 0.6,
+    "lower_threshold": 0.2,
+    "task": "REHAB26 standard versus explicitly shallow at observed bottom, not IPF certification",
+    "train_people": [
+      "Honza",
+      "Mima",
+      "Petra"
+    ],
+    "validation_people": [
+      "Terka"
+    ],
+    "test_people": [
+      "Vasil"
+    ],
+    "experimental": true,
+    "competition_valid": null,
+    "training_rows": 108,
+    "selection": "validation only; see output/yolo-profundidad-20261108/seleccion.json"
+  },
+  "validation": {
+    "n": 36,
+    "correct": 28,
+    "false_acceptance": 0,
+    "false_rejection": 6,
+    "uncertain": 2,
+    "not_evaluable": 0,
+    "coverage": 0.9444444444444444
+  },
+  "test": {
+    "n": 37,
+    "correct": 31,
+    "false_acceptance": 1,
+    "false_rejection": 2,
+    "uncertain": 3,
+    "not_evaluable": 0,
+    "coverage": 0.918918918918919
+  },
+  "test_by_label": {
+    "0": {
+      "n": 6,
+      "correct": 5,
+      "false_acceptance": 1,
+      "false_rejection": 0,
+      "uncertain": 0,
+      "not_evaluable": 0,
+      "coverage": 1.0
+    },
+    "1": {
+      "n": 31,
+      "correct": 26,
+      "false_acceptance": 0,
+      "false_rejection": 2,
+      "uncertain": 3,
+      "not_evaluable": 0,
+      "coverage": 0.9032258064516129
+    }
+  },
+  "pedro": {
+    "n": 11,
+    "correct": 3,
+    "false_acceptance": 4,
+    "false_rejection": 0,
+    "uncertain": 0,
+    "not_evaluable": 4,
+    "coverage": 0.6363636363636364
+  },
+  "pedro_rows": [
+    {
+      "case_id": "pedro-Caso-08",
+      "label": 1,
+      "result": {
+        "verdict": "not_evaluable",
+        "reason": "Debe aparecer una sola persona en el fondo."
+      }
+    },
+    {
+      "case_id": "pedro-Caso-11",
+      "label": 1,
+      "result": {
+        "verdict": "not_evaluable",
+        "reason": "Se requieren cinco observaciones YOLO y un lado visible."
+      }
+    },
+    {
+      "case_id": "pedro-Caso-09",
+      "label": 1,
+      "result": {
+        "verdict": "not_evaluable",
+        "reason": "Se requieren cinco observaciones YOLO y un lado visible."
+      }
+    },
+    {
+      "case_id": "pedro-Caso-01",
+      "label": 0,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999986671230492,
+        "joint_center_depth_ratio": -0.23514223219987385,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "case_id": "pedro-Caso-05",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999971507764983,
+        "joint_center_depth_ratio": -0.06535839382414695,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "case_id": "pedro-Caso-03",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999996542172077,
+        "joint_center_depth_ratio": -0.19750664845443627,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "case_id": "pedro-Caso-10",
+      "label": 0,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999892005251828,
+        "joint_center_depth_ratio": -0.2176041865724534,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "case_id": "pedro-Caso-06",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999999791182339,
+        "joint_center_depth_ratio": -0.03593574265054306,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "case_id": "pedro-Caso-04",
+      "label": 0,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999890426525967,
+        "joint_center_depth_ratio": -0.40018352209643376,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "case_id": "pedro-Caso-07",
+      "label": 0,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.999969765886471,
+        "joint_center_depth_ratio": -0.46197378268408,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "case_id": "pedro-Caso-02",
+      "label": 0,
+      "result": {
+        "verdict": "not_evaluable",
+        "reason": "Muestra hombro, cadera y rodilla de perfil durante el fondo."
+      }
+    }
+  ],
+  "rows": [
+    {
+      "clip": "ex6_Vasil_cam3:91-154",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9986745005008437,
+        "joint_center_depth_ratio": -0.42579511639928613,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:166-223",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9916460319417078,
+        "joint_center_depth_ratio": -0.44931855713101476,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:230-294",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.997404803646968,
+        "joint_center_depth_ratio": -0.3832590388388784,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:801-855",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.012881050322096915,
+        "joint_center_depth_ratio": -0.7988593277919281,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1174-1220",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.938704877114446,
+        "joint_center_depth_ratio": -0.5325239042531553,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1227-1272",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9870481585018833,
+        "joint_center_depth_ratio": -0.46693363883497707,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1484-1530",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9912914642581113,
+        "joint_center_depth_ratio": -0.4602039402792735,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1536-1582",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9966067257510304,
+        "joint_center_depth_ratio": -0.37460146116366155,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1588-1635",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9979733827742095,
+        "joint_center_depth_ratio": -0.39006569417071024,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1864-1921",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9784543376145164,
+        "joint_center_depth_ratio": -0.48697049184018365,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2090-2145",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 0,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.6920678665129529,
+        "joint_center_depth_ratio": -0.564908967888325,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2475-2526",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9997774646724038,
+        "joint_center_depth_ratio": -0.3442070632831112,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2533-2578",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9981723025749569,
+        "joint_center_depth_ratio": -0.42719795557001966,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2752-2800",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9977008935394277,
+        "joint_center_depth_ratio": -0.29386248171248397,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2814-2860",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9711100263612714,
+        "joint_center_depth_ratio": -0.3421567133922609,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2875-2925",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9959034043819197,
+        "joint_center_depth_ratio": -0.3119618484102662,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3147-3193",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.09273581072595559,
+        "joint_center_depth_ratio": -0.6761588432329193,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3578-3630",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9955510355875834,
+        "joint_center_depth_ratio": -0.3302341261979569,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3639-3694",
+      "person": "Vasil",
+      "camera": 3,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9988397527202111,
+        "joint_center_depth_ratio": -0.2994006031125172,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9148-9190",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "uncertain",
+        "score_valid_reference": 0.2746371907223761,
+        "joint_center_depth_ratio": -0.544236585111603,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9198-9237",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "uncertain",
+        "score_valid_reference": 0.43118969989136763,
+        "joint_center_depth_ratio": -0.5895978058444147,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9244-9283",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.18136957566257442,
+        "joint_center_depth_ratio": -0.5835895248944853,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9421-9457",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.0004980098403838467,
+        "joint_center_depth_ratio": -0.8461794212491233,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9596-9639",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.14185196879055137,
+        "joint_center_depth_ratio": -0.515324615801952,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9645-9691",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "uncertain",
+        "score_valid_reference": 0.5002580064296749,
+        "joint_center_depth_ratio": -0.5037489729661601,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9808-9849",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9231777822979437,
+        "joint_center_depth_ratio": -0.3578229209688483,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9856-9897",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8127728344341791,
+        "joint_center_depth_ratio": -0.4192903160302181,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9904-9946",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.874674170569167,
+        "joint_center_depth_ratio": -0.3535266940979663,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10074-10108",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.010676055187999786,
+        "joint_center_depth_ratio": -0.7488091078644468,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10252-10294",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9344060312447839,
+        "joint_center_depth_ratio": -0.4594155100908009,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10302-10345",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9996567315737889,
+        "joint_center_depth_ratio": -0.30937660518410237,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10491-10531",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9986582876398642,
+        "joint_center_depth_ratio": -0.35913050144153214,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10537-10579",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9959306619866872,
+        "joint_center_depth_ratio": -0.3625069509828271,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10586-10627",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9990942625540566,
+        "joint_center_depth_ratio": -0.34161932196680306,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10779-10812",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.015483316082273288,
+        "joint_center_depth_ratio": -0.7798536599684301,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10946-10984",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9887837542511139,
+        "joint_center_depth_ratio": -0.40515878288926055,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10990-11032",
+      "person": "Vasil",
+      "camera": 1,
+      "split": "test",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9997273806107504,
+        "joint_center_depth_ratio": -0.22950151686922168,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:177-276",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9995829806558673,
+        "joint_center_depth_ratio": -0.3822622613083701,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:295-398",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9993652391068477,
+        "joint_center_depth_ratio": -0.3785285861479594,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:57-168",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999856357937758,
+        "joint_center_depth_ratio": -0.19652879481278185,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:777-873",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.0356977800095414,
+        "joint_center_depth_ratio": -0.7147192876508326,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1268-1380",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9794771521557578,
+        "joint_center_depth_ratio": -0.4740187046078406,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1402-1518",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9973380235225785,
+        "joint_center_depth_ratio": -0.4049843251090719,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1744-1840",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9909307608924238,
+        "joint_center_depth_ratio": -0.42643577657348314,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1872-1971",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9944145237469459,
+        "joint_center_depth_ratio": -0.3757272390337711,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1995-2101",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9980213332937634,
+        "joint_center_depth_ratio": -0.36282097347727016,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:2398-2482",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.1432911599895859,
+        "joint_center_depth_ratio": -0.6664643119188266,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:2818-2919",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8400177825000255,
+        "joint_center_depth_ratio": -0.5168657791746128,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:2944-3054",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9895000566901639,
+        "joint_center_depth_ratio": -0.4066979948420695,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:3222-3318",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9907733352404744,
+        "joint_center_depth_ratio": -0.4635525913643698,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:3333-3438",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9879193252452395,
+        "joint_center_depth_ratio": -0.4384880660389827,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:3458-3554",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9669421387699122,
+        "joint_center_depth_ratio": -0.48472564191036266,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:3844-3916",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.0570411083907545,
+        "joint_center_depth_ratio": -0.6707178439829178,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:4296-4388",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9295622980705721,
+        "joint_center_depth_ratio": -0.4954638033834473,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:12644-12742",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.7566622490935908,
+        "joint_center_depth_ratio": -0.5679017484433574,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:4406-4514",
+      "person": "Honza",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9789673356930605,
+        "joint_center_depth_ratio": -0.42538107967232713,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:12763-12862",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8531059741647208,
+        "joint_center_depth_ratio": -0.5584653774629286,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:13284-13356",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 5.3833508695783757e-05,
+        "joint_center_depth_ratio": -0.8700435767803802,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:12895-13006",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.7928180022934268,
+        "joint_center_depth_ratio": -0.5725932981946019,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:13660-13764",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.6808812521956897,
+        "joint_center_depth_ratio": -0.6369238440264579,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:13790-13891",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.76622321032082,
+        "joint_center_depth_ratio": -0.6252417667428248,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:14218-14317",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9151049961512625,
+        "joint_center_depth_ratio": -0.5486620053059456,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:14355-14457",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.999194540395229,
+        "joint_center_depth_ratio": -0.4357680344087562,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:14492-14587",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9726683700668803,
+        "joint_center_depth_ratio": -0.5008354918866373,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:14862-14947",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.06741491096420255,
+        "joint_center_depth_ratio": -0.7074562252299605,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:15291-15381",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9741556133200334,
+        "joint_center_depth_ratio": -0.498915646694624,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:15420-15517",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9960616848155633,
+        "joint_center_depth_ratio": -0.4438551778076856,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:15830-15937",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9997545901772671,
+        "joint_center_depth_ratio": -0.36099752139906716,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:15967-16066",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9957001547500407,
+        "joint_center_depth_ratio": -0.4277585766878514,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:16102-16206",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.997635343559028,
+        "joint_center_depth_ratio": -0.4234386265425182,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:16522-16599",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.0007665940298723121,
+        "joint_center_depth_ratio": -0.849697737638237,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:16957-17054",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.966692502166146,
+        "joint_center_depth_ratio": -0.5283316923703915,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:76-168",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999232573195425,
+        "joint_center_depth_ratio": -0.2999446237433921,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:17084-17187",
+      "person": "Honza",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.984841395647464,
+        "joint_center_depth_ratio": -0.49019396141138816,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:180-249",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9988215514914697,
+        "joint_center_depth_ratio": -0.4950002124358231,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:552-607",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.03807301432348938,
+        "joint_center_depth_ratio": -0.8073072024408241,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:265-337",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9992260752356719,
+        "joint_center_depth_ratio": -0.45937964843711815,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:842-912",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.999551376087997,
+        "joint_center_depth_ratio": -0.5228524514019327,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:924-992",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9966421199406702,
+        "joint_center_depth_ratio": -0.5280231078241264,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1183-1255",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9989613764979381,
+        "joint_center_depth_ratio": -0.5148217035088367,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1275-1345",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9994055303194067,
+        "joint_center_depth_ratio": -0.5012489824150009,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1364-1440",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9996268434800542,
+        "joint_center_depth_ratio": -0.5066140315376864,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1642-1698",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.09922541003830637,
+        "joint_center_depth_ratio": -0.7733206896361534,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1918-1978",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9707221136596451,
+        "joint_center_depth_ratio": -0.6561407152508782,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2236-2296",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9902248898917017,
+        "joint_center_depth_ratio": -0.5749600492668685,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2010-2078",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.993627988913399,
+        "joint_center_depth_ratio": -0.6017791962160756,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2316-2389",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9734879350505692,
+        "joint_center_depth_ratio": -0.6083592926867439,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2410-2485",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9609646469587158,
+        "joint_center_depth_ratio": -0.591860863737941,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2679-2749",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.007983509090340266,
+        "joint_center_depth_ratio": -0.8428585899237763,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:3046-3110",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.7656534539490142,
+        "joint_center_depth_ratio": -0.6897668445923185,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:3135-3199",
+      "person": "Mima",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8320277811554752,
+        "joint_center_depth_ratio": -0.5981780691492103,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:8998-9080",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9981818988425075,
+        "joint_center_depth_ratio": -0.5968064272407172,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9098-9169",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9996016706742451,
+        "joint_center_depth_ratio": -0.5505428044723859,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9448-9496",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.012345770042782348,
+        "joint_center_depth_ratio": -0.8167579620689276,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9187-9264",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9998063297228734,
+        "joint_center_depth_ratio": -0.4850585847330714,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9718-9786",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9878951300154442,
+        "joint_center_depth_ratio": -0.6885465280198451,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9808-9877",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9980007770750198,
+        "joint_center_depth_ratio": -0.5521121387063205,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11113-11196",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999851230204435,
+        "joint_center_depth_ratio": -0.4570327375106696,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11208-11282",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9965766461566304,
+        "joint_center_depth_ratio": -0.5477328400827574,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11604-11662",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.06831608968602068,
+        "joint_center_depth_ratio": -0.8392113953928039,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11293-11372",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9994625333418826,
+        "joint_center_depth_ratio": -0.5150119546492984,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11902-11967",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9923880075747288,
+        "joint_center_depth_ratio": -0.6127944478961971,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:14383-14448",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.999990251208401,
+        "joint_center_depth_ratio": -0.40055116418870457,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11985-12076",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.999581475235071,
+        "joint_center_depth_ratio": -0.5636730267063753,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:14463-14533",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999953068297915,
+        "joint_center_depth_ratio": -0.36534380833060176,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:14547-14622",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999946129298741,
+        "joint_center_depth_ratio": -0.37616323800951473,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:14792-14851",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "uncertain",
+        "score_valid_reference": 0.24477791356938203,
+        "joint_center_depth_ratio": -0.7601730510141872,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:15040-15117",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9995342099554555,
+        "joint_center_depth_ratio": -0.5041700333258468,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:15128-15199",
+      "person": "Mima",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9999796454092914,
+        "joint_center_depth_ratio": -0.5068527338183458,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:94-198",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9993599000300314,
+        "joint_center_depth_ratio": -0.6052830154505487,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:220-303",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9993738796802571,
+        "joint_center_depth_ratio": -0.6202359820752577,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:337-428",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9997234337286296,
+        "joint_center_depth_ratio": -0.6180709275835556,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:688-768",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.017428013100293994,
+        "joint_center_depth_ratio": -0.8674718694973839,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1006-1096",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9953130884297309,
+        "joint_center_depth_ratio": -0.7074462831913463,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1117-1210",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.997695621204615,
+        "joint_center_depth_ratio": -0.7062031418286618,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1603-1687",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9962962804310656,
+        "joint_center_depth_ratio": -0.7099532398227908,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1710-1800",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.993217201213916,
+        "joint_center_depth_ratio": -0.7059662403140037,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1827-1927",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9976746947354989,
+        "joint_center_depth_ratio": -0.7121238782620133,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:2176-2253",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.019700254953243842,
+        "joint_center_depth_ratio": -0.8619319971090346,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:2503-2593",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9981025278178061,
+        "joint_center_depth_ratio": -0.6955749261848846,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:2616-2703",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9891416641908549,
+        "joint_center_depth_ratio": -0.6630243102256176,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:2886-2980",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9712982302294749,
+        "joint_center_depth_ratio": -0.7358220464136036,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3002-3096",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9974045606261662,
+        "joint_center_depth_ratio": -0.6849945069523375,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3457-3535",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.014379547175466703,
+        "joint_center_depth_ratio": -0.8253646810469879,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3122-3216",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9969951289243785,
+        "joint_center_depth_ratio": -0.652440449355248,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3792-3877",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9862708724329643,
+        "joint_center_depth_ratio": -0.733955929844995,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:11563-11654",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.7269468243723349,
+        "joint_center_depth_ratio": -0.8075955943657341,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3901-4000",
+      "person": "Petra",
+      "camera": 3,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9828831141191064,
+        "joint_center_depth_ratio": -0.6854412315691294,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:11676-11768",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.895559991025803,
+        "joint_center_depth_ratio": -0.7835044567774423,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:12120-12193",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 2.714372194049601e-05,
+        "joint_center_depth_ratio": -0.8948103152572249,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:11794-11889",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8563498626715198,
+        "joint_center_depth_ratio": -0.7655886101832405,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:12529-12613",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "uncertain",
+        "score_valid_reference": 0.5164463684409738,
+        "joint_center_depth_ratio": -0.7935931022869882,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:12640-12727",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.6810709149312606,
+        "joint_center_depth_ratio": -0.7899232809282262,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:12928-13012",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8855167059824647,
+        "joint_center_depth_ratio": -0.783471532569912,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13040-13134",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9630655714178127,
+        "joint_center_depth_ratio": -0.72729301982393,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13489-13551",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.00018051894622699233,
+        "joint_center_depth_ratio": -0.8653069487563294,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13154-13254",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.985765247322566,
+        "joint_center_depth_ratio": -0.7370126587977679,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13795-13880",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.7861981776716707,
+        "joint_center_depth_ratio": -0.7384739664851001,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13909-14002",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9942378784175929,
+        "joint_center_depth_ratio": -0.6513818066427642,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:14239-14334",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9812503040840421,
+        "joint_center_depth_ratio": -0.7406694103003192,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:14362-14458",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.994452369439631,
+        "joint_center_depth_ratio": -0.7179583299923193,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:14824-14884",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.0010452891195700791,
+        "joint_center_depth_ratio": -0.832805793650173,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:14485-14580",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.998453661741408,
+        "joint_center_depth_ratio": -0.6736956532433316,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:33-93",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "uncertain",
+        "score_valid_reference": 0.230878598788619,
+        "joint_center_depth_ratio": -0.7487942702663253,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:15298-15386",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9908271859186558,
+        "joint_center_depth_ratio": -0.6855882585323398,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:15177-15268",
+      "person": "Petra",
+      "camera": 1,
+      "split": "train",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9602310746015542,
+        "joint_center_depth_ratio": -0.7395754995962122,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:104-160",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.11686247027007554,
+        "joint_center_depth_ratio": -0.7738538461070127,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:550-610",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.00046550517789451646,
+        "joint_center_depth_ratio": -0.8608958190233962,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:171-238",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.7848880741736897,
+        "joint_center_depth_ratio": -0.685367282191777,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:855-930",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.04807696628953812,
+        "joint_center_depth_ratio": -0.7573949029611159,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:945-1005",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.05128973124675193,
+        "joint_center_depth_ratio": -0.7838486140506613,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1232-1292",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.04953563006398602,
+        "joint_center_depth_ratio": -0.751531632865995,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1675-1717",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.00028998484086829624,
+        "joint_center_depth_ratio": -0.8550853231816595,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1303-1363",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8719482825973554,
+        "joint_center_depth_ratio": -0.6726204943101287,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1371-1430",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.6211601969705554,
+        "joint_center_depth_ratio": -0.7038977540771721,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1936-2001",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.746204085458747,
+        "joint_center_depth_ratio": -0.69228937244516,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2296-2355",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "uncertain",
+        "score_valid_reference": 0.4606591817631991,
+        "joint_center_depth_ratio": -0.7048884804658735,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2013-2079",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8995780588572125,
+        "joint_center_depth_ratio": -0.6842300237254041,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2754-2802",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.006191849219081771,
+        "joint_center_depth_ratio": -0.8089666175800566,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2361-2424",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9737530151826944,
+        "joint_center_depth_ratio": -0.6372927029427301,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2440-2508",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9668690408411521,
+        "joint_center_depth_ratio": -0.6194089914337383,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:3033-3078",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8538989323939676,
+        "joint_center_depth_ratio": -0.7007093046090317,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2968-3021",
+      "person": "Terka",
+      "camera": 3,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8036730225682224,
+        "joint_center_depth_ratio": -0.7059080277966948,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:8884-8943",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8181419437230529,
+        "joint_center_depth_ratio": -0.700731707199869,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9033-9087",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8437720884513559,
+        "joint_center_depth_ratio": -0.6834607530437254,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:8964-9019",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.8543436792784929,
+        "joint_center_depth_ratio": -0.6830683265446025,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9321-9367",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.0010009000400527245,
+        "joint_center_depth_ratio": -0.8174580098256271,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9627-9674",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.19787773834117925,
+        "joint_center_depth_ratio": -0.7511160207073702,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9565-9618",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.003732308510483983,
+        "joint_center_depth_ratio": -0.7807581140113192,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9877-9931",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9385620385643234,
+        "joint_center_depth_ratio": -0.6789985576775587,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:10012-10059",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9511115110956242,
+        "joint_center_depth_ratio": -0.6859151056667423,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9942-9997",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.94560898788739,
+        "joint_center_depth_ratio": -0.6641919208066323,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:10334-10376",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 4.190623772551321e-05,
+        "joint_center_depth_ratio": -0.890386261035385,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:10615-10670",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9118516374181161,
+        "joint_center_depth_ratio": -0.6678894379892932,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11080-11132",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.913660227943716,
+        "joint_center_depth_ratio": -0.6601096822165902,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:10688-10747",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9586551767132683,
+        "joint_center_depth_ratio": -0.6914238112376431,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11149-11198",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9704837556379454,
+        "joint_center_depth_ratio": -0.638859475194834,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11546-11590",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 0,
+      "result": {
+        "verdict": "insufficient",
+        "score_valid_reference": 0.000595178530689873,
+        "joint_center_depth_ratio": -0.849162747404199,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11210-11262",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9629508814990831,
+        "joint_center_depth_ratio": -0.6418032212680062,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11846-11893",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.985503388315013,
+        "joint_center_depth_ratio": -0.604464300517495,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11775-11830",
+      "person": "Terka",
+      "camera": 1,
+      "split": "validation",
+      "label": 1,
+      "result": {
+        "verdict": "sufficient",
+        "score_valid_reference": 0.9972781996451276,
+        "joint_center_depth_ratio": -0.5675289624671228,
+        "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+        "detector": "YOLOv8n Pose",
+        "experimental": true,
+        "competition_valid": null
+      }
+    }
+  ],
+  "physical_webcam_tested": false,
+  "caveat": "Person-disjoint fitting, but sources were seen in prior development. Academic labels do not establish IPF validity."
+}

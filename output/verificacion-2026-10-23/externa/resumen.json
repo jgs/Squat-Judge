@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-23",
+  "downloaded_videos": 68,
+  "unique_video_hashes": 68,
+  "source_groups": 6,
+  "decoder_errors": 0,
+  "screen_excluded_videos": 67,
+  "protected_flow_videos": 1,
+  "protected_flow_intervals": 2,
+  "protected_flow_labels": {
+    "No concluyente": 2
+  },
+  "stress_intervals": 14,
+  "stress_labels": {
+    "Clase local inválida": 9,
+    "No concluyente": 3,
+    "Clase local válida": 2
+  },
+  "independent_depth_labels": 0,
+  "external_accuracy": null,
+  "athlete_disjoint": null,
+  "model_sha256": "fafa3cbb693a454fc3921b0830a18c8e2ec51a36654e7b13fccba018421582ff",
+  "threshold": 0.9699823260307313,
+  "weights_changed": false,
+  "training_performed": false
+}

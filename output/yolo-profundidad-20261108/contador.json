@@ -1,0 +1,125 @@
+{
+  "physical_webcam_tested": false,
+  "rows": [
+    {
+      "source": "data/datasets/github-squat-stress-20261023/hero_clip.mov",
+      "sha256": "bc0626f8f637b0ad9c87e15dc7169277c69a2774b16c8f47f6c6c7b2fe8bcfd7",
+      "dataset": "GitHub frontal stress",
+      "expected": 6,
+      "count": 1,
+      "matched": 1,
+      "missed": 5,
+      "extra": 0,
+      "events": [
+        {
+          "start": 6.5,
+          "end": 7.1,
+          "bottom": 6.5
+        }
+      ],
+      "last_phase": "standing",
+      "reference_scope": "Source-author intervals, not independent count annotations. Actual unmodified counter, 10Hz source-time replay, no invented standing observations. REHAB depth-model training shares Petra, not Vasil; the counter was not fitted on these bouts."
+    },
+    {
+      "source": "data/datasets/github-squat-stress-20261023/shallow.mov",
+      "sha256": "7c6dc2145539b5aff0a7bfa92eb87357005839cc35477caca8e1a5392d1bb682",
+      "dataset": "GitHub frontal stress",
+      "expected": 5,
+      "count": 1,
+      "matched": 1,
+      "missed": 4,
+      "extra": 0,
+      "events": [
+        {
+          "start": 7.7,
+          "end": 8.4,
+          "bottom": 8.2
+        }
+      ],
+      "last_phase": "standing",
+      "reference_scope": "Source-author intervals, not independent count annotations. Actual unmodified counter, 10Hz source-time replay, no invented standing observations. REHAB depth-model training shares Petra, not Vasil; the counter was not fitted on these bouts."
+    },
+    {
+      "source": "data/datasets/github-squat-stress-20261023/occluded.mov",
+      "sha256": "2417b02d4d0ac71d32dd75fe1187c7e700e40205f1275c200992a8ba686a77c3",
+      "dataset": "GitHub frontal stress",
+      "expected": 5,
+      "count": 2,
+      "matched": 2,
+      "missed": 3,
+      "extra": 0,
+      "events": [
+        {
+          "start": 4,
+          "end": 5.1,
+          "bottom": 4.5
+        },
+        {
+          "start": 12.1,
+          "end": 12.9,
+          "bottom": 12.4
+        }
+      ],
+      "last_phase": "standing",
+      "reference_scope": "Source-author intervals, not independent count annotations. Actual unmodified counter, 10Hz source-time replay, no invented standing observations. REHAB depth-model training shares Petra, not Vasil; the counter was not fitted on these bouts."
+    },
+    {
+      "source": "data\\datasets\\rehab26\\videos\\ex6\\ex6_Vasil_cam3.mp4",
+      "sha256": "313ba6af12f11ef55f7584ef16dd3d7ec54e708572a5f027e80154389ed094f4",
+      "dataset": "REHAB26",
+      "expected": 3,
+      "count": 3,
+      "matched": 3,
+      "missed": 0,
+      "extra": 0,
+      "events": [
+        {
+          "start": 3.2333333333333334,
+          "end": 5.033333333333333,
+          "bottom": 4.133333333333333
+        },
+        {
+          "start": 5.733333333333333,
+          "end": 7.333333333333333,
+          "bottom": 6.433333333333334
+        },
+        {
+          "start": 7.933333333333334,
+          "end": 9.733333333333333,
+          "bottom": 8.633333333333333
+        }
+      ],
+      "last_phase": "standing",
+      "reference_scope": "Source-author intervals, not independent count annotations. Actual unmodified counter, 10Hz source-time replay, no invented standing observations. REHAB depth-model training shares Petra, not Vasil; the counter was not fitted on these bouts."
+    },
+    {
+      "source": "data\\datasets\\rehab26\\videos\\ex6\\ex6_Petra_cam3.mp4",
+      "sha256": "edf77e266bb67b4cd3ddf4f5fae3b76ff465eff8f0ed9c672af675954775b9b7",
+      "dataset": "REHAB26",
+      "expected": 3,
+      "count": 3,
+      "matched": 3,
+      "missed": 0,
+      "extra": 0,
+      "events": [
+        {
+          "start": 3.8333333333333335,
+          "end": 6.033333333333333,
+          "bottom": 4.633333333333333
+        },
+        {
+          "start": 7.533333333333333,
+          "end": 9.733333333333333,
+          "bottom": 8.633333333333333
+        },
+        {
+          "start": 11.433333333333334,
+          "end": 13.633333333333333,
+          "bottom": 12.533333333333333
+        }
+      ],
+      "last_phase": "bottom",
+      "reference_scope": "Source-author intervals, not independent count annotations. Actual unmodified counter, 10Hz source-time replay, no invented standing observations. REHAB depth-model training shares Petra, not Vasil; the counter was not fitted on these bouts."
+    }
+  ]
+}

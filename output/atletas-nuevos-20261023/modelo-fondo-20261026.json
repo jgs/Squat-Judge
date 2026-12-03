@@ -1,0 +1,5439 @@
+{
+  "scope": "New static classifier on bottom observations only. Whole clip used solely for tracking/motion quality and event selection. Seen development sources, no independent accuracy claim.",
+  "contract": {
+    "architecture": "logistic_bottom_v1",
+    "features": "median_5_frames_at_observed_hip_bottom_pixel_torso_normalized_6",
+    "model_sha256": "4c4cc52822a65faf6ef6ad074b57b468fa22991fb2c5fbb556b5f74a0d26134a",
+    "threshold": 0.6,
+    "lower_threshold": 0.4,
+    "task": "bottom_standard_vs_shallow",
+    "label_source": "REHAB26 standard vs explicit shallow, not IPF certification",
+    "selected_l2": 10.0,
+    "validation_loss": 0.39906248128975935,
+    "classes": {
+      "0": "Invalid",
+      "1": "Valid"
+    },
+    "input_dimensions": 6,
+    "detector": "holistic",
+    "mediapipe_version": "0.10.21",
+    "pedro_used_for_training": false
+  },
+  "training_eligible": 108,
+  "validation_eligible": 35,
+  "candidates": [
+    {
+      "validation_loss": 1.1786698655230399,
+      "l2": 0.01
+    },
+    {
+      "validation_loss": 0.7301413041229918,
+      "l2": 0.1
+    },
+    {
+      "validation_loss": 0.4640053246155321,
+      "l2": 1.0
+    },
+    {
+      "validation_loss": 0.39906248128975935,
+      "l2": 10.0
+    }
+  ],
+  "source_records": [
+    {
+      "clip": "ex6_Vasil_cam3:91-154",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.5098571122448144,
+        -0.860259103464403,
+        0.0,
+        0.0,
+        0.6375310101067012,
+        0.10787342100745304
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0666666666666667,
+        "extracted_pose_index": 32,
+        "support_frames": 5,
+        "support_start_seconds": 1.0,
+        "support_end_seconds": 1.1333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.16707716834629266,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:166-223",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.47463779968468284,
+        -0.8801812081102863,
+        0.0,
+        0.0,
+        0.6353938457578499,
+        0.10038963124569043
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8666666666666667,
+        "extracted_pose_index": 26,
+        "support_frames": 5,
+        "support_start_seconds": 0.8,
+        "support_end_seconds": 0.9333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.1564766202625146,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:230-294",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.42893280958688984,
+        -0.9033363962887231,
+        0.0,
+        0.0,
+        0.6517458063775408,
+        0.07620191684237876
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.11609233900132454,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:801-855",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "features": [
+        0.4143718007333113,
+        -0.9101076918458787,
+        0.0,
+        0.0,
+        0.5808991527997374,
+        0.46242668424121325
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8333333333333334,
+        "extracted_pose_index": 25,
+        "support_frames": 5,
+        "support_start_seconds": 0.7666666666666666,
+        "support_end_seconds": 0.9,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.62347323132778,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1174-1220",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.41763540339976546,
+        -0.9086146982231331,
+        0.0,
+        0.0,
+        0.64925866414752,
+        0.19809882200563814
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7333333333333333,
+        "extracted_pose_index": 22,
+        "support_frames": 5,
+        "support_start_seconds": 0.6666666666666666,
+        "support_end_seconds": 0.8,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2929312086895295,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1227-1272",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.4473761180010687,
+        -0.8943459112906447,
+        0.0,
+        0.0,
+        0.6408943190949538,
+        0.14930036435218075
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6,
+        "extracted_pose_index": 18,
+        "support_frames": 5,
+        "support_start_seconds": 0.5333333333333333,
+        "support_end_seconds": 0.6666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.22776604454686383,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1484-1530",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.4455904248784433,
+        -0.895236936937171,
+        0.0,
+        0.0,
+        0.6206816610778918,
+        0.17590616741628531
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6666666666666666,
+        "extracted_pose_index": 20,
+        "support_frames": 5,
+        "support_start_seconds": 0.6,
+        "support_end_seconds": 0.7333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.27257820622056594,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1536-1582",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.43231490489761587,
+        -0.901722697398355,
+        0.0,
+        0.0,
+        0.605552029171913,
+        0.19607515360378158
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6333333333333333,
+        "extracted_pose_index": 19,
+        "support_frames": 5,
+        "support_start_seconds": 0.5666666666666667,
+        "support_end_seconds": 0.7,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.30905578029121966,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1588-1635",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.4553577040537824,
+        -0.8903085764828215,
+        0.0,
+        0.0,
+        0.5882689578022979,
+        0.1282758767013192
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6666666666666666,
+        "extracted_pose_index": 20,
+        "support_frames": 5,
+        "support_start_seconds": 0.6,
+        "support_end_seconds": 0.7333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.21329890684150632,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1864-1921",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.4649632884513693,
+        -0.8853299613096174,
+        0.0,
+        0.0,
+        0.5700783486305602,
+        0.2758704289739548
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8,
+        "extracted_pose_index": 24,
+        "support_frames": 5,
+        "support_start_seconds": 0.7333333333333333,
+        "support_end_seconds": 0.8666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4354399029180377,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2090-2145",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "features": [
+        0.41521891355799345,
+        -0.9097215254261711,
+        0.0,
+        0.0,
+        0.5444658544100553,
+        0.38506540903304987
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8,
+        "extracted_pose_index": 24,
+        "support_frames": 5,
+        "support_start_seconds": 0.7333333333333333,
+        "support_end_seconds": 0.8666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5791862441003408,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2475-2526",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.4980740039075575,
+        -0.8671345262596193,
+        0.0,
+        0.0,
+        0.6329323380040951,
+        0.13936067584542988
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8,
+        "extracted_pose_index": 24,
+        "support_frames": 5,
+        "support_start_seconds": 0.7333333333333333,
+        "support_end_seconds": 0.8666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.21587059819137575,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2533-2578",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.45264168843925373,
+        -0.8916924928958759,
+        0.0,
+        0.0,
+        0.5953085444458499,
+        0.1334708475320099
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6333333333333333,
+        "extracted_pose_index": 19,
+        "support_frames": 5,
+        "support_start_seconds": 0.5666666666666667,
+        "support_end_seconds": 0.7,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2182847891279352,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2752-2800",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.41800037872707085,
+        -0.9084468522616088,
+        0.0,
+        0.0,
+        0.44987402307089913,
+        0.17120700052794038
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7,
+        "extracted_pose_index": 21,
+        "support_frames": 5,
+        "support_start_seconds": 0.6333333333333333,
+        "support_end_seconds": 0.7666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.35527429089341933,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2814-2860",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.3382932500340897,
+        -0.9410407414035658,
+        0.0,
+        0.0,
+        0.4544395864743192,
+        0.20334542203544673
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7,
+        "extracted_pose_index": 21,
+        "support_frames": 5,
+        "support_start_seconds": 0.6333333333333333,
+        "support_end_seconds": 0.7666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.40842000799445444,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2875-2925",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.35821719689850556,
+        -0.9336382810522378,
+        0.0,
+        0.0,
+        0.4543122280099533,
+        0.15059654247484988
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7,
+        "extracted_pose_index": 21,
+        "support_frames": 5,
+        "support_start_seconds": 0.6333333333333333,
+        "support_end_seconds": 0.7666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.31415901658938544,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3147-3193",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "features": [
+        0.3115273735771175,
+        -0.9502371785570921,
+        0.0,
+        0.0,
+        0.32608828530823364,
+        0.5239884633771554
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6333333333333333,
+        "extracted_pose_index": 19,
+        "support_frames": 5,
+        "support_start_seconds": 0.5666666666666667,
+        "support_end_seconds": 0.7,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8465025057056552,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3578-3630",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.359237102706167,
+        -0.9332463254892992,
+        0.0,
+        0.0,
+        0.47965431468985836,
+        0.2168353718840732
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7,
+        "extracted_pose_index": 21,
+        "support_frames": 5,
+        "support_start_seconds": 0.6333333333333333,
+        "support_end_seconds": 0.7666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4113383175611881,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3639-3694",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        0.3515772597416672,
+        -0.9361588702952829,
+        0.0,
+        0.0,
+        0.49504347038346463,
+        0.1707102729773268
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8333333333333334,
+        "extracted_pose_index": 25,
+        "support_frames": 5,
+        "support_start_seconds": 0.7666666666666666,
+        "support_end_seconds": 0.9,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.32453841049359866,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9148-9190",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.4554157211635672,
+        -0.890278900635676,
+        0.0,
+        0.0,
+        -0.4387077035832982,
+        0.1229239587432968
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7,
+        "extracted_pose_index": 21,
+        "support_frames": 5,
+        "support_start_seconds": 0.6333333333333333,
+        "support_end_seconds": 0.7666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2700483234060115,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9198-9237",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.4441811332835867,
+        -0.8959370071801414,
+        0.0,
+        0.0,
+        -0.44134934244505714,
+        0.18926171187370605
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.5333333333333333,
+        "extracted_pose_index": 16,
+        "support_frames": 5,
+        "support_start_seconds": 0.4666666666666667,
+        "support_end_seconds": 0.6,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3960940489031765,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9244-9283",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.4364119897505483,
+        -0.8997469506488852,
+        0.0,
+        0.0,
+        -0.44219339884444236,
+        0.1979412114529072
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.5666666666666667,
+        "extracted_pose_index": 17,
+        "support_frames": 5,
+        "support_start_seconds": 0.5,
+        "support_end_seconds": 0.6333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.40784297977646317,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9421-9457",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "features": [
+        -0.3350779121363021,
+        -0.9421904227906249,
+        0.0,
+        0.0,
+        -0.3737315755644942,
+        0.5176963982768534
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.4,
+        "extracted_pose_index": 12,
+        "support_frames": 5,
+        "support_start_seconds": 0.3333333333333333,
+        "support_end_seconds": 0.4666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8091939504971436,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9596-9639",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.3797092358066315,
+        -0.9251058838009539,
+        0.0,
+        0.0,
+        -0.48488298897487525,
+        0.15946136416498294
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6,
+        "extracted_pose_index": 18,
+        "support_frames": 5,
+        "support_start_seconds": 0.5333333333333333,
+        "support_end_seconds": 0.6666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3148807024022279,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9645-9691",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.3582437468004772,
+        -0.9336280939851562,
+        0.0,
+        0.0,
+        -0.4594926804841268,
+        0.09577172577638295
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6333333333333333,
+        "extracted_pose_index": 19,
+        "support_frames": 5,
+        "support_start_seconds": 0.5666666666666667,
+        "support_end_seconds": 0.7,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2048993696028107,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9808-9849",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.4391733769119509,
+        -0.8984023291442167,
+        0.0,
+        0.0,
+        -0.5952742603237309,
+        0.08996075924317003
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6333333333333333,
+        "extracted_pose_index": 19,
+        "support_frames": 5,
+        "support_start_seconds": 0.5666666666666667,
+        "support_end_seconds": 0.7,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.14961953918136528,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9856-9897",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.4358512215377577,
+        -0.9000187290740369,
+        0.0,
+        0.0,
+        -0.5915281437827182,
+        0.11260157551979741
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6333333333333333,
+        "extracted_pose_index": 19,
+        "support_frames": 5,
+        "support_start_seconds": 0.5666666666666667,
+        "support_end_seconds": 0.7,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.18728471249399314,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9904-9946",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.41951066280103144,
+        -0.9077504083151047,
+        0.0,
+        0.0,
+        -0.5953464380923804,
+        0.08781454710754644
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6333333333333333,
+        "extracted_pose_index": 19,
+        "support_frames": 5,
+        "support_start_seconds": 0.5666666666666667,
+        "support_end_seconds": 0.7,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.1453569715080144,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10074-10108",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "features": [
+        -0.40052903300433124,
+        -0.9162840682455498,
+        0.0,
+        0.0,
+        -0.533059492953781,
+        0.43952797430484475
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.4666666666666667,
+        "extracted_pose_index": 14,
+        "support_frames": 5,
+        "support_start_seconds": 0.4,
+        "support_end_seconds": 0.5333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6365372929684174,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10252-10294",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.4451744822481344,
+        -0.895443845450459,
+        0.0,
+        0.0,
+        -0.5734746264691993,
+        0.1370719836725688
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6,
+        "extracted_pose_index": 18,
+        "support_frames": 5,
+        "support_start_seconds": 0.5333333333333333,
+        "support_end_seconds": 0.6666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2327896751484045,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10302-10345",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.42270395064273153,
+        -0.9062678247135485,
+        0.0,
+        0.0,
+        -0.5776909113198017,
+        0.11178537288699887
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.5666666666666667,
+        "extracted_pose_index": 17,
+        "support_frames": 5,
+        "support_start_seconds": 0.5,
+        "support_end_seconds": 0.6333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.19048126427635179,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10491-10531",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.5073347549998511,
+        -0.8617490622966997,
+        0.0,
+        0.0,
+        -0.6625678741178815,
+        0.1106834704142766
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6,
+        "extracted_pose_index": 18,
+        "support_frames": 5,
+        "support_start_seconds": 0.5333333333333333,
+        "support_end_seconds": 0.6666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.1647412171782152,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10537-10579",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.48505742834705196,
+        -0.8744822989662767,
+        0.0,
+        0.0,
+        -0.6699975626072179,
+        0.1040379687188177
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6,
+        "extracted_pose_index": 18,
+        "support_frames": 5,
+        "support_start_seconds": 0.5333333333333333,
+        "support_end_seconds": 0.6666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.15324787920904417,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10586-10627",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.49197063590865453,
+        -0.8706117925939403,
+        0.0,
+        0.0,
+        -0.6806068483735724,
+        0.10767711217532705
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.5333333333333333,
+        "extracted_pose_index": 16,
+        "support_frames": 5,
+        "support_start_seconds": 0.4666666666666667,
+        "support_end_seconds": 0.6,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.15657451568252423,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10779-10812",
+      "person": "Vasil",
+      "split": "test",
+      "label": 0,
+      "features": [
+        -0.4109331834003604,
+        -0.9116654642907374,
+        0.0,
+        0.0,
+        -0.5673761790201708,
+        0.501723065513383
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.43333333333333335,
+        "extracted_pose_index": 13,
+        "support_frames": 5,
+        "support_start_seconds": 0.36666666666666664,
+        "support_end_seconds": 0.5,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6599542315820021,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10946-10984",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.4654362163630892,
+        -0.8850814247839639,
+        0.0,
+        0.0,
+        -0.6736031721231259,
+        0.16398311318540745
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.5333333333333333,
+        "extracted_pose_index": 16,
+        "support_frames": 5,
+        "support_start_seconds": 0.4666666666666667,
+        "support_end_seconds": 0.6,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2367689663630345,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10990-11032",
+      "person": "Vasil",
+      "split": "test",
+      "label": 1,
+      "features": [
+        -0.4674969356771216,
+        -0.8839946918010884,
+        0.0,
+        0.0,
+        -0.6770463056227406,
+        0.06861898784704591
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6,
+        "extracted_pose_index": 18,
+        "support_frames": 5,
+        "support_start_seconds": 0.5333333333333333,
+        "support_end_seconds": 0.6666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.10083519045859851,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:177-276",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.5413060226014751,
+        -0.8408256596318712,
+        0.0,
+        0.0,
+        0.8136220090371652,
+        0.23227627825213001
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.7333333333333334,
+        "extracted_pose_index": 52,
+        "support_frames": 5,
+        "support_start_seconds": 1.6666666666666667,
+        "support_end_seconds": 1.8,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2744041060766295,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:295-398",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.5256355058898935,
+        -0.8507098888268996,
+        0.0,
+        0.0,
+        0.8346996703517406,
+        0.2403477644443509
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.7,
+        "extracted_pose_index": 51,
+        "support_frames": 5,
+        "support_start_seconds": 1.6333333333333333,
+        "support_end_seconds": 1.7666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.27684903611599676,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:57-168",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.5752383412578015,
+        -0.817985849967451,
+        0.0,
+        0.0,
+        0.8625412150462997,
+        0.10076160922290099
+      ],
+      "bottom": {
+        "timestamp_seconds": 2.1333333333333333,
+        "extracted_pose_index": 64,
+        "support_frames": 5,
+        "support_start_seconds": 2.0666666666666664,
+        "support_end_seconds": 2.2,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.11606700827091475,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:777-873",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "features": [
+        0.22338314437820955,
+        -0.9747307170740562,
+        0.0,
+        0.0,
+        0.6420367527123241,
+        0.6075822124389499
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4666666666666666,
+        "extracted_pose_index": 44,
+        "support_frames": 5,
+        "support_start_seconds": 1.4,
+        "support_end_seconds": 1.5333333333333332,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6883128233659612,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1268-1380",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.3659720752132951,
+        -0.9306258325256581,
+        0.0,
+        0.0,
+        0.8352122280259209,
+        0.36691083085193404
+      ],
+      "bottom": {
+        "timestamp_seconds": 2.1666666666666665,
+        "extracted_pose_index": 65,
+        "support_frames": 5,
+        "support_start_seconds": 2.1,
+        "support_end_seconds": 2.2333333333333334,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.40215074635575576,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1402-1518",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.39561798779031093,
+        -0.9184151608813661,
+        0.0,
+        0.0,
+        0.8461484999001446,
+        0.29933683932460287
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.8,
+        "extracted_pose_index": 54,
+        "support_frames": 5,
+        "support_start_seconds": 1.7333333333333334,
+        "support_end_seconds": 1.8666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3334662244476461,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1744-1840",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.3919670774397567,
+        -0.9199792444415993,
+        0.0,
+        0.0,
+        0.8492725696155394,
+        0.33904529792143084
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5333333333333332,
+        "extracted_pose_index": 46,
+        "support_frames": 5,
+        "support_start_seconds": 1.4666666666666666,
+        "support_end_seconds": 1.6,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.37148805175536903,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1872-1971",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.36670298365141507,
+        -0.9303380685434463,
+        0.0,
+        0.0,
+        0.8820630511096124,
+        0.3140872019743763
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6,
+        "extracted_pose_index": 48,
+        "support_frames": 5,
+        "support_start_seconds": 1.5333333333333332,
+        "support_end_seconds": 1.6666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.33554523796521957,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:1995-2101",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.38840173920390114,
+        -0.9214901458959747,
+        0.0,
+        0.0,
+        0.8545509305708168,
+        0.3132384284473795
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6,
+        "extracted_pose_index": 48,
+        "support_frames": 5,
+        "support_start_seconds": 1.5333333333333332,
+        "support_end_seconds": 1.6666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.344181864354426,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:2398-2482",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "features": [
+        0.27257385940169254,
+        -0.9621348612179409,
+        0.0,
+        0.0,
+        0.7428998475927844,
+        0.5883736729714062
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0666666666666667,
+        "extracted_pose_index": 32,
+        "support_frames": 5,
+        "support_start_seconds": 1.0,
+        "support_end_seconds": 1.1333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6210694138821898,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:2818-2919",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.37104143269248796,
+        -0.9286163121685436,
+        0.0,
+        0.0,
+        0.8422012696965986,
+        0.3617256089347209
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6333333333333333,
+        "extracted_pose_index": 49,
+        "support_frames": 5,
+        "support_start_seconds": 1.5666666666666667,
+        "support_end_seconds": 1.7,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3946161139139365,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:2944-3054",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.3634862348314464,
+        -0.9315995690682014,
+        0.0,
+        0.0,
+        0.8356733367300723,
+        0.3365351921584508
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.8333333333333333,
+        "extracted_pose_index": 55,
+        "support_frames": 5,
+        "support_start_seconds": 1.7666666666666666,
+        "support_end_seconds": 1.9,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.37366756546704755,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:3222-3318",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.47123431230254376,
+        -0.882008062836587,
+        0.0,
+        0.0,
+        0.8261676493674412,
+        0.35499488104516913
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4,
+        "extracted_pose_index": 42,
+        "support_frames": 5,
+        "support_start_seconds": 1.3333333333333333,
+        "support_end_seconds": 1.4666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.39475864069461924,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:3333-3438",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.3734804192674026,
+        -0.927638063268129,
+        0.0,
+        0.0,
+        0.8489774790959579,
+        0.4207655960152393
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.8333333333333333,
+        "extracted_pose_index": 55,
+        "support_frames": 5,
+        "support_start_seconds": 1.7666666666666666,
+        "support_end_seconds": 1.9,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.44378146059178414,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:3458-3554",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.47959400557930504,
+        -0.8774905069642621,
+        0.0,
+        0.0,
+        0.8319614878613828,
+        0.32578454299160364
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5333333333333332,
+        "extracted_pose_index": 46,
+        "support_frames": 5,
+        "support_start_seconds": 1.4666666666666666,
+        "support_end_seconds": 1.6,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.36470295715262163,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:3844-3916",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "features": [
+        0.17448163422849775,
+        -0.9846604284305085,
+        0.0,
+        0.0,
+        0.6784922458677815,
+        0.6714917229903141
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.2,
+        "extracted_pose_index": 36,
+        "support_frames": 5,
+        "support_start_seconds": 1.1333333333333333,
+        "support_end_seconds": 1.2666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7042111953696818,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:4296-4388",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.3345970957531648,
+        -0.9423612807801196,
+        0.0,
+        0.0,
+        0.810595372083637,
+        0.4193529367725241
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4666666666666666,
+        "extracted_pose_index": 44,
+        "support_frames": 5,
+        "support_start_seconds": 1.4,
+        "support_end_seconds": 1.5333333333333332,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4605470437644593,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:12644-12742",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.4204272385712352,
+        -0.9073262572346101,
+        0.0,
+        0.0,
+        -0.771429322009249,
+        0.37930587644058583
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5666666666666667,
+        "extracted_pose_index": 47,
+        "support_frames": 5,
+        "support_start_seconds": 1.5,
+        "support_end_seconds": 1.6333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.44023864827133474,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam3:4406-4514",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.32027565008171166,
+        -0.9473243942624601,
+        0.0,
+        0.0,
+        0.8224242481746713,
+        0.3564172212875315
+      ],
+      "bottom": {
+        "timestamp_seconds": 2.0,
+        "extracted_pose_index": 60,
+        "support_frames": 5,
+        "support_start_seconds": 1.9333333333333333,
+        "support_end_seconds": 2.0666666666666664,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3978704458518573,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:12763-12862",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.3727436534772628,
+        -0.9279343558638306,
+        0.0,
+        0.0,
+        -0.7804661677583092,
+        0.3898141238776291
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.7666666666666666,
+        "extracted_pose_index": 53,
+        "support_frames": 5,
+        "support_start_seconds": 1.7,
+        "support_end_seconds": 1.8333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.44723417547165745,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:13284-13356",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "features": [
+        -0.08523136483260858,
+        -0.9963611867434272,
+        0.0,
+        0.0,
+        -0.4787022005549223,
+        0.6624037414296515
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1666666666666667,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 1.1,
+        "support_end_seconds": 1.2333333333333334,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.811699978307958,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:12895-13006",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.39357160433655924,
+        -0.9192939640071325,
+        0.0,
+        0.0,
+        -0.7974416576901981,
+        0.3930923133038726
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.8666666666666667,
+        "extracted_pose_index": 56,
+        "support_frames": 5,
+        "support_start_seconds": 1.8,
+        "support_end_seconds": 1.9333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.44230667051291395,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:13660-13764",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.4257428486648488,
+        -0.9048442002967912,
+        0.0,
+        0.0,
+        -0.7712024374601766,
+        0.4668293341741937
+      ],
+      "bottom": {
+        "timestamp_seconds": 2.0666666666666664,
+        "extracted_pose_index": 62,
+        "support_frames": 5,
+        "support_start_seconds": 2.0,
+        "support_end_seconds": 2.1333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5175878146990557,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:13790-13891",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.4526613863305834,
+        -0.891682493562184,
+        0.0,
+        0.0,
+        -0.8158156657255625,
+        0.46115291428859456
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.7333333333333334,
+        "extracted_pose_index": 52,
+        "support_frames": 5,
+        "support_start_seconds": 1.6666666666666667,
+        "support_end_seconds": 1.8,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4927766312666174,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:14218-14317",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.4740021106558033,
+        -0.8805237072866601,
+        0.0,
+        0.0,
+        -0.7598330379395604,
+        0.37023232020152536
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.8333333333333333,
+        "extracted_pose_index": 55,
+        "support_frames": 5,
+        "support_start_seconds": 1.7666666666666666,
+        "support_end_seconds": 1.9,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4391895116535533,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:14355-14457",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.5228386238373809,
+        -0.8524316825551673,
+        0.0,
+        0.0,
+        -0.8187116816363396,
+        0.2602663609867424
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.8333333333333333,
+        "extracted_pose_index": 55,
+        "support_frames": 5,
+        "support_start_seconds": 1.7666666666666666,
+        "support_end_seconds": 1.9,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3029322706867605,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:14492-14587",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.44536513377131687,
+        -0.8953490367565361,
+        0.0,
+        0.0,
+        -0.7560023333742396,
+        0.3481062766463711
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.7,
+        "extracted_pose_index": 51,
+        "support_frames": 5,
+        "support_start_seconds": 1.6333333333333333,
+        "support_end_seconds": 1.7666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.41780295577117366,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:14862-14947",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "features": [
+        -0.32178699198188915,
+        -0.946812088954956,
+        0.0,
+        0.0,
+        -0.6543846403243051,
+        0.5783764904888733
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6666666666666667,
+        "extracted_pose_index": 50,
+        "support_frames": 5,
+        "support_start_seconds": 1.6,
+        "support_end_seconds": 1.7333333333333334,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6626565018074638,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:15291-15381",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.4917619032549165,
+        -0.8707297115104676,
+        0.0,
+        0.0,
+        -0.786410900588884,
+        0.34259160256373017
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6333333333333333,
+        "extracted_pose_index": 49,
+        "support_frames": 5,
+        "support_start_seconds": 1.5666666666666667,
+        "support_end_seconds": 1.7,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3997214344235269,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:15420-15517",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.4997077104773823,
+        -0.8661940914653324,
+        0.0,
+        0.0,
+        -0.8180632069516872,
+        0.27164097545795607
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5666666666666667,
+        "extracted_pose_index": 47,
+        "support_frames": 5,
+        "support_start_seconds": 1.5,
+        "support_end_seconds": 1.6333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3155767388291418,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:15830-15937",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.5690814228826754,
+        -0.8222811770494504,
+        0.0,
+        0.0,
+        -0.8071841511659907,
+        0.22480244138383246
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.9,
+        "extracted_pose_index": 57,
+        "support_frames": 5,
+        "support_start_seconds": 1.8333333333333333,
+        "support_end_seconds": 1.9666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2683020926599081,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:15967-16066",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.5009597582061981,
+        -0.8654705775807676,
+        0.0,
+        0.0,
+        -0.7917097783180695,
+        0.2658860506816085
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.8,
+        "extracted_pose_index": 54,
+        "support_frames": 5,
+        "support_start_seconds": 1.7333333333333334,
+        "support_end_seconds": 1.8666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3184079631690344,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:16102-16206",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.4678410545422064,
+        -0.8838126202339703,
+        0.0,
+        0.0,
+        -0.7713811249869443,
+        0.2885393363552815
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6666666666666667,
+        "extracted_pose_index": 50,
+        "support_frames": 5,
+        "support_start_seconds": 1.6,
+        "support_end_seconds": 1.7333333333333334,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.35060928746415193,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:16522-16599",
+      "person": "Honza",
+      "split": "train",
+      "label": 0,
+      "features": [
+        -0.2751220521451952,
+        -0.9614093074354005,
+        0.0,
+        0.0,
+        -0.4850596913234754,
+        0.654188389488895
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1666666666666667,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 1.1,
+        "support_end_seconds": 1.2333333333333334,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8039754417268349,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:16957-17054",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.48231627743842076,
+        -0.8759971509759289,
+        0.0,
+        0.0,
+        -0.7646230547518131,
+        0.3535747212128339
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6666666666666667,
+        "extracted_pose_index": 50,
+        "support_frames": 5,
+        "support_start_seconds": 1.6,
+        "support_end_seconds": 1.7333333333333334,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4194954981161517,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:76-168",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.724779131565295,
+        -0.6889812845407751,
+        0.0,
+        0.0,
+        0.7100951798739196,
+        0.2252703109538738
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5,
+        "extracted_pose_index": 45,
+        "support_frames": 5,
+        "support_start_seconds": 1.4333333333333333,
+        "support_end_seconds": 1.5666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3025991943257547,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Honza_cam1:17084-17187",
+      "person": "Honza",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.46795684751042077,
+        -0.883751316190312,
+        0.0,
+        0.0,
+        -0.7822483384386186,
+        0.3161957082162063
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.9333333333333333,
+        "extracted_pose_index": 58,
+        "support_frames": 5,
+        "support_start_seconds": 1.8666666666666667,
+        "support_end_seconds": 2.0,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.37557248360270656,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:180-249",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.7163917477792909,
+        -0.6976982612230969,
+        0.0,
+        0.0,
+        0.6856921488726031,
+        0.284603202559604
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0666666666666667,
+        "extracted_pose_index": 32,
+        "support_frames": 5,
+        "support_start_seconds": 1.0,
+        "support_end_seconds": 1.1333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.38333699639181257,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:552-607",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "features": [
+        0.5512728460122089,
+        -0.8343250261436482,
+        0.0,
+        0.0,
+        0.5235352347843848,
+        0.5599828310119251
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8,
+        "extracted_pose_index": 24,
+        "support_frames": 5,
+        "support_start_seconds": 0.7333333333333333,
+        "support_end_seconds": 0.8666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7311836942566475,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:265-337",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.6987956190188294,
+        -0.7153213843022528,
+        0.0,
+        0.0,
+        0.6832180130853596,
+        0.2737604136679222
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0666666666666667,
+        "extracted_pose_index": 32,
+        "support_frames": 5,
+        "support_start_seconds": 1.0,
+        "support_end_seconds": 1.1333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3718729311477246,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:842-912",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.7578212213496879,
+        -0.6524622567413898,
+        0.0,
+        0.0,
+        0.6566837580495163,
+        0.2869802300270432
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.40034565958251817,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:924-992",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.6774595963085335,
+        -0.7355599876077265,
+        0.0,
+        0.0,
+        0.6485083836683597,
+        0.3047647254591874
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4253945909184496,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1183-1255",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.7080575532319485,
+        -0.7061547290156643,
+        0.0,
+        0.0,
+        0.6371924434185618,
+        0.33304086534114397
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0,
+        "extracted_pose_index": 30,
+        "support_frames": 5,
+        "support_start_seconds": 0.9333333333333333,
+        "support_end_seconds": 1.0666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4643102934714829,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1275-1345",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.712342768783118,
+        -0.7018317318007224,
+        0.0,
+        0.0,
+        0.6437383997315507,
+        0.346992080364938
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0666666666666667,
+        "extracted_pose_index": 32,
+        "support_frames": 5,
+        "support_start_seconds": 1.0,
+        "support_end_seconds": 1.1333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.47465617491326545,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1364-1440",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.7530038429415415,
+        -0.6580161187351493,
+        0.0,
+        0.0,
+        0.6665787924038624,
+        0.3186280337316375
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1666666666666667,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 1.1,
+        "support_end_seconds": 1.2333333333333334,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.43195025971937173,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1642-1698",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "features": [
+        0.5136264711486934,
+        -0.858013897402216,
+        0.0,
+        0.0,
+        0.5251886533191834,
+        0.5911226327904715
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7666666666666666,
+        "extracted_pose_index": 23,
+        "support_frames": 5,
+        "support_start_seconds": 0.7,
+        "support_end_seconds": 0.8333333333333334,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7481369410727942,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:1918-1978",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.7165582075171767,
+        -0.6975273007128615,
+        0.0,
+        0.0,
+        0.637200635027872,
+        0.4624889155909819
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8,
+        "extracted_pose_index": 24,
+        "support_frames": 5,
+        "support_start_seconds": 0.7333333333333333,
+        "support_end_seconds": 0.8666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5874616073787063,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2236-2296",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.6894686404923592,
+        -0.7243155346792018,
+        0.0,
+        0.0,
+        0.5777123130250941,
+        0.4434226835114
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6102015617971868,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2010-2078",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.72238023380857,
+        -0.6914960576913478,
+        0.0,
+        0.0,
+        0.6259586403269164,
+        0.42024656859531284
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5580313135701919,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2316-2389",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.667230460760873,
+        -0.7448513356588904,
+        0.0,
+        0.0,
+        0.5674348291998006,
+        0.47367960220266137
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1666666666666667,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 1.1,
+        "support_end_seconds": 1.2333333333333334,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.642949383741568,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2410-2485",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.6383583178153108,
+        -0.7697393442432359,
+        0.0,
+        0.0,
+        0.5438925026709777,
+        0.44931062997086013
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.2,
+        "extracted_pose_index": 36,
+        "support_frames": 5,
+        "support_start_seconds": 1.1333333333333333,
+        "support_end_seconds": 1.2666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6372745420256358,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:2679-2749",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "features": [
+        0.4306790166976107,
+        -0.9025051714956425,
+        0.0,
+        0.0,
+        0.35631728756058606,
+        0.7029700496560569
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.3333333333333333,
+        "extracted_pose_index": 40,
+        "support_frames": 5,
+        "support_start_seconds": 1.2666666666666666,
+        "support_end_seconds": 1.4,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8924433821613589,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:3046-3110",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.6279847694720228,
+        -0.7782256287935849,
+        0.0,
+        0.0,
+        0.5666169197771608,
+        0.5339166333365033
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.9,
+        "extracted_pose_index": 27,
+        "support_frames": 5,
+        "support_start_seconds": 0.8333333333333334,
+        "support_end_seconds": 0.9666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6859933344175957,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam3:3135-3199",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.6067690589540854,
+        -0.7948781724868117,
+        0.0,
+        0.0,
+        0.5509706394170415,
+        0.4478085202859164
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6298690586693307,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:8998-9080",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7418985098111963,
+        -0.6705121931329259,
+        0.0,
+        0.0,
+        -0.7095030703119353,
+        0.26312611723387075
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5333333333333332,
+        "extracted_pose_index": 46,
+        "support_frames": 5,
+        "support_start_seconds": 1.4666666666666666,
+        "support_end_seconds": 1.6,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.34795363170314897,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9098-9169",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7289702682221186,
+        -0.6845453586492077,
+        0.0,
+        0.0,
+        -0.7444553454116114,
+        0.2947996544286729
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1333333333333333,
+        "extracted_pose_index": 34,
+        "support_frames": 5,
+        "support_start_seconds": 1.0666666666666667,
+        "support_end_seconds": 1.2,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3684836343657674,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9448-9496",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "features": [
+        -0.49956911514400926,
+        -0.8662740323905778,
+        0.0,
+        0.0,
+        -0.5242377430580077,
+        0.6011843605982304
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8,
+        "extracted_pose_index": 24,
+        "support_frames": 5,
+        "support_start_seconds": 0.7333333333333333,
+        "support_end_seconds": 0.8666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7555383602989989,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9187-9264",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.691404217930641,
+        -0.7224681359255358,
+        0.0,
+        0.0,
+        -0.7419825561297696,
+        0.23635034482628772
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1666666666666667,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 1.1,
+        "support_end_seconds": 1.2333333333333334,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3033351627917618,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9718-9786",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7676213457781502,
+        -0.6409036351166542,
+        0.0,
+        0.0,
+        -0.7448357890793521,
+        0.3753706797581924
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0,
+        "extracted_pose_index": 30,
+        "support_frames": 5,
+        "support_start_seconds": 0.9333333333333333,
+        "support_end_seconds": 1.0666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.45096534280358885,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:9808-9877",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.6875403360497964,
+        -0.726146187970806,
+        0.0,
+        0.0,
+        -0.7352393465265573,
+        0.3184163876739825
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3978809902916931,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11113-11196",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.812781535507745,
+        -0.5825686015720999,
+        0.0,
+        0.0,
+        -0.7300794943394582,
+        0.19112296138404333
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4,
+        "extracted_pose_index": 42,
+        "support_frames": 5,
+        "support_start_seconds": 1.3333333333333333,
+        "support_end_seconds": 1.4666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.25489775723872354,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11208-11282",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.6964407794332351,
+        -0.7176142701635941,
+        0.0,
+        0.0,
+        -0.7257676044158764,
+        0.22969478795667517
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1,
+        "extracted_pose_index": 33,
+        "support_frames": 5,
+        "support_start_seconds": 1.0333333333333332,
+        "support_end_seconds": 1.1666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3015849355381577,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11604-11662",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "features": [
+        -0.601699809652979,
+        -0.7987223166179651,
+        0.0,
+        0.0,
+        -0.5169140552145747,
+        0.5789094826030449
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7333333333333333,
+        "extracted_pose_index": 22,
+        "support_frames": 5,
+        "support_start_seconds": 0.6666666666666666,
+        "support_end_seconds": 0.8,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7461496960639173,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11293-11372",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7333679152667028,
+        -0.6798319651629882,
+        0.0,
+        0.0,
+        -0.7197459932536205,
+        0.23840467691536035
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1333333333333333,
+        "extracted_pose_index": 34,
+        "support_frames": 5,
+        "support_start_seconds": 1.0666666666666667,
+        "support_end_seconds": 1.2,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.3146515101845316,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11902-11967",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.6950385048613175,
+        -0.7189725146068829,
+        0.0,
+        0.0,
+        -0.714946246140549,
+        0.27169718441679425
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.9666666666666667,
+        "extracted_pose_index": 29,
+        "support_frames": 5,
+        "support_start_seconds": 0.9,
+        "support_end_seconds": 1.0333333333333332,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.35581534723997815,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:14383-14448",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7006056008589643,
+        -0.7135487313737232,
+        0.0,
+        0.0,
+        -0.6886669525397093,
+        0.17490540136629218
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2460799716222031,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:11985-12076",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7303334817674889,
+        -0.6830907739161588,
+        0.0,
+        0.0,
+        -0.7081927511105539,
+        0.2764270590322024
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.3,
+        "extracted_pose_index": 39,
+        "support_frames": 5,
+        "support_start_seconds": 1.2333333333333334,
+        "support_end_seconds": 1.3666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.36392108542655305,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:14463-14533",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.6898348451968892,
+        -0.7239667715801491,
+        0.0,
+        0.0,
+        -0.7075369335155766,
+        0.16490902006688532
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1666666666666667,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 1.1,
+        "support_end_seconds": 1.2333333333333334,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2270457414152318,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:14547-14622",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7155821739601022,
+        -0.6985285622725345,
+        0.0,
+        0.0,
+        -0.6989091069278377,
+        0.15459232482783716
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.3,
+        "extracted_pose_index": 39,
+        "support_frames": 5,
+        "support_start_seconds": 1.2333333333333334,
+        "support_end_seconds": 1.3666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.2159196744695088,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:14792-14851",
+      "person": "Mima",
+      "split": "train",
+      "label": 0,
+      "features": [
+        -0.5779211646705166,
+        -0.8160925973355435,
+        0.0,
+        0.0,
+        -0.5798814149400939,
+        0.5192691094206536
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7333333333333333,
+        "extracted_pose_index": 22,
+        "support_frames": 5,
+        "support_start_seconds": 0.6666666666666666,
+        "support_end_seconds": 0.8,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6681404184421786,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:15040-15117",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.6903122779536327,
+        -0.7235115471825357,
+        0.0,
+        0.0,
+        -0.699539111999345,
+        0.23811109763220617
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.3333333333333333,
+        "extracted_pose_index": 40,
+        "support_frames": 5,
+        "support_start_seconds": 1.2666666666666666,
+        "support_end_seconds": 1.4,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.32184394021178336,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Mima_cam1:15128-15199",
+      "person": "Mima",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7416236162015747,
+        -0.6708162281072958,
+        0.0,
+        0.0,
+        -0.6790531424956112,
+        0.2350053497146036
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.32692010463178267,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:94-198",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8546572741034972,
+        -0.5191925883735049,
+        0.0,
+        0.0,
+        0.6835419251953573,
+        0.39897586645661287
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6333333333333333,
+        "extracted_pose_index": 49,
+        "support_frames": 5,
+        "support_start_seconds": 1.5666666666666667,
+        "support_end_seconds": 1.7,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5043914096497035,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:220-303",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8338402672245858,
+        -0.5520058050010266,
+        0.0,
+        0.0,
+        0.6605940276469431,
+        0.4139671250883895
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.2666666666666666,
+        "extracted_pose_index": 38,
+        "support_frames": 5,
+        "support_start_seconds": 1.2,
+        "support_end_seconds": 1.3333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5309046418343414,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:337-428",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8785167087412592,
+        -0.4777116206064339,
+        0.0,
+        0.0,
+        0.6620032633585801,
+        0.4111924027404755
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.2333333333333334,
+        "extracted_pose_index": 37,
+        "support_frames": 5,
+        "support_start_seconds": 1.1666666666666667,
+        "support_end_seconds": 1.3,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5279058536645839,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:688-768",
+      "person": "Petra",
+      "split": "train",
+      "label": 0,
+      "features": [
+        0.5632321960233707,
+        -0.8262986707980907,
+        0.0,
+        0.0,
+        0.43577178989129434,
+        0.6802574845603154
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.9333333333333333,
+        "extracted_pose_index": 28,
+        "support_frames": 5,
+        "support_start_seconds": 0.8666666666666667,
+        "support_end_seconds": 1.0,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8423061697890978,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1006-1096",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8706992242301292,
+        -0.4918158811232624,
+        0.0,
+        0.0,
+        0.6233762367848653,
+        0.462623193713397
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4,
+        "extracted_pose_index": 42,
+        "support_frames": 5,
+        "support_start_seconds": 1.3333333333333333,
+        "support_end_seconds": 1.4666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5964116364776899,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1117-1210",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8709975524328273,
+        -0.49128735344605023,
+        0.0,
+        0.0,
+        0.6197782165852834,
+        0.4402907680099378
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.3666666666666667,
+        "extracted_pose_index": 41,
+        "support_frames": 5,
+        "support_start_seconds": 1.3,
+        "support_end_seconds": 1.4333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5792406073043529,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1603-1687",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8456189756839744,
+        -0.5337869874427308,
+        0.0,
+        0.0,
+        0.5748274759023623,
+        0.5797015888917887
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.3333333333333333,
+        "extracted_pose_index": 40,
+        "support_frames": 5,
+        "support_start_seconds": 1.2666666666666666,
+        "support_end_seconds": 1.4,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7104418917845116,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1710-1800",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8408801781311525,
+        -0.5412213281330672,
+        0.0,
+        0.0,
+        0.5515948052075788,
+        0.528219497701093
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.2666666666666666,
+        "extracted_pose_index": 38,
+        "support_frames": 5,
+        "support_start_seconds": 1.2,
+        "support_end_seconds": 1.3333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6919272658649457,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:1827-1927",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8737030740067018,
+        -0.48645959592882915,
+        0.0,
+        0.0,
+        0.5613526157884154,
+        0.5295336101920078
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5333333333333332,
+        "extracted_pose_index": 46,
+        "support_frames": 5,
+        "support_start_seconds": 1.4666666666666666,
+        "support_end_seconds": 1.6,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6869961207618948,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:2176-2253",
+      "person": "Petra",
+      "split": "train",
+      "label": 0,
+      "features": [
+        0.5274975527053993,
+        -0.8495565501423755,
+        0.0,
+        0.0,
+        0.4633602577156526,
+        0.7583935098716515
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.9333333333333333,
+        "extracted_pose_index": 28,
+        "support_frames": 5,
+        "support_start_seconds": 0.8666666666666667,
+        "support_end_seconds": 1.0,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8534781584418143,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:2503-2593",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8606651896455311,
+        -0.5091713182539078,
+        0.0,
+        0.0,
+        0.555377949993148,
+        0.5513014524016798
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.3666666666666667,
+        "extracted_pose_index": 41,
+        "support_frames": 5,
+        "support_start_seconds": 1.3,
+        "support_end_seconds": 1.4333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7050667929717572,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:2616-2703",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.7601350161055603,
+        -0.6497651554909661,
+        0.0,
+        0.0,
+        0.6027589842590573,
+        0.48841778632736743
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5666666666666667,
+        "extracted_pose_index": 47,
+        "support_frames": 5,
+        "support_start_seconds": 1.5,
+        "support_end_seconds": 1.6333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.631523039003458,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:2886-2980",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8275568960040242,
+        -0.5613818521079789,
+        0.0,
+        0.0,
+        0.5662730008825415,
+        0.6520748286858195
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5333333333333332,
+        "extracted_pose_index": 46,
+        "support_frames": 5,
+        "support_start_seconds": 1.4666666666666666,
+        "support_end_seconds": 1.6,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7553036505143172,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3002-3096",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.829393799693266,
+        -0.558664411816581,
+        0.0,
+        0.0,
+        0.5738037520019773,
+        0.6019020459657276
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5666666666666667,
+        "extracted_pose_index": 47,
+        "support_frames": 5,
+        "support_start_seconds": 1.5,
+        "support_end_seconds": 1.6333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7230429002693773,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3457-3535",
+      "person": "Petra",
+      "split": "train",
+      "label": 0,
+      "features": [
+        0.4339774364681209,
+        -0.9009237396342479,
+        0.0,
+        0.0,
+        0.4919115551287039,
+        0.7230783039280744
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0,
+        "extracted_pose_index": 30,
+        "support_frames": 5,
+        "support_start_seconds": 0.9333333333333333,
+        "support_end_seconds": 1.0666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.827729645938141,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3122-3216",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.8091651755967825,
+        -0.5875812442559991,
+        0.0,
+        0.0,
+        0.6152030509401551,
+        0.5891681406839341
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4333333333333333,
+        "extracted_pose_index": 43,
+        "support_frames": 5,
+        "support_start_seconds": 1.3666666666666667,
+        "support_end_seconds": 1.5,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6921162041712108,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3792-3877",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.7947571825472363,
+        -0.606927525154016,
+        0.0,
+        0.0,
+        0.5915394962623601,
+        0.6822208840254953
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1666666666666667,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 1.1,
+        "support_end_seconds": 1.2333333333333334,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7561088305967695,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:11563-11654",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7475291893024237,
+        -0.6642289598781891,
+        0.0,
+        0.0,
+        -0.5865170983753042,
+        0.5914046359026709
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4333333333333333,
+        "extracted_pose_index": 43,
+        "support_frames": 5,
+        "support_start_seconds": 1.3666666666666667,
+        "support_end_seconds": 1.5,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7104706657390414,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam3:3901-4000",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        0.7529147727424859,
+        -0.6581180327161161,
+        0.0,
+        0.0,
+        0.6362839836775065,
+        0.6230534634881159
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6333333333333333,
+        "extracted_pose_index": 49,
+        "support_frames": 5,
+        "support_start_seconds": 1.5666666666666667,
+        "support_end_seconds": 1.7,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7018201202660432,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:11676-11768",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.784109079011922,
+        -0.6206230355143737,
+        0.0,
+        0.0,
+        -0.6248777326608729,
+        0.5544625717644369
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5,
+        "extracted_pose_index": 45,
+        "support_frames": 5,
+        "support_start_seconds": 1.4333333333333333,
+        "support_end_seconds": 1.5666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6640747582003511,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:12120-12193",
+      "person": "Petra",
+      "split": "train",
+      "label": 0,
+      "features": [
+        -0.16963223943322597,
+        -0.9855074344442404,
+        0.0,
+        0.0,
+        -0.40693743279416944,
+        0.6425811492196566
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.2333333333333334,
+        "extracted_pose_index": 37,
+        "support_frames": 5,
+        "support_start_seconds": 1.1666666666666667,
+        "support_end_seconds": 1.3,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8445102173757245,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:11794-11889",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7492824398111475,
+        -0.6622505759836333,
+        0.0,
+        0.0,
+        -0.6858569319467003,
+        0.4622547974523096
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6,
+        "extracted_pose_index": 48,
+        "support_frames": 5,
+        "support_start_seconds": 1.5333333333333332,
+        "support_end_seconds": 1.6666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5568365929323486,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:12529-12613",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.6744455396493438,
+        -0.7383245993782852,
+        0.0,
+        0.0,
+        -0.6678554190892446,
+        0.5444647718691551
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.2666666666666666,
+        "extracted_pose_index": 38,
+        "support_frames": 5,
+        "support_start_seconds": 1.2,
+        "support_end_seconds": 1.3333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6320860392681708,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:12640-12727",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7237991013874476,
+        -0.690010768633884,
+        0.0,
+        0.0,
+        -0.6390910429210339,
+        0.49384081624984233
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4666666666666666,
+        "extracted_pose_index": 44,
+        "support_frames": 5,
+        "support_start_seconds": 1.4,
+        "support_end_seconds": 1.5333333333333332,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6104962929198563,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:12928-13012",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7555507646288608,
+        -0.6550901022521587,
+        0.0,
+        0.0,
+        -0.5787291556117613,
+        0.531939777022422
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.3333333333333333,
+        "extracted_pose_index": 40,
+        "support_frames": 5,
+        "support_start_seconds": 1.2666666666666666,
+        "support_end_seconds": 1.4,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6772742934966409,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13040-13134",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7671032820474379,
+        -0.641523619730442,
+        0.0,
+        0.0,
+        -0.6679137644403715,
+        0.45885159722315066
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5333333333333332,
+        "extracted_pose_index": 46,
+        "support_frames": 5,
+        "support_start_seconds": 1.4666666666666666,
+        "support_end_seconds": 1.6,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5659378284237302,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13489-13551",
+      "person": "Petra",
+      "split": "train",
+      "label": 0,
+      "features": [
+        -0.28725921310177915,
+        -0.9578528824867347,
+        0.0,
+        0.0,
+        -0.4710474473421509,
+        0.6064556904635509
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.9666666666666667,
+        "extracted_pose_index": 29,
+        "support_frames": 5,
+        "support_start_seconds": 0.9,
+        "support_end_seconds": 1.0333333333333332,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.789944952921249,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13154-13254",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7922236978206676,
+        -0.6102307863516455,
+        0.0,
+        0.0,
+        -0.6784770443411924,
+        0.47103806242682333
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.8,
+        "extracted_pose_index": 54,
+        "support_frames": 5,
+        "support_start_seconds": 1.7333333333333334,
+        "support_end_seconds": 1.8666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5705720947918281,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13795-13880",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.6343921245717115,
+        -0.7730114050137877,
+        0.0,
+        0.0,
+        -0.6526885782812406,
+        0.46404168788112216
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.3666666666666667,
+        "extracted_pose_index": 41,
+        "support_frames": 5,
+        "support_start_seconds": 1.3,
+        "support_end_seconds": 1.4333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5794665129441435,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:13909-14002",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7123695369803077,
+        -0.7018045616711692,
+        0.0,
+        0.0,
+        -0.6989902173426125,
+        0.39305138293695535
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.7666666666666666,
+        "extracted_pose_index": 53,
+        "support_frames": 5,
+        "support_start_seconds": 1.7,
+        "support_end_seconds": 1.8333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4898716611469461,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:14239-14334",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7726220626967398,
+        -0.6348662443650906,
+        0.0,
+        0.0,
+        -0.5789335480980207,
+        0.5101113587515012
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5666666666666667,
+        "extracted_pose_index": 47,
+        "support_frames": 5,
+        "support_start_seconds": 1.5,
+        "support_end_seconds": 1.6333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.66166871907596,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:14362-14458",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.8193871773999255,
+        -0.5732404848862153,
+        0.0,
+        0.0,
+        -0.6120679907530059,
+        0.48309550291127396
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.5,
+        "extracted_pose_index": 45,
+        "support_frames": 5,
+        "support_start_seconds": 1.4333333333333333,
+        "support_end_seconds": 1.5666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6199264352416639,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:14824-14884",
+      "person": "Petra",
+      "split": "train",
+      "label": 0,
+      "features": [
+        -0.3008876146992228,
+        -0.9536596055829418,
+        0.0,
+        0.0,
+        -0.46063219254754784,
+        0.6243258089870503
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8,
+        "extracted_pose_index": 24,
+        "support_frames": 5,
+        "support_start_seconds": 0.7333333333333333,
+        "support_end_seconds": 0.8666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8043263371209123,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:14485-14580",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.8247047933596151,
+        -0.5655634392441529,
+        0.0,
+        0.0,
+        -0.6716256820446003,
+        0.4408688591441584
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.6,
+        "extracted_pose_index": 48,
+        "support_frames": 5,
+        "support_start_seconds": 1.5333333333333332,
+        "support_end_seconds": 1.6666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5485113117995505,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:33-93",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.49702525323603025,
+        -0.8677360760309899,
+        0.0,
+        0.0,
+        0.6409978492604691,
+        0.5287703535287039
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.9666666666666667,
+        "extracted_pose_index": 29,
+        "support_frames": 5,
+        "support_start_seconds": 0.9,
+        "support_end_seconds": 1.0333333333333332,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6364979554946686,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:15298-15386",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.7445452974450172,
+        -0.6675719437277985,
+        0.0,
+        0.0,
+        -0.6486388587445027,
+        0.40356582229213717
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4333333333333333,
+        "extracted_pose_index": 43,
+        "support_frames": 5,
+        "support_start_seconds": 1.3666666666666667,
+        "support_end_seconds": 1.5,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.527618466875991,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Petra_cam1:15177-15268",
+      "person": "Petra",
+      "split": "train",
+      "label": 1,
+      "features": [
+        -0.783562597768124,
+        -0.6213128482325706,
+        0.0,
+        0.0,
+        -0.6179626437626495,
+        0.47161558546174304
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4666666666666666,
+        "extracted_pose_index": 44,
+        "support_frames": 5,
+        "support_start_seconds": 1.4,
+        "support_end_seconds": 1.5333333333333332,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6068864457623666,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:104-160",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.5165362800145015,
+        -0.8562653043471868,
+        0.0,
+        0.0,
+        0.6372232464235521,
+        0.52854990191215
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8666666666666667,
+        "extracted_pose_index": 26,
+        "support_frames": 5,
+        "support_start_seconds": 0.8,
+        "support_end_seconds": 0.9333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6377038425752517,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:550-610",
+      "person": "Terka",
+      "split": "validation",
+      "label": 0,
+      "features": [
+        0.22128915772953983,
+        -0.9752082386195016,
+        0.0,
+        0.0,
+        0.5132854197654209,
+        0.6645113483849411
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7666666666666666,
+        "extracted_pose_index": 23,
+        "support_frames": 5,
+        "support_start_seconds": 0.7,
+        "support_end_seconds": 0.8333333333333334,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7934977193331407,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:171-238",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.5892265467081296,
+        -0.8079678685779605,
+        0.0,
+        0.0,
+        0.6708975369471059,
+        0.5072901292344555
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1666666666666667,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 1.1,
+        "support_end_seconds": 1.2333333333333334,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6031527867575577,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:855-930",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.454732872948078,
+        -0.8906278764222391,
+        0.0,
+        0.0,
+        0.6284268233147217,
+        0.5687657353386857
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.4,
+        "extracted_pose_index": 42,
+        "support_frames": 5,
+        "support_start_seconds": 1.3333333333333333,
+        "support_end_seconds": 1.4666666666666666,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6705746918396631,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:945-1005",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.5137842630811623,
+        -0.8579194198816967,
+        0.0,
+        0.0,
+        0.646899415216658,
+        0.5610287919446352
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8666666666666667,
+        "extracted_pose_index": 26,
+        "support_frames": 5,
+        "support_start_seconds": 0.8,
+        "support_end_seconds": 0.9333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6537309530569844,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1232-1292",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.3407868912403813,
+        -0.9401405718075976,
+        0.0,
+        0.0,
+        0.6098384639984213,
+        0.6098381546507223
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0,
+        "extracted_pose_index": 30,
+        "support_frames": 5,
+        "support_start_seconds": 0.9333333333333333,
+        "support_end_seconds": 1.0666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7070427058378315,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1675-1717",
+      "person": "Terka",
+      "split": "validation",
+      "label": 0,
+      "features": [
+        0.1748470896368066,
+        -0.9845955998507908,
+        0.0,
+        0.0,
+        0.45955699919860593,
+        0.6610994539124356
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.43333333333333335,
+        "extracted_pose_index": 13,
+        "support_frames": 5,
+        "support_start_seconds": 0.36666666666666664,
+        "support_end_seconds": 0.5,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8212627504669074,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1303-1363",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.6428698145967238,
+        -0.7659754574921926,
+        0.0,
+        0.0,
+        0.7056853134039325,
+        0.519098759884829
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.9666666666666667,
+        "extracted_pose_index": 29,
+        "support_frames": 5,
+        "support_start_seconds": 0.9,
+        "support_end_seconds": 1.0333333333333332,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5919050562352204,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1371-1430",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.6226534170547965,
+        -0.7824977458306098,
+        0.0,
+        0.0,
+        0.6941534318531724,
+        0.5470108606090915
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6194401002434652,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:1936-2001",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.6294293117438919,
+        -0.7770577465784705,
+        0.0,
+        0.0,
+        0.7214246616833981,
+        0.5236914349264157
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1333333333333333,
+        "extracted_pose_index": 34,
+        "support_frames": 5,
+        "support_start_seconds": 1.0666666666666667,
+        "support_end_seconds": 1.2,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5874485677990817,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2296-2355",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.5192464765747893,
+        -0.8546245354333487,
+        0.0,
+        0.0,
+        0.6485920421777577,
+        0.5556708361283237
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0666666666666667,
+        "extracted_pose_index": 32,
+        "support_frames": 5,
+        "support_start_seconds": 1.0,
+        "support_end_seconds": 1.1333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6510853233349922,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2013-2079",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.6487319604769333,
+        -0.7610169797420783,
+        0.0,
+        0.0,
+        0.7132016824012304,
+        0.524547712164648
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1666666666666667,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 1.1,
+        "support_end_seconds": 1.2333333333333334,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5930075300535989,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2754-2802",
+      "person": "Terka",
+      "split": "validation",
+      "label": 0,
+      "features": [
+        0.2981234796294806,
+        -0.9545273128065067,
+        0.0,
+        0.0,
+        0.5253544621159669,
+        0.6434520527845415
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6333333333333333,
+        "extracted_pose_index": 19,
+        "support_frames": 5,
+        "support_start_seconds": 0.5666666666666667,
+        "support_end_seconds": 0.7,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7751240386098281,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2361-2424",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.6807874583015303,
+        -0.7324810145111899,
+        0.0,
+        0.0,
+        0.7249059657408242,
+        0.4724172457673103
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.1,
+        "extracted_pose_index": 33,
+        "support_frames": 5,
+        "support_start_seconds": 1.0333333333333332,
+        "support_end_seconds": 1.1666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5459973125155382,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2440-2508",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.6272109261443536,
+        -0.7788494425273361,
+        0.0,
+        0.0,
+        0.7608656562299452,
+        0.4919849758313784
+      ],
+      "bottom": {
+        "timestamp_seconds": 1.0333333333333332,
+        "extracted_pose_index": 31,
+        "support_frames": 5,
+        "support_start_seconds": 0.9666666666666667,
+        "support_end_seconds": 1.1,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5429601040804422,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:3033-3078",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.6350987554549954,
+        -0.7724309489006224,
+        0.0,
+        0.0,
+        0.6122973336287147,
+        0.5496862554330747
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7666666666666666,
+        "extracted_pose_index": 23,
+        "support_frames": 5,
+        "support_start_seconds": 0.7,
+        "support_end_seconds": 0.8333333333333334,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6677804342996962,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam3:2968-3021",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        0.642130693790788,
+        -0.7665951813648201,
+        0.0,
+        0.0,
+        0.7102119853405139,
+        0.5551939248506265
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.9666666666666667,
+        "extracted_pose_index": 29,
+        "support_frames": 5,
+        "support_start_seconds": 0.9,
+        "support_end_seconds": 1.0333333333333332,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6180011045701672,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:8884-8943",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.5884465795812016,
+        -0.8085360987483395,
+        0.0,
+        0.0,
+        -0.5818472784213575,
+        0.49487085849938445
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.9,
+        "extracted_pose_index": 27,
+        "support_frames": 5,
+        "support_start_seconds": 0.8333333333333334,
+        "support_end_seconds": 0.9666666666666667,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6481356885465244,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9033-9087",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.557007682250993,
+        -0.8305073400719446,
+        0.0,
+        0.0,
+        -0.7271918908209013,
+        0.5351141952461238
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8333333333333334,
+        "extracted_pose_index": 25,
+        "support_frames": 5,
+        "support_start_seconds": 0.7666666666666666,
+        "support_end_seconds": 0.9,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.593044365699368,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:8964-9019",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.534583290060313,
+        -0.8451157944260013,
+        0.0,
+        0.0,
+        -0.712288657194338,
+        0.5622860684138986
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8333333333333334,
+        "extracted_pose_index": 25,
+        "support_frames": 5,
+        "support_start_seconds": 0.7666666666666666,
+        "support_end_seconds": 0.9,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.6212512678494434,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9321-9367",
+      "person": "Terka",
+      "split": "validation",
+      "label": 0,
+      "features": [
+        -0.1875189721571025,
+        -0.9822609811456138,
+        0.0,
+        0.0,
+        -0.46847981801348226,
+        0.6416464271357184
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6666666666666666,
+        "extracted_pose_index": 20,
+        "support_frames": 5,
+        "support_start_seconds": 0.6,
+        "support_end_seconds": 0.7333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8098527644620018,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9627-9674",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.5518090751657876,
+        -0.8339704698397169,
+        0.0,
+        0.0,
+        -0.5149668303140404,
+        0.5705007074393871
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6666666666666666,
+        "extracted_pose_index": 20,
+        "support_frames": 5,
+        "support_start_seconds": 0.6,
+        "support_end_seconds": 0.7333333333333333,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7418834193058004,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9565-9618",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.18596956650470692,
+        -0.9825555049634862,
+        0.0,
+        0.0,
+        -0.4934452986289901,
+        0.6472573057818755
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7,
+        "extracted_pose_index": 21,
+        "support_frames": 5,
+        "support_start_seconds": 0.6333333333333333,
+        "support_end_seconds": 0.7666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.7966054904182344,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9877-9931",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.6555446272941671,
+        -0.7551564352011785,
+        0.0,
+        0.0,
+        -0.7211746108662976,
+        0.44433049885942966
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8333333333333334,
+        "extracted_pose_index": 25,
+        "support_frames": 5,
+        "support_start_seconds": 0.7666666666666666,
+        "support_end_seconds": 0.9,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.52405533544278,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:10012-10059",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.6473147280382983,
+        -0.762222830191214,
+        0.0,
+        0.0,
+        -0.7018425385343059,
+        0.4874438669321727
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6666666666666666,
+        "extracted_pose_index": 20,
+        "support_frames": 5,
+        "support_start_seconds": 0.6,
+        "support_end_seconds": 0.7333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5723438912974579,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:9942-9997",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.6330843009690604,
+        -0.7740828559440625,
+        0.0,
+        0.0,
+        -0.732054805731133,
+        0.4784010779836209
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8333333333333334,
+        "extracted_pose_index": 25,
+        "support_frames": 5,
+        "support_start_seconds": 0.7666666666666666,
+        "support_end_seconds": 0.9,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5472241935063951,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:10334-10376",
+      "person": "Terka",
+      "split": "validation",
+      "label": 0,
+      "excluded": "No se observa una bajada y una recuperaci\u00f3n completas. Delimita una sola repetici\u00f3n de pie a pie y revisa el seguimiento."
+    },
+    {
+      "clip": "ex6_Terka_cam1:10615-10670",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.632816125083122,
+        -0.7743021063091475,
+        0.0,
+        0.0,
+        -0.7505578124892118,
+        0.5129425497899998
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7333333333333333,
+        "extracted_pose_index": 22,
+        "support_frames": 5,
+        "support_start_seconds": 0.6666666666666666,
+        "support_end_seconds": 0.8,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5640028317687021,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11080-11132",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.6431681824745141,
+        -0.7657249434701928,
+        0.0,
+        0.0,
+        -0.693705422363693,
+        0.4493092765792833
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8,
+        "extracted_pose_index": 24,
+        "support_frames": 5,
+        "support_start_seconds": 0.7333333333333333,
+        "support_end_seconds": 0.8666666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5445276587903629,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:10688-10747",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.6572887189739987,
+        -0.7536388657105735,
+        0.0,
+        0.0,
+        -0.7566504101335687,
+        0.5173267319102707
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8333333333333334,
+        "extracted_pose_index": 25,
+        "support_frames": 5,
+        "support_start_seconds": 0.7666666666666666,
+        "support_end_seconds": 0.9,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5657436829929969,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11149-11198",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.6469406732669226,
+        -0.7625403368169719,
+        0.0,
+        0.0,
+        -0.6914255107922403,
+        0.42790948535036333
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6,
+        "extracted_pose_index": 18,
+        "support_frames": 5,
+        "support_start_seconds": 0.5333333333333333,
+        "support_end_seconds": 0.6666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5251066941944396,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11546-11590",
+      "person": "Terka",
+      "split": "validation",
+      "label": 0,
+      "features": [
+        -0.18745822806462634,
+        -0.9822725755771005,
+        0.0,
+        0.0,
+        -0.454310774743912,
+        0.6428512024715392
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.7,
+        "extracted_pose_index": 21,
+        "support_frames": 5,
+        "support_start_seconds": 0.6333333333333333,
+        "support_end_seconds": 0.7666666666666666,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.8167968793270922,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11210-11262",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.5959245574662929,
+        -0.8030404235208853,
+        0.0,
+        0.0,
+        -0.7209042839259798,
+        0.45435969201156023
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6333333333333333,
+        "extracted_pose_index": 19,
+        "support_frames": 5,
+        "support_start_seconds": 0.5666666666666667,
+        "support_end_seconds": 0.7,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5340927876156444,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11846-11893",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.6374612127104141,
+        -0.77048244774931,
+        0.0,
+        0.0,
+        -0.7610576672619301,
+        0.4495680870610888
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.6666666666666666,
+        "extracted_pose_index": 20,
+        "support_frames": 5,
+        "support_start_seconds": 0.6,
+        "support_end_seconds": 0.7333333333333333,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.5086403296516242,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "clip": "ex6_Terka_cam1:11775-11830",
+      "person": "Terka",
+      "split": "validation",
+      "label": 1,
+      "features": [
+        -0.7145944477057438,
+        -0.6995389734018562,
+        0.0,
+        0.0,
+        -0.7928035043017145,
+        0.4201210038780635
+      ],
+      "bottom": {
+        "timestamp_seconds": 0.8333333333333334,
+        "extracted_pose_index": 25,
+        "support_frames": 5,
+        "support_start_seconds": 0.7666666666666666,
+        "support_end_seconds": 0.9,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.46950084699814826,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    }
+  ],
+  "pedro_summary": {
+    "agreement": 4,
+    "not_evaluable": 5,
+    "disagreement": 2
+  },
+  "pedro_rows": [
+    {
+      "case_id": "Caso 08",
+      "label": "sufficient",
+      "score": 0.9971615757735056,
+      "prediction": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 1.3683333333333334,
+        "extracted_pose_index": 36,
+        "support_frames": 5,
+        "support_start_seconds": 1.3016666666666667,
+        "support_end_seconds": 1.435,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": 0.060027259333245424,
+        "observed_joint_relation": "near_level",
+        "interior_tracking_missing_frames": 7,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 11",
+      "label": "sufficient",
+      "prediction": "not_evaluable",
+      "reason": "No se observa una bajada y una recuperaci\u00f3n completas. Delimita una sola repetici\u00f3n de pie a pie y revisa el seguimiento."
+    },
+    {
+      "case_id": "Caso 09",
+      "label": "sufficient",
+      "score": 0.9997934600659938,
+      "prediction": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 2.5833333333333335,
+        "extracted_pose_index": 155,
+        "support_frames": 5,
+        "support_start_seconds": 2.55,
+        "support_end_seconds": 2.6166666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": 0.3710257295865425,
+        "observed_joint_relation": "hip_below_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 01",
+      "label": "insufficient",
+      "prediction": "not_evaluable",
+      "reason": "Las posiciones de las articulaciones cambian de forma poco fiable durante la repetici\u00f3n. Revisa el encuadre y el seguimiento de hombro, cadera y rodilla."
+    },
+    {
+      "case_id": "Caso 05",
+      "label": "sufficient",
+      "score": 0.9999998665296617,
+      "prediction": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 7.259316122357024,
+        "extracted_pose_index": 84,
+        "support_frames": 5,
+        "support_start_seconds": 7.225939956277222,
+        "support_end_seconds": 7.292692288436827,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4836320877451507,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 9,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 03",
+      "label": "sufficient",
+      "prediction": "not_evaluable",
+      "reason": "No se observa una bajada y una recuperaci\u00f3n completas. Delimita una sola repetici\u00f3n de pie a pie y revisa el seguimiento."
+    },
+    {
+      "case_id": "Caso 10",
+      "label": "insufficient",
+      "score": 0.9764335704061796,
+      "prediction": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 6.867124474964998,
+        "extracted_pose_index": 48,
+        "support_frames": 5,
+        "support_start_seconds": 6.80045336355757,
+        "support_end_seconds": 6.933795586372424,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.15177395574219096,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 12,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 06",
+      "label": "sufficient",
+      "score": 0.9999999990964679,
+      "prediction": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 9.433962264150944,
+        "extracted_pose_index": 46,
+        "support_frames": 5,
+        "support_start_seconds": 9.367291152743515,
+        "support_end_seconds": 9.50063337555837,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": 0.5554988634406868,
+        "observed_joint_relation": "hip_below_knee",
+        "interior_tracking_missing_frames": 18,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 04",
+      "label": "insufficient",
+      "score": 0.9888691650379136,
+      "prediction": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 7.033333333333333,
+        "extracted_pose_index": 34,
+        "support_frames": 5,
+        "support_start_seconds": 6.966666666666667,
+        "support_end_seconds": 7.1,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.15028188715919766,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 1,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 07",
+      "label": "insufficient",
+      "prediction": "not_evaluable",
+      "reason": "Ning\u00fan lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+    },
+    {
+      "case_id": "Caso 02",
+      "label": "insufficient",
+      "prediction": "not_evaluable",
+      "reason": "Ning\u00fan lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+    }
+  ],
+  "rehab26_seen_test_summary": {
+    "agreement": 34,
+    "uncertain": 2,
+    "false_acceptance": 1
+  }
+}

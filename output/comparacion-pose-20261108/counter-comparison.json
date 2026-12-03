@@ -1,0 +1,445 @@
+{
+  "scope": "Same unmodified counter and same source times. Counts are outputs, not accuracy: some clips omit standing context and no repetition boundaries were independently annotated.",
+  "rows": [
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 08",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": "right"
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 11",
+      "count": 0,
+      "last_phase": "bottom",
+      "reference": 164.66939051503442,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 09",
+      "count": 0,
+      "last_phase": "ascending",
+      "reference": 165.0176701329443,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 01",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 159.87067123237372,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 05",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": null
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 03",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": null
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 10",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 174.57054275837046,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 06",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 179.66880281839445,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 04",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 07",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": null
+    },
+    {
+      "mode": "mp_pose_static",
+      "case_id": "Caso 02",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 171.92101095707162,
+      "side": "left"
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 08",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": "right"
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 11",
+      "count": 0,
+      "last_phase": "bottom",
+      "reference": 164.66939051503442,
+      "side": "left"
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 09",
+      "count": 0,
+      "last_phase": "ascending",
+      "reference": 165.0176701329443,
+      "side": "left"
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 01",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 159.87067123237372,
+      "side": "left"
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 05",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": null
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 03",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": null
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 10",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 174.57054275837046,
+      "side": "left"
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 06",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 179.66880281839445,
+      "side": "left"
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 04",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": "left"
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 07",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": null
+    },
+    {
+      "mode": "mp_holistic_static",
+      "case_id": "Caso 02",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 171.92101095707162,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 08",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": "right"
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 11",
+      "count": 0,
+      "last_phase": "bottom",
+      "reference": 165.0015753855322,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 09",
+      "count": 0,
+      "last_phase": "ascending",
+      "reference": 164.93651684267033,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 01",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 159.24222612161344,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 05",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": null
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 03",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": null
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 10",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 171.4080817305999,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 06",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 174.7645474214707,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 04",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 159.04135771428352,
+      "side": "left"
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 07",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": null
+    },
+    {
+      "mode": "mp_pose_video",
+      "case_id": "Caso 02",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 172.75304288951867,
+      "side": "left"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 08",
+      "count": 0,
+      "last_phase": "ascending",
+      "reference": 151.04157098736195,
+      "side": "right"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 11",
+      "count": 0,
+      "last_phase": "bottom",
+      "reference": 156.82469986774058,
+      "side": "left"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 09",
+      "count": 0,
+      "last_phase": "ascending",
+      "reference": 164.994271313436,
+      "side": "left"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 01",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 161.35608127635894,
+      "side": "left"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 05",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 163.78787880252182,
+      "side": "left"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 03",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 172.59740695972062,
+      "side": "right"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 10",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 177.7483611395592,
+      "side": "left"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 06",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 173.24727940593502,
+      "side": "right"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 04",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 168.50715785883565,
+      "side": "left"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 07",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 162.4518010167348,
+      "side": "left"
+    },
+    {
+      "mode": "yolo8n",
+      "case_id": "Caso 02",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 164.88475855547728,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 08",
+      "count": 0,
+      "last_phase": "waiting",
+      "reference": null,
+      "side": "right"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 11",
+      "count": 0,
+      "last_phase": "bottom",
+      "reference": 157.84289725249118,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 09",
+      "count": 0,
+      "last_phase": "ascending",
+      "reference": 172.10253613726465,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 01",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 161.34530330812015,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 05",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 164.6294385862984,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 03",
+      "count": 0,
+      "last_phase": "standing",
+      "reference": 166.8154751402746,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 10",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 178.30359364720613,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 06",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 167.67480217563045,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 04",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 164.29884566238098,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 07",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 164.93711818644053,
+      "side": "left"
+    },
+    {
+      "mode": "yolo26n",
+      "case_id": "Caso 02",
+      "count": 1,
+      "last_phase": "standing",
+      "reference": 167.0679461593052,
+      "side": "left"
+    }
+  ]
+}

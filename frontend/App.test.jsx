@@ -4,7 +4,57 @@ import userEvent from '@testing-library/user-event';
 import {useState} from 'react';
 import App, {VideoAnalysis} from './App.jsx';
 
-afterEach(cleanup);
+afterEach(() => {cleanup(); localStorage.clear();});
+
+describe('Comandos conectados a la revisión visual', () => {
+  it('recuerda solo preferencias de interfaz y ofrece un salto de teclado al contenido', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => ({ok: true, json: async () => fixture()})));
+    const user = userEvent.setup(); const view = render(<App/>);
+    await screen.findByText('Perfil individual');
+    await user.click(screen.getByText('Lectura y guía de uso'));
+    await user.click(screen.getByLabelText('Texto más grande'));
+    await user.click(screen.getByLabelText('Contraste alto'));
+    expect(JSON.parse(localStorage.getItem('gemelo-interface'))).toEqual({largeText: true, highContrast: true, guided: true});
+    expect(view.container.querySelector('.app-shell').className).toContain('high-contrast');
+    expect(screen.getByRole('link', {name: 'Saltar al contenido principal'}).getAttribute('href')).toBe('#main-content');
+    view.unmount(); render(<App/>);
+    await screen.findByText('Perfil individual');
+    await user.click(screen.getByText('Lectura y guía de uso'));
+    expect(screen.getByLabelText('Texto más grande').checked).toBe(true);
+    expect(screen.getByLabelText('Contraste alto').checked).toBe(true);
+  });
+  it('prepara ritmo y fotograma en el vídeo actual y rechaza índices ajenos sin guardar', async () => {
+    const fetch = vi.fn(async (url, options) => ({ok: true, json: async () => url.endsWith('/videos') && options.method === 'POST'
+      ? {token: 'review-video', name: 'Prueba', width: 100, height: 100, times: [0, .5, 1]}
+      : fixture()}));
+    vi.stubGlobal('fetch', fetch);
+    const user = userEvent.setup(); render(<App/>);
+    await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s'));
+    await user.click(screen.getByRole('button', {name: 'Análisis de series', exact: true}));
+    await user.upload(screen.getByLabelText('Cargar vídeo lateral (máximo 100 MB)'), new File(['clip'], 'prueba.mp4', {type: 'video/mp4'}));
+    await screen.findByText(/Prueba · 3 fotogramas/);
+    await user.click(screen.getByText('Comandos por voz o texto'));
+    async function command(value) {
+      const field = screen.getByRole('textbox', {name: 'Instrucción'});
+      await user.clear(field); await user.type(field, value);
+      await user.click(screen.getByRole('button', {name: 'Aplicar comando revisado'}));
+    }
+    await command('Pon el objetivo de subida en 1,5 segundos');
+    expect(screen.getByLabelText('Objetivo personal de subida (segundos)').value).toBe('1,5');
+    await command('He sentido la subida rápida');
+    expect(screen.getByLabelText('Cómo has sentido la subida respecto al objetivo').value).toBe('rápida');
+    await command('Ve al fotograma 2');
+    expect(screen.getByRole('slider').value).toBe('2');
+    await command('Ve al fotograma 999');
+    expect(screen.getByRole('alert').textContent).toContain('Ese fotograma no existe');
+    expect(screen.getByRole('slider').value).toBe('2');
+    expect(screen.getByRole('textbox', {name: 'Instrucción'}).value).toBe('Ve al fotograma 999');
+    expect(fetch.mock.calls.some(([url]) => url.endsWith('/sets') || url.endsWith('/analysis'))).toBe(false);
+    await user.click(screen.getByRole('button', {name: 'Resumen', exact: true}));
+    await user.click(screen.getByRole('button', {name: 'Análisis de series', exact: true}));
+    expect(screen.getByLabelText('Objetivo personal de subida (segundos)').value).toBe('1,5');
+  });
+});
 
 function fixture() {
   return {data: {mode: 'real', athlete: {name: 'Prueba', weight: 75}, sessions: [{id: 's', date: '2026-10-02', variant: 'Barra alta', context: 'Habitual', notes: ''}], sets: [], decisions: [], comparisons: [], rules: {loss: 20, step: 2.5}},
@@ -13,6 +63,21 @@ function fixture() {
 }
 
 describe('Navegación React y borradores', () => {
+  it('prepara por comandos una serie sin guardarla y conserva el borrador al navegar', async () => {
+    const fetch = vi.fn(async () => ({ok: true, json: async () => fixture()}));
+    vi.stubGlobal('fetch', fetch);
+    const user = userEvent.setup(); render(<App/>);
+    await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s'));
+    await user.click(screen.getByText('Comandos por voz o texto'));
+    await user.type(screen.getByRole('textbox', {name: 'Instrucción'}), 'Prepara una serie de 150 kilos y 3 repeticiones');
+    await user.click(screen.getByRole('button', {name: 'Aplicar comando revisado'}));
+    expect(screen.getByLabelText('Carga aplicada (kg)').value).toBe('150');
+    expect(screen.getByLabelText('Repeticiones').value).toBe('3');
+    await user.click(screen.getByRole('button', {name: 'Resumen', exact: true}));
+    await user.click(screen.getByRole('button', {name: 'Sesión actual', exact: true}));
+    expect(screen.getByLabelText('Carga aplicada (kg)').value).toBe('150');
+    expect(fetch.mock.calls.some(([, options]) => options?.method === 'POST')).toBe(false);
+  });
   it('conserva carga, descanso e incidencias al ir al análisis y volver', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => ({ok: true, json: async () => fixture()})));
     const user = userEvent.setup();
@@ -27,6 +92,7 @@ describe('Navegación React y borradores', () => {
     await user.click(screen.getByLabelText('Dolor declarado'));
     await user.type(screen.getByLabelText('Incidencia técnica relevante (vacío si no existe)'), 'Revisar');
     await user.click(screen.getByRole('button', {name: 'Analizar el vídeo de esta serie'}));
+    expect(screen.getByText('Validez de la sentadilla: revisión humana necesaria.')).toBeTruthy();
     await user.click(screen.getByRole('button', {name: 'Volver al registro de la serie'}));
     expect(screen.getByLabelText('Carga aplicada (kg)').value).toBe('72,5');
     expect(screen.getByLabelText('Descanso realmente aplicado antes de esta serie (segundos)').value).toBe('240');
@@ -52,8 +118,34 @@ describe('Navegación React y borradores', () => {
   });
 });
 
+describe('Ejercicios', () => {
+  const exercises = {Sentadilla: ['Barra alta'], 'Press banca': ['Agarre cerrado'], 'Peso muerto': ['Convencional', 'Sumo']};
+  it('crea una sesión de peso muerto con sus variantes y muestra el ejercicio', async () => {
+    const lift = {id: 'd', date: '2026-10-03', exercise: 'Peso muerto', variant: 'Sumo', context: 'Habitual', notes: ''};
+    const fetch = vi.fn(async (url, options) => ({ok: true, json: async () => options?.method === 'POST' ? lift
+      : {...fixture(), exercises, ...(String(url).includes('session_id=d') ? {data: {...fixture().data, sessions: [...fixture().data.sessions, lift]}} : {})}}));
+    vi.stubGlobal('fetch', fetch);
+    const user = userEvent.setup(); render(<App/>);
+    await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s'));
+    expect(screen.getByRole('option', {name: /Sentadilla · Barra alta · Habitual/})).toBeTruthy();
+    await user.click(screen.getByRole('button', {name: /Sesión actual/}));
+    await user.click(screen.getByText('Crear sesión', {selector: 'summary'}));
+    await user.selectOptions(screen.getByLabelText('Ejercicio'), 'Peso muerto');
+    expect(screen.getByLabelText('Variante').value).toBe('Convencional');
+    expect(screen.getByText(/La evaluación de profundidad y la webcam son solo para sentadilla/)).toBeTruthy();
+    await user.selectOptions(screen.getByLabelText('Variante'), 'Sumo');
+    await user.click(screen.getByRole('button', {name: 'Crear sesión'}));
+    const sent = fetch.mock.calls.find(([, options]) => options?.method === 'POST');
+    expect(JSON.parse(sent[1].body)).toMatchObject({exercise: 'Peso muerto', variant: 'Sumo'});
+    await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).toBe('d'));
+    await user.click(screen.getByRole('button', {name: 'Analizar el vídeo de esta serie'}));
+    expect(screen.getByText('Peso muerto: solo se mide la barra.')).toBeTruthy();
+    expect(screen.queryByText('Validez de la sentadilla: revisión humana necesaria.')).toBeNull();
+  });
+});
+
 describe('Revisión de vídeo sin recargas', () => {
-  function Preview({confirm}) {
+  function Preview({confirm, exercise}) {
     const [error, setError] = useState('');
     const [workspace, setWorkspace] = useState({video: {token: 'video', name: 'Sintético', width: 640, height: 360, times: [0, .1, .2, .3, .4]}, frame: 0,
       cursor: {x: 320, y: 180}, target: 'bar', visible: true, points: [{frame: 0, x: 20, y: 10, valid: true}, {frame: 2, x: 20, y: 50, valid: true}, {frame: 4, x: 20, y: 10, valid: true}],
@@ -61,8 +153,23 @@ describe('Revisión de vídeo sin recargas', () => {
       reference: {method: 'measured', description: 'Regla medida', original_timing: true},
       analysis: {analysis_id: 'valid', result: {velocities: [2], rows: [{repetition: 1, valid: true, velocity: 2, loss: 0}], loss: 0}}, reviewed: false, dirty: false});
     return <>{error && <div role="alert">{error}</div>}<VideoAnalysis api="/api/real" workspace={workspace} patch={value => setWorkspace(old => ({...old, ...value}))} confirm={confirm}
-      run={async action => {try {setError(''); await action();} catch (e) {setError(e.message);}}} upload={() => {}} release={() => {}} back={() => {}}/></>;
+      run={async action => {try {setError(''); await action();} catch (e) {setError(e.message);}}} upload={() => {}} release={() => {}} back={() => {}} exercise={exercise}/></>;
   }
+  it('adapta las fases y el ritmo al ejercicio de la sesión', () => {
+    const squat = render(<Preview confirm={() => {}}/>);
+    expect(screen.getByLabelText('Fondo / inicio de subida')).toBeTruthy();
+    expect(screen.getByRole('columnheader', {name: 'Bajada hasta inicio de subida (s)'})).toBeTruthy();
+    squat.unmount();
+    const bench = render(<Preview confirm={() => {}} exercise="Press banca"/>);
+    expect(screen.getByLabelText('Pecho / inicio de subida')).toBeTruthy();
+    bench.unmount();
+    render(<Preview confirm={() => {}} exercise="Peso muerto"/>);
+    expect(screen.getByLabelText('Inicio de subida')).toBeTruthy();
+    expect(screen.getByLabelText('Bloqueo / final de subida')).toBeTruthy();
+    expect(screen.getByRole('columnheader', {name: 'Subida hasta el bloqueo (s)'})).toBeTruthy();
+    // La trayectoria del ejemplo baja primero: como peso muerto no es una repetición válida.
+    expect(screen.getAllByText('Revisar intervalo o visibilidad').length).toBe(3);
+  });
   it('actualiza la cruz y ajusta por teclado sin peticiones al servidor', async () => {
     const fetch = vi.fn(); vi.stubGlobal('fetch', fetch);
     const user = userEvent.setup(); render(<Preview confirm={() => {}}/>);

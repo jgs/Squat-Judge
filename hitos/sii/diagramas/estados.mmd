@@ -1,0 +1,25 @@
+stateDiagram-v2
+  [*] --> SinVideo
+  SinVideo --> Indexando: cargar archivo
+  Indexando --> Borrador: índice e imagen disponibles
+  Indexando --> SinVideo: archivo no apto, explicar error
+  Borrador --> Propuestas: pedir seguimiento
+  Propuestas --> Borrador: descartar o corregir textura
+  Propuestas --> Anotaciones: incorporar tras revisión humana
+  Borrador --> Anotaciones: marcas manuales y fases
+  Anotaciones --> Calculando: confirmar referencia y tiempo
+  Calculando --> Anotaciones: error de fases, visibilidad o escala
+  Calculando --> Resultado: cálculo válido
+  Resultado --> Anotaciones: editar puntos, fases o referencia
+  Resultado --> Formulario: confirmar revisión
+  Formulario --> Guardada: guardar serie
+  Guardada --> Liberado: liberar vídeo de trabajo
+  Borrador --> Liberado: liberar o cambiar vídeo
+  Anotaciones --> Liberado: liberar o cambiar vídeo
+  Liberado --> SinVideo
+  note right of Resultado
+    Objetivo y percepción no modifican
+    la medición de velocidad.
+    Navegar conserva el borrador;
+    recargar pierde lo no guardado.
+  end note

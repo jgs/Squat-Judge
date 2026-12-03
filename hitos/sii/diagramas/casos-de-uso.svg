@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 850" role="img" aria-label="D01 · Actores, objetivos y alcance">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1478" height="848" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">D01 · Actores, objetivos y alcance</text>
+<rect x="280" y="100" width="1150" height="650" rx="12" style="fill:white;stroke-dasharray:6 4"/>
+<text x="855" y="140" text-anchor="middle" class="">
+<tspan x="855" dy="0">Sistema local Atleta / Barra</tspan>
+</text>
+<circle cx="95" cy="235" r="20" fill="white" stroke="#41535f"/>
+<path d="M95 255 V315 M60 280 H130 M95 315 L65 360 M95 315 L125 360" fill="none" stroke="#41535f" stroke-width="2"/>
+<text x="95" y="392" text-anchor="middle" class="">
+<tspan x="95" dy="0">Atleta</tspan>
+</text>
+<path d="M135 280 H220" stroke="#73838b" fill="none"/>
+<circle cx="95" cy="525" r="20" fill="white" stroke="#41535f"/>
+<path d="M95 545 V605 M60 570 H130 M95 605 L65 650 M95 605 L125 650" fill="none" stroke="#41535f" stroke-width="2"/>
+<text x="95" y="682" text-anchor="middle" class="">
+<tspan x="95" dy="0">Entrenador</tspan>
+</text>
+<path d="M135 570 H220" stroke="#73838b" fill="none"/>
+<path d="M220 175 V680" stroke="#73838b" fill="none"/>
+<path d="M220 245 H330" stroke="#9ca8af" fill="none"/>
+<ellipse cx="500" cy="245" rx="170" ry="51"/>
+<text x="500" y="235" text-anchor="middle" class="">
+<tspan x="500" dy="0">CU01 · Preparar perfil y</tspan>
+<tspan x="500" dy="24">sesión</tspan>
+</text>
+<path d="M220 175 H860 V194" stroke="#9ca8af" fill="none"/>
+<ellipse cx="860" cy="245" rx="170" ry="51"/>
+<text x="860" y="235" text-anchor="middle" class="">
+<tspan x="860" dy="0">CU02 · Preparar acciones</tspan>
+<tspan x="860" dy="24">por voz/texto</tspan>
+</text>
+<path d="M220 175 H1220 V194" stroke="#9ca8af" fill="none"/>
+<ellipse cx="1220" cy="245" rx="170" ry="51"/>
+<text x="1220" y="235" text-anchor="middle" class="">
+<tspan x="1220" dy="0">CU03 · Consultar</tspan>
+<tspan x="1220" dy="24">profundidad opcional</tspan>
+</text>
+<path d="M220 440 H330" stroke="#9ca8af" fill="none"/>
+<ellipse cx="500" cy="440" rx="170" ry="51"/>
+<text x="500" y="430" text-anchor="middle" class="">
+<tspan x="500" dy="0">CU04 · Revisar vídeo y</tspan>
+<tspan x="500" dy="24">trayectoria</tspan>
+</text>
+<path d="M220 370 H860 V389" stroke="#9ca8af" fill="none"/>
+<ellipse cx="860" cy="440" rx="170" ry="51"/>
+<text x="860" y="430" text-anchor="middle" class="">
+<tspan x="860" dy="0">CU05 · Delimitar fases y</tspan>
+<tspan x="860" dy="24">medir velocidad</tspan>
+</text>
+<path d="M220 370 H1220 V389" stroke="#9ca8af" fill="none"/>
+<ellipse cx="1220" cy="440" rx="170" ry="51"/>
+<text x="1220" y="430" text-anchor="middle" class="">
+<tspan x="1220" dy="0">CU06 · Contrastar ritmo y</tspan>
+<tspan x="1220" dy="24">percepción</tspan>
+</text>
+<path d="M220 635 H330" stroke="#9ca8af" fill="none"/>
+<ellipse cx="500" cy="635" rx="170" ry="51"/>
+<text x="500" y="625" text-anchor="middle" class="">
+<tspan x="500" dy="0">CU07 · Decidir y registrar</tspan>
+<tspan x="500" dy="24">siguiente serie</tspan>
+</text>
+<path d="M220 565 H860 V584" stroke="#9ca8af" fill="none"/>
+<ellipse cx="860" cy="635" rx="170" ry="51"/>
+<text x="860" y="625" text-anchor="middle" class="">
+<tspan x="860" dy="0">CU08 · Consultar historial</tspan>
+<tspan x="860" dy="24">y exportar</tspan>
+</text>
+<path d="M220 565 H1220 V584" stroke="#9ca8af" fill="none"/>
+<ellipse cx="1220" cy="635" rx="170" ry="51"/>
+<text x="1220" y="625" text-anchor="middle" class="">
+<tspan x="1220" dy="0">CU09 · Adaptar lectura y</tspan>
+<tspan x="1220" dy="24">guía</tspan>
+</text>
+<text x="740" y="790" text-anchor="middle" class="small">
+<tspan x="740" dy="0">Ambos roles pueden operar la interfaz para un atleta local. CU03 es opcional; no forma parte de la demo sintética básica.</tspan>
+</text>
+<text x="740" y="820" text-anchor="middle" class="small">
+<tspan x="740" dy="0">Las asociaciones no implican ejecución simultánea. Precondiciones, resultados y errores: CU01–CU09.</tspan>
+</text>
+</svg>

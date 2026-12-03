@@ -1,0 +1,164 @@
+{
+  "scope": "Additional unscored development contrast, not depth/IPF accuracy. Aggregate source rights/identity unverified. Same full-video tracking reused, proposals need review.",
+  "model_sha256": {
+    "v4": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+    "mixed": "152427c1845c26c84e80b663b04bbe001fa97459fc8b5b1d4f013325751f9b2e"
+  },
+  "videos": [
+    {
+      "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_10.mp4",
+      "sha256": "31f0d0603a104aeb85d838f034e00b50a7cf4bace00e3a3d8e1863a3e88d6850",
+      "view_screening": "Side-view candidate screened at 10%, 50%, 90% of frames; not full independent view/depth annotation.",
+      "depth_label": null,
+      "training_approved": false,
+      "intervals": [
+        {
+          "start": 0.45879166666666665,
+          "end": 4.004,
+          "raw_frames": 86,
+          "depth_label": null,
+          "quality": {
+            "frames": 86,
+            "usable_frames": 86,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.3052622675895691,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 20,
+            "descent_projection_change": 1.5674857359133172,
+            "recovery_projection_change": 1.5515502754071853,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9997145533561707,
+              "result": "standard_reference"
+            },
+            "mixed": {
+              "score": 0.9999978542327881,
+              "result": "standard_reference"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_14.mp4",
+      "sha256": "1106dee80bfed3e0c0fdd77c972bad769b0ff2c9104c6e181b5814a64bba5fd2",
+      "view_screening": "Side-view candidate screened at 10%, 50%, 90% of frames; not full independent view/depth annotation.",
+      "depth_label": null,
+      "training_approved": false,
+      "intervals": []
+    },
+    {
+      "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_15.mp4",
+      "sha256": "db0f926b981a57c7172a25c97e6da6c17813e85b46052f5e4b26561f2536d7ff",
+      "view_screening": "Side-view candidate screened at 10%, 50%, 90% of frames; not full independent view/depth annotation.",
+      "depth_label": null,
+      "training_approved": false,
+      "intervals": [
+        {
+          "start": 0.5005,
+          "end": 4.671333333333333,
+          "raw_frames": 101,
+          "depth_label": null,
+          "quality": {
+            "frames": 101,
+            "usable_frames": 101,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.3092232346534729,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 18,
+            "descent_projection_change": 1.5597624654832005,
+            "recovery_projection_change": 1.5645831756341653,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9997809529304504,
+              "result": "standard_reference"
+            },
+            "mixed": {
+              "score": 0.9999972581863403,
+              "result": "standard_reference"
+            }
+          }
+        },
+        {
+          "start": 4.671333333333333,
+          "end": 8.591916666666666,
+          "raw_frames": 95,
+          "depth_label": null,
+          "quality": {
+            "frames": 95,
+            "usable_frames": 95,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.3125206232070923,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 1.568499937798228,
+            "recovery_projection_change": 1.570027603522735,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.999742329120636,
+              "result": "standard_reference"
+            },
+            "mixed": {
+              "score": 0.999992847442627,
+              "result": "standard_reference"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_25.mp4",
+      "sha256": "82f68ab34514fc639422cab3c8c303421927c0f9140eba4ca51920beee658b5d",
+      "view_screening": "Side-view candidate screened at 10%, 50%, 90% of frames; not full independent view/depth annotation.",
+      "depth_label": null,
+      "training_approved": false,
+      "intervals": [
+        {
+          "start": 4.070733333333333,
+          "end": 7.874533333333334,
+          "raw_frames": 115,
+          "depth_label": null,
+          "quality": {
+            "frames": 115,
+            "usable_frames": 115,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.25242358446121216,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 20,
+            "descent_projection_change": 1.3839993381797278,
+            "recovery_projection_change": 1.3815426418000678,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9974531531333923,
+              "result": "standard_reference"
+            },
+            "mixed": {
+              "score": 0.997417688369751,
+              "result": "standard_reference"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

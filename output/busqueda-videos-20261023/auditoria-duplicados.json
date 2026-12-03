@@ -1,0 +1,83 @@
+[
+  {
+    "sha256": "82e84594527da403c454c906b8d1806b36665e7ac80f3f693ec1ecd5b02f188a",
+    "files": [
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_003_squat_bad_diagonal.mp4",
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_003_squat_good_diagonal.mp4"
+    ],
+    "subjects": [
+      "003"
+    ],
+    "form_labels": [
+      "bad",
+      "good"
+    ],
+    "cross_subject_ids": false,
+    "conflicting_source_form_labels": true
+  },
+  {
+    "sha256": "7ddfce41ffdd67a7cd4a25fbb8ae62b88ba71bb0b4aaf6953a77c9137fc14648",
+    "files": [
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_005_squat_bad_side.mp4",
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_006_squat_bad_side.mp4"
+    ],
+    "subjects": [
+      "005",
+      "006"
+    ],
+    "form_labels": [
+      "bad"
+    ],
+    "cross_subject_ids": true,
+    "conflicting_source_form_labels": false
+  },
+  {
+    "sha256": "8d77c0590d9d2bb7ab81628460de1d1da410abc1b8168811181d8bcd61c4d65e",
+    "files": [
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_023_squat_bad_side.mp4",
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_023_squat_good_side.mp4"
+    ],
+    "subjects": [
+      "023"
+    ],
+    "form_labels": [
+      "bad",
+      "good"
+    ],
+    "cross_subject_ids": false,
+    "conflicting_source_form_labels": true
+  },
+  {
+    "sha256": "6916498b8020da78624da1d8a4973b112cf99d1032928a0f6e90c1ab3c89bc40",
+    "files": [
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_026_squat_bad_side.mp4",
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_015_squat_good_side.mp4"
+    ],
+    "subjects": [
+      "015",
+      "026"
+    ],
+    "form_labels": [
+      "bad",
+      "good"
+    ],
+    "cross_subject_ids": true,
+    "conflicting_source_form_labels": true
+  },
+  {
+    "sha256": "fd3e269778204f18c035aec90ba83bfad633b1202b88847b5784c1dc3d305570",
+    "files": [
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_005_squat_good_side.mp4",
+      "data/datasets/mendeley-multiview-v3-20261023/videos/subject_006_squat_good_side.mp4"
+    ],
+    "subjects": [
+      "005",
+      "006"
+    ],
+    "form_labels": [
+      "good"
+    ],
+    "cross_subject_ids": true,
+    "conflicting_source_form_labels": false
+  }
+]

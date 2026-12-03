@@ -1,0 +1,13 @@
+{
+  "scope": "DOM only; no media playback or real reviews simulated as evidence",
+  "passed": 7,
+  "checks": [
+    "25 sources, five barbell clips, no suggested observations",
+    "Canonical interval selected when opening a case",
+    "Barbell filter returns five cases",
+    "Cannot save an incomplete or unconfirmed review",
+    "Review saves provenance and never approves training or independence",
+    "Changing interval invalidates confirmation",
+    "Switching cases clears the verdict and evidence"
+  ]
+}

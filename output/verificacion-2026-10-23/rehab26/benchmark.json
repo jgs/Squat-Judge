@@ -1,0 +1,212 @@
+{
+  "scope": "Comparación posterior a elegir V5; persona de prueba separada de entrenamiento/validación",
+  "note": "Las etiquetas son de sentadilla superficial académica, no arbitraje ni criterio IPF",
+  "baselines": {
+    "v3": {
+      "metrics": {
+        "n": 37,
+        "true_invalid": 6,
+        "false_accept": 0,
+        "false_reject": 31,
+        "true_valid": 0,
+        "accuracy": 0.16216216216216217,
+        "invalid_count": 6,
+        "valid_count": 31,
+        "threshold": 0.9699823260307313
+      },
+      "scores": [
+        0.8312367796897888,
+        0.8452062606811523,
+        0.8984267711639404,
+        0.013468286953866482,
+        0.6420692205429077,
+        0.8612264394760132,
+        0.7424632906913757,
+        0.691399872303009,
+        0.8355718851089478,
+        0.23322607576847076,
+        0.03645390644669533,
+        0.7413845658302307,
+        0.8559082746505737,
+        0.7388225793838501,
+        0.6496986746788025,
+        0.7394301295280457,
+        0.00933332834392786,
+        0.519583523273468,
+        0.6044307351112366,
+        0.6967395544052124,
+        0.48935002088546753,
+        0.5707228183746338,
+        0.010151770897209644,
+        0.672156035900116,
+        0.7636067271232605,
+        0.8929330110549927,
+        0.8692846298217773,
+        0.888435959815979,
+        0.04800436645746231,
+        0.6809850335121155,
+        0.8389841318130493,
+        0.8435831665992737,
+        0.8198623061180115,
+        0.8912883400917053,
+        0.01692076399922371,
+        0.8048182129859924,
+        0.903772234916687
+      ],
+      "scope": "Transferencia de detector y de criterio: no prueba IPF"
+    },
+    "v4": {
+      "metrics": {
+        "n": 37,
+        "true_invalid": 6,
+        "false_accept": 0,
+        "false_reject": 5,
+        "true_valid": 26,
+        "accuracy": 0.8648648648648649,
+        "invalid_count": 6,
+        "valid_count": 31,
+        "threshold": 0.6
+      },
+      "scores": [
+        0.999471127986908,
+        0.9994484782218933,
+        0.9995912909507751,
+        0.00024683907395228744,
+        0.9994244575500488,
+        0.999438464641571,
+        0.9993494153022766,
+        0.9990315437316895,
+        0.9993512034416199,
+        0.210231751203537,
+        0.00025349040515720844,
+        0.999419093132019,
+        0.9993429780006409,
+        0.4546410143375397,
+        0.004412129055708647,
+        0.8565899729728699,
+        0.00014935084618628025,
+        0.0022555238101631403,
+        0.0036849069874733686,
+        0.9938818216323853,
+        0.9508460164070129,
+        0.9685779809951782,
+        0.0006275295745581388,
+        0.9717085361480713,
+        0.9750775694847107,
+        0.9986063838005066,
+        0.998066246509552,
+        0.9983017444610596,
+        0.38274118304252625,
+        0.9926799535751343,
+        0.9965266585350037,
+        0.9980719089508057,
+        0.9980179071426392,
+        0.9983507394790649,
+        0.34199610352516174,
+        0.9980098605155945,
+        0.9988948702812195
+      ],
+      "scope": "Transferencia de detector y de criterio: no prueba IPF"
+    }
+  },
+  "local_video_probes": [
+    {
+      "source_clip": "ex6_Vasil_cam3:91-154",
+      "source_label": 1,
+      "provenance": {
+        "source_file": "data\\datasets\\rehab26\\videos\\ex6\\ex6_Vasil_cam3.mp4",
+        "first_frame": 91,
+        "last_frame": 154,
+        "first_decoder_time": 3.033333333333333,
+        "last_decoder_time": 5.133333333333333,
+        "clip_sha256": "d90caa82cb70bd5cde9009bb2a1dcf2622cf8a80ea833d49a396875561225d09",
+        "transcoded": true,
+        "purpose": "Clasificación de movimiento; no validación de velocidad"
+      },
+      "result": {
+        "status": "Resultado experimental según referencia REHAB26",
+        "competition_valid": null,
+        "experimental": true,
+        "task": "rehab26_correct_vs_explicit_shallow",
+        "class_prediction": "correct_reference",
+        "label": "Compatible con ejecución correcta de REHAB26",
+        "score_valid": 0.9231470823287964,
+        "threshold": 0.6,
+        "quality": {
+          "frames": 64,
+          "usable_frames": 64,
+          "missing_fraction": 0.0,
+          "visible_side": "right",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.1387113332748413,
+          "scale_normalized": true,
+          "aspect_corrected": true
+        },
+        "extraction": {
+          "extractor_protocol_version": 2,
+          "opencv_version": "4.11.0",
+          "mediapipe_version": "0.10.20",
+          "orientation_applied": true,
+          "detector": "rehab26_pose",
+          "rotation_degrees": 0,
+          "upright_size": [
+            1080,
+            1920
+          ]
+        },
+        "model_sha256": "58f5e50fa281e07776f45f36f70af7afd6150d18bfb42fb48787f74e483bd0c7",
+        "athlete_disjoint": true,
+        "reason": "Referencia académica de sentadilla sin barra; no aplica el criterio IPF ni certifica profundidad de competición."
+      }
+    },
+    {
+      "source_clip": "ex6_Vasil_cam3:801-855",
+      "source_label": 0,
+      "provenance": {
+        "source_file": "data\\datasets\\rehab26\\videos\\ex6\\ex6_Vasil_cam3.mp4",
+        "first_frame": 801,
+        "last_frame": 855,
+        "first_decoder_time": 26.7,
+        "last_decoder_time": 28.5,
+        "clip_sha256": "7a97d800eefcd541efa27a4d421a66027bbbeb2c6148dc6a408124e07ec78b04",
+        "transcoded": true,
+        "purpose": "Clasificación de movimiento; no validación de velocidad"
+      },
+      "result": {
+        "status": "Resultado experimental según referencia REHAB26",
+        "competition_valid": null,
+        "experimental": true,
+        "task": "rehab26_correct_vs_explicit_shallow",
+        "class_prediction": "uncertain",
+        "label": "No concluyente",
+        "score_valid": 0.4054807126522064,
+        "threshold": 0.6,
+        "quality": {
+          "frames": 55,
+          "usable_frames": 55,
+          "missing_fraction": 0.0,
+          "visible_side": "right",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.13950711488723755,
+          "scale_normalized": true,
+          "aspect_corrected": true
+        },
+        "extraction": {
+          "extractor_protocol_version": 2,
+          "opencv_version": "4.11.0",
+          "mediapipe_version": "0.10.20",
+          "orientation_applied": true,
+          "detector": "rehab26_pose",
+          "rotation_degrees": 0,
+          "upright_size": [
+            1080,
+            1920
+          ]
+        },
+        "model_sha256": "58f5e50fa281e07776f45f36f70af7afd6150d18bfb42fb48787f74e483bd0c7",
+        "athlete_disjoint": true,
+        "reason": "Referencia académica de sentadilla sin barra; no aplica el criterio IPF ni certifica profundidad de competición."
+      }
+    }
+  ]
+}

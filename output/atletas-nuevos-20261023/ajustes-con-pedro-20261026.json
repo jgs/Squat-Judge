@@ -1,0 +1,3670 @@
+{
+  "scope": "Development policy experiments using available Pedro labels plus seen regressions. No training, threshold optimization, new people or independent accuracy claim.",
+  "production_changed": false,
+  "model_sha256": {
+    "v4": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+    "mixed_previous": "152427c1845c26c84e80b663b04bbe001fa97459fc8b5b1d4f013325751f9b2e",
+    "v6": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e"
+  },
+  "policies": {
+    "collapse_guard": "Existing exploratory threshold <0.35 projected limb reference for >=0.08s; abstain when flagged.",
+    "consensus_guard": "Abstain on v4/mixed disagreement; never turn disagreement into a negative label."
+  },
+  "reference_collection_closed": true,
+  "summary": {
+    "pedro": {
+      "baseline": {
+        "total": 11,
+        "counts": {
+          "reference_agreement": 4,
+          "not_evaluable": 4,
+          "false_acceptance_against_reference": 3
+        },
+        "outputs": {
+          "sufficient": 7,
+          "not_evaluable": 4
+        }
+      },
+      "collapse_guard": {
+        "total": 11,
+        "counts": {
+          "reference_agreement": 4,
+          "not_evaluable": 5,
+          "false_acceptance_against_reference": 2
+        },
+        "outputs": {
+          "sufficient": 6,
+          "not_evaluable": 5
+        }
+      },
+      "consensus_guard": {
+        "total": 11,
+        "counts": {
+          "reference_agreement": 4,
+          "not_evaluable": 4,
+          "uncertain": 3
+        },
+        "outputs": {
+          "sufficient": 4,
+          "not_evaluable": 4,
+          "uncertain": 3
+        }
+      }
+    },
+    "rehab26_seen": {
+      "baseline": {
+        "total": 37,
+        "counts": {
+          "reference_agreement": 30,
+          "false_rejection_against_reference": 5,
+          "uncertain": 2
+        },
+        "outputs": {
+          "sufficient": 25,
+          "insufficient": 10,
+          "uncertain": 2
+        }
+      },
+      "collapse_guard": {
+        "total": 37,
+        "counts": {
+          "reference_agreement": 30,
+          "false_rejection_against_reference": 5,
+          "uncertain": 2
+        },
+        "outputs": {
+          "sufficient": 25,
+          "insufficient": 10,
+          "uncertain": 2
+        }
+      },
+      "consensus_guard": {
+        "total": 37,
+        "counts": {
+          "reference_agreement": 30,
+          "uncertain": 6,
+          "false_rejection_against_reference": 1
+        },
+        "outputs": {
+          "sufficient": 25,
+          "insufficient": 6,
+          "uncertain": 6
+        }
+      }
+    },
+    "cfrep_seen_combined_validity": {
+      "baseline": {
+        "total": 84,
+        "counts": {
+          "reference_agreement": 37,
+          "uncertain": 4,
+          "false_rejection_against_reference": 33,
+          "no_depth_reference": 10
+        },
+        "outputs": {
+          "sufficient": 43,
+          "uncertain": 4,
+          "insufficient": 37
+        }
+      },
+      "collapse_guard": {
+        "total": 84,
+        "counts": {
+          "reference_agreement": 37,
+          "uncertain": 4,
+          "false_rejection_against_reference": 33,
+          "no_depth_reference": 10
+        },
+        "outputs": {
+          "sufficient": 43,
+          "uncertain": 4,
+          "insufficient": 37
+        }
+      },
+      "consensus_guard": {
+        "total": 84,
+        "counts": {
+          "uncertain": 41,
+          "false_rejection_against_reference": 33,
+          "no_depth_reference": 10
+        },
+        "outputs": {
+          "uncertain": 47,
+          "insufficient": 37
+        }
+      }
+    }
+  },
+  "rows": {
+    "pedro": [
+      {
+        "case_id": "Caso 08",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.7811238692503897,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7704408519220168,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "case_id": "Caso 11",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "not_evaluable",
+          "collapse_guard": "not_evaluable",
+          "consensus_guard": "not_evaluable"
+        },
+        "geometry_diagnostic": null
+      },
+      {
+        "case_id": "Caso 09",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8168962336795922,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7663680939995953,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "case_id": "Caso 01",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "not_evaluable",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.2279773558478902,
+              "flagged_frames": 6,
+              "longest_contiguous_seconds": 0.16666666666666696,
+              "persistent_collapse": true
+            },
+            "thigh": {
+              "minimum_ratio": 0.15753186639961358,
+              "flagged_frames": 1,
+              "longest_contiguous_seconds": 0.0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": true
+        }
+      },
+      {
+        "case_id": "Caso 05",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.4757955013879993,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.46922914517861336,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "case_id": "Caso 03",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "not_evaluable",
+          "collapse_guard": "not_evaluable",
+          "consensus_guard": "not_evaluable"
+        },
+        "geometry_diagnostic": null
+      },
+      {
+        "case_id": "Caso 10",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.542459201386845,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.6717829255285438,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "case_id": "Caso 06",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.3769095499141083,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.6009930155277764,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "case_id": "Caso 04",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.3618713402332423,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7885622983665906,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "case_id": "Caso 07",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "not_evaluable",
+          "collapse_guard": "not_evaluable",
+          "consensus_guard": "not_evaluable"
+        },
+        "geometry_diagnostic": null
+      },
+      {
+        "case_id": "Caso 02",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "not_evaluable",
+          "collapse_guard": "not_evaluable",
+          "consensus_guard": "not_evaluable"
+        },
+        "geometry_diagnostic": null
+      }
+    ],
+    "rehab26_seen": [
+      {
+        "clip": "ex6_Vasil_cam3:91-154",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9349993658180331,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8113269227747101,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:166-223",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9452458052062594,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8044791364705708,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:230-294",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9476004759768069,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8196669685540028,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:801-855",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.934108666868549,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9222863670331619,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:1174-1220",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9400161628596149,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8430057047819322,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:1227-1272",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9250737344484017,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8123682105313719,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:1484-1530",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9110557994932205,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7885434279992586,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:1536-1582",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.919506058628668,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7861127440893249,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:1588-1635",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9316212834009509,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7647113080846328,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:1864-1921",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9412870039733949,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8131108849013298,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:2090-2145",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9306139571104186,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8296654332594291,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:2475-2526",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9236027130441241,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8059832592827992,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:2533-2578",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9182356609456529,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7662534319699319,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:2752-2800",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8772263182197744,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.5946301825214648,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:2814-2860",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9055811013485311,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.6132674636715719,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:2875-2925",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "uncertain",
+          "collapse_guard": "uncertain",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": null
+      },
+      {
+        "clip": "ex6_Vasil_cam3:3147-3193",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9184243073866806,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7769334427590663,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:3578-3630",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9062446783722297,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.6591927710334565,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam3:3639-3694",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9064738080830403,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.6529979845710234,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:9148-9190",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8645497168540497,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.5624651200433034,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:9198-9237",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9092007428966827,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.6009182208147618,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:9244-9283",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.91000519868213,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.6061308021963705,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:9421-9457",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9140565232043529,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8139206029907023,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:9596-9639",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8804752959617825,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.634909870894437,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:9645-9691",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.909552105164307,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.5929232241820617,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:9808-9849",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.932639445114631,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7324601258131094,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:9856-9897",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9167773272054186,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7253456088733283,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:9904-9946",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9199050925727131,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7336687983903699,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:10074-10108",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "uncertain",
+          "collapse_guard": "uncertain",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": null
+      },
+      {
+        "clip": "ex6_Vasil_cam1:10252-10294",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9187005937909508,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7389106868406341,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:10302-10345",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9236775637414509,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7149402306927819,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:10491-10531",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9256584814490928,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8162662544046183,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:10537-10579",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9068142878779418,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8254036090004633,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:10586-10627",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9038517218973727,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8266710644366614,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:10779-10812",
+        "reference": "insufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9436325361478038,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9395445027919875,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:10946-10984",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9407432978110671,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8205239739266552,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "clip": "ex6_Vasil_cam1:10990-11032",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "sufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.9105238817454996,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8390548418790553,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      }
+    ],
+    "cfrep_seen": [
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 4,
+        "end_frame": 48,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8698558825118463,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8325606718888879,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 49,
+        "end_frame": 91,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8794842672521516,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8218936308159903,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 92,
+        "end_frame": 135,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "uncertain",
+          "collapse_guard": "uncertain",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": null
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 136,
+        "end_frame": 180,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8539300960524235,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8190505919776357,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 181,
+        "end_frame": 222,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8100241438647996,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8019317958216009,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 223,
+        "end_frame": 267,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "uncertain",
+          "collapse_guard": "uncertain",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": null
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 268,
+        "end_frame": 313,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8055049029615283,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8125947872259858,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 314,
+        "end_frame": 360,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8198425193982433,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8079168600900498,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 361,
+        "end_frame": 408,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "uncertain",
+          "collapse_guard": "uncertain",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": null
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 409,
+        "end_frame": 457,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8433181059588072,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8393458363093196,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 458,
+        "end_frame": 510,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.839511996546672,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8542297535623784,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+        "start_frame": 511,
+        "end_frame": 562,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8484868874226389,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.847506622857241,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 8,
+        "end_frame": 50,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8687375975656718,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8045981096274453,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 51,
+        "end_frame": 91,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8482398293357862,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8200836364755423,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 92,
+        "end_frame": 131,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8490169434734469,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8035560682377562,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 132,
+        "end_frame": 171,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.830500833110812,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8147412640351276,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 172,
+        "end_frame": 212,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8231980258186901,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.807364646357017,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 213,
+        "end_frame": 256,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8258424830318601,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.803406642256563,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 257,
+        "end_frame": 297,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8221467919273664,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8081502972211575,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 298,
+        "end_frame": 341,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8374978284734006,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8062930528757457,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 342,
+        "end_frame": 389,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8318261476178449,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8067285708002805,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 390,
+        "end_frame": 427,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8483710884879497,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7971663755894383,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 428,
+        "end_frame": 464,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8587495167353119,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8084979896147603,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+        "start_frame": 465,
+        "end_frame": 504,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8017110630857964,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8268533160056564,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 6,
+        "end_frame": 51,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8735006014085167,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8319232508978576,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 52,
+        "end_frame": 90,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8432586142594578,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.834828358052493,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 91,
+        "end_frame": 127,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8049337463426665,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8096582515678935,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 128,
+        "end_frame": 171,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8296066696951384,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7928840346162946,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 172,
+        "end_frame": 214,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8242161932829533,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8089021641145332,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 215,
+        "end_frame": 260,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8167007038951797,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8034494570301461,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 261,
+        "end_frame": 301,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8260289308860126,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7937797225236293,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 302,
+        "end_frame": 342,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8387772501351097,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7987593366431692,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 343,
+        "end_frame": 386,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8317370324531574,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8034732279304779,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 387,
+        "end_frame": 430,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.819805804293656,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.793021245435402,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+        "start_frame": 431,
+        "end_frame": 465,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8191042798847727,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8170916508152302,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 0,
+        "end_frame": 41,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.79709030224964,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8298918479234997,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 42,
+        "end_frame": 91,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.7792646701626269,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8198914155783809,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 92,
+        "end_frame": 141,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.777708359548634,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8146086438307154,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 142,
+        "end_frame": 189,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.7327920535572997,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7758519044715515,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 190,
+        "end_frame": 237,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.7929584610144982,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8351461654858359,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 238,
+        "end_frame": 283,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.7491557636744643,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8023983701528116,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 284,
+        "end_frame": 333,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.7661286689747415,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7923156965520988,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 334,
+        "end_frame": 382,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.7706641197118757,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8230866663164508,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 383,
+        "end_frame": 434,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "uncertain",
+          "collapse_guard": "uncertain",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": null
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 435,
+        "end_frame": 487,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.7774092992483708,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.832985284501006,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 488,
+        "end_frame": 537,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8117621848483512,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.816712701152341,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+        "start_frame": 538,
+        "end_frame": 579,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.7953314240646547,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7982822441923713,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 60,
+        "end_frame": 103,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8937456346625124,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8917963827678597,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 104,
+        "end_frame": 142,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8670042259535867,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9204920639758901,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 143,
+        "end_frame": 181,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8822590974315877,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9305435447399514,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 182,
+        "end_frame": 221,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8668692968658108,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9177433157069252,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 222,
+        "end_frame": 261,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8414987441261024,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9246411989999801,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 262,
+        "end_frame": 303,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8453264808334322,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9237979262563648,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 304,
+        "end_frame": 345,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8440061405645115,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9296405332602223,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 346,
+        "end_frame": 386,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.845225919562983,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9262105226368054,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 387,
+        "end_frame": 430,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8678105503306112,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9154771838021291,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 431,
+        "end_frame": 473,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8542478981108269,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9486706610153927,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 474,
+        "end_frame": 512,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8512198582332536,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9249332977435274,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+        "start_frame": 513,
+        "end_frame": 554,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.861720011749909,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.909619822483305,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 8,
+        "end_frame": 53,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8405114686479985,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8311857941789974,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 54,
+        "end_frame": 94,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8233424852693729,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8112494314738132,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 95,
+        "end_frame": 139,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8389864917873701,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8275234250469682,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 140,
+        "end_frame": 185,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8548818722485099,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8239485021791231,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 186,
+        "end_frame": 240,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8276567125499249,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8213470319983647,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 241,
+        "end_frame": 285,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8425492804647317,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8300261452142639,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 286,
+        "end_frame": 336,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8128626817707889,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7973597319105793,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 337,
+        "end_frame": 384,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8460086621155671,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8155317269290703,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 385,
+        "end_frame": 438,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8345656758112868,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8346769423912308,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 439,
+        "end_frame": 489,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8269897575410288,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8530476433828513,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 490,
+        "end_frame": 540,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8218213641459411,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8180446108151602,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+        "start_frame": 541,
+        "end_frame": 592,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8223690445085515,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.7876689527775665,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 13,
+        "end_frame": 58,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8174620173089138,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8798904260562944,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 59,
+        "end_frame": 103,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8386804847760769,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.897382641066741,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 104,
+        "end_frame": 147,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8340891968662156,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8565829723622812,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 148,
+        "end_frame": 198,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8282803927530961,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8477531714339537,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 199,
+        "end_frame": 243,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8327155726669957,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8527622287980072,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 244,
+        "end_frame": 290,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8547193392818585,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8660221012679231,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 291,
+        "end_frame": 335,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.863935015644303,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8303521573235141,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 336,
+        "end_frame": 380,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8216130285883472,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.855316697125718,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 381,
+        "end_frame": 429,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8063242131256807,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8621459612484498,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 430,
+        "end_frame": 477,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8467760424008437,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8467701891294358,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 478,
+        "end_frame": 526,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "insufficient",
+          "collapse_guard": "insufficient",
+          "consensus_guard": "insufficient"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8425322278031203,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.9094991044916118,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 527,
+        "end_frame": 572,
+        "publisher_combined_validity": "no-rep",
+        "reference": null,
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8324156438186118,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8747808327089774,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      },
+      {
+        "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+        "start_frame": 573,
+        "end_frame": 617,
+        "publisher_combined_validity": "rep",
+        "reference": "sufficient",
+        "policies": {
+          "baseline": "sufficient",
+          "collapse_guard": "sufficient",
+          "consensus_guard": "uncertain"
+        },
+        "geometry_diagnostic": {
+          "limbs": {
+            "torso": {
+              "minimum_ratio": 0.8347542707540703,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            },
+            "thigh": {
+              "minimum_ratio": 0.8405083483154516,
+              "flagged_frames": 0,
+              "longest_contiguous_seconds": 0,
+              "persistent_collapse": false
+            }
+          },
+          "flagged": false
+        }
+      }
+    ]
+  }
+}

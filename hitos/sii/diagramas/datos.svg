@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 1000" role="img" aria-label="D09 · Ciclo de datos y conservación">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1458" height="998" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">D09 · Ciclo de datos y conservación</text>
+<rect x="55" y="150" width="400" height="100" rx="9"/>
+<text x="255.0" y="195.0" text-anchor="middle" class="">
+<tspan x="255.0" dy="0">Preferencias de lectura: tres</tspan>
+<tspan x="255.0" dy="24">booleanos</tspan>
+</text>
+<rect x="530" y="150" width="400" height="100" rx="9"/>
+<text x="730.0" y="195.0" text-anchor="middle" class="">
+<tspan x="730.0" dy="0">Borrador: puntos, objetivo y</tspan>
+<tspan x="730.0" dy="24">percepción</tspan>
+</text>
+<rect x="1005" y="150" width="400" height="100" rx="9"/>
+<text x="1205.0" y="195.0" text-anchor="middle" class="">
+<tspan x="1205.0" dy="0">Vídeo de trabajo: token privado y</tspan>
+<tspan x="1205.0" dy="24">lector</tspan>
+</text>
+<rect x="55" y="390" width="400" height="130" rx="9"/>
+<text x="255.0" y="450.0" text-anchor="middle" class="">
+<tspan x="255.0" dy="0">LocalStorage del navegador; no</tspan>
+<tspan x="255.0" dy="24">contiene historial ni vídeo</tspan>
+</text>
+<rect x="530" y="390" width="400" height="130" rx="9"/>
+<text x="730.0" y="450.0" text-anchor="middle" class="">
+<tspan x="730.0" dy="0">Memoria de página: se pierde al</tspan>
+<tspan x="730.0" dy="24">recargar o liberar vídeo</tspan>
+</text>
+<rect x="1005" y="390" width="400" height="130" rx="9"/>
+<text x="1205.0" y="450.0" text-anchor="middle" class="">
+<tspan x="1205.0" dy="0">Temporal local: liberar / 30 min de</tspan>
+<tspan x="1205.0" dy="24">inactividad y barrido periódico</tspan>
+</text>
+<rect x="55" y="710" width="400" height="130" rx="9"/>
+<text x="255.0" y="770.0" text-anchor="middle" class="">
+<tspan x="255.0" dy="0">Historial JSON local, modos real y</tspan>
+<tspan x="255.0" dy="24">demo separados</tspan>
+</text>
+<rect x="530" y="710" width="400" height="130" rx="9"/>
+<text x="730.0" y="770.0" text-anchor="middle" class="">
+<tspan x="730.0" dy="0">Exportación JSON: revisar datos</tspan>
+<tspan x="730.0" dy="24">personales antes de compartir</tspan>
+</text>
+<rect x="1005" y="710" width="400" height="130" rx="9"/>
+<text x="1205.0" y="770.0" text-anchor="middle" class="">
+<tspan x="1205.0" dy="0">Vídeo conservado solo si se</tspan>
+<tspan x="1205.0" dy="24">solicita; fuera del JSON exportado</tspan>
+</text>
+<polyline class="line" points="255,250 255,390"/>
+<polyline class="line" points="730,250 730,390"/>
+<polyline class="line" points="1205,250 1205,390"/>
+<polyline class="line" points="730,520 730,600 255,600 255,710"/>
+<text x="440" y="555" text-anchor="middle" class="small">
+<tspan x="440" dy="0">Solo serie y evidencia,</tspan>
+<tspan x="440" dy="24">no objetivo/percepción</tspan>
+</text>
+<polyline class="line" points="1205,520 1205,710"/>
+<text x="1315" y="595" text-anchor="middle" class="small">
+<tspan x="1315" dy="0">Conservar</tspan>
+<tspan x="1315" dy="24">voluntariamente</tspan>
+</text>
+<polyline class="line" points="455,775 530,775"/>
+<text x="492" y="755" text-anchor="middle" class="small">
+<tspan x="492" dy="0">Exportar</tspan>
+</text>
+<text x="730" y="900" text-anchor="middle" class="small">
+<tspan x="730" dy="0">La cookie separa vídeos de trabajo, no autentica. No hay cifrado de aplicación ni borrado garantizado tras un cierre abrupto.</tspan>
+</text>
+<text x="730" y="950" text-anchor="middle" class="small">
+<tspan x="730" dy="0">La inferencia de profundidad opcional usa temporales locales propios. Leer la tabla de conservación y revisar restos tras fallos.</tspan>
+</text>
+</svg>

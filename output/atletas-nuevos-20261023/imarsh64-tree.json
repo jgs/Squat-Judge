@@ -1,0 +1,40 @@
+{
+  "sha": "b3848d13699b8a509c8e0b04b49d52d3ebcb000c",
+  "url": "https://api.github.com/repos/imarsh64/squatDepth/git/trees/b3848d13699b8a509c8e0b04b49d52d3ebcb000c",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b94d9db67949ac378ce1dab1d7cc11e1298248b",
+      "size": 425,
+      "url": "https://api.github.com/repos/imarsh64/squatDepth/git/blobs/8b94d9db67949ac378ce1dab1d7cc11e1298248b"
+    },
+    {
+      "path": "demo.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4ce293ec5180fe0bc5967172059aad118b3df73",
+      "size": 3891346,
+      "url": "https://api.github.com/repos/imarsh64/squatDepth/git/blobs/f4ce293ec5180fe0bc5967172059aad118b3df73"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37536ebdf26fd36fe400be28d43b63173179b6c4",
+      "size": 1725,
+      "url": "https://api.github.com/repos/imarsh64/squatDepth/git/blobs/37536ebdf26fd36fe400be28d43b63173179b6c4"
+    },
+    {
+      "path": "utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6bb857ba2e84b27782398593702b48610409fbd",
+      "size": 1980,
+      "url": "https://api.github.com/repos/imarsh64/squatDepth/git/blobs/b6bb857ba2e84b27782398593702b48610409fbd"
+    }
+  ],
+  "truncated": false,
+  "repo": "imarsh64/squatDepth"
+}

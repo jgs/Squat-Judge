@@ -1,0 +1,43 @@
+{
+  "case": {
+    "id": "rohan-rep1",
+    "file": "rohan-squat.mp4",
+    "start": 8.5,
+    "end": 12.1,
+    "eligible": true,
+    "independent_depth_label": null
+  },
+  "result": {
+    "status": "Resultado experimental; revisión humana necesaria",
+    "competition_valid": null,
+    "experimental": true,
+    "label": "No concluyente",
+    "score_valid": 0.4146624207496643,
+    "threshold": 0.9699823260307313,
+    "quality": {
+      "frames": 108,
+      "usable_frames": 108,
+      "missing_fraction": 0.0,
+      "visible_side": "right",
+      "time_source": "video_timestamps"
+    },
+    "extraction": {
+      "extractor_protocol_version": 2,
+      "opencv_version": "4.11.0",
+      "mediapipe_version": "0.10.21",
+      "orientation_applied": true,
+      "rotation_degrees": 0,
+      "upright_size": [
+        608,
+        1080
+      ]
+    },
+    "model_sha256": "fafa3cbb693a454fc3921b0830a18c8e2ec51a36654e7b13fccba018421582ff",
+    "athlete_disjoint": false,
+    "reason": "Sin validación por atleta ni revisión independiente de etiquetas; no certifica profundidad IPF."
+  },
+  "elapsed_seconds": 23.551500000001397,
+  "returncode": 0,
+  "protocol_sha256": "4e31d00cf03d186f58b1d49a1e4604e162e711f5da536c095e891e314212974d",
+  "model_sha256": "fafa3cbb693a454fc3921b0830a18c8e2ec51a36654e7b13fccba018421582ff"
+}

@@ -1,0 +1,70 @@
+{
+  "repo": "03y/pose-estimation-for-powerlifting",
+  "sha": "aafe6c09a4e9e36c2a99f1c9705704a91927d892",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af4b4347a5e388c8b0ac16a2fadca1e60c31b583",
+      "size": 4157,
+      "url": "https://api.github.com/repos/03y/pose-estimation-for-powerlifting/git/blobs/af4b4347a5e388c8b0ac16a2fadca1e60c31b583"
+    },
+    {
+      "path": "input_data/squat1.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23d2f36e3cd433c2cc4f11d5d59699751b03ed97",
+      "size": 1143902,
+      "url": "https://api.github.com/repos/03y/pose-estimation-for-powerlifting/git/blobs/23d2f36e3cd433c2cc4f11d5d59699751b03ed97"
+    },
+    {
+      "path": "input_data/squat2_side.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7eb970d9aa18f1b5957c724f19e3e290cd8646b",
+      "size": 1927923,
+      "url": "https://api.github.com/repos/03y/pose-estimation-for-powerlifting/git/blobs/d7eb970d9aa18f1b5957c724f19e3e290cd8646b"
+    },
+    {
+      "path": "input_data/squat3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a532d757a2f10aea85ae986989eb9fcb77f73caa",
+      "size": 2707918,
+      "url": "https://api.github.com/repos/03y/pose-estimation-for-powerlifting/git/blobs/a532d757a2f10aea85ae986989eb9fcb77f73caa"
+    },
+    {
+      "path": "input_data/squat4.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e43201363db360e72d7289a805bf96b006924bd",
+      "size": 4342523,
+      "url": "https://api.github.com/repos/03y/pose-estimation-for-powerlifting/git/blobs/5e43201363db360e72d7289a805bf96b006924bd"
+    },
+    {
+      "path": "input_data/squat5.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0b8fedcb9e0f33284fae617b726a9764c6a63df",
+      "size": 2401691,
+      "url": "https://api.github.com/repos/03y/pose-estimation-for-powerlifting/git/blobs/c0b8fedcb9e0f33284fae617b726a9764c6a63df"
+    },
+    {
+      "path": "input_data/squat_fail.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3300907339ede378c54d7ad1e5ed34f893e4b40b",
+      "size": 3227208,
+      "url": "https://api.github.com/repos/03y/pose-estimation-for-powerlifting/git/blobs/3300907339ede378c54d7ad1e5ed34f893e4b40b"
+    },
+    {
+      "path": "input_data/squat_uni.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8412ccd429698b224b2cf1eb89e0a3d9e049c08c",
+      "size": 1863254,
+      "url": "https://api.github.com/repos/03y/pose-estimation-for-powerlifting/git/blobs/8412ccd429698b224b2cf1eb89e0a3d9e049c08c"
+    }
+  ]
+}

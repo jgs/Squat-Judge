@@ -1,10 +1,21 @@
 import {describe, expect, it} from 'vitest';
-import {blankSeries, coordinates, parseNumber, resetAfterSet, scenarioRows, seriesPayload, velocities} from './utils.js';
+import {blankSeries, coordinates, exerciseOf, parseNumber, phaseLabels, resetAfterSet, scenarioRows, seriesPayload, sessionName, velocities} from './utils.js';
+
+describe('Ejercicios', () => {
+  it('trata las sesiones antiguas como sentadilla y cambia las fases en peso muerto', () => {
+    expect(exerciseOf({variant: 'Barra alta'})).toBe('Sentadilla');
+    expect(sessionName({exercise: 'Press banca', variant: 'Con pausa'})).toBe('Press banca · Con pausa');
+    expect(phaseLabels('Sentadilla')).toMatchObject({concentricFirst: false, turn: 'Fondo', end: 'Final de subida'});
+    expect(phaseLabels('Press banca').bottom).toBe('Pecho / inicio de subida');
+    expect(phaseLabels('Peso muerto')).toMatchObject({concentricFirst: true, turn: 'Bloqueo', start: 'Inicio de subida'});
+  });
+});
 
 describe('Formato y contratos de registro', () => {
   it('acepta coma decimal y rechaza entradas vacías o fuera de rango', () => {
     expect(parseNumber('72,5', 'Carga')).toBe(72.5);
     expect(velocities('0,60;0,56;0,52')).toEqual([.6, .56, .52]);
+    expect(() => velocities('60')).toThrow('fuera de rango');
     for (const value of ['', 'NaN', 'Infinity', '-1', '2,5,1']) expect(() => parseNumber(value, 'Carga')).toThrow();
     expect(() => parseNumber('2,5', 'Repeticiones', {integer: true})).toThrow();
   });

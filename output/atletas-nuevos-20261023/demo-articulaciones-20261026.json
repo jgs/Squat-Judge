@@ -1,0 +1,14 @@
+{
+  "video": "data/demos/articulaciones-20261026/articulaciones.mp4",
+  "preview": "data/demos/articulaciones-20261026/articulaciones.png",
+  "original": "data/datasets/athlete-tests-20261023/03y/input_data/squat2_side.mp4",
+  "pose": "data/reviews/revision-independiente-20261026/poses/57831b07c466fb6277894bf5.npz",
+  "frames": 239,
+  "source_fps": 60.0,
+  "playback_fps": 30.0,
+  "detector": "holistic",
+  "detector_version": "0.10.21",
+  "tracked_side": "left",
+  "source_sha256": "ce77f0c72f67748bd1510f8fda78daf915f9f9470527e03d03cc0b34c0716952",
+  "scope": "Actual cached pose output, frame timestamps verified. No synthetic or corrected keypoints. Local demo only."
+}

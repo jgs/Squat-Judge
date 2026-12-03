@@ -1,0 +1,2614 @@
+{
+  "sha": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+  "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21d0b898ff61470da684cc5e8f7d6efa648de8cf",
+      "size": 7,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/21d0b898ff61470da684cc5e8f7d6efa648de8cf"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "54e12c56b730e7655f13773440464f3731b8633b",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/54e12c56b730e7655f13773440464f3731b8633b"
+    },
+    {
+      "path": "data/processed",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dd112b412233511bc84f60113fbdf353587f624f",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/dd112b412233511bc84f60113fbdf353587f624f"
+    },
+    {
+      "path": "data/processed/angles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "914fb429a166bb80faff2d0f05b2a2d1fbd594e0",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/914fb429a166bb80faff2d0f05b2a2d1fbd594e0"
+    },
+    {
+      "path": "data/processed/angles/front",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5b11dc307217d36fff70a60d8ac1660113744dfd",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/5b11dc307217d36fff70a60d8ac1660113744dfd"
+    },
+    {
+      "path": "data/processed/angles/front/person_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03213723615497c2a39f70db430c73006d72d5f8",
+      "size": 199862,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/03213723615497c2a39f70db430c73006d72d5f8"
+    },
+    {
+      "path": "data/processed/angles/front/person_10.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30b8966215b34a38af11f905625f85dab68cf96f",
+      "size": 205654,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/30b8966215b34a38af11f905625f85dab68cf96f"
+    },
+    {
+      "path": "data/processed/angles/front/person_11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9bf39e9e844486a4e02212d44fe0365ce1a2eb1",
+      "size": 140243,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/d9bf39e9e844486a4e02212d44fe0365ce1a2eb1"
+    },
+    {
+      "path": "data/processed/angles/front/person_12.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e2ac2f9d36e06ad8b2b7fa637fe0254325e3c4f",
+      "size": 169651,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6e2ac2f9d36e06ad8b2b7fa637fe0254325e3c4f"
+    },
+    {
+      "path": "data/processed/angles/front/person_13.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c746689fae4700aee59695f120f85c4ec85f895",
+      "size": 152526,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6c746689fae4700aee59695f120f85c4ec85f895"
+    },
+    {
+      "path": "data/processed/angles/front/person_14.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b9b9b689d02e0188512f531363baaa56bd1fe37",
+      "size": 139847,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9b9b9b689d02e0188512f531363baaa56bd1fe37"
+    },
+    {
+      "path": "data/processed/angles/front/person_15.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c60d212c545248d7ae25cf632899bdd6e523cc4",
+      "size": 141655,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8c60d212c545248d7ae25cf632899bdd6e523cc4"
+    },
+    {
+      "path": "data/processed/angles/front/person_16.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba7db322aa760a7cf43602f2544e39dd514715a8",
+      "size": 127207,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ba7db322aa760a7cf43602f2544e39dd514715a8"
+    },
+    {
+      "path": "data/processed/angles/front/person_17.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1ad73fb0d0a7c551bfd1e7f06ed0f5151631c4d",
+      "size": 157452,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/a1ad73fb0d0a7c551bfd1e7f06ed0f5151631c4d"
+    },
+    {
+      "path": "data/processed/angles/front/person_18.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7aff139d2e6b7374e4b8dc14d3da17dbe63921cf",
+      "size": 201483,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7aff139d2e6b7374e4b8dc14d3da17dbe63921cf"
+    },
+    {
+      "path": "data/processed/angles/front/person_19.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbf0fbda420bd576a5d2b38776d6afc8cdefd857",
+      "size": 216566,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/bbf0fbda420bd576a5d2b38776d6afc8cdefd857"
+    },
+    {
+      "path": "data/processed/angles/front/person_2.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a190da5856207c588966067b97ee0b8a86ae4bf",
+      "size": 121325,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1a190da5856207c588966067b97ee0b8a86ae4bf"
+    },
+    {
+      "path": "data/processed/angles/front/person_20.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93a8155206b6585ae05dd3d7cad9d5a8013c8863",
+      "size": 154136,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/93a8155206b6585ae05dd3d7cad9d5a8013c8863"
+    },
+    {
+      "path": "data/processed/angles/front/person_3.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9756818ecd9d90178adf96566d7b99e96f2b957d",
+      "size": 156245,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9756818ecd9d90178adf96566d7b99e96f2b957d"
+    },
+    {
+      "path": "data/processed/angles/front/person_4.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d0b25c404bdf06a5d2db3ac2e0623c87bb58a49",
+      "size": 154616,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3d0b25c404bdf06a5d2db3ac2e0623c87bb58a49"
+    },
+    {
+      "path": "data/processed/angles/front/person_5.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1994e0936704f9dca60f2eae3dca5a903363f1fd",
+      "size": 169494,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1994e0936704f9dca60f2eae3dca5a903363f1fd"
+    },
+    {
+      "path": "data/processed/angles/front/person_6.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d44f366ca62aeaed36f75dcb91dfeb3ffa25b49",
+      "size": 227527,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0d44f366ca62aeaed36f75dcb91dfeb3ffa25b49"
+    },
+    {
+      "path": "data/processed/angles/front/person_7.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "738edf10d4320a6462e107eef7e3944b320b689f",
+      "size": 240186,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/738edf10d4320a6462e107eef7e3944b320b689f"
+    },
+    {
+      "path": "data/processed/angles/front/person_8.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6afc5e5155294b0c7f3465108c35170bf3ac3c87",
+      "size": 155405,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6afc5e5155294b0c7f3465108c35170bf3ac3c87"
+    },
+    {
+      "path": "data/processed/angles/front/person_9.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7da0e45198ba642f06d9fe0622d48474ffe55c20",
+      "size": 167118,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7da0e45198ba642f06d9fe0622d48474ffe55c20"
+    },
+    {
+      "path": "data/processed/angles/side",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "529035587cbabc8353d44fd00e94cb8024cb9355",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/529035587cbabc8353d44fd00e94cb8024cb9355"
+    },
+    {
+      "path": "data/processed/angles/side/side_person1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee30d2f5d98852f03d6052b92f55150916060918",
+      "size": 103735,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ee30d2f5d98852f03d6052b92f55150916060918"
+    },
+    {
+      "path": "data/processed/angles/side/side_person10.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7f91dd7bb946f2cde7f3583f9c70cdc89f7080b",
+      "size": 107563,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/d7f91dd7bb946f2cde7f3583f9c70cdc89f7080b"
+    },
+    {
+      "path": "data/processed/angles/side/side_person11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d808158a83b7f5a735a3e47a18c7e5aa84c1d69",
+      "size": 143129,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/2d808158a83b7f5a735a3e47a18c7e5aa84c1d69"
+    },
+    {
+      "path": "data/processed/angles/side/side_person12.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95f0b556747eef75c47fc04759b783f01fb32ecc",
+      "size": 84876,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/95f0b556747eef75c47fc04759b783f01fb32ecc"
+    },
+    {
+      "path": "data/processed/angles/side/side_person13.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82d6ffdbe570164d9347c38807a9afceae7d2c7c",
+      "size": 155435,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/82d6ffdbe570164d9347c38807a9afceae7d2c7c"
+    },
+    {
+      "path": "data/processed/angles/side/side_person14.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cff8bee64c97025cd11c45f92f9b77ae3ed82a49",
+      "size": 142751,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/cff8bee64c97025cd11c45f92f9b77ae3ed82a49"
+    },
+    {
+      "path": "data/processed/angles/side/side_person15.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6113f6c2a724bba9e10a1c769853d1f9996f3a7a",
+      "size": 66973,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6113f6c2a724bba9e10a1c769853d1f9996f3a7a"
+    },
+    {
+      "path": "data/processed/angles/side/side_person16.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8d8cd7f829d9f8679793bf505280a74102db558",
+      "size": 67953,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e8d8cd7f829d9f8679793bf505280a74102db558"
+    },
+    {
+      "path": "data/processed/angles/side/side_person17.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a425c29e2e25dc242c964c33b7d362c9d0fdfd9",
+      "size": 75548,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1a425c29e2e25dc242c964c33b7d362c9d0fdfd9"
+    },
+    {
+      "path": "data/processed/angles/side/side_person18.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c4be34a21e85501b79c26f71d0437723d69bb3c",
+      "size": 103744,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/4c4be34a21e85501b79c26f71d0437723d69bb3c"
+    },
+    {
+      "path": "data/processed/angles/side/side_person19.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9f9735f2bfae9a61b5dc1d092e97c124fbc7ed8",
+      "size": 107729,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b9f9735f2bfae9a61b5dc1d092e97c124fbc7ed8"
+    },
+    {
+      "path": "data/processed/angles/side/side_person2.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2046a754f7814031b65c15be96d6ec58d1bd32d6",
+      "size": 57159,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/2046a754f7814031b65c15be96d6ec58d1bd32d6"
+    },
+    {
+      "path": "data/processed/angles/side/side_person20.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d0f5b57d78de20679760bbea0a6b05731f513a5",
+      "size": 77315,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8d0f5b57d78de20679760bbea0a6b05731f513a5"
+    },
+    {
+      "path": "data/processed/angles/side/side_person3.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39e5fd110419e1ca61c9e65f2526f75711d05451",
+      "size": 78072,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/39e5fd110419e1ca61c9e65f2526f75711d05451"
+    },
+    {
+      "path": "data/processed/angles/side/side_person4.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1a090d5a555193d07dfa641f86e36d4c2a60fdc",
+      "size": 74766,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/a1a090d5a555193d07dfa641f86e36d4c2a60fdc"
+    },
+    {
+      "path": "data/processed/angles/side/side_person5.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7615f4152e94f2b08f32fec563275ee0646b67d1",
+      "size": 85440,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7615f4152e94f2b08f32fec563275ee0646b67d1"
+    },
+    {
+      "path": "data/processed/angles/side/side_person6.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d98c80ba002170e9d45f245253b779af62e447a",
+      "size": 116942,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/2d98c80ba002170e9d45f245253b779af62e447a"
+    },
+    {
+      "path": "data/processed/angles/side/side_person7.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aac637abfd593cd34dd565c0dc1430fe2de8c3b5",
+      "size": 112137,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/aac637abfd593cd34dd565c0dc1430fe2de8c3b5"
+    },
+    {
+      "path": "data/processed/angles/side/side_person8.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3857b5dff1d6912eca86a3a603bf8754e468867b",
+      "size": 78173,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3857b5dff1d6912eca86a3a603bf8754e468867b"
+    },
+    {
+      "path": "data/processed/angles/side/side_person9.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "036dcded605149433b122997fb2e14ff7ef1caa6",
+      "size": 87294,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/036dcded605149433b122997fb2e14ff7ef1caa6"
+    },
+    {
+      "path": "data/processed/features",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "66218c65b8b8282d386af9cd0730d0ab9a43edfb",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/66218c65b8b8282d386af9cd0730d0ab9a43edfb"
+    },
+    {
+      "path": "data/processed/features/front_features.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "560787c06075a81ba3b5b705f9fb3c165ed673b0",
+      "size": 79572,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/560787c06075a81ba3b5b705f9fb3c165ed673b0"
+    },
+    {
+      "path": "data/processed/features/side_features.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d774dd4c212fe0fcfc740d975071d1eaab10f9fa",
+      "size": 81376,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/d774dd4c212fe0fcfc740d975071d1eaab10f9fa"
+    },
+    {
+      "path": "data/processed/keypoints",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5d075869085bb7c4351203ea8fa2f527a5317490",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/5d075869085bb7c4351203ea8fa2f527a5317490"
+    },
+    {
+      "path": "data/processed/keypoints/front",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "60be565121cff497b11f64d6a3d76159deddaca5",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/60be565121cff497b11f64d6a3d76159deddaca5"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62d81f08f5b2cf11d696aaca945ae201dbe129d6",
+      "size": 5949550,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/62d81f08f5b2cf11d696aaca945ae201dbe129d6"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_10.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3743ed19482ab031276aedc3ea4d1939c41c4083",
+      "size": 6146639,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3743ed19482ab031276aedc3ea4d1939c41c4083"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c17621c22dc797c8a81f780b1d61e853a410795",
+      "size": 4173585,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9c17621c22dc797c8a81f780b1d61e853a410795"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_12.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ace39a669c6bc79b966a3dd1a56631bcc7c15dd",
+      "size": 5059234,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0ace39a669c6bc79b966a3dd1a56631bcc7c15dd"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_13.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86cbb2669f299e695fbcc1845db1b05203bf52ee",
+      "size": 4565495,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/86cbb2669f299e695fbcc1845db1b05203bf52ee"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_14.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "745c6b457bf4f61dd17f04c5b94a7d9f1a141dfe",
+      "size": 4173901,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/745c6b457bf4f61dd17f04c5b94a7d9f1a141dfe"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_15.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fa4df632618d4c769e475d3ff0980f1a7857181",
+      "size": 4239119,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0fa4df632618d4c769e475d3ff0980f1a7857181"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_16.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "836a37effd4414e928ea3048dfd80cd387c2cbf3",
+      "size": 3798310,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/836a37effd4414e928ea3048dfd80cd387c2cbf3"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_17.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b47be5fb1d15849a8adafbe57ca2aeebf307ac63",
+      "size": 4701832,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b47be5fb1d15849a8adafbe57ca2aeebf307ac63"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_18.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe0e18bf3088ba8960b0b0c4075ce8fe295ac4a3",
+      "size": 6067356,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/fe0e18bf3088ba8960b0b0c4075ce8fe295ac4a3"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_19.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "883ae3de9ef7335bbfc8eac5d599f1ab7ec69c13",
+      "size": 6476413,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/883ae3de9ef7335bbfc8eac5d599f1ab7ec69c13"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_2.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e145f5dd830e92dd1f5acb34aa8b61e84b164c2c",
+      "size": 3622930,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e145f5dd830e92dd1f5acb34aa8b61e84b164c2c"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_20.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab1ba23842a09588615226371fc9fd0dbc982fe0",
+      "size": 4592194,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ab1ba23842a09588615226371fc9fd0dbc982fe0"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_3.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f3c4d80cbf00c9044e9704edd4bd8ca8555626c",
+      "size": 4684617,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/4f3c4d80cbf00c9044e9704edd4bd8ca8555626c"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_4.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "503926a9d2a540f479c210a2f6d7e896b2fa0d8f",
+      "size": 4611297,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/503926a9d2a540f479c210a2f6d7e896b2fa0d8f"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_5.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daf97d03e28d53e3a3b7c02f7cceb91af0c62cd5",
+      "size": 5091099,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/daf97d03e28d53e3a3b7c02f7cceb91af0c62cd5"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_6.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14283b26c1d65a2a91fafde5c5048c4b140db8a2",
+      "size": 6797929,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/14283b26c1d65a2a91fafde5c5048c4b140db8a2"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_7.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6007ddc484344509b9fe4975f9cc92ba858a7c88",
+      "size": 7171083,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6007ddc484344509b9fe4975f9cc92ba858a7c88"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_8.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7c128b2dee29a337d6c31b7216d4af0fad3f36a",
+      "size": 4627807,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f7c128b2dee29a337d6c31b7216d4af0fad3f36a"
+    },
+    {
+      "path": "data/processed/keypoints/front/person_9.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "778f924827afc982fca52505ce0816d0d0c6e97b",
+      "size": 4974154,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/778f924827afc982fca52505ce0816d0d0c6e97b"
+    },
+    {
+      "path": "data/processed/keypoints/side",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c7a3e69ef25361bb72734ba06462ecb3bcb34c6e",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/c7a3e69ef25361bb72734ba06462ecb3bcb34c6e"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8eaa69e05d83eafe8a9b4802425e9186a04fef9d",
+      "size": 3071919,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8eaa69e05d83eafe8a9b4802425e9186a04fef9d"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person10.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6848cd4377d7ac1ecf9ca48821d8bcb157cf1ff",
+      "size": 3196071,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/d6848cd4377d7ac1ecf9ca48821d8bcb157cf1ff"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a794fa7b032b750883a997181edb8d6cfc9c4090",
+      "size": 4253250,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/a794fa7b032b750883a997181edb8d6cfc9c4090"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person12.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55b6ad834646ab6195a6a4f846243a7316172f29",
+      "size": 2542275,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/55b6ad834646ab6195a6a4f846243a7316172f29"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person13.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0524447fc564acf98b18efc6bd66095aa801178c",
+      "size": 4626295,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0524447fc564acf98b18efc6bd66095aa801178c"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person14.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04ca85d1fbb4e5f8d16666c63a630ca61c7a26a9",
+      "size": 4251138,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/04ca85d1fbb4e5f8d16666c63a630ca61c7a26a9"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person15.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cfd892c8a1beeb42a5e5bfa0b7af379fb0429c7",
+      "size": 1971361,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/4cfd892c8a1beeb42a5e5bfa0b7af379fb0429c7"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person16.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f3af349fd588d771c2c33ceb99f2836d75be206",
+      "size": 2015164,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/5f3af349fd588d771c2c33ceb99f2836d75be206"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person17.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4efe9f78f0ba418d0d6dbee076db08b78d65ec4",
+      "size": 2233635,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f4efe9f78f0ba418d0d6dbee076db08b78d65ec4"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person18.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7caa20fba941db2f059899d8e0e57347894aa498",
+      "size": 3084720,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7caa20fba941db2f059899d8e0e57347894aa498"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person19.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1b38cd5a991a491fb8dc2ffdba59927b6fc76b5",
+      "size": 3200524,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b1b38cd5a991a491fb8dc2ffdba59927b6fc76b5"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person2.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6e3e65adabe458e5538544a0ad9b22a77e71e97",
+      "size": 1677829,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e6e3e65adabe458e5538544a0ad9b22a77e71e97"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person20.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92ade950e0daaae8a069a50db88c8d650d12b29c",
+      "size": 2303629,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/92ade950e0daaae8a069a50db88c8d650d12b29c"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person3.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d349b3d796b7dd32879970c40b6b91c8d86f5590",
+      "size": 2314345,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/d349b3d796b7dd32879970c40b6b91c8d86f5590"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person4.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "004c6cdc540cedede5639a133a2e9f9bb308797a",
+      "size": 2204193,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/004c6cdc540cedede5639a133a2e9f9bb308797a"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person5.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "451e3fea041279bd9ee8813671aec92610b67bf8",
+      "size": 2548604,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/451e3fea041279bd9ee8813671aec92610b67bf8"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person6.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fa77f8f93c70e5b54e7bf7f7e779901c2301d07",
+      "size": 3486040,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3fa77f8f93c70e5b54e7bf7f7e779901c2301d07"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person7.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40f9dba00d83e2d7444c79f53c7627f181f2f25f",
+      "size": 3302806,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/40f9dba00d83e2d7444c79f53c7627f181f2f25f"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person8.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5554c8a4f323bf92e2dcc59c2de0a4c4db78c291",
+      "size": 2319069,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/5554c8a4f323bf92e2dcc59c2de0a4c4db78c291"
+    },
+    {
+      "path": "data/processed/keypoints/side/side_person9.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a60adcce9fee8f25b72a23801ae1feba448a2a7",
+      "size": 2582265,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3a60adcce9fee8f25b72a23801ae1feba448a2a7"
+    },
+    {
+      "path": "data/processed/normalized",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b028a8f2ac78c331d4a6a24babe3297f1725f2e3",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/b028a8f2ac78c331d4a6a24babe3297f1725f2e3"
+    },
+    {
+      "path": "data/processed/normalized/front",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "69a4db8fc9ddf6c2a46e7112cd75d36722534678",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/69a4db8fc9ddf6c2a46e7112cd75d36722534678"
+    },
+    {
+      "path": "data/processed/normalized/front/all_normalized_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c65c075f98883d2c4d6320dea8f7b32fcd8c4e20",
+      "size": 1510896,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/c65c075f98883d2c4d6320dea8f7b32fcd8c4e20"
+    },
+    {
+      "path": "data/processed/normalized/front/person_10_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3866a7fe99fc1e2d2d8a42a491a82d1d90d37efa",
+      "size": 75953,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3866a7fe99fc1e2d2d8a42a491a82d1d90d37efa"
+    },
+    {
+      "path": "data/processed/normalized/front/person_11_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fb3a8c14f2d9f70866dd5cf79482b6bd25056c3",
+      "size": 75719,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1fb3a8c14f2d9f70866dd5cf79482b6bd25056c3"
+    },
+    {
+      "path": "data/processed/normalized/front/person_12_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "301635e5d40122c616e12b8e29f0d92dbcb2f60e",
+      "size": 75922,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/301635e5d40122c616e12b8e29f0d92dbcb2f60e"
+    },
+    {
+      "path": "data/processed/normalized/front/person_13_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "294e1df37897f1988d664bfdca214fcd0c99df2d",
+      "size": 75696,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/294e1df37897f1988d664bfdca214fcd0c99df2d"
+    },
+    {
+      "path": "data/processed/normalized/front/person_14_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c9ffaffac88bffd3aee17fd4161f91b2a23de61",
+      "size": 76124,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/4c9ffaffac88bffd3aee17fd4161f91b2a23de61"
+    },
+    {
+      "path": "data/processed/normalized/front/person_15_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05a8622d556231e45dc05a37cefa6b816fd82861",
+      "size": 75962,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/05a8622d556231e45dc05a37cefa6b816fd82861"
+    },
+    {
+      "path": "data/processed/normalized/front/person_16_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a67199335d695ae8de1b5a25719d723ad1e5636",
+      "size": 76000,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3a67199335d695ae8de1b5a25719d723ad1e5636"
+    },
+    {
+      "path": "data/processed/normalized/front/person_17_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3eae802f1b45fec55d8d595e5f76aa0cca1124f7",
+      "size": 76229,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3eae802f1b45fec55d8d595e5f76aa0cca1124f7"
+    },
+    {
+      "path": "data/processed/normalized/front/person_18_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "676458d42b82a025dcc40f91d0b2a956445e349e",
+      "size": 75843,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/676458d42b82a025dcc40f91d0b2a956445e349e"
+    },
+    {
+      "path": "data/processed/normalized/front/person_19_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5aebd4ae6723013fe70d8314a7b35942ca7a127",
+      "size": 75928,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/a5aebd4ae6723013fe70d8314a7b35942ca7a127"
+    },
+    {
+      "path": "data/processed/normalized/front/person_1_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5327ed138e609c2fd74ec7e73fa0ff28e983d3fa",
+      "size": 75760,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/5327ed138e609c2fd74ec7e73fa0ff28e983d3fa"
+    },
+    {
+      "path": "data/processed/normalized/front/person_20_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b041deb3c9e96598b309359a00ee89a3ed46371",
+      "size": 75742,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7b041deb3c9e96598b309359a00ee89a3ed46371"
+    },
+    {
+      "path": "data/processed/normalized/front/person_2_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "454c14a1450dde029c4f13a6a0bc4478c55c7200",
+      "size": 75345,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/454c14a1450dde029c4f13a6a0bc4478c55c7200"
+    },
+    {
+      "path": "data/processed/normalized/front/person_3_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fdf2ce436837fe4b3a93afe5c2c6449490d0ef6",
+      "size": 75651,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0fdf2ce436837fe4b3a93afe5c2c6449490d0ef6"
+    },
+    {
+      "path": "data/processed/normalized/front/person_4_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21acb27eb4309d25aa9617f24e46765e5fd1cad0",
+      "size": 75179,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/21acb27eb4309d25aa9617f24e46765e5fd1cad0"
+    },
+    {
+      "path": "data/processed/normalized/front/person_5_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b53b1142401bf8054664f2e71865434187756f48",
+      "size": 75397,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b53b1142401bf8054664f2e71865434187756f48"
+    },
+    {
+      "path": "data/processed/normalized/front/person_6_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd2bf0fd556f040aec046f61a7cdafc3bd413e5d",
+      "size": 75385,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/cd2bf0fd556f040aec046f61a7cdafc3bd413e5d"
+    },
+    {
+      "path": "data/processed/normalized/front/person_7_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1aa8ab14392b98abefc55b0c05f01d360b0c239f",
+      "size": 75322,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1aa8ab14392b98abefc55b0c05f01d360b0c239f"
+    },
+    {
+      "path": "data/processed/normalized/front/person_8_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9afe5d6ec7f2d41d6b490960a8d65a83fc132fc1",
+      "size": 75541,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9afe5d6ec7f2d41d6b490960a8d65a83fc132fc1"
+    },
+    {
+      "path": "data/processed/normalized/front/person_9_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "114090ca913b68137e6a607af0aa85d442ee4760",
+      "size": 75561,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/114090ca913b68137e6a607af0aa85d442ee4760"
+    },
+    {
+      "path": "data/processed/normalized/side",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0ec165842eda9db4da2fd5ad4a661153463fbb52",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/0ec165842eda9db4da2fd5ad4a661153463fbb52"
+    },
+    {
+      "path": "data/processed/normalized/side/all_normalized_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c913b2c8dab08c30bec02c8e2f78e67e20c38e7",
+      "size": 1566533,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6c913b2c8dab08c30bec02c8e2f78e67e20c38e7"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person10_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb245895ba43b671b1d909cc1b40c5bd80b61978",
+      "size": 78606,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/bb245895ba43b671b1d909cc1b40c5bd80b61978"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person11_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52b57598d5ebbf992886edbe27789af1a7bcf24f",
+      "size": 78857,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/52b57598d5ebbf992886edbe27789af1a7bcf24f"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person12_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db226041c9cf797b9103b360edd4554f07dcd185",
+      "size": 78103,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/db226041c9cf797b9103b360edd4554f07dcd185"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person13_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55de865264a1ab013ded6cd437ffd7415e4ea262",
+      "size": 78424,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/55de865264a1ab013ded6cd437ffd7415e4ea262"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person14_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06f39c73afe65e6fd51a131f9ab1cf9a8c53069f",
+      "size": 78361,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/06f39c73afe65e6fd51a131f9ab1cf9a8c53069f"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person15_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8809eebb4f70bcec84051d5d15a0875b88afc7bf",
+      "size": 78753,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8809eebb4f70bcec84051d5d15a0875b88afc7bf"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person16_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70c4502748e8232a7dcaec57d617ce587758b227",
+      "size": 78738,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/70c4502748e8232a7dcaec57d617ce587758b227"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person17_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33d2b24557289df4586d6fddb171dcdf0189298e",
+      "size": 78040,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/33d2b24557289df4586d6fddb171dcdf0189298e"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person18_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fc9d8d79e6a1f7678c74152cd52fd365367a27e",
+      "size": 78323,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/2fc9d8d79e6a1f7678c74152cd52fd365367a27e"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person19_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f34c0fa256ff9f150dd806ab13d79ca65b98643d",
+      "size": 78870,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f34c0fa256ff9f150dd806ab13d79ca65b98643d"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person1_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93bf0273f7883f00090d1a46c73d3cbcb87ab523",
+      "size": 78704,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/93bf0273f7883f00090d1a46c73d3cbcb87ab523"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person20_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb96940f010e0bfd709c18fde5e7cfd4b79ec97d",
+      "size": 78203,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/bb96940f010e0bfd709c18fde5e7cfd4b79ec97d"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person2_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "462ba5010c650e1086e9d569e82d559c57a0599a",
+      "size": 78454,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/462ba5010c650e1086e9d569e82d559c57a0599a"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person3_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ceb21893c8b85cb759b7c9ad57e4529c5412b0a9",
+      "size": 79024,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ceb21893c8b85cb759b7c9ad57e4529c5412b0a9"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person4_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b4f8257b43ea7172d54931b773a33df033e4523",
+      "size": 77942,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7b4f8257b43ea7172d54931b773a33df033e4523"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person5_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "778cddf5510c6d5c976acb72b77d07d6fe6a3582",
+      "size": 78205,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/778cddf5510c6d5c976acb72b77d07d6fe6a3582"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person6_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe745a3a52287fe5574fe4fbe1a558e75458bd3c",
+      "size": 78746,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/fe745a3a52287fe5574fe4fbe1a558e75458bd3c"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person7_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e4cf96707246bcdcc131ff1d4278b6208de7cd5",
+      "size": 78047,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1e4cf96707246bcdcc131ff1d4278b6208de7cd5"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person8_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "493cbb3c0dc30d4d671975ccd8c9736d5bdca794",
+      "size": 78478,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/493cbb3c0dc30d4d671975ccd8c9736d5bdca794"
+    },
+    {
+      "path": "data/processed/normalized/side/side_person9_normalized.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f048d4c72a01bc53faea99d31fad82f95b0e9714",
+      "size": 79018,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f048d4c72a01bc53faea99d31fad82f95b0e9714"
+    },
+    {
+      "path": "data/processed/publication",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3a52c5dc2a531fa217024d746682193b650523a8",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/3a52c5dc2a531fa217024d746682193b650523a8"
+    },
+    {
+      "path": "data/processed/publication/dataset_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79e80c22defdb1aef4fc2d5891d66c3f87e2beb8",
+      "size": 85,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/79e80c22defdb1aef4fc2d5891d66c3f87e2beb8"
+    },
+    {
+      "path": "data/processed/publication/feature_statistics.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "807be0efec1ed843a6b897a402fcf4109d5d2315",
+      "size": 6496,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/807be0efec1ed843a6b897a402fcf4109d5d2315"
+    },
+    {
+      "path": "data/processed/publication/front_asymmetry_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bd3d2e7e2b059463c27979074e661cc66443a3c",
+      "size": 514,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9bd3d2e7e2b059463c27979074e661cc66443a3c"
+    },
+    {
+      "path": "data/processed/publication/joint_kinematic_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d1bfc7092914430abb99e076deec6420920a3fe",
+      "size": 605,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1d1bfc7092914430abb99e076deec6420920a3fe"
+    },
+    {
+      "path": "data/processed/publication/participant_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcb501bef1d9bbe038be73cbb99b6630a32853f1",
+      "size": 255,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/dcb501bef1d9bbe038be73cbb99b6630a32853f1"
+    },
+    {
+      "path": "data/processed/publication/trunk_movement_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72542e6bed667408e0e3d5bb28b0d55f2bfd9349",
+      "size": 268,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/72542e6bed667408e0e3d5bb28b0d55f2bfd9349"
+    },
+    {
+      "path": "data/processed/risk",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5ba6868b6f963ff96971231b734d62d5cffc3541",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/5ba6868b6f963ff96971231b734d62d5cffc3541"
+    },
+    {
+      "path": "data/processed/risk/front_risk_indicators.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57139a0d37632f11cb6b8755a4f0d9bce06f7069",
+      "size": 8711,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/57139a0d37632f11cb6b8755a4f0d9bce06f7069"
+    },
+    {
+      "path": "data/processed/risk/side_risk_indicators.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71b66ec3203c745cac78d1e332f56fe8a60471ed",
+      "size": 5210,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/71b66ec3203c745cac78d1e332f56fe8a60471ed"
+    },
+    {
+      "path": "data/processed/segments",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8511a8c9fbe3ba125237dd10f3e15ff4760268fe",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/8511a8c9fbe3ba125237dd10f3e15ff4760268fe"
+    },
+    {
+      "path": "data/processed/segments/front",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c8d81fa8923422657d96570d635b4d8b646fe6d6",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/c8d81fa8923422657d96570d635b4d8b646fe6d6"
+    },
+    {
+      "path": "data/processed/segments/front/person_10_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aba01c4fe9b553b75b7b0ad25ba157d3899eecb9",
+      "size": 85392,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/aba01c4fe9b553b75b7b0ad25ba157d3899eecb9"
+    },
+    {
+      "path": "data/processed/segments/front/person_10_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19bfea14f87e455fc48e7f794d52bb2fe809a9a6",
+      "size": 792,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/19bfea14f87e455fc48e7f794d52bb2fe809a9a6"
+    },
+    {
+      "path": "data/processed/segments/front/person_11_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6132649383a4cc7f9ce5df07ff9d8d605d54662d",
+      "size": 57655,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6132649383a4cc7f9ce5df07ff9d8d605d54662d"
+    },
+    {
+      "path": "data/processed/segments/front/person_11_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "068f1cda9a4def953f2d97d6e41e1b281fa26c0d",
+      "size": 788,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/068f1cda9a4def953f2d97d6e41e1b281fa26c0d"
+    },
+    {
+      "path": "data/processed/segments/front/person_12_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cce438e230ed5f8dce6917df17f0b2f069a3737d",
+      "size": 69763,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/cce438e230ed5f8dce6917df17f0b2f069a3737d"
+    },
+    {
+      "path": "data/processed/segments/front/person_12_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f07750f12af7e533685149002c432573874452a9",
+      "size": 790,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f07750f12af7e533685149002c432573874452a9"
+    },
+    {
+      "path": "data/processed/segments/front/person_13_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f798d931afac1915bb0c293a7f49c6143129ef4",
+      "size": 62819,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8f798d931afac1915bb0c293a7f49c6143129ef4"
+    },
+    {
+      "path": "data/processed/segments/front/person_13_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebc1c3182a394d47d2de23bfd19f2eb2e1748c91",
+      "size": 790,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ebc1c3182a394d47d2de23bfd19f2eb2e1748c91"
+    },
+    {
+      "path": "data/processed/segments/front/person_14_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edd96048744df44a8da7c13de6cd3b2e87d1efb3",
+      "size": 57394,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/edd96048744df44a8da7c13de6cd3b2e87d1efb3"
+    },
+    {
+      "path": "data/processed/segments/front/person_14_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea70e8499108769afb666db20e17ed7f6a3541f4",
+      "size": 780,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ea70e8499108769afb666db20e17ed7f6a3541f4"
+    },
+    {
+      "path": "data/processed/segments/front/person_15_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4a94d9c02e15c5868453575771678949b66afc6",
+      "size": 58144,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e4a94d9c02e15c5868453575771678949b66afc6"
+    },
+    {
+      "path": "data/processed/segments/front/person_15_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b803d21b52a09541da6a6aafd42ae02b0fb23679",
+      "size": 789,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b803d21b52a09541da6a6aafd42ae02b0fb23679"
+    },
+    {
+      "path": "data/processed/segments/front/person_16_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a3411f5d5b42d33c7558f4a99d70da60093a9f3",
+      "size": 52202,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9a3411f5d5b42d33c7558f4a99d70da60093a9f3"
+    },
+    {
+      "path": "data/processed/segments/front/person_16_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f93c61c87e42b6738ef323820ef664c90f0fbd71",
+      "size": 784,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f93c61c87e42b6738ef323820ef664c90f0fbd71"
+    },
+    {
+      "path": "data/processed/segments/front/person_17_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19036cc000cbddd2ed87c74aa78f54a1a3b015ae",
+      "size": 64743,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/19036cc000cbddd2ed87c74aa78f54a1a3b015ae"
+    },
+    {
+      "path": "data/processed/segments/front/person_17_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f178bb9b6c106c0a08d9d2cb5d9cf7ae12e962a3",
+      "size": 799,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f178bb9b6c106c0a08d9d2cb5d9cf7ae12e962a3"
+    },
+    {
+      "path": "data/processed/segments/front/person_18_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5398121927d4c69323ccf079243c7410d6ddfc67",
+      "size": 82989,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/5398121927d4c69323ccf079243c7410d6ddfc67"
+    },
+    {
+      "path": "data/processed/segments/front/person_18_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6ca62b7e0045f1d16f37f19e4dcc2f4a6309f62",
+      "size": 793,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f6ca62b7e0045f1d16f37f19e4dcc2f4a6309f62"
+    },
+    {
+      "path": "data/processed/segments/front/person_19_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "259a7040763fcbc8149861517fb5da3ad287e8f0",
+      "size": 89214,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/259a7040763fcbc8149861517fb5da3ad287e8f0"
+    },
+    {
+      "path": "data/processed/segments/front/person_19_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6afd5bda55a3775b3b09117ebc492e855c8fafac",
+      "size": 788,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6afd5bda55a3775b3b09117ebc492e855c8fafac"
+    },
+    {
+      "path": "data/processed/segments/front/person_1_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f163d58558dafd39a6e20bf000d2165ceaba335c",
+      "size": 82090,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f163d58558dafd39a6e20bf000d2165ceaba335c"
+    },
+    {
+      "path": "data/processed/segments/front/person_1_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13a50ea2c941100b53048e87e6e4eeb61a3e45da",
+      "size": 786,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/13a50ea2c941100b53048e87e6e4eeb61a3e45da"
+    },
+    {
+      "path": "data/processed/segments/front/person_20_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23d05ee22950b51d8fda7e47cbdc323cf8b04e62",
+      "size": 63394,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/23d05ee22950b51d8fda7e47cbdc323cf8b04e62"
+    },
+    {
+      "path": "data/processed/segments/front/person_20_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "585bf330c2e354c5a5c4b5071511dd18753ebd58",
+      "size": 780,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/585bf330c2e354c5a5c4b5071511dd18753ebd58"
+    },
+    {
+      "path": "data/processed/segments/front/person_2_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcca36d769fa89074dcc0267c7f3d02d8332a4dc",
+      "size": 49794,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/dcca36d769fa89074dcc0267c7f3d02d8332a4dc"
+    },
+    {
+      "path": "data/processed/segments/front/person_2_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48332c607625858e500af8269ffd046cc7cf16e0",
+      "size": 784,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/48332c607625858e500af8269ffd046cc7cf16e0"
+    },
+    {
+      "path": "data/processed/segments/front/person_3_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3f6ff01aa234dd3830490c860bbefe6ad419658",
+      "size": 63712,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f3f6ff01aa234dd3830490c860bbefe6ad419658"
+    },
+    {
+      "path": "data/processed/segments/front/person_3_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e2c0f572a9b665b512df4a19ba5149773b5b875",
+      "size": 784,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0e2c0f572a9b665b512df4a19ba5149773b5b875"
+    },
+    {
+      "path": "data/processed/segments/front/person_4_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1786a6069891d27ac4afea0a176eb9b36d591b9d",
+      "size": 63516,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1786a6069891d27ac4afea0a176eb9b36d591b9d"
+    },
+    {
+      "path": "data/processed/segments/front/person_4_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32ff692f93a6c209c588a8a679c070d36cf63fb9",
+      "size": 782,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/32ff692f93a6c209c588a8a679c070d36cf63fb9"
+    },
+    {
+      "path": "data/processed/segments/front/person_5_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73a7796176592e1caf1a15f510fb0f836b7290ac",
+      "size": 69208,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/73a7796176592e1caf1a15f510fb0f836b7290ac"
+    },
+    {
+      "path": "data/processed/segments/front/person_5_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a529f11265f596a773e26f85e443a36ba5b94570",
+      "size": 790,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/a529f11265f596a773e26f85e443a36ba5b94570"
+    },
+    {
+      "path": "data/processed/segments/front/person_6_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cef01f2a6c5d61de43a7148b6db3e4094059bf2",
+      "size": 93186,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6cef01f2a6c5d61de43a7148b6db3e4094059bf2"
+    },
+    {
+      "path": "data/processed/segments/front/person_6_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abf33d3cb3b97ab3483b49c5b65c54f194aac5ea",
+      "size": 790,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/abf33d3cb3b97ab3483b49c5b65c54f194aac5ea"
+    },
+    {
+      "path": "data/processed/segments/front/person_7_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6463a148fcde4bc47db61c77ebae4a70b02df899",
+      "size": 98391,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6463a148fcde4bc47db61c77ebae4a70b02df899"
+    },
+    {
+      "path": "data/processed/segments/front/person_7_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ec48eea503a9051da3dbe2e48ccf9fd79426d18",
+      "size": 797,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/2ec48eea503a9051da3dbe2e48ccf9fd79426d18"
+    },
+    {
+      "path": "data/processed/segments/front/person_8_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8540dc81ddb5ac66019da13f4919af3774a4273c",
+      "size": 63375,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8540dc81ddb5ac66019da13f4919af3774a4273c"
+    },
+    {
+      "path": "data/processed/segments/front/person_8_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40a5cfb2bbf72bad3de7bc33427513522e9b03c0",
+      "size": 783,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/40a5cfb2bbf72bad3de7bc33427513522e9b03c0"
+    },
+    {
+      "path": "data/processed/segments/front/person_9_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "761b74f4d4fcddb8858a2d5e456756bac9e6944a",
+      "size": 68176,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/761b74f4d4fcddb8858a2d5e456756bac9e6944a"
+    },
+    {
+      "path": "data/processed/segments/front/person_9_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de564c6c01f2589c4a5a142cb1fd1613044b26c5",
+      "size": 786,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/de564c6c01f2589c4a5a142cb1fd1613044b26c5"
+    },
+    {
+      "path": "data/processed/segments/side",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "de669769c03c5c9bf6d50caf3eb7a516ac3223fa",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/de669769c03c5c9bf6d50caf3eb7a516ac3223fa"
+    },
+    {
+      "path": "data/processed/segments/side/side_person10_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fe6e8b2f676667767ce65a5f28192bc53c94e0c",
+      "size": 45380,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1fe6e8b2f676667767ce65a5f28192bc53c94e0c"
+    },
+    {
+      "path": "data/processed/segments/side/side_person10_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cec1dcd374b881edf9a34845fcee7436df5837ba",
+      "size": 785,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/cec1dcd374b881edf9a34845fcee7436df5837ba"
+    },
+    {
+      "path": "data/processed/segments/side/side_person11_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0effadcc46dbe3174a707fa427fe2a0cdd923219",
+      "size": 59883,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0effadcc46dbe3174a707fa427fe2a0cdd923219"
+    },
+    {
+      "path": "data/processed/segments/side/side_person11_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dce769f01eb863742ef47e0856804a26dd5be0c5",
+      "size": 789,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/dce769f01eb863742ef47e0856804a26dd5be0c5"
+    },
+    {
+      "path": "data/processed/segments/side/side_person12_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "033b9d0455acf28dc30e12562b9e45d51879c6fb",
+      "size": 35569,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/033b9d0455acf28dc30e12562b9e45d51879c6fb"
+    },
+    {
+      "path": "data/processed/segments/side/side_person12_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80329e3e0f10182bfc634fa2c5447c924c1cb720",
+      "size": 777,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/80329e3e0f10182bfc634fa2c5447c924c1cb720"
+    },
+    {
+      "path": "data/processed/segments/side/side_person13_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4141d0afd2123340b92d4f560520523d79f0044c",
+      "size": 64990,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/4141d0afd2123340b92d4f560520523d79f0044c"
+    },
+    {
+      "path": "data/processed/segments/side/side_person13_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0cf57648fc8e83fdb4285b67cb300e624a0f886",
+      "size": 785,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/d0cf57648fc8e83fdb4285b67cb300e624a0f886"
+    },
+    {
+      "path": "data/processed/segments/side/side_person14_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e8075243e30a224d35f6a28de8d4820e17b60b8",
+      "size": 60108,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8e8075243e30a224d35f6a28de8d4820e17b60b8"
+    },
+    {
+      "path": "data/processed/segments/side/side_person14_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19c599f2c2cfc61c440534effb2fb530cd17763b",
+      "size": 786,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/19c599f2c2cfc61c440534effb2fb530cd17763b"
+    },
+    {
+      "path": "data/processed/segments/side/side_person15_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45b8c598a649e34b0749b61f231ae552d650fc38",
+      "size": 25067,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/45b8c598a649e34b0749b61f231ae552d650fc38"
+    },
+    {
+      "path": "data/processed/segments/side/side_person15_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09853b83482ad2907187738e66892f21062202b4",
+      "size": 788,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/09853b83482ad2907187738e66892f21062202b4"
+    },
+    {
+      "path": "data/processed/segments/side/side_person16_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9baf9d2270bf26e6641ee2c381891ede4b70aeb3",
+      "size": 28516,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9baf9d2270bf26e6641ee2c381891ede4b70aeb3"
+    },
+    {
+      "path": "data/processed/segments/side/side_person16_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60a2247d713df9ae7777e3557a1175e018d7ba21",
+      "size": 780,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/60a2247d713df9ae7777e3557a1175e018d7ba21"
+    },
+    {
+      "path": "data/processed/segments/side/side_person17_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b84d473f7e2b05c77cda63d664e194b99af6140",
+      "size": 28387,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8b84d473f7e2b05c77cda63d664e194b99af6140"
+    },
+    {
+      "path": "data/processed/segments/side/side_person17_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f30796028acdbb823d6e2ef3f46da1e11522eba3",
+      "size": 782,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f30796028acdbb823d6e2ef3f46da1e11522eba3"
+    },
+    {
+      "path": "data/processed/segments/side/side_person18_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d4b67aeeff0266422559bca616332cc481c77c7",
+      "size": 43378,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6d4b67aeeff0266422559bca616332cc481c77c7"
+    },
+    {
+      "path": "data/processed/segments/side/side_person18_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc1acc6d156c33bb17cbf1b4b170e45822f1dfde",
+      "size": 775,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/cc1acc6d156c33bb17cbf1b4b170e45822f1dfde"
+    },
+    {
+      "path": "data/processed/segments/side/side_person19_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0852b2097b5d490014512389393b1f0d25e2d08",
+      "size": 45148,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f0852b2097b5d490014512389393b1f0d25e2d08"
+    },
+    {
+      "path": "data/processed/segments/side/side_person19_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0b1c54c6853137ff9a6129ee233d018e19ae475",
+      "size": 785,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f0b1c54c6853137ff9a6129ee233d018e19ae475"
+    },
+    {
+      "path": "data/processed/segments/side/side_person1_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d407a50c4879dcb45053374cc2851a0fa71a63e",
+      "size": 43076,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9d407a50c4879dcb45053374cc2851a0fa71a63e"
+    },
+    {
+      "path": "data/processed/segments/side/side_person1_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1aaee6ff0478f057ddf4c7446f89668c58d281b6",
+      "size": 789,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1aaee6ff0478f057ddf4c7446f89668c58d281b6"
+    },
+    {
+      "path": "data/processed/segments/side/side_person20_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b2cbe0c8b4ca04a08312f795e20e41cfe8de9a5",
+      "size": 32648,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/4b2cbe0c8b4ca04a08312f795e20e41cfe8de9a5"
+    },
+    {
+      "path": "data/processed/segments/side/side_person20_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "742d8d9f1a284d4c5b8f85a22ea6816825772e61",
+      "size": 786,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/742d8d9f1a284d4c5b8f85a22ea6816825772e61"
+    },
+    {
+      "path": "data/processed/segments/side/side_person2_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb162d75a411452dda5a6e8689353e2b3d666b18",
+      "size": 21103,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/fb162d75a411452dda5a6e8689353e2b3d666b18"
+    },
+    {
+      "path": "data/processed/segments/side/side_person2_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bd9d26600c1e0adbe40b67b399a8edc9497ce9f",
+      "size": 784,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6bd9d26600c1e0adbe40b67b399a8edc9497ce9f"
+    },
+    {
+      "path": "data/processed/segments/side/side_person3_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21390325b8a0ea85499d2cfc27090b86b32b1c3a",
+      "size": 32578,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/21390325b8a0ea85499d2cfc27090b86b32b1c3a"
+    },
+    {
+      "path": "data/processed/segments/side/side_person3_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a17dfa288ab56672dcea3e71252734706c98a5c",
+      "size": 790,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9a17dfa288ab56672dcea3e71252734706c98a5c"
+    },
+    {
+      "path": "data/processed/segments/side/side_person4_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21678ed798881ad929c47bcc52c923f0972bbdac",
+      "size": 27817,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/21678ed798881ad929c47bcc52c923f0972bbdac"
+    },
+    {
+      "path": "data/processed/segments/side/side_person4_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b022d9d53fc73defd9f7ea6e38291d60d352eb26",
+      "size": 785,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b022d9d53fc73defd9f7ea6e38291d60d352eb26"
+    },
+    {
+      "path": "data/processed/segments/side/side_person5_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ecefe553ff64edc46f8be0f8ca705d4643922dd",
+      "size": 35469,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3ecefe553ff64edc46f8be0f8ca705d4643922dd"
+    },
+    {
+      "path": "data/processed/segments/side/side_person5_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a537bfef334a83263da1213e8e6f78b500d5c2cc",
+      "size": 789,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/a537bfef334a83263da1213e8e6f78b500d5c2cc"
+    },
+    {
+      "path": "data/processed/segments/side/side_person6_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5abf3f90751b80d54f7c40c1ce5d30f451751523",
+      "size": 48581,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/5abf3f90751b80d54f7c40c1ce5d30f451751523"
+    },
+    {
+      "path": "data/processed/segments/side/side_person6_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa9e21358ccaed52dc98359ae621335e672fecce",
+      "size": 787,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/fa9e21358ccaed52dc98359ae621335e672fecce"
+    },
+    {
+      "path": "data/processed/segments/side/side_person7_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18e906cb4bb01dd94500103362825ac693949787",
+      "size": 41794,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/18e906cb4bb01dd94500103362825ac693949787"
+    },
+    {
+      "path": "data/processed/segments/side/side_person7_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "601351d49b411ac7434998a976ef1faca56f67e2",
+      "size": 792,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/601351d49b411ac7434998a976ef1faca56f67e2"
+    },
+    {
+      "path": "data/processed/segments/side/side_person8_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8ccae9574c4c72149b0757dea931601fc17a7ac",
+      "size": 32644,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f8ccae9574c4c72149b0757dea931601fc17a7ac"
+    },
+    {
+      "path": "data/processed/segments/side/side_person8_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "945e16c0d45fabfb2619fd1ccd3e7be2b5238086",
+      "size": 790,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/945e16c0d45fabfb2619fd1ccd3e7be2b5238086"
+    },
+    {
+      "path": "data/processed/segments/side/side_person9_frames.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0e9ce0eaace6a5b09966b07d016ffd60874579a",
+      "size": 36405,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f0e9ce0eaace6a5b09966b07d016ffd60874579a"
+    },
+    {
+      "path": "data/processed/segments/side/side_person9_repetitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a33a953fa56c446c4c68f61c8295e76af6f08a0",
+      "size": 794,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6a33a953fa56c446c4c68f61c8295e76af6f08a0"
+    },
+    {
+      "path": "data/raw",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "22fb7de99e1c0098f719d1771f6aef232ddf90c6",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/22fb7de99e1c0098f719d1771f6aef232ddf90c6"
+    },
+    {
+      "path": "data/raw/front",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "81948f730667a0a92109d73fcd8058a9331dc3f7",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/81948f730667a0a92109d73fcd8058a9331dc3f7"
+    },
+    {
+      "path": "data/raw/front/person_1.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ff2d921ee7e4beaec1c01bd911412ddc746382c",
+      "size": 4362444,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7ff2d921ee7e4beaec1c01bd911412ddc746382c"
+    },
+    {
+      "path": "data/raw/front/person_10.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24c4a60967aaf7547c6be71a13344b9386fecb2e",
+      "size": 5141982,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/24c4a60967aaf7547c6be71a13344b9386fecb2e"
+    },
+    {
+      "path": "data/raw/front/person_11.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed67e9a5f3025dd829a30145d22f95111b5f607e",
+      "size": 3453363,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ed67e9a5f3025dd829a30145d22f95111b5f607e"
+    },
+    {
+      "path": "data/raw/front/person_12.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9391eb028f59dcaab4e3cb4fdeec8809f197f77c",
+      "size": 4043971,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9391eb028f59dcaab4e3cb4fdeec8809f197f77c"
+    },
+    {
+      "path": "data/raw/front/person_13.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d00f8bff8eec3874eaf7d3dc3d371721137c8eb0",
+      "size": 3954199,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/d00f8bff8eec3874eaf7d3dc3d371721137c8eb0"
+    },
+    {
+      "path": "data/raw/front/person_14.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8eab84300aed9d319664c106b76f1c1db9a7eec9",
+      "size": 3397300,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8eab84300aed9d319664c106b76f1c1db9a7eec9"
+    },
+    {
+      "path": "data/raw/front/person_15.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4807772c56548d7c29e80e2052551c6c5a685478",
+      "size": 3815566,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/4807772c56548d7c29e80e2052551c6c5a685478"
+    },
+    {
+      "path": "data/raw/front/person_16.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c20684d69b86357852cd987392681ea9498cdfb1",
+      "size": 3549212,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/c20684d69b86357852cd987392681ea9498cdfb1"
+    },
+    {
+      "path": "data/raw/front/person_17.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5874551bc7d35c01a917df188d9225f34246bffb",
+      "size": 4421022,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/5874551bc7d35c01a917df188d9225f34246bffb"
+    },
+    {
+      "path": "data/raw/front/person_18.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b1a3f7b80da97a1c05c87ca180a7e671bde71d0",
+      "size": 5110901,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3b1a3f7b80da97a1c05c87ca180a7e671bde71d0"
+    },
+    {
+      "path": "data/raw/front/person_19.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0273cafed105a8a6db3bbbeb9025e60fd4b54c4a",
+      "size": 5370344,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0273cafed105a8a6db3bbbeb9025e60fd4b54c4a"
+    },
+    {
+      "path": "data/raw/front/person_2.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97008a615a1cc35f72380e6b8b56536637dd4ddb",
+      "size": 3336300,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/97008a615a1cc35f72380e6b8b56536637dd4ddb"
+    },
+    {
+      "path": "data/raw/front/person_20.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "061f6deb2e08f3556804fcf70a4cba0a1569a5a0",
+      "size": 4151711,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/061f6deb2e08f3556804fcf70a4cba0a1569a5a0"
+    },
+    {
+      "path": "data/raw/front/person_3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1c37b04acc6cbfdb72ace25a16879a57df11796",
+      "size": 3645440,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b1c37b04acc6cbfdb72ace25a16879a57df11796"
+    },
+    {
+      "path": "data/raw/front/person_4.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebb56342ae3e3d9d69e12e7d5e0d9c456898d4e5",
+      "size": 3905674,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ebb56342ae3e3d9d69e12e7d5e0d9c456898d4e5"
+    },
+    {
+      "path": "data/raw/front/person_5.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a3d79f57ad9971485fda5ee1e6d3165679283c1",
+      "size": 4259329,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1a3d79f57ad9971485fda5ee1e6d3165679283c1"
+    },
+    {
+      "path": "data/raw/front/person_6.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56b5217035b5368a01fe7b28935de8e7b76640f4",
+      "size": 5547000,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/56b5217035b5368a01fe7b28935de8e7b76640f4"
+    },
+    {
+      "path": "data/raw/front/person_7.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bc53a592809a838c5776606602f6b51ac67c08d",
+      "size": 5705089,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1bc53a592809a838c5776606602f6b51ac67c08d"
+    },
+    {
+      "path": "data/raw/front/person_8.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30535723f50d16a2aedd53fd9b97bab85c134dfe",
+      "size": 4076917,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/30535723f50d16a2aedd53fd9b97bab85c134dfe"
+    },
+    {
+      "path": "data/raw/front/person_9.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d9beb02305d8fa5fbe120a5540363721ab3346b",
+      "size": 3929654,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/2d9beb02305d8fa5fbe120a5540363721ab3346b"
+    },
+    {
+      "path": "data/raw/side",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8ce1b7b661a39925c4bfb9cf5ca724fc778fb1f8",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/8ce1b7b661a39925c4bfb9cf5ca724fc778fb1f8"
+    },
+    {
+      "path": "data/raw/side/side_person1.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46b96c8aae2c32e16bdc5f9d148ad1bf3923f11a",
+      "size": 3582259,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/46b96c8aae2c32e16bdc5f9d148ad1bf3923f11a"
+    },
+    {
+      "path": "data/raw/side/side_person10.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b636043249464ac9c7a4d59e927a35cf1f5e23a",
+      "size": 3420204,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7b636043249464ac9c7a4d59e927a35cf1f5e23a"
+    },
+    {
+      "path": "data/raw/side/side_person11.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87fc7c4c783122a0b26b216b7f03337599036a9b",
+      "size": 4122715,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/87fc7c4c783122a0b26b216b7f03337599036a9b"
+    },
+    {
+      "path": "data/raw/side/side_person12.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35a94a6d84edec9351ccb3b5ac8caf275d4afd9f",
+      "size": 3397298,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/35a94a6d84edec9351ccb3b5ac8caf275d4afd9f"
+    },
+    {
+      "path": "data/raw/side/side_person13.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df976d879b66c5ee24fd96f3cfccf6a2d71817ff",
+      "size": 5158760,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/df976d879b66c5ee24fd96f3cfccf6a2d71817ff"
+    },
+    {
+      "path": "data/raw/side/side_person14.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "975d8716125fd25ad90f6aa39b6565e7a31b6599",
+      "size": 3798637,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/975d8716125fd25ad90f6aa39b6565e7a31b6599"
+    },
+    {
+      "path": "data/raw/side/side_person15.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "220729dbfe39de313cda451610541f1f6a7033d6",
+      "size": 3225645,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/220729dbfe39de313cda451610541f1f6a7033d6"
+    },
+    {
+      "path": "data/raw/side/side_person16.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48600835fb6079e5a2aae490e4d9ca834429889b",
+      "size": 2728298,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/48600835fb6079e5a2aae490e4d9ca834429889b"
+    },
+    {
+      "path": "data/raw/side/side_person17.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3928910d157b266fbd56e3dc55fe20b59e3b7c7",
+      "size": 3369519,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b3928910d157b266fbd56e3dc55fe20b59e3b7c7"
+    },
+    {
+      "path": "data/raw/side/side_person18.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c76772f877a5252ecc56a78994404840924977b2",
+      "size": 3649921,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/c76772f877a5252ecc56a78994404840924977b2"
+    },
+    {
+      "path": "data/raw/side/side_person19.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c42dc33093732e99e0343b26f070b4a0104bf21c",
+      "size": 4047866,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/c42dc33093732e99e0343b26f070b4a0104bf21c"
+    },
+    {
+      "path": "data/raw/side/side_person2.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53535f452afcebae03f9c7d321a0bce7d3d55606",
+      "size": 2688695,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/53535f452afcebae03f9c7d321a0bce7d3d55606"
+    },
+    {
+      "path": "data/raw/side/side_person20.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca85fb9a66d4f9bbe34b52a72567a76aa249a2c8",
+      "size": 2452306,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ca85fb9a66d4f9bbe34b52a72567a76aa249a2c8"
+    },
+    {
+      "path": "data/raw/side/side_person3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c492b877a6e03540c73c18598cc0305f43907f3",
+      "size": 3366220,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6c492b877a6e03540c73c18598cc0305f43907f3"
+    },
+    {
+      "path": "data/raw/side/side_person4.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f9549993bb6f382bb5523028bc4b85026dc018b",
+      "size": 3283817,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7f9549993bb6f382bb5523028bc4b85026dc018b"
+    },
+    {
+      "path": "data/raw/side/side_person5.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21cd35b51a5fc8cc3ae3e5b8ef6f79d31ee23693",
+      "size": 3713000,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/21cd35b51a5fc8cc3ae3e5b8ef6f79d31ee23693"
+    },
+    {
+      "path": "data/raw/side/side_person6.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "559b2303e13f9995f22848bd847d2fdc0d643e12",
+      "size": 4839060,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/559b2303e13f9995f22848bd847d2fdc0d643e12"
+    },
+    {
+      "path": "data/raw/side/side_person7.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ce276c5e1c28d68436a7c88159159eeb10f3420",
+      "size": 4051628,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6ce276c5e1c28d68436a7c88159159eeb10f3420"
+    },
+    {
+      "path": "data/raw/side/side_person8.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "475ea1bf2fb9815611a0a9bb889c24de8def859f",
+      "size": 3386263,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/475ea1bf2fb9815611a0a9bb889c24de8def859f"
+    },
+    {
+      "path": "data/raw/side/side_person9.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "520a08bd2bb661909b7c2d988fbbb3cb8a697924",
+      "size": 3550520,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/520a08bd2bb661909b7c2d988fbbb3cb8a697924"
+    },
+    {
+      "path": "license",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0452ce190bee493732f2c7f179f4b105f4fba364",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/0452ce190bee493732f2c7f179f4b105f4fba364"
+    },
+    {
+      "path": "models/pose_landmarker_full.task",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab13de695111ad04968f63a753f1c751b204d411",
+      "size": 9398198,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ab13de695111ad04968f63a753f1c751b204d411"
+    },
+    {
+      "path": "models/pose_launcher_full.task",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "outputs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c687226dc42d9a57c07420ea8af2933e1e1b9318",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/c687226dc42d9a57c07420ea8af2933e1e1b9318"
+    },
+    {
+      "path": "outputs/angle_graphs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b128cab99a9d7fbc3cac1e3e6b77bb197fa3cbf6",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/b128cab99a9d7fbc3cac1e3e6b77bb197fa3cbf6"
+    },
+    {
+      "path": "outputs/angle_graphs/front_ankle_asymmetry.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e48571862df94ace63e937e392f4945513e81df5",
+      "size": 102353,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e48571862df94ace63e937e392f4945513e81df5"
+    },
+    {
+      "path": "outputs/angle_graphs/front_ankle_asymmetry.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60d4bf0d988b5cd5bb6cc6caf13c04bbaaf7c55f",
+      "size": 1864084,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/60d4bf0d988b5cd5bb6cc6caf13c04bbaaf7c55f"
+    },
+    {
+      "path": "outputs/angle_graphs/front_ankle_left_right.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dfb2b5a6a2ef9472af379a6d52d31acaa3620a4",
+      "size": 30234,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/4dfb2b5a6a2ef9472af379a6d52d31acaa3620a4"
+    },
+    {
+      "path": "outputs/angle_graphs/front_ankle_left_right.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5808a740aa95b5552f205bb3cd1bde0787eda59",
+      "size": 221239,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/a5808a740aa95b5552f205bb3cd1bde0787eda59"
+    },
+    {
+      "path": "outputs/angle_graphs/front_hip_asymmetry.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5ffc35a9bbb927392419ab8908baba3cd33206c",
+      "size": 102160,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/d5ffc35a9bbb927392419ab8908baba3cd33206c"
+    },
+    {
+      "path": "outputs/angle_graphs/front_hip_asymmetry.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b189419d92c9bfc12b0453ae606a2d12af5f5ea8",
+      "size": 1707321,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b189419d92c9bfc12b0453ae606a2d12af5f5ea8"
+    },
+    {
+      "path": "outputs/angle_graphs/front_hip_left_right.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29bc9b2bb974e6850163db5fa1fa99bcf1b6a2e7",
+      "size": 29650,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/29bc9b2bb974e6850163db5fa1fa99bcf1b6a2e7"
+    },
+    {
+      "path": "outputs/angle_graphs/front_hip_left_right.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29d10fbcd481a506ebbd8555fbd8b7e94165e2e4",
+      "size": 223320,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/29d10fbcd481a506ebbd8555fbd8b7e94165e2e4"
+    },
+    {
+      "path": "outputs/angle_graphs/front_knee_asymmetry.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f4dd287df0bba95b1d21fed6dff1fc665a987ec",
+      "size": 101470,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9f4dd287df0bba95b1d21fed6dff1fc665a987ec"
+    },
+    {
+      "path": "outputs/angle_graphs/front_knee_asymmetry.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c44c2b399fcb65ec5ca6b264e191d4f3612bf1f",
+      "size": 1536431,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/5c44c2b399fcb65ec5ca6b264e191d4f3612bf1f"
+    },
+    {
+      "path": "outputs/angle_graphs/front_knee_left_right.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c99ca1ee0f3b0b8dd37ce877f23a1e24a499137",
+      "size": 30360,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6c99ca1ee0f3b0b8dd37ce877f23a1e24a499137"
+    },
+    {
+      "path": "outputs/angle_graphs/front_knee_left_right.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2f86eae7d654346b2a8ba3df1d59f71514e4a06",
+      "size": 247135,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/a2f86eae7d654346b2a8ba3df1d59f71514e4a06"
+    },
+    {
+      "path": "outputs/angle_graphs/front_trunk_trajectory.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2eb0de79437b070c6dffc517dcf7c28876db4044",
+      "size": 103761,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/2eb0de79437b070c6dffc517dcf7c28876db4044"
+    },
+    {
+      "path": "outputs/angle_graphs/front_trunk_trajectory.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fe17af8da97518ec13a14c63f342f0f259991ee",
+      "size": 2337232,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9fe17af8da97518ec13a14c63f342f0f259991ee"
+    },
+    {
+      "path": "outputs/angle_graphs/side_ankle_trajectory.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd891c9ff6b56d1908397462ff60117e6cb5e21e",
+      "size": 103512,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/cd891c9ff6b56d1908397462ff60117e6cb5e21e"
+    },
+    {
+      "path": "outputs/angle_graphs/side_ankle_trajectory.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0600a2a2d16f44fb9d7e60c643c2cc3789f7e422",
+      "size": 1788737,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0600a2a2d16f44fb9d7e60c643c2cc3789f7e422"
+    },
+    {
+      "path": "outputs/angle_graphs/side_hip_trajectory.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94c90b789aa1c730be418eedfe38ddb7cee8c23f",
+      "size": 102708,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/94c90b789aa1c730be418eedfe38ddb7cee8c23f"
+    },
+    {
+      "path": "outputs/angle_graphs/side_hip_trajectory.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "574c99355867f32700d3997b412c2e7efb89f944",
+      "size": 1446830,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/574c99355867f32700d3997b412c2e7efb89f944"
+    },
+    {
+      "path": "outputs/angle_graphs/side_knee_trajectory.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fccd5e270be953a771f45a4fdef003fef0ab9dd",
+      "size": 102147,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/5fccd5e270be953a771f45a4fdef003fef0ab9dd"
+    },
+    {
+      "path": "outputs/angle_graphs/side_knee_trajectory.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e44277afb3d5b138688574b1458cabb979c2f0f",
+      "size": 1387262,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/6e44277afb3d5b138688574b1458cabb979c2f0f"
+    },
+    {
+      "path": "outputs/angle_graphs/side_trunk_trajectory.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "554040d0f61f1a8708905aefc3c8edfa65903d84",
+      "size": 103266,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/554040d0f61f1a8708905aefc3c8edfa65903d84"
+    },
+    {
+      "path": "outputs/angle_graphs/side_trunk_trajectory.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df72eefed48dc7b56eb025af73af29e11e751d45",
+      "size": 1357249,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/df72eefed48dc7b56eb025af73af29e11e751d45"
+    },
+    {
+      "path": "outputs/comparison_graph",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d0660cc9fb10f86d5d83967b466bc380b0718d22",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/d0660cc9fb10f86d5d83967b466bc380b0718d22"
+    },
+    {
+      "path": "outputs/comparison_graph/front_asymmetry_overview.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03fd7f1cd59380d52b14bf137f705e2e7e8cbc68",
+      "size": 30422,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/03fd7f1cd59380d52b14bf137f705e2e7e8cbc68"
+    },
+    {
+      "path": "outputs/comparison_graph/front_asymmetry_overview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41a759b0ee6eaf615eb1b6365a149a084f516063",
+      "size": 276114,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/41a759b0ee6eaf615eb1b6365a149a084f516063"
+    },
+    {
+      "path": "outputs/comparison_graph/side_lower_limb_trajectories.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fe1b7c9704cb712b862ebee8e069932af125513",
+      "size": 27650,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/9fe1b7c9704cb712b862ebee8e069932af125513"
+    },
+    {
+      "path": "outputs/comparison_graph/side_lower_limb_trajectories.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7ab084727da14613caa54eba29ae64c5421f54c",
+      "size": 251519,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/b7ab084727da14613caa54eba29ae64c5421f54c"
+    },
+    {
+      "path": "outputs/risk_graphs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "46933600246605ee7e97fc55e086eaaa42068930",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/46933600246605ee7e97fc55e086eaaa42068930"
+    },
+    {
+      "path": "outputs/risk_graphs/front_ankle_asymmetry_distribution.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa3f946405bc96c138565b687b0e5f31bd6d6b63",
+      "size": 25588,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/fa3f946405bc96c138565b687b0e5f31bd6d6b63"
+    },
+    {
+      "path": "outputs/risk_graphs/front_ankle_asymmetry_distribution.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7146f731a83bca9b49d38b71a1876b2d0c6d6e06",
+      "size": 118115,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/7146f731a83bca9b49d38b71a1876b2d0c6d6e06"
+    },
+    {
+      "path": "outputs/risk_graphs/front_asymmetry_summary.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1981fe2c3df9611324104938278ba75172b69c2e",
+      "size": 23084,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/1981fe2c3df9611324104938278ba75172b69c2e"
+    },
+    {
+      "path": "outputs/risk_graphs/front_asymmetry_summary.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f7921978f1b7c1483e153b2ca625bef9cd4cbbd",
+      "size": 84679,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8f7921978f1b7c1483e153b2ca625bef9cd4cbbd"
+    },
+    {
+      "path": "outputs/risk_graphs/front_hip_asymmetry_distribution.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "768748e6e0a483c7ae5ffd67035f0f161065210f",
+      "size": 25076,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/768748e6e0a483c7ae5ffd67035f0f161065210f"
+    },
+    {
+      "path": "outputs/risk_graphs/front_hip_asymmetry_distribution.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3a2121301ff09521487e448b81f40e22f6c3c10",
+      "size": 114936,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e3a2121301ff09521487e448b81f40e22f6c3c10"
+    },
+    {
+      "path": "outputs/risk_graphs/front_knee_asymmetry_distribution.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c20935b4be10119d98a7bd4b04c1087e04feadf",
+      "size": 24936,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3c20935b4be10119d98a7bd4b04c1087e04feadf"
+    },
+    {
+      "path": "outputs/risk_graphs/front_knee_asymmetry_distribution.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e52b2d5f01d6c2d610d6e6a923462a30e648c43",
+      "size": 117615,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/8e52b2d5f01d6c2d610d6e6a923462a30e648c43"
+    },
+    {
+      "path": "outputs/risk_graphs/side_trunk_excursion_distribution.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec9ebf13999b410c4a97207fecf67b2800e8ae04",
+      "size": 23831,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ec9ebf13999b410c4a97207fecf67b2800e8ae04"
+    },
+    {
+      "path": "outputs/risk_graphs/side_trunk_excursion_distribution.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddda1e44aa9a1f33cd401b3791eb3d20f8f4bb0c",
+      "size": 101814,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/ddda1e44aa9a1f33cd401b3791eb3d20f8f4bb0c"
+    },
+    {
+      "path": "readme.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "946703bbc1051ce81365851cf0cc7a623e593b5d",
+      "size": 19476,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/946703bbc1051ce81365851cf0cc7a623e593b5d"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e98655aa2b998c0ce9b7d6a93aabfb9211cdb06c",
+      "size": 58,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e98655aa2b998c0ce9b7d6a93aabfb9211cdb06c"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "19868d67ac7fcf3f9726f9d05e17ce82e5ef01bc",
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/trees/19868d67ac7fcf3f9726f9d05e17ce82e5ef01bc"
+    },
+    {
+      "path": "src/01_extract_keypoints.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "289aceaf7860917ddcc6f1030b49f9561cce4c25",
+      "size": 21538,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/289aceaf7860917ddcc6f1030b49f9561cce4c25"
+    },
+    {
+      "path": "src/02_quality_control.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "src/03_calculate_angles.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "999529625899f385161acc427d876e9ac6bae272",
+      "size": 12962,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/999529625899f385161acc427d876e9ac6bae272"
+    },
+    {
+      "path": "src/04_segment_squats.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c75bdfdae3cfd56c2f5c1679c676f87c867b284",
+      "size": 17375,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/4c75bdfdae3cfd56c2f5c1679c676f87c867b284"
+    },
+    {
+      "path": "src/05_normalize_cycles.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0024be1f01a574557c2f8785231e8fed1fd7a102",
+      "size": 12863,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/0024be1f01a574557c2f8785231e8fed1fd7a102"
+    },
+    {
+      "path": "src/06_extract_features.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "451c2018936186a5f2a301e7718190840672ac37",
+      "size": 3930,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/451c2018936186a5f2a301e7718190840672ac37"
+    },
+    {
+      "path": "src/07_risk_patterns.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33ece94e352ec2f6723bad1532ebb5a0d55978be",
+      "size": 17937,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/33ece94e352ec2f6723bad1532ebb5a0d55978be"
+    },
+    {
+      "path": "src/08_generate_figures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3065d01b94f205f76d6816af9ba92905ccf2938c",
+      "size": 23337,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/3065d01b94f205f76d6816af9ba92905ccf2938c"
+    },
+    {
+      "path": "src/10_publication_statistics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7401e58f636862b40e5e69142e295cb8343b512",
+      "size": 9901,
+      "url": "https://api.github.com/repos/nihar787airobotics/squat_dataset_publication/git/blobs/f7401e58f636862b40e5e69142e295cb8343b512"
+    }
+  ],
+  "truncated": false,
+  "repo": "nihar787airobotics/squat_dataset_publication"
+}

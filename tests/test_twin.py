@@ -10,6 +10,9 @@ from twin import (Store, add_set, analyse, decide, demo, empty, fit, identifier,
 def real_data():
     data = demo()
     data['mode'] = 'real'
+    # La demostración incluye los tres ejercicios; estas pruebas trabajan con la sentadilla.
+    data['sessions'] = [s for s in data['sessions'] if s['exercise'] == 'Sentadilla']
+    data['sets'] = [r for r in data['sets'] if r['session_id'] == data['sessions'][0]['id']]
     for r in data['sets']:
         r['source'] = 'device'
         r['device'] = 'Referencia de prueba'

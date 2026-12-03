@@ -1,0 +1,35 @@
+{
+  "status": "Resultado experimental según referencia REHAB26",
+  "competition_valid": null,
+  "experimental": true,
+  "task": "rehab26_correct_vs_explicit_shallow",
+  "class_prediction": "correct_reference",
+  "label": "Compatible con ejecución correcta de REHAB26",
+  "score_valid": 0.9231470823287964,
+  "threshold": 0.6,
+  "quality": {
+    "frames": 64,
+    "usable_frames": 64,
+    "missing_fraction": 0.0,
+    "visible_side": "right",
+    "time_source": "video_timestamps",
+    "torso_scale": 0.1387113332748413,
+    "scale_normalized": true,
+    "aspect_corrected": true
+  },
+  "extraction": {
+    "extractor_protocol_version": 2,
+    "opencv_version": "4.11.0",
+    "mediapipe_version": "0.10.20",
+    "orientation_applied": true,
+    "detector": "rehab26_pose",
+    "rotation_degrees": 0,
+    "upright_size": [
+      1080,
+      1920
+    ]
+  },
+  "model_sha256": "58f5e50fa281e07776f45f36f70af7afd6150d18bfb42fb48787f74e483bd0c7",
+  "athlete_disjoint": true,
+  "reason": "Referencia académica de sentadilla sin barra; no aplica el criterio IPF ni certifica profundidad de competición."
+}

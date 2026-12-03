@@ -1,0 +1,31 @@
+{
+  "task": "unscored_video_diagnostics_not_ipf_accuracy",
+  "training": false,
+  "model_default_unchanged": true,
+  "reserved_before_predictions": {
+    "mendeley_subjects": [
+      "018",
+      "019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024"
+    ],
+    "rehab24_subjects": [
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  "reserve_policy": "No model predictions for reserved participants. Await independent per-repetition depth labels before any scored evaluation. No global identity disjointness guaranteed across anonymized sources.",
+  "synthetic_policy": "Keep separate, no human or depth ground truth claim",
+  "view_policy": "Only explicit side views get depth predictions. Other views remain tracking diagnostics pending manual review.",
+  "quarantined_subjects": {
+    "mendeley": [
+      "015",
+      "026"
+    ]
+  },
+  "curation_revision": "Before predictions of subject 026: duplicate cross-ID files and conflicting source form labels detected. Subject 015 had already been observed; neither identity is claimed unseen. Exact duplicate copies are excluded from diagnostic prediction counts."
+}

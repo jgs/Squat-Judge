@@ -1,0 +1,104 @@
+{
+  "regression_rehab26": {
+    "already_observed_development_not_new_blind_test": true,
+    "candidate": {
+      "n": 37,
+      "correct": 6,
+      "errors": 31,
+      "uncertain": 0,
+      "shallow": 6,
+      "standard": 31,
+      "false_accepts": 0,
+      "false_rejects": 31,
+      "binary_correct": 6
+    },
+    "v4": {
+      "n": 37,
+      "correct": 30,
+      "errors": 5,
+      "uncertain": 2,
+      "shallow": 6,
+      "standard": 31,
+      "false_accepts": 0,
+      "false_rejects": 5,
+      "binary_correct": 31
+    },
+    "rejected": []
+  },
+  "new_video_development": [
+    {
+      "source": "subject_001_squat_bad_side.mp4",
+      "start": 2.8,
+      "end": 4.87,
+      "source_form_label": "bad",
+      "depth_label": null,
+      "interval_selection": "hip-height extrema proposal, no independent per-repetition review",
+      "quality": {
+        "frames": 32,
+        "usable_frames": 32,
+        "missing_fraction": 0.0,
+        "visible_side": "left",
+        "time_source": "video_timestamps",
+        "torso_scale": 0.2106759250164032,
+        "scale_normalized": true,
+        "temporal_motion_checked": true,
+        "bottom_phase_index": 12,
+        "descent_projection_change": 0.9239379994582229,
+        "recovery_projection_change": 0.8994055139450785,
+        "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+      },
+      "candidate_score": 0.1493232548236847,
+      "v4_score": 0.9996441602706909
+    },
+    {
+      "source": "subject_001_squat_bad_side.mp4",
+      "start": 8.87,
+      "end": 11.0,
+      "source_form_label": "bad",
+      "depth_label": null,
+      "interval_selection": "hip-height extrema proposal, no independent per-repetition review",
+      "quality": {
+        "frames": 32,
+        "usable_frames": 32,
+        "missing_fraction": 0.0,
+        "visible_side": "left",
+        "time_source": "video_timestamps",
+        "torso_scale": 0.22349148988723755,
+        "scale_normalized": true,
+        "temporal_motion_checked": true,
+        "bottom_phase_index": 14,
+        "descent_projection_change": 0.8701445601107402,
+        "recovery_projection_change": 0.8670317410614111,
+        "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+      },
+      "candidate_score": 0.15018610656261444,
+      "v4_score": 0.9996030926704407
+    },
+    {
+      "source": "subject_001_squat_bad_side.mp4",
+      "start": 15.13,
+      "end": 17.4,
+      "source_form_label": "bad",
+      "depth_label": null,
+      "interval_selection": "hip-height extrema proposal, no independent per-repetition review",
+      "quality": {
+        "frames": 35,
+        "usable_frames": 35,
+        "missing_fraction": 0.0,
+        "visible_side": "left",
+        "time_source": "video_timestamps",
+        "torso_scale": 0.24357002973556519,
+        "scale_normalized": true,
+        "temporal_motion_checked": true,
+        "bottom_phase_index": 15,
+        "descent_projection_change": 0.9128671309699223,
+        "recovery_projection_change": 0.9385338363564047,
+        "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+      },
+      "candidate_score": 0.1591728925704956,
+      "v4_score": 0.999538779258728
+    }
+  ],
+  "video_note": "Whole-video tracking reused across intervals: diagnostic contrast, not a fresh reset-per-clip application benchmark",
+  "decision": "Keep production v4. New source improves its own holdout but is research only; no IPF-specific labels."
+}

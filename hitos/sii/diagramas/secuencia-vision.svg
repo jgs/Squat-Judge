@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 1910" role="img" aria-label="D03 · Secuencia de vídeo, revisión y cálculo">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1418" height="1908" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">D03 · Secuencia de vídeo, revisión y cálculo</text>
+<rect x="25" y="82" width="230" height="62" rx="9"/>
+<text x="140.0" y="120.0" text-anchor="middle" class="">
+<tspan x="140.0" dy="0">Persona</tspan>
+</text>
+<path class="life" d="M140 145 V1840"/>
+<rect x="305" y="82" width="230" height="62" rx="9"/>
+<text x="420.0" y="120.0" text-anchor="middle" class="">
+<tspan x="420.0" dy="0">React / navegador</tspan>
+</text>
+<path class="life" d="M420 145 V1840"/>
+<rect x="585" y="82" width="230" height="62" rx="9"/>
+<text x="700.0" y="120.0" text-anchor="middle" class="">
+<tspan x="700.0" dy="0">FastAPI local</tspan>
+</text>
+<path class="life" d="M700 145 V1840"/>
+<rect x="865" y="82" width="230" height="62" rx="9"/>
+<text x="980.0" y="120.0" text-anchor="middle" class="">
+<tspan x="980.0" dy="0">OpenCV / motor</tspan>
+</text>
+<path class="life" d="M980 145 V1840"/>
+<rect x="1145" y="82" width="230" height="62" rx="9"/>
+<text x="1260.0" y="120.0" text-anchor="middle" class="">
+<tspan x="1260.0" dy="0">Historial JSON</tspan>
+</text>
+<path class="life" d="M1260 145 V1840"/>
+<polyline class="line" points="140,198 420,198"/>
+<text x="280.0" y="158" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">1. Cargar vídeo</tspan>
+</text>
+<polyline class="line" points="420,283 700,283"/>
+<text x="560.0" y="243" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">2. POST /api/{modo}/videos</tspan>
+</text>
+<polyline class="line" points="700,368 980,368"/>
+<text x="840.0" y="328" text-anchor="middle" class="small">
+<tspan x="840.0" dy="0">3. Indexar y orientar</tspan>
+<tspan x="840.0" dy="24">fotogramas</tspan>
+</text>
+<polyline class="line" points="980,453 700,453" style="stroke-dasharray:5 4"/>
+<text x="840.0" y="413" text-anchor="middle" class="small">
+<tspan x="840.0" dy="0">4. Tiempos y dimensiones</tspan>
+</text>
+<polyline class="line" points="700,538 420,538" style="stroke-dasharray:5 4"/>
+<text x="560.0" y="498" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">5. Token privado y metadatos</tspan>
+</text>
+<polyline class="line" points="140,623 420,623"/>
+<text x="280.0" y="583" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">6. Elegir textura e</tspan>
+<tspan x="280.0" dy="24">intervalo</tspan>
+</text>
+<polyline class="line" points="420,708 700,708"/>
+<text x="560.0" y="668" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">7. POST tracking</tspan>
+</text>
+<polyline class="line" points="700,793 980,793"/>
+<text x="840.0" y="753" text-anchor="middle" class="small">
+<tspan x="840.0" dy="0">8. Correlación local de</tspan>
+<tspan x="840.0" dy="24">textura</tspan>
+</text>
+<polyline class="line" points="980,878 700,878" style="stroke-dasharray:5 4"/>
+<text x="840.0" y="838" text-anchor="middle" class="small">
+<tspan x="840.0" dy="0">9. Puntos sin validar /</tspan>
+<tspan x="840.0" dy="24">motivo de parada</tspan>
+</text>
+<polyline class="line" points="700,963 420,963" style="stroke-dasharray:5 4"/>
+<text x="560.0" y="923" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">10. Propuestas y latencia</tspan>
+</text>
+<polyline class="line" points="140,1048 420,1048"/>
+<text x="280.0" y="1008" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">11. Revisar, incorporar y</tspan>
+<tspan x="280.0" dy="24">delimitar fases</tspan>
+</text>
+<polyline class="line" points="140,1133 420,1133"/>
+<text x="280.0" y="1093" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">12. Confirmar referencia y</tspan>
+<tspan x="280.0" dy="24">tiempo original</tspan>
+</text>
+<polyline class="line" points="420,1218 700,1218"/>
+<text x="560.0" y="1178" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">13. POST analysis</tspan>
+</text>
+<polyline class="line" points="700,1303 980,1303"/>
+<text x="840.0" y="1263" text-anchor="middle" class="small">
+<tspan x="840.0" dy="0">14. Validar puntos, fases y</tspan>
+<tspan x="840.0" dy="24">calibración</tspan>
+</text>
+<polyline class="line" points="980,1388 700,1388" style="stroke-dasharray:5 4"/>
+<text x="840.0" y="1348" text-anchor="middle" class="small">
+<tspan x="840.0" dy="0">15. Velocidades / error</tspan>
+<tspan x="840.0" dy="24">explicado</tspan>
+</text>
+<polyline class="line" points="700,1473 420,1473" style="stroke-dasharray:5 4"/>
+<text x="560.0" y="1433" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">16. Resultado revisable y</tspan>
+<tspan x="560.0" dy="24">analysis_id</tspan>
+</text>
+<polyline class="line" points="140,1558 420,1558"/>
+<text x="280.0" y="1518" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">17. Confirmar revisión y</tspan>
+<tspan x="280.0" dy="24">guardar serie</tspan>
+</text>
+<polyline class="line" points="420,1643 700,1643"/>
+<text x="560.0" y="1603" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">18. POST sets + If-Match</tspan>
+</text>
+<polyline class="line" points="700,1728 1260,1728"/>
+<text x="980.0" y="1688" text-anchor="middle" class="small">
+<tspan x="980.0" dy="0">19. Escribir serie con evidencia</tspan>
+</text>
+<polyline class="line" points="700,1813 420,1813" style="stroke-dasharray:5 4"/>
+<text x="560.0" y="1773" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">20. Confirmación o conflicto</tspan>
+<tspan x="560.0" dy="24">de revisión</tspan>
+</text>
+<text x="710" y="1882" text-anchor="middle" class="small">
+<tspan x="710" dy="0">Pedir propuestas no escribe el historial. El ritmo/percepción se compara en React; no tiene endpoint propio.</tspan>
+</text>
+</svg>

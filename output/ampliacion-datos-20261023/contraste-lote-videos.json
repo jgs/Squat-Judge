@@ -1,0 +1,1822 @@
+{
+  "videos": [
+    {
+      "name": "subject_001_squat_bad_side.mp4",
+      "source_form_label": "bad",
+      "depth_label": null,
+      "raw_frames": 481,
+      "proposals": 14,
+      "intervals": [
+        {
+          "start": 0.8666666666666667,
+          "end": 2.7333333333333334,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 29
+        },
+        {
+          "start": 2.7333333333333334,
+          "end": 4.8,
+          "depth_label": null,
+          "quality": {
+            "frames": 32,
+            "usable_frames": 32,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.21066029369831085,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.9072378708828509,
+            "recovery_projection_change": 0.8787610314144502,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9996503591537476,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.18240439891815186,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999834299087524,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 32
+        },
+        {
+          "start": 4.8,
+          "end": 6.533333333333333,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 27
+        },
+        {
+          "start": 6.533333333333333,
+          "end": 8.666666666666666,
+          "depth_label": null,
+          "quality": {
+            "frames": 33,
+            "usable_frames": 33,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2346470057964325,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.7896533977240704,
+            "recovery_projection_change": 0.6492727384962139,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9992928504943848,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.3395993113517761,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.999921441078186,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 33
+        },
+        {
+          "start": 8.666666666666666,
+          "end": 10.733333333333333,
+          "depth_label": null,
+          "quality": {
+            "frames": 32,
+            "usable_frames": 32,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.22300902009010315,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 18,
+            "descent_projection_change": 0.8426284832415586,
+            "recovery_projection_change": 0.7614708194248606,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9994118213653564,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.36482304334640503,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9998658895492554,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 32
+        },
+        {
+          "start": 10.733333333333333,
+          "end": 13.266666666666666,
+          "depth_label": null,
+          "quality": {
+            "frames": 39,
+            "usable_frames": 39,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23276349902153015,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.8697296685218678,
+            "recovery_projection_change": 0.9127238123321862,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9996287822723389,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.12666526436805725,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999803304672241,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 39
+        },
+        {
+          "start": 13.266666666666666,
+          "end": 14.866666666666667,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 25
+        },
+        {
+          "start": 14.866666666666667,
+          "end": 17.2,
+          "depth_label": null,
+          "quality": {
+            "frames": 36,
+            "usable_frames": 36,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2433682084083557,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 18,
+            "descent_projection_change": 0.843135420562844,
+            "recovery_projection_change": 0.8651611516396116,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.999478280544281,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.25361064076423645,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999438524246216,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 36
+        },
+        {
+          "start": 17.2,
+          "end": 19.466666666666665,
+          "depth_label": null,
+          "quality": {
+            "frames": 35,
+            "usable_frames": 35,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23202162981033325,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.8756722391192003,
+            "recovery_projection_change": 0.8346178644309372,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9995744824409485,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.10992803424596786,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999765157699585,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 35
+        },
+        {
+          "start": 19.466666666666665,
+          "end": 21.666666666666668,
+          "depth_label": null,
+          "quality": {
+            "frames": 34,
+            "usable_frames": 34,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23072084784507751,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7794318605485805,
+            "recovery_projection_change": 0.7643754178865806,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9992508292198181,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.07982850074768066,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999470710754395,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 34
+        },
+        {
+          "start": 21.666666666666668,
+          "end": 23.333333333333332,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 26
+        },
+        {
+          "start": 23.333333333333332,
+          "end": 25.4,
+          "depth_label": null,
+          "quality": {
+            "frames": 32,
+            "usable_frames": 32,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23325780034065247,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 18,
+            "descent_projection_change": 0.7607262506673517,
+            "recovery_projection_change": 0.571065101552676,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9992446899414062,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.22471071779727936,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9997742772102356,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 32
+        },
+        {
+          "start": 25.4,
+          "end": 28.066666666666666,
+          "depth_label": null,
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23586967587471008,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.7807436463334458,
+            "recovery_projection_change": 0.8785182965863707,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9993224143981934,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.09194663166999817,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.999891996383667,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 41
+        },
+        {
+          "start": 28.066666666666666,
+          "end": 29.8,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 27
+        }
+      ]
+    },
+    {
+      "name": "subject_002_squat_bad_side.mp4",
+      "source_form_label": "bad",
+      "depth_label": null,
+      "raw_frames": 479,
+      "proposals": 7,
+      "intervals": [
+        {
+          "start": 4.4,
+          "end": 7.133333333333333,
+          "depth_label": null,
+          "quality": {
+            "frames": 42,
+            "usable_frames": 42,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2176622897386551,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 17,
+            "descent_projection_change": 0.7660727843064834,
+            "recovery_projection_change": 0.6487023321892833,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.998762845993042,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.12055765092372894,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9998049139976501,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 42
+        },
+        {
+          "start": 7.133333333333333,
+          "end": 11.0,
+          "depth_label": null,
+          "quality": {
+            "frames": 59,
+            "usable_frames": 59,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19677911698818207,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 17,
+            "descent_projection_change": 0.8493321514514711,
+            "recovery_projection_change": 0.904228869714459,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9996362924575806,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.08406076580286026,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999443292617798,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 59
+        },
+        {
+          "start": 11.0,
+          "end": 14.266666666666666,
+          "depth_label": null,
+          "quality": {
+            "frames": 50,
+            "usable_frames": 50,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1986837536096573,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.953016469425171,
+            "recovery_projection_change": 0.9308244424878284,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9996157884597778,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.08714654296636581,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999804496765137,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 50
+        },
+        {
+          "start": 14.266666666666666,
+          "end": 17.933333333333334,
+          "depth_label": null,
+          "quality": {
+            "frames": 56,
+            "usable_frames": 56,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19365760684013367,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 18,
+            "descent_projection_change": 1.021635765428825,
+            "recovery_projection_change": 0.9770447049930433,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9997134804725647,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.13648027181625366,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999587535858154,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 56
+        },
+        {
+          "start": 17.933333333333334,
+          "end": 21.866666666666667,
+          "depth_label": null,
+          "quality": {
+            "frames": 60,
+            "usable_frames": 60,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19897516071796417,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.9883418212920517,
+            "recovery_projection_change": 0.963202748489956,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9997140765190125,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.42490148544311523,
+              "result": "uncertain"
+            },
+            "mixed_sources": {
+              "score": 0.9999741315841675,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 60
+        },
+        {
+          "start": 21.866666666666667,
+          "end": 25.4,
+          "depth_label": null,
+          "quality": {
+            "frames": 54,
+            "usable_frames": 54,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.20587612688541412,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.965378074082538,
+            "recovery_projection_change": 0.8966135776919465,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9995391368865967,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.11667010188102722,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9998990297317505,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 54
+        },
+        {
+          "start": 25.4,
+          "end": 28.933333333333334,
+          "depth_label": null,
+          "quality": {
+            "frames": 54,
+            "usable_frames": 54,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19204303622245789,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.9987992617520978,
+            "recovery_projection_change": 0.9560173693889333,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9997774958610535,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.19164179265499115,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999828338623047,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 54
+        }
+      ]
+    },
+    {
+      "name": "subject_001_squat_good_side.mp4",
+      "source_form_label": "good",
+      "depth_label": null,
+      "raw_frames": 479,
+      "proposals": 16,
+      "intervals": [
+        {
+          "start": 1.6666666666666667,
+          "end": 3.2,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 3.2,
+          "end": 4.866666666666666,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 26
+        },
+        {
+          "start": 4.866666666666666,
+          "end": 6.4,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 6.4,
+          "end": 8.0,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 25
+        },
+        {
+          "start": 8.0,
+          "end": 9.666666666666666,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 26
+        },
+        {
+          "start": 9.666666666666666,
+          "end": 11.533333333333333,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 29
+        },
+        {
+          "start": 11.533333333333333,
+          "end": 13.2,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 26
+        },
+        {
+          "start": 13.2,
+          "end": 15.066666666666666,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 29
+        },
+        {
+          "start": 15.066666666666666,
+          "end": 16.866666666666667,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 28
+        },
+        {
+          "start": 16.866666666666667,
+          "end": 18.8,
+          "depth_label": null,
+          "quality": {
+            "frames": 30,
+            "usable_frames": 30,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.22475644946098328,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.7631407358412156,
+            "recovery_projection_change": 0.7624887783181036,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.999636173248291,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.2097722589969635,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999439716339111,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 30
+        },
+        {
+          "start": 18.8,
+          "end": 20.666666666666668,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 29
+        },
+        {
+          "start": 20.666666666666668,
+          "end": 22.466666666666665,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 28
+        },
+        {
+          "start": 22.466666666666665,
+          "end": 24.333333333333332,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 29
+        },
+        {
+          "start": 24.333333333333332,
+          "end": 26.266666666666666,
+          "depth_label": null,
+          "quality": {
+            "frames": 30,
+            "usable_frames": 30,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.22310051321983337,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 20,
+            "descent_projection_change": 0.8374361820825619,
+            "recovery_projection_change": 0.798096592558051,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9996746778488159,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.3358822762966156,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.999983549118042,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 30
+        },
+        {
+          "start": 26.266666666666666,
+          "end": 28.133333333333333,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 29
+        },
+        {
+          "start": 28.133333333333333,
+          "end": 30.0,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 29
+        }
+      ]
+    },
+    {
+      "name": "subject_002_squat_good_side.mp4",
+      "source_form_label": "good",
+      "depth_label": null,
+      "raw_frames": 467,
+      "proposals": 12,
+      "intervals": [
+        {
+          "start": 2.1333333333333333,
+          "end": 4.333333333333333,
+          "depth_label": null,
+          "quality": {
+            "frames": 34,
+            "usable_frames": 34,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2458542287349701,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 17,
+            "descent_projection_change": 0.6711164321273083,
+            "recovery_projection_change": 0.6987899917074153,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9991775155067444,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.3288407325744629,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999680519104004,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 34
+        },
+        {
+          "start": 4.333333333333333,
+          "end": 6.533333333333333,
+          "depth_label": null,
+          "quality": {
+            "frames": 34,
+            "usable_frames": 34,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.24244698882102966,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.8377980198008693,
+            "recovery_projection_change": 0.7089133449796834,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9991463422775269,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.29617536067962646,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999712705612183,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 34
+        },
+        {
+          "start": 6.533333333333333,
+          "end": 8.733333333333333,
+          "depth_label": null,
+          "quality": {
+            "frames": 34,
+            "usable_frames": 34,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.25851303339004517,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.713379225034432,
+            "recovery_projection_change": 0.5879931574959869,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9990240335464478,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.2942267060279846,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999791383743286,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 34
+        },
+        {
+          "start": 8.733333333333333,
+          "end": 10.933333333333334,
+          "depth_label": null,
+          "quality": {
+            "frames": 34,
+            "usable_frames": 34,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.24366508424282074,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 17,
+            "descent_projection_change": 0.7727774466998796,
+            "recovery_projection_change": 0.6667029523111723,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9992357492446899,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.570081889629364,
+              "result": "uncertain"
+            },
+            "mixed_sources": {
+              "score": 0.9999691247940063,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 34
+        },
+        {
+          "start": 10.933333333333334,
+          "end": 13.0,
+          "depth_label": null,
+          "quality": {
+            "frames": 32,
+            "usable_frames": 32,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23489436507225037,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.7790824322985754,
+            "recovery_projection_change": 0.680148277688801,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9993162155151367,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.30144140124320984,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9998180270195007,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 32
+        },
+        {
+          "start": 13.0,
+          "end": 15.4,
+          "depth_label": null,
+          "quality": {
+            "frames": 37,
+            "usable_frames": 37,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.253438264131546,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.7492715411452828,
+            "recovery_projection_change": 0.6816228160997495,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9992616772651672,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.16725467145442963,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999699592590332,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 37
+        },
+        {
+          "start": 15.4,
+          "end": 17.6,
+          "depth_label": null,
+          "quality": {
+            "frames": 34,
+            "usable_frames": 34,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2456609606742859,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.8049232137628848,
+            "recovery_projection_change": 0.6377547032764402,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9993721842765808,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.29244181513786316,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999850988388062,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 34
+        },
+        {
+          "start": 17.6,
+          "end": 19.733333333333334,
+          "depth_label": null,
+          "quality": {
+            "frames": 33,
+            "usable_frames": 33,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23930108547210693,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.7085145677593468,
+            "recovery_projection_change": 0.6497184621637255,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9994136095046997,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.1781737357378006,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999860525131226,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 33
+        },
+        {
+          "start": 19.733333333333334,
+          "end": 21.933333333333334,
+          "depth_label": null,
+          "quality": {
+            "frames": 34,
+            "usable_frames": 34,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.25362086296081543,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.7838908192803026,
+            "recovery_projection_change": 0.6422334200705292,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9992696642875671,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.22028253972530365,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999884366989136,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 34
+        },
+        {
+          "start": 21.933333333333334,
+          "end": 24.266666666666666,
+          "depth_label": null,
+          "quality": {
+            "frames": 36,
+            "usable_frames": 36,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2424246370792389,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.7782253667636504,
+            "recovery_projection_change": 0.7316773554841923,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9993219375610352,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.1543644815683365,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999898672103882,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 36
+        },
+        {
+          "start": 24.266666666666666,
+          "end": 26.733333333333334,
+          "depth_label": null,
+          "quality": {
+            "frames": 38,
+            "usable_frames": 38,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23377375304698944,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.8286292478548182,
+            "recovery_projection_change": 0.7407351707696167,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9995006322860718,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.13929744064807892,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999735355377197,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 38
+        },
+        {
+          "start": 26.733333333333334,
+          "end": 29.0,
+          "depth_label": null,
+          "quality": {
+            "frames": 35,
+            "usable_frames": 35,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.25148865580558777,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.7476152479027511,
+            "recovery_projection_change": 0.6610064866983383,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9992879033088684,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.16419853270053864,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999876022338867,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 35
+        }
+      ]
+    },
+    {
+      "name": "subject_003_squat_good_side.mp4",
+      "source_form_label": "good",
+      "depth_label": null,
+      "raw_frames": 458,
+      "proposals": 18,
+      "intervals": [
+        {
+          "start": 0.6,
+          "end": 2.1333333333333333,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 2.1333333333333333,
+          "end": 3.6666666666666665,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 3.6666666666666665,
+          "end": 5.2,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 5.2,
+          "end": 6.733333333333333,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 6.733333333333333,
+          "end": 8.333333333333334,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 25
+        },
+        {
+          "start": 8.333333333333334,
+          "end": 9.866666666666667,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 9.866666666666667,
+          "end": 11.466666666666667,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 25
+        },
+        {
+          "start": 11.466666666666667,
+          "end": 13.0,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 13.0,
+          "end": 14.533333333333333,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 14.533333333333333,
+          "end": 16.066666666666666,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 16.066666666666666,
+          "end": 17.6,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 17.6,
+          "end": 19.133333333333333,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 19.133333333333333,
+          "end": 20.733333333333334,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 25
+        },
+        {
+          "start": 22.2,
+          "end": 23.733333333333334,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 23.733333333333334,
+          "end": 25.266666666666666,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 25.266666666666666,
+          "end": 26.8,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 26.8,
+          "end": 28.333333333333332,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 28.333333333333332,
+          "end": 29.866666666666667,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        }
+      ]
+    },
+    {
+      "name": "subject_004_squat_good_side.mp4",
+      "source_form_label": "good",
+      "depth_label": null,
+      "raw_frames": 476,
+      "proposals": 10,
+      "intervals": [
+        {
+          "start": 1.6666666666666667,
+          "end": 4.466666666666667,
+          "depth_label": null,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23702293634414673,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.7470928146201924,
+            "recovery_projection_change": 0.7488325327663077,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9972907900810242,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.056851137429475784,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9992544054985046,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 43
+        },
+        {
+          "start": 4.466666666666667,
+          "end": 7.0,
+          "depth_label": null,
+          "quality": {
+            "frames": 39,
+            "usable_frames": 39,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23796924948692322,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 17,
+            "descent_projection_change": 0.7635758149543653,
+            "recovery_projection_change": 0.7385727611007861,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.998852014541626,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.06479895859956741,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9994794726371765,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 39
+        },
+        {
+          "start": 7.0,
+          "end": 9.866666666666667,
+          "depth_label": null,
+          "quality": {
+            "frames": 44,
+            "usable_frames": 44,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2356957644224167,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 19,
+            "descent_projection_change": 0.7461378871871145,
+            "recovery_projection_change": 0.6816118776716984,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9977242350578308,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.07097858935594559,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9873679280281067,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 44
+        },
+        {
+          "start": 9.866666666666667,
+          "end": 12.933333333333334,
+          "depth_label": null,
+          "quality": {
+            "frames": 47,
+            "usable_frames": 47,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23363813757896423,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.7731937553495709,
+            "recovery_projection_change": 0.754185345371382,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9965448975563049,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.05584777146577835,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9870554208755493,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 47
+        },
+        {
+          "start": 12.933333333333334,
+          "end": 15.6,
+          "depth_label": null,
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2395424246788025,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.7554079779784846,
+            "recovery_projection_change": 0.7775882835187307,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.997668445110321,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.06042775884270668,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999336004257202,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 41
+        },
+        {
+          "start": 15.6,
+          "end": 18.333333333333332,
+          "depth_label": null,
+          "quality": {
+            "frames": 42,
+            "usable_frames": 42,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23596778512001038,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 16,
+            "descent_projection_change": 0.7882690959173821,
+            "recovery_projection_change": 0.7882950388757499,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.998457670211792,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.06226034089922905,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999405145645142,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 42
+        },
+        {
+          "start": 18.333333333333332,
+          "end": 21.333333333333332,
+          "depth_label": null,
+          "quality": {
+            "frames": 46,
+            "usable_frames": 46,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23798415064811707,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.7715236277137131,
+            "recovery_projection_change": 0.7722791157896592,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9972541928291321,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.05651355907320976,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9998440742492676,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 46
+        },
+        {
+          "start": 21.333333333333332,
+          "end": 24.133333333333333,
+          "depth_label": null,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2377833127975464,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7488509724877611,
+            "recovery_projection_change": 0.7495160356745442,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9924156665802002,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.05200903117656708,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.999818742275238,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 43
+        },
+        {
+          "start": 24.133333333333333,
+          "end": 26.666666666666668,
+          "depth_label": null,
+          "quality": {
+            "frames": 39,
+            "usable_frames": 39,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23791387677192688,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.730651871579884,
+            "recovery_projection_change": 0.7327359048705209,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9974023103713989,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.05980938673019409,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9999001026153564,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 39
+        },
+        {
+          "start": 26.666666666666668,
+          "end": 29.599999999999998,
+          "depth_label": null,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23705962300300598,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 17,
+            "descent_projection_change": 0.7381826490431581,
+            "recovery_projection_change": 0.7381033057760382,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9977445602416992,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.05799109861254692,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.9994127750396729,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 45
+        }
+      ]
+    },
+    {
+      "name": "subject_005_squat_good_side.mp4",
+      "source_form_label": "good",
+      "depth_label": null,
+      "raw_frames": 463,
+      "proposals": 14,
+      "intervals": [
+        {
+          "start": 2.2666666666666666,
+          "end": 3.8,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 24
+        },
+        {
+          "start": 3.8,
+          "end": 5.466666666666667,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 26
+        },
+        {
+          "start": 5.466666666666667,
+          "end": 7.066666666666666,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 25
+        },
+        {
+          "start": 7.066666666666666,
+          "end": 8.666666666666666,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 25
+        },
+        {
+          "start": 8.666666666666666,
+          "end": 10.466666666666667,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 28
+        },
+        {
+          "start": 11.933333333333334,
+          "end": 13.666666666666666,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 27
+        },
+        {
+          "start": 13.666666666666666,
+          "end": 15.4,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 27
+        },
+        {
+          "start": 15.4,
+          "end": 17.0,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 25
+        },
+        {
+          "start": 17.0,
+          "end": 18.666666666666668,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 26
+        },
+        {
+          "start": 18.666666666666668,
+          "end": 20.333333333333332,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 26
+        },
+        {
+          "start": 20.333333333333332,
+          "end": 22.066666666666666,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 27
+        },
+        {
+          "start": 22.066666666666666,
+          "end": 23.733333333333334,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 26
+        },
+        {
+          "start": 23.733333333333334,
+          "end": 25.466666666666665,
+          "depth_label": null,
+          "no_evaluable": "Secuencia MediaPipe incompleta o no finita.",
+          "raw_frames": 27
+        },
+        {
+          "start": 26.933333333333334,
+          "end": 28.933333333333334,
+          "depth_label": null,
+          "quality": {
+            "frames": 31,
+            "usable_frames": 31,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.32755106687545776,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 17,
+            "descent_projection_change": 0.7539759453527439,
+            "recovery_projection_change": 0.765802425108054,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "predictions": {
+            "v4": {
+              "score": 0.9985547661781311,
+              "result": "compatible_standard"
+            },
+            "single_source": {
+              "score": 0.13579629361629486,
+              "result": "compatible_shallow"
+            },
+            "mixed_sources": {
+              "score": 0.999970555305481,
+              "result": "compatible_standard"
+            }
+          },
+          "raw_frames": 31
+        }
+      ]
+    }
+  ],
+  "thresholds": {
+    "v4": 0.6,
+    "single_source": 0.6,
+    "mixed_sources": 0.6
+  },
+  "scope": "Unscored development diagnostics. Good/bad source form labels are not IPF depth labels. Proposed intervals need human review. Full-video tracking is reused, not fresh application extraction per repetition.",
+  "summary": {
+    "videos": 7,
+    "proposals": 91,
+    "evaluable": 41
+  }
+}

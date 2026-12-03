@@ -1,0 +1,226 @@
+[
+  {
+    "file": "data/datasets/mendeley-multiview-v3-20261023/videos/subject_001_squat_bad_side.mp4",
+    "prior": "data/datasets/mendeley-multiview-20261023/subject_001_squat_bad_side.mp4",
+    "checks": [
+      {
+        "frame": 48,
+        "mae": 4.204969618055555,
+        "correlation": 0.9879886947227421
+      },
+      {
+        "frame": 145,
+        "mae": 3.9735243055555554,
+        "correlation": 0.9932775200727786
+      },
+      {
+        "frame": 242,
+        "mae": 3.0259331597222223,
+        "correlation": 0.995630742246561
+      },
+      {
+        "frame": 339,
+        "mae": 3.2378472222222223,
+        "correlation": 0.99514123021581
+      },
+      {
+        "frame": 436,
+        "mae": 3.07421875,
+        "correlation": 0.9961267754007855
+      }
+    ],
+    "scope": "Same published recording identity; byte encodings differ, not a new independent participant/example."
+  },
+  {
+    "file": "data/datasets/mendeley-multiview-v3-20261023/videos/subject_002_squat_bad_side.mp4",
+    "prior": "data/datasets/mendeley-multiview-20261023/subject_002_squat_bad_side.mp4",
+    "checks": [
+      {
+        "frame": 47,
+        "mae": 4.27734375,
+        "correlation": 0.9927549958433358
+      },
+      {
+        "frame": 143,
+        "mae": 4.269097222222222,
+        "correlation": 0.9917718012385152
+      },
+      {
+        "frame": 239,
+        "mae": 3.267361111111111,
+        "correlation": 0.9956445166041921
+      },
+      {
+        "frame": 335,
+        "mae": 5.432400173611111,
+        "correlation": 0.985466391341514
+      },
+      {
+        "frame": 431,
+        "mae": 3.8328993055555554,
+        "correlation": 0.9923953304860592
+      }
+    ],
+    "scope": "Same published recording identity; byte encodings differ, not a new independent participant/example."
+  },
+  {
+    "file": "data/datasets/mendeley-multiview-v3-20261023/videos/subject_001_squat_good_side.mp4",
+    "prior": "data/datasets/mendeley-multiview-20261023/subject_001_squat_good_side.mp4",
+    "checks": [
+      {
+        "frame": 47,
+        "mae": 4.933051215277778,
+        "correlation": 0.984843859173626
+      },
+      {
+        "frame": 143,
+        "mae": 4.056098090277778,
+        "correlation": 0.9896528482377521
+      },
+      {
+        "frame": 239,
+        "mae": 3.3719618055555554,
+        "correlation": 0.9957066020524142
+      },
+      {
+        "frame": 335,
+        "mae": 3.5608723958333335,
+        "correlation": 0.9904357431162915
+      },
+      {
+        "frame": 431,
+        "mae": 6.490885416666667,
+        "correlation": 0.9886035554921806
+      }
+    ],
+    "scope": "Same published recording identity; byte encodings differ, not a new independent participant/example."
+  },
+  {
+    "file": "data/datasets/mendeley-multiview-v3-20261023/videos/subject_002_squat_good_side.mp4",
+    "prior": "data/datasets/mendeley-multiview-20261023/subject_002_squat_good_side.mp4",
+    "checks": [
+      {
+        "frame": 46,
+        "mae": 4.045355902777778,
+        "correlation": 0.9909114743796219
+      },
+      {
+        "frame": 140,
+        "mae": 4.332790798611111,
+        "correlation": 0.9902383943633107
+      },
+      {
+        "frame": 233,
+        "mae": 3.8412543402777777,
+        "correlation": 0.9926695656549289
+      },
+      {
+        "frame": 326,
+        "mae": 4.364040798611111,
+        "correlation": 0.9882311723642037
+      },
+      {
+        "frame": 420,
+        "mae": 4.440646701388889,
+        "correlation": 0.9918832614903841
+      }
+    ],
+    "scope": "Same published recording identity; byte encodings differ, not a new independent participant/example."
+  },
+  {
+    "file": "data/datasets/mendeley-multiview-v3-20261023/videos/subject_003_squat_good_side.mp4",
+    "prior": "data/datasets/mendeley-multiview-20261023/subject_003_squat_good_side.mp4",
+    "checks": [
+      {
+        "frame": 45,
+        "mae": 3.8006727430555554,
+        "correlation": 0.9949322089810314
+      },
+      {
+        "frame": 137,
+        "mae": 3.5633680555555554,
+        "correlation": 0.994417565605771
+      },
+      {
+        "frame": 229,
+        "mae": 3.7813585069444446,
+        "correlation": 0.9933502538446468
+      },
+      {
+        "frame": 320,
+        "mae": 4.100477430555555,
+        "correlation": 0.9920217314828496
+      },
+      {
+        "frame": 412,
+        "mae": 4.280164930555555,
+        "correlation": 0.9895402815789306
+      }
+    ],
+    "scope": "Same published recording identity; byte encodings differ, not a new independent participant/example."
+  },
+  {
+    "file": "data/datasets/mendeley-multiview-v3-20261023/videos/subject_004_squat_good_side.mp4",
+    "prior": "data/datasets/mendeley-multiview-20261023/subject_004_squat_good_side.mp4",
+    "checks": [
+      {
+        "frame": 47,
+        "mae": 3.7133246527777777,
+        "correlation": 0.9882535120771547
+      },
+      {
+        "frame": 142,
+        "mae": 3.4700520833333335,
+        "correlation": 0.9892951406714114
+      },
+      {
+        "frame": 238,
+        "mae": 5.335177951388889,
+        "correlation": 0.97064584997638
+      },
+      {
+        "frame": 333,
+        "mae": 3.4388020833333335,
+        "correlation": 0.9886221357315994
+      },
+      {
+        "frame": 428,
+        "mae": 4.086154513888889,
+        "correlation": 0.9881718956117944
+      }
+    ],
+    "scope": "Same published recording identity; byte encodings differ, not a new independent participant/example."
+  },
+  {
+    "file": "data/datasets/mendeley-multiview-v3-20261023/videos/subject_005_squat_good_side.mp4",
+    "prior": "data/datasets/mendeley-multiview-20261023/subject_005_squat_good_side.mp4",
+    "checks": [
+      {
+        "frame": 46,
+        "mae": 5.539279513888889,
+        "correlation": 0.9746595450115618
+      },
+      {
+        "frame": 138,
+        "mae": 5.559244791666667,
+        "correlation": 0.9682882477384609
+      },
+      {
+        "frame": 231,
+        "mae": 4.203667534722222,
+        "correlation": 0.9790119207012904
+      },
+      {
+        "frame": 324,
+        "mae": 4.622504340277778,
+        "correlation": 0.9804058925529278
+      },
+      {
+        "frame": 416,
+        "mae": 4.451714409722222,
+        "correlation": 0.9813151014378863
+      }
+    ],
+    "scope": "Same published recording identity; byte encodings differ, not a new independent participant/example."
+  }
+]

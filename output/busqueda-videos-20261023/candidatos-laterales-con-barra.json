@@ -1,0 +1,134 @@
+[
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_10.mp4",
+    "bytes": 4376853,
+    "sha256": "31f0d0603a104aeb85d838f034e00b50a7cf4bace00e3a3d8e1863a3e88d6850",
+    "source_family": "hf_real",
+    "synthetic": false,
+    "source": "https://huggingface.co/datasets/RickyRiccio/Real_Time_Exercise_Recognition_Dataset",
+    "license": "CC-BY-NC-SA-4.0 (repository declaration; preserve upstream provenance)",
+    "depth_label": null,
+    "view": "pending_review",
+    "subject_id": null,
+    "fps": 23.976023976023978,
+    "frames": 175,
+    "duration": 7.298958333333333,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 87,
+        "decoded": true
+      },
+      {
+        "frame": 174,
+        "decoded": true
+      }
+    ],
+    "duplicate_of": null,
+    "training_depth_eligible": false,
+    "training_exclusion": "No independently reviewed depth labels; general form/action/synthetic identity is not depth truth.",
+    "provenance_review": "Aggregate repository declaration; upstream media rights and identities not independently verified. Not enabled for training."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_14.mp4",
+    "bytes": 2539162,
+    "sha256": "1106dee80bfed3e0c0fdd77c972bad769b0ff2c9104c6e181b5814a64bba5fd2",
+    "source_family": "hf_real",
+    "synthetic": false,
+    "source": "https://huggingface.co/datasets/RickyRiccio/Real_Time_Exercise_Recognition_Dataset",
+    "license": "CC-BY-NC-SA-4.0 (repository declaration; preserve upstream provenance)",
+    "depth_label": null,
+    "view": "pending_review",
+    "subject_id": null,
+    "fps": 23.976023976023978,
+    "frames": 101,
+    "duration": 4.212541666666667,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 50,
+        "decoded": true
+      },
+      {
+        "frame": 100,
+        "decoded": true
+      }
+    ],
+    "duplicate_of": null,
+    "training_depth_eligible": false,
+    "training_exclusion": "No independently reviewed depth labels; general form/action/synthetic identity is not depth truth.",
+    "provenance_review": "Aggregate repository declaration; upstream media rights and identities not independently verified. Not enabled for training."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_15.mp4",
+    "bytes": 6881795,
+    "sha256": "db0f926b981a57c7172a25c97e6da6c17813e85b46052f5e4b26561f2536d7ff",
+    "source_family": "hf_real",
+    "synthetic": false,
+    "source": "https://huggingface.co/datasets/RickyRiccio/Real_Time_Exercise_Recognition_Dataset",
+    "license": "CC-BY-NC-SA-4.0 (repository declaration; preserve upstream provenance)",
+    "depth_label": null,
+    "view": "pending_review",
+    "subject_id": null,
+    "fps": 23.976023976023978,
+    "frames": 280,
+    "duration": 11.678333333333333,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 140,
+        "decoded": true
+      },
+      {
+        "frame": 279,
+        "decoded": true
+      }
+    ],
+    "duplicate_of": null,
+    "training_depth_eligible": false,
+    "training_exclusion": "No independently reviewed depth labels; general form/action/synthetic identity is not depth truth.",
+    "provenance_review": "Aggregate repository declaration; upstream media rights and identities not independently verified. Not enabled for training."
+  },
+  {
+    "file": "data/datasets/hf-exercise-20261023/final_kaggle_with_additional_video/squat/squat_25.mp4",
+    "bytes": 8020440,
+    "sha256": "82f68ab34514fc639422cab3c8c303421927c0f9140eba4ca51920beee658b5d",
+    "source_family": "hf_real",
+    "synthetic": false,
+    "source": "https://huggingface.co/datasets/RickyRiccio/Real_Time_Exercise_Recognition_Dataset",
+    "license": "CC-BY-NC-SA-4.0 (repository declaration; preserve upstream provenance)",
+    "depth_label": null,
+    "view": "pending_review",
+    "subject_id": null,
+    "fps": 29.97002997002997,
+    "frames": 368,
+    "duration": 12.278933333333333,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 184,
+        "decoded": true
+      },
+      {
+        "frame": 367,
+        "decoded": true
+      }
+    ],
+    "duplicate_of": null,
+    "training_depth_eligible": false,
+    "training_exclusion": "No independently reviewed depth labels; general form/action/synthetic identity is not depth truth.",
+    "provenance_review": "Aggregate repository declaration; upstream media rights and identities not independently verified. Not enabled for training."
+  }
+]

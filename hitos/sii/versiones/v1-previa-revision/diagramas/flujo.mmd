@@ -1,0 +1,18 @@
+flowchart TD
+  A[Elegir modo y sesión] --> B[Cargar vídeo y elegir textura]
+  B --> C[Solicitar seguimiento local]
+  C --> D{Propuestas aprovechables}
+  D -->|No| E[Corregir punto o anotar manualmente]
+  E --> B
+  D -->|Sí| F[Revisar e incorporar puntos]
+  F --> G[Delimitar fases y confirmar referencia y tiempo]
+  G --> H[Comparar duraciones con objetivo y percepción]
+  H -->|Revisar extremos| G
+  G --> I[Calcular y revisar velocidad]
+  I -->|Error| J[Corregir fases, escala o visibilidad]
+  J --> G
+  I -->|Revisado| K[Guardar serie]
+  K --> L[Registrar decisión humana]
+  L --> M[Registrar siguiente serie de la sesión]
+  M --> N[Vincular resultado antes de actualizar modelo]
+  N --> O[Consultar historial y exportar JSON]

@@ -1,0 +1,488 @@
+{
+  "detector": "Holistic 0.10.21 static_image_mode",
+  "images": 41,
+  "pose_detected": 38,
+  "visible_triad": 38,
+  "temporal_inferences": 0,
+  "training_approved": false,
+  "results": [
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0001.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0002.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0003.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0004.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0005.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0006.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0007.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0008.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0009.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0010.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0011.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0012.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0013.jpg",
+      "source_label": "bad",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0001.jpg",
+      "source_label": "borderline",
+      "pose_detected": false,
+      "sides_with_visible_shoulder_hip_knee": [],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0002.jpg",
+      "source_label": "borderline",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0003.jpg",
+      "source_label": "borderline",
+      "pose_detected": false,
+      "sides_with_visible_shoulder_hip_knee": [],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0004.jpg",
+      "source_label": "borderline",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0005.jpg",
+      "source_label": "borderline",
+      "pose_detected": false,
+      "sides_with_visible_shoulder_hip_knee": [],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0006.jpg",
+      "source_label": "borderline",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0007.jpg",
+      "source_label": "borderline",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0008.jpg",
+      "source_label": "borderline",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0001.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0002.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0003.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0004.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0005.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0006.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0007.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0008.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0009.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0010.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0011.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0012.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0013.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0014.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0015.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0016.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0017.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0018.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0019.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0020.jpg",
+      "source_label": "good",
+      "pose_detected": true,
+      "sides_with_visible_shoulder_hip_knee": [
+        "left",
+        "right"
+      ],
+      "target_person_confirmed": false,
+      "depth_prediction": null,
+      "scope": "Static detector feasibility only; visibility is not correct-person or anatomical/IPF validation"
+    }
+  ]
+}

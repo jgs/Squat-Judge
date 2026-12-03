@@ -1,0 +1,37 @@
+{
+  "case": {
+    "id": "pradnya-oblicua1",
+    "file": "pradnya.mp4",
+    "start": 3.4,
+    "end": 5.9,
+    "independent_depth_label": null
+  },
+  "model_sha256": "fafa3cbb693a454fc3921b0830a18c8e2ec51a36654e7b13fccba018421582ff",
+  "protocol_sha256": "448810d61b09122168d72741103fbfada0421bd46f46ed449aa02a4df4f0d2ef",
+  "video_sha256": "ea33c97ed335d5e894e3289c42ead51476da7c2249f8617e80f877126a90d0c9",
+  "competition_valid": null,
+  "scope": "Diagnóstico fuera de condiciones; no resultado autorizado del flujo de usuario",
+  "user_flow": "No evaluable: plano lateral no confirmado; red no ejecutada en el flujo protegido",
+  "extraction": {
+    "extractor_protocol_version": 2,
+    "opencv_version": "4.11.0",
+    "mediapipe_version": "0.10.21",
+    "orientation_applied": true,
+    "rotation_degrees": 0,
+    "upright_size": [
+      1920,
+      1080
+    ]
+  },
+  "diagnostic_status": "Inferencia diagnóstica",
+  "score_valid": 0.9991764426231384,
+  "quality": {
+    "frames": 75,
+    "usable_frames": 75,
+    "missing_fraction": 0.0,
+    "visible_side": "right",
+    "time_source": "video_timestamps"
+  },
+  "diagnostic_label": "Clase local válida",
+  "elapsed_seconds": 6.65584940003464
+}

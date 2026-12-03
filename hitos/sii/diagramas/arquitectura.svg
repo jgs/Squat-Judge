@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 1000" role="img" aria-label="D05 · Arquitectura y fronteras locales">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1458" height="998" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">D05 · Arquitectura y fronteras locales</text>
+<rect x="35" y="100" width="650" height="810" rx="12" style="fill:#f7fafb"/>
+<rect x="750" y="100" width="675" height="810" rx="12" style="fill:#f8faf6"/>
+<text x="360" y="140" text-anchor="middle" class="">
+<tspan x="360" dy="0">NAVEGADOR · interacción y borrador</tspan>
+</text>
+<text x="1085" y="140" text-anchor="middle" class="">
+<tspan x="1085" dy="0">SERVIDOR LOCAL · validación y cálculo</tspan>
+</text>
+<rect x="65" y="190" width="250" height="90" rx="9"/>
+<text x="190.0" y="230.0" text-anchor="middle" class="">
+<tspan x="190.0" dy="0">Archivo de vídeo /</tspan>
+<tspan x="190.0" dy="24">cámara opcional</tspan>
+</text>
+<rect x="370" y="190" width="280" height="90" rx="9"/>
+<text x="510.0" y="230.0" text-anchor="middle" class="">
+<tspan x="510.0" dy="0">Texto / voz local</tspan>
+<tspan x="510.0" dy="24">opcional: misma gramática</tspan>
+</text>
+<rect x="65" y="350" width="585" height="120" rx="9"/>
+<text x="357.5" y="405.0" text-anchor="middle" class="">
+<tspan x="357.5" dy="0">React: sesión y vídeo actuales; propuestas</tspan>
+<tspan x="357.5" dy="24">revisables, guía y borradores</tspan>
+</text>
+<rect x="65" y="550" width="280" height="130" rx="9"/>
+<text x="205.0" y="598.0" text-anchor="middle" class="">
+<tspan x="205.0" dy="0">Visor: fotograma,</tspan>
+<tspan x="205.0" dy="24">coordenadas, puntos e</tspan>
+<tspan x="205.0" dy="24">intervalos</tspan>
+</text>
+<rect x="370" y="550" width="280" height="130" rx="9"/>
+<text x="510.0" y="610.0" text-anchor="middle" class="">
+<tspan x="510.0" dy="0">Ritmo: tiempos + objetivo</tspan>
+<tspan x="510.0" dy="24">y percepción declarados</tspan>
+</text>
+<rect x="65" y="760" width="280" height="95" rx="9"/>
+<text x="205.0" y="790.5" text-anchor="middle" class="">
+<tspan x="205.0" dy="0">LocalStorage: solo</tspan>
+<tspan x="205.0" dy="24">preferencias de lectura y</tspan>
+<tspan x="205.0" dy="24">guía</tspan>
+</text>
+<rect x="370" y="760" width="280" height="95" rx="9"/>
+<text x="510.0" y="802.5" text-anchor="middle" class="">
+<tspan x="510.0" dy="0">Salida: texto y síntesis</tspan>
+<tspan x="510.0" dy="24">local opcional</tspan>
+</text>
+<rect x="790" y="190" width="590" height="100" rx="9"/>
+<text x="1085.0" y="235.0" text-anchor="middle" class="">
+<tspan x="1085.0" dy="0">FastAPI: validación de entradas, propiedad de vídeo y</tspan>
+<tspan x="1085.0" dy="24">revisión del historial</tspan>
+</text>
+<rect x="790" y="400" width="270" height="115" rx="9"/>
+<text x="925.0" y="452.5" text-anchor="middle" class="">
+<tspan x="925.0" dy="0">OpenCV: orientación,</tspan>
+<tspan x="925.0" dy="24">tiempos y textura</tspan>
+</text>
+<rect x="1100" y="400" width="280" height="115" rx="9"/>
+<text x="1240.0" y="452.5" text-anchor="middle" class="">
+<tspan x="1240.0" dy="0">Motor: medidas, modelo y</tspan>
+<tspan x="1240.0" dy="24">decisiones</tspan>
+</text>
+<rect x="790" y="620" width="270" height="120" rx="9"/>
+<text x="925.0" y="675.0" text-anchor="middle" class="">
+<tspan x="925.0" dy="0">Vídeos temporales:</tspan>
+<tspan x="925.0" dy="24">lectores y caducidad</tspan>
+</text>
+<rect x="1100" y="620" width="280" height="120" rx="9"/>
+<text x="1240.0" y="675.0" text-anchor="middle" class="">
+<tspan x="1240.0" dy="0">JSON real/demo; vídeo</tspan>
+<tspan x="1240.0" dy="24">conservado opcional</tspan>
+</text>
+<rect x="790" y="800" width="590" height="70" rx="9"/>
+<text x="1085.0" y="830.0" text-anchor="middle" class="">
+<tspan x="1085.0" dy="0">Opcional: clasificador local en entorno separado;</tspan>
+<tspan x="1085.0" dy="24">puede abstenerse</tspan>
+</text>
+<polyline class="line" points="190,280 190,350"/>
+<polyline class="line" points="510,280 510,350"/>
+<polyline class="line" points="650,395 710,395 710,240 790,240"/>
+<text x="625" y="325" text-anchor="middle" class="small">
+<tspan x="625" dy="0">HTTP local</tspan>
+</text>
+<polyline class="line" points="790,265 730,265 730,445 650,445" style="stroke-dasharray:5 4"/>
+<polyline class="line" points="205,470 205,550"/>
+<polyline class="line" points="510,470 510,550"/>
+<polyline class="line" points="510,680 510,760"/>
+<polyline class="line" points="65,805 45,805 45,410 65,410"/>
+<polyline class="line" points="925,290 925,400"/>
+<polyline class="line" points="1240,290 1240,400"/>
+<polyline class="line" points="925,515 925,620"/>
+<polyline class="line" points="1240,515 1240,620"/>
+<polyline class="line" points="790,280 770,280 770,835 790,835"/>
+<text x="730" y="957" text-anchor="middle" class="small">
+<tspan x="730" dy="0">Las órdenes de revisión y la comparación de ritmo comparten el borrador del vídeo. No se usan APIs externas de inferencia.</tspan>
+</text>
+</svg>

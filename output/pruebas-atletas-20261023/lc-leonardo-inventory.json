@@ -1,0 +1,262 @@
+{
+  "repo": "lc-leonardo/CFRep",
+  "sha": "da6cc27faad9abb49134bd5ae0e7c96915b76f8e",
+  "tree": [
+    {
+      "path": "CFRep/json_keypoints/squat/squat_side_m1_12_0/squat_side_m1_12_0_ViTPose-huge-simple_8xb64-210e_coco-256x192.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "176699781e0bf5a96f0cbe4a87783ba7df557203",
+      "size": 1238020,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/176699781e0bf5a96f0cbe4a87783ba7df557203"
+    },
+    {
+      "path": "CFRep/json_keypoints/squat/squat_side_m2_9_3/squat_side_m2_9_3_ViTPose-huge-simple_8xb64-210e_coco-256x192.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43c2d514529a7817e03a554f58cc622db1ebf390",
+      "size": 1269602,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/43c2d514529a7817e03a554f58cc622db1ebf390"
+    },
+    {
+      "path": "CFRep/json_keypoints/squat/squat_side_m32_9_3/squat_side_m32_9_3_ViTPose-huge-simple_8xb64-210e_coco-256x192.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c53f78a739e095bc1b506f8de741d741825652c",
+      "size": 1139751,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/7c53f78a739e095bc1b506f8de741d741825652c"
+    },
+    {
+      "path": "CFRep/json_keypoints/squat/squat_side_m3_11_0/squat_side_m3_11_0_ViTPose-huge-simple_8xb64-210e_coco-256x192.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "582be9ae35768e35cedf14ad6019b1c1cb4863e9",
+      "size": 1103330,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/582be9ae35768e35cedf14ad6019b1c1cb4863e9"
+    },
+    {
+      "path": "CFRep/json_keypoints/squat/squat_side_m4_11_1/squat_side_m4_11_1_ViTPose-huge-simple_8xb64-210e_coco-256x192.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "529185a4b2c865e8cfff9102c7bb4f52b44f1b38",
+      "size": 1271900,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/529185a4b2c865e8cfff9102c7bb4f52b44f1b38"
+    },
+    {
+      "path": "CFRep/json_keypoints/squat/squat_side_w1_12_0/squat_side_w1_12_0_ViTPose-huge-simple_8xb64-210e_coco-256x192.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdb71bf6fab8766f84461d631f424cbe4d21818e",
+      "size": 1229944,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/bdb71bf6fab8766f84461d631f424cbe4d21818e"
+    },
+    {
+      "path": "CFRep/json_keypoints/squat/squat_side_w2_12_0/squat_side_w2_12_0_ViTPose-huge-simple_8xb64-210e_coco-256x192.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c80dfc7df0851edbb10a0d99aefc537e3673938c",
+      "size": 1320645,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/c80dfc7df0851edbb10a0d99aefc537e3673938c"
+    },
+    {
+      "path": "CFRep/json_keypoints/squat/squat_side_w4_7_6/squat_side_w4_7_6_ViTPose-huge-simple_8xb64-210e_coco-256x192.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dab394386f9b63bd8de5ac5abc3ed2ae6c33da6",
+      "size": 1370405,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/4dab394386f9b63bd8de5ac5abc3ed2ae6c33da6"
+    },
+    {
+      "path": "CFRep/squat_diag_m1_6_7.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4844fbef6c255fdd1460635f47b99ab54109d5f2",
+      "size": 26412592,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/4844fbef6c255fdd1460635f47b99ab54109d5f2"
+    },
+    {
+      "path": "CFRep/squat_diag_m2_8_6.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7530249ec64ea139562c32a7330041c91cc83097",
+      "size": 27821006,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/7530249ec64ea139562c32a7330041c91cc83097"
+    },
+    {
+      "path": "CFRep/squat_diag_m3_12_0.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cca1bf14c78fc12d86bee1991fd42469b93b8a9",
+      "size": 21514578,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/8cca1bf14c78fc12d86bee1991fd42469b93b8a9"
+    },
+    {
+      "path": "CFRep/squat_diag_m4_5_7.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f632ba3f1155cd6a1fcf4ba9b30001cf265e5228",
+      "size": 21542518,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/f632ba3f1155cd6a1fcf4ba9b30001cf265e5228"
+    },
+    {
+      "path": "CFRep/squat_diag_w1_9_3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8233a5fa2dc3a49cd49e65be5c23ca685e05d37",
+      "size": 19256406,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/c8233a5fa2dc3a49cd49e65be5c23ca685e05d37"
+    },
+    {
+      "path": "CFRep/squat_diag_w2_5_7.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7de05721feb5c0831eb7a1c770f514a940149a0d",
+      "size": 20399658,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/7de05721feb5c0831eb7a1c770f514a940149a0d"
+    },
+    {
+      "path": "CFRep/squat_diag_w4_10_3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8924520d2f4a57c5c99666d6073ce3f4fc041f35",
+      "size": 25088065,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/8924520d2f4a57c5c99666d6073ce3f4fc041f35"
+    },
+    {
+      "path": "CFRep/squat_front_m1_9_4.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "712783e807b63dcf22b02dbabf586e433a26a73c",
+      "size": 25456430,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/712783e807b63dcf22b02dbabf586e433a26a73c"
+    },
+    {
+      "path": "CFRep/squat_front_m2_13_0.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9eb7e13d43c636f562325825e08d80dfc4e50b9",
+      "size": 25084290,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/f9eb7e13d43c636f562325825e08d80dfc4e50b9"
+    },
+    {
+      "path": "CFRep/squat_front_m3_9_3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82efb017b71d1d3d5a34964402aae79c9998854e",
+      "size": 21202453,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/82efb017b71d1d3d5a34964402aae79c9998854e"
+    },
+    {
+      "path": "CFRep/squat_front_m4_6_6.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4660c6f34d078df8ac9bd0ebe9e1a5f7527efc69",
+      "size": 22712819,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/4660c6f34d078df8ac9bd0ebe9e1a5f7527efc69"
+    },
+    {
+      "path": "CFRep/squat_front_w1_9_3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb4353d63c247a2d774713560040a1d1e54b2bb0",
+      "size": 18837728,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/eb4353d63c247a2d774713560040a1d1e54b2bb0"
+    },
+    {
+      "path": "CFRep/squat_front_w2_9_3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa07ae9238a51947f68ab337d82ef62270178a0c",
+      "size": 21296567,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/aa07ae9238a51947f68ab337d82ef62270178a0c"
+    },
+    {
+      "path": "CFRep/squat_front_w4_12_0.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6c1f84e53f4288d53268cfd70fe15486c71dfec",
+      "size": 22790957,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/c6c1f84e53f4288d53268cfd70fe15486c71dfec"
+    },
+    {
+      "path": "CFRep/squat_side_m1_12_0.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ef52177d72ad01d6aa78e309b1ceb5441720f95",
+      "size": 22075777,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/0ef52177d72ad01d6aa78e309b1ceb5441720f95"
+    },
+    {
+      "path": "CFRep/squat_side_m2_9_3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "169a056add08df57368b5f2f62f93c1d83f3d97f",
+      "size": 22617354,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/169a056add08df57368b5f2f62f93c1d83f3d97f"
+    },
+    {
+      "path": "CFRep/squat_side_m32_9_3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71c7e1f5d732aa9111a7f6c20653ecaeee08389a",
+      "size": 20312297,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/71c7e1f5d732aa9111a7f6c20653ecaeee08389a"
+    },
+    {
+      "path": "CFRep/squat_side_m3_11_0.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f54a01a4549ab4496e6d2376f3f12f558e266a7",
+      "size": 19660918,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/5f54a01a4549ab4496e6d2376f3f12f558e266a7"
+    },
+    {
+      "path": "CFRep/squat_side_m4_11_1.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d55b8cbc39eff1b8ee7c927c0f24702b0f5735a4",
+      "size": 22635970,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/d55b8cbc39eff1b8ee7c927c0f24702b0f5735a4"
+    },
+    {
+      "path": "CFRep/squat_side_w1_12_0.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e94162b5dcfdcd89599d5c37c06c759bef9db4f",
+      "size": 20778294,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/6e94162b5dcfdcd89599d5c37c06c759bef9db4f"
+    },
+    {
+      "path": "CFRep/squat_side_w2_12_0.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e3ed31abe9400e17964fee97197dd99ba34a374",
+      "size": 23589358,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/8e3ed31abe9400e17964fee97197dd99ba34a374"
+    },
+    {
+      "path": "CFRep/squat_side_w4_7_6.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "029f6c624be690e22d5e96613394e03b5cd1f172",
+      "size": 24425061,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/029f6c624be690e22d5e96613394e03b5cd1f172"
+    },
+    {
+      "path": "CFRep/video_config.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "395c7de67d0be16743225e110592f84e3cb1347f",
+      "size": 3453,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/395c7de67d0be16743225e110592f84e3cb1347f"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bbdec6ac7cd28077ee2b6ca1ad599d62eedcfc3",
+      "size": 4771,
+      "url": "https://api.github.com/repos/lc-leonardo/CFRep/git/blobs/2bbdec6ac7cd28077ee2b6ca1ad599d62eedcfc3"
+    }
+  ]
+}

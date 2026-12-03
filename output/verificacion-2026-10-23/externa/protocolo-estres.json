@@ -1,0 +1,115 @@
+{
+  "date": "2026-10-23",
+  "model_sha256": "fafa3cbb693a454fc3921b0830a18c8e2ec51a36654e7b13fccba018421582ff",
+  "threshold": 0.9699823260307313,
+  "scope": "Diagnóstico de sensibilidad fuera de condiciones de cámara; NO validación ni flujo protegido. No se convierten etiquetas genéricas en etiquetas IPF. Casos y tiempos fijados antes de ver puntuaciones.",
+  "cases": [
+    {
+      "id": "office-corr1",
+      "file": "OfficeSquat/Squat/paper_squat_tn_corr1.avi",
+      "start": 0,
+      "end": 3.4,
+      "source_label": "corr",
+      "independent_depth_label": null
+    },
+    {
+      "id": "office-corr2",
+      "file": "OfficeSquat/Squat/paper_squat_tn_corr2.avi",
+      "start": 0,
+      "end": 3.4,
+      "source_label": "corr",
+      "independent_depth_label": null
+    },
+    {
+      "id": "office-corr3",
+      "file": "OfficeSquat/Squat/paper_squat_tn_corr3.avi",
+      "start": 0,
+      "end": 3.4,
+      "source_label": "corr",
+      "independent_depth_label": null
+    },
+    {
+      "id": "office-high1",
+      "file": "OfficeSquat/Squat/paper_squat_tn_high1.avi",
+      "start": 0,
+      "end": 3.4,
+      "source_label": "high",
+      "independent_depth_label": null
+    },
+    {
+      "id": "office-high2",
+      "file": "OfficeSquat/Squat/paper_squat_tn_high2.avi",
+      "start": 0,
+      "end": 3.4,
+      "source_label": "high",
+      "independent_depth_label": null
+    },
+    {
+      "id": "office-high3",
+      "file": "OfficeSquat/Squat/paper_squat_tn_high3.avi",
+      "start": 0,
+      "end": 3.4,
+      "source_label": "high",
+      "independent_depth_label": null
+    },
+    {
+      "id": "office-low1",
+      "file": "OfficeSquat/Squat/paper_squat_tn_low1.avi",
+      "start": 0,
+      "end": 3.4,
+      "source_label": "low",
+      "independent_depth_label": null
+    },
+    {
+      "id": "office-low2",
+      "file": "OfficeSquat/Squat/paper_squat_tn_low2.avi",
+      "start": 0,
+      "end": 3.4,
+      "source_label": "low",
+      "independent_depth_label": null
+    },
+    {
+      "id": "office-low3",
+      "file": "OfficeSquat/Squat/paper_squat_tn_low3.avi",
+      "start": 0,
+      "end": 3.4,
+      "source_label": "low",
+      "independent_depth_label": null
+    },
+    {
+      "id": "pradnya-oblicua1",
+      "file": "pradnya.mp4",
+      "start": 3.4,
+      "end": 5.9,
+      "independent_depth_label": null
+    },
+    {
+      "id": "pradnya-oblicua2",
+      "file": "pradnya.mp4",
+      "start": 6.8,
+      "end": 9.2,
+      "independent_depth_label": null
+    },
+    {
+      "id": "atg-oblicua1",
+      "file": "ATG_IMG_0441.mov",
+      "start": 2.5,
+      "end": 6.5,
+      "independent_depth_label": null
+    },
+    {
+      "id": "atg-oblicua2",
+      "file": "ATG_IMG_0441.mov",
+      "start": 7,
+      "end": 11.5,
+      "independent_depth_label": null
+    },
+    {
+      "id": "mentor-frontal",
+      "file": "squat_no_errors10.mp4",
+      "start": 0,
+      "end": 2,
+      "independent_depth_label": null
+    }
+  ]
+}

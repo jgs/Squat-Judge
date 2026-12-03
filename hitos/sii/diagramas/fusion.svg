@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 1090" role="img" aria-label="D06 · Fusión, contexto y conflicto">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1458" height="1088" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">D06 · Fusión, contexto y conflicto</text>
+<rect x="55" y="150" width="420" height="150" rx="9"/>
+<text x="265.0" y="220.0" text-anchor="middle" class="">
+<tspan x="265.0" dy="0">Visión: puntos y fases revisadas;</tspan>
+<tspan x="265.0" dy="24">duraciones con tiempos originales</tspan>
+</text>
+<rect x="520" y="150" width="420" height="150" rx="9"/>
+<text x="730.0" y="220.0" text-anchor="middle" class="">
+<tspan x="730.0" dy="0">Persona: objetivo positivo y</tspan>
+<tspan x="730.0" dy="24">percepción respecto al mismo objetivo</tspan>
+</text>
+<rect x="985" y="150" width="420" height="150" rx="9"/>
+<text x="1195.0" y="220.0" text-anchor="middle" class="">
+<tspan x="1195.0" dy="0">Voz o texto: acciones revisadas sobre</tspan>
+<tspan x="1195.0" dy="24">el vídeo y su borrador actual</tspan>
+</text>
+<rect x="380" y="450" width="700" height="150" rx="9"/>
+<text x="730.0" y="520.0" text-anchor="middle" class="">
+<tspan x="730.0" dy="0">Comparación en React: media de subida frente al objetivo,</tspan>
+<tspan x="730.0" dy="24">margen ±20 %. La percepción no sobrescribe la medida.</tspan>
+</text>
+<rect x="55" y="760" width="420" height="160" rx="9"/>
+<text x="265.0" y="823.0" text-anchor="middle" class="">
+<tspan x="265.0" dy="0">Si faltan fases, calidad o tiempo:</tspan>
+<tspan x="265.0" dy="24">pedir revisión. Sin percepción, no</tspan>
+<tspan x="265.0" dy="24">inventarla.</tspan>
+</text>
+<rect x="520" y="760" width="420" height="160" rx="9"/>
+<text x="730.0" y="823.0" text-anchor="middle" class="">
+<tspan x="730.0" dy="0">Si coinciden: mostrar tiempos y</tspan>
+<tspan x="730.0" dy="24">coincidencia con el objetivo y la</tspan>
+<tspan x="730.0" dy="24">percepción.</tspan>
+</text>
+<rect x="985" y="760" width="420" height="160" rx="9"/>
+<text x="1195.0" y="823.0" text-anchor="middle" class="">
+<tspan x="1195.0" dy="0">Si discrepan: conservar ambas fuentes</tspan>
+<tspan x="1195.0" dy="24">y pedir revisar extremos y tiempo</tspan>
+<tspan x="1195.0" dy="24">original.</tspan>
+</text>
+<rect x="480" y="970" width="500" height="75" rx="9"/>
+<text x="730.0" y="1002.5" text-anchor="middle" class="">
+<tspan x="730.0" dy="0">La persona decide: corregir, mantener su</tspan>
+<tspan x="730.0" dy="24">percepción o continuar.</tspan>
+</text>
+<polyline class="line" points="265,300 265,380 550,380 550,450"/>
+<polyline class="line" points="730,300 730,450"/>
+<polyline class="line" points="1195,300 1195,380 910,380 910,450"/>
+<polyline class="line" points="730,600 730,680 265,680 265,760"/>
+<polyline class="line" points="265,920 265,945 730,945 730,970"/>
+<polyline class="line" points="730,600 730,680 730,680 730,760"/>
+<polyline class="line" points="730,920 730,945 730,945 730,970"/>
+<polyline class="line" points="730,600 730,680 1195,680 1195,760"/>
+<polyline class="line" points="1195,920 1195,945 730,945 730,970"/>
+<text x="730" y="105" text-anchor="middle" class="small">
+<tspan x="730" dy="0">Voz/texto son alternativas al mismo parser; su integración usa contexto compartido.</tspan>
+</text>
+<text x="730" y="1070" text-anchor="middle" class="small">
+<tspan x="730" dy="0">No se infieren esfuerzo, fatiga, dolor o profundidad. La comparación no modifica la carga ni el descanso.</tspan>
+</text>
+</svg>

@@ -1,0 +1,108 @@
+{
+  "reviewed_unique_files": 11,
+  "pending": 14,
+  "rows": [
+    {
+      "case_id": "Caso 12",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+      "movement": "bodyweight_squat",
+      "start": 5.601,
+      "end": 8.384
+    },
+    {
+      "case_id": "Caso 13",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+      "movement": "bodyweight_squat",
+      "start": 5.0,
+      "end": 7.0
+    },
+    {
+      "case_id": "Caso 14",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+      "movement": "bodyweight_squat",
+      "start": 6.317,
+      "end": 9.384
+    },
+    {
+      "case_id": "Caso 15",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+      "movement": "bodyweight_squat",
+      "start": 4.75,
+      "end": 6.983
+    },
+    {
+      "case_id": "Caso 16",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+      "movement": "bodyweight_squat",
+      "start": 9.05,
+      "end": 13.067
+    },
+    {
+      "case_id": "Caso 17",
+      "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/first-rep.mp4",
+      "movement": "barbell_squat",
+      "start": 0,
+      "end": 3.367
+    },
+    {
+      "case_id": "Caso 18",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+      "movement": "bodyweight_squat",
+      "start": 7.667,
+      "end": 11.351
+    },
+    {
+      "case_id": "Caso 19",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+      "movement": "bodyweight_squat",
+      "start": 7.05,
+      "end": 9.934
+    },
+    {
+      "case_id": "Caso 20",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+      "movement": "bodyweight_squat",
+      "start": 7.95,
+      "end": 11.718
+    },
+    {
+      "case_id": "Caso 21",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+      "movement": "bodyweight_squat",
+      "start": 6.566,
+      "end": 9.1
+    },
+    {
+      "case_id": "Caso 22",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+      "movement": "bodyweight_squat",
+      "start": 5.64,
+      "end": 8.197
+    },
+    {
+      "case_id": "Caso 23",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+      "movement": "bodyweight_squat",
+      "start": 6.484,
+      "end": 9.418
+    },
+    {
+      "case_id": "Caso 24",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+      "movement": "bodyweight_squat",
+      "start": 5.482,
+      "end": 7.744
+    },
+    {
+      "case_id": "Caso 25",
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+      "movement": "bodyweight_squat",
+      "start": 8.067,
+      "end": 11.851
+    }
+  ],
+  "review_collection_closed": true,
+  "further_annotations_requested": false,
+  "unlabelled_cases": 14,
+  "status": "Unlabelled remainder; no further review requested by user. Not training data or evaluated references."
+}

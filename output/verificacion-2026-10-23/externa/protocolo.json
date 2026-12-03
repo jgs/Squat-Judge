@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-23",
+  "model_sha256": "fafa3cbb693a454fc3921b0830a18c8e2ec51a36654e7b13fccba018421582ff",
+  "threshold": 0.9699823260307313,
+  "selection": "Intervalos elegidos visualmente antes de ejecutar inferencia; sin etiquetas independientes de profundidad. No modificar pesos, preprocesado ni umbral.",
+  "scope": "Dos repeticiones completas del nuevo vídeo lateral rohan-squat.mp4. Atleta principal visible, espejos al fondo; revisión exploratoria del asistente. No validación independiente ni IPF. Los demás vídeos se criban por encuadre/integridad antes de inferir.",
+  "cases": [
+    {"id": "rohan-rep1", "file": "rohan-squat.mp4", "start": 8.5, "end": 12.1, "eligible": true, "independent_depth_label": null},
+    {"id": "rohan-rep2", "file": "rohan-squat.mp4", "start": 15.0, "end": 18.5, "eligible": true, "independent_depth_label": null}
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "sha": "e39c4bf3416c92beda45a9e95f4c58672e405595",
+  "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/e39c4bf3416c92beda45a9e95f4c58672e405595",
+  "tree": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acc196711845f8af1ea15ea3e278bc55b9c966d3",
+      "size": 39,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/acc196711845f8af1ea15ea3e278bc55b9c966d3"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "501c5715796b9c22fa7c64a19079caf54b374588",
+      "size": 473,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/501c5715796b9c22fa7c64a19079caf54b374588"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a9a276c2665f11c24cc6cc554a009d158a94f0f",
+      "size": 10143,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/2a9a276c2665f11c24cc6cc554a009d158a94f0f"
+    },
+    {
+      "path": "configs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "82583d7c4ccf19be077bc38933c3eaf91e848276",
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/82583d7c4ccf19be077bc38933c3eaf91e848276"
+    },
+    {
+      "path": "configs/thresholds.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "420059ef2d99d051942dd1af04c49f548b9fc7ae",
+      "size": 773,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/420059ef2d99d051942dd1af04c49f548b9fc7ae"
+    },
+    {
+      "path": "core",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c045c5e2770ae628c073876c42186c3131b277d6",
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/c045c5e2770ae628c073876c42186c3131b277d6"
+    },
+    {
+      "path": "core/angle_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c87f629244285960bf4de21814546eba52cd98d1",
+      "size": 3905,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/c87f629244285960bf4de21814546eba52cd98d1"
+    },
+    {
+      "path": "core/base_analyzer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35917ffe121762f0901b57668c1376c7a74c4dd8",
+      "size": 8356,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/35917ffe121762f0901b57668c1376c7a74c4dd8"
+    },
+    {
+      "path": "core/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e86cf96ae903427bf5c3dc95691a8c0cbb4036c4",
+      "size": 1400,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/e86cf96ae903427bf5c3dc95691a8c0cbb4036c4"
+    },
+    {
+      "path": "core/frame_source.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3056d3f8aeff6c746cec7fe3a7ecd9e09d06c7a8",
+      "size": 8169,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/3056d3f8aeff6c746cec7fe3a7ecd9e09d06c7a8"
+    },
+    {
+      "path": "core/hud",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d93970b3120e262ba9940d82f5c9c462fac4e7bc",
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/d93970b3120e262ba9940d82f5c9c462fac4e7bc"
+    },
+    {
+      "path": "core/hud/layout.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8b9627803fa0a723c196f42b15a8fc75d5000c4",
+      "size": 6267,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/e8b9627803fa0a723c196f42b15a8fc75d5000c4"
+    },
+    {
+      "path": "core/hud/renderer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ad1e38ce7072ee2faeb6cfe627e7d1af3e9f0c1",
+      "size": 12246,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/4ad1e38ce7072ee2faeb6cfe627e7d1af3e9f0c1"
+    },
+    {
+      "path": "core/hud/text.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "061d30f05adfaf4c40eaacddcd7fa9849d707320",
+      "size": 8540,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/061d30f05adfaf4c40eaacddcd7fa9849d707320"
+    },
+    {
+      "path": "core/hud/theme.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3aaa72716778c26d1506b17096fb7f7c0f636b23",
+      "size": 3142,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/3aaa72716778c26d1506b17096fb7f7c0f636b23"
+    },
+    {
+      "path": "core/hud/widgets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bcacda0296a15430663a533bbee01233c42a01c",
+      "size": 7235,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/5bcacda0296a15430663a533bbee01233c42a01c"
+    },
+    {
+      "path": "core/keypoints.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d65a836958d226a47ff66416732de7e3d5794165",
+      "size": 4276,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/d65a836958d226a47ff66416732de7e3d5794165"
+    },
+    {
+      "path": "core/live_buffer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "210d65fe670e734dfb001c8094f4335e5276c6ec",
+      "size": 2522,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/210d65fe670e734dfb001c8094f4335e5276c6ec"
+    },
+    {
+      "path": "core/pose_extractor.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6294b85de80a9ba168009a1ac444f574d18f936a",
+      "size": 3457,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/6294b85de80a9ba168009a1ac444f574d18f936a"
+    },
+    {
+      "path": "core/rep_counter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c01dc8f95d4047a04a48cda4371645a51159b34b",
+      "size": 5699,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/c01dc8f95d4047a04a48cda4371645a51159b34b"
+    },
+    {
+      "path": "core/video_pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "688bc0de8a1ce345bfd9264978f3f58a24510a46",
+      "size": 8298,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/688bc0de8a1ce345bfd9264978f3f58a24510a46"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "de86a26ac2cf1cf1992b15e56f1a0c948711048d",
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/de86a26ac2cf1cf1992b15e56f1a0c948711048d"
+    },
+    {
+      "path": "data/klip_2_squat.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c6d5cf631b18275c323f8b81dc18656c14e746d",
+      "size": 9145678,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/2c6d5cf631b18275c323f8b81dc18656c14e746d"
+    },
+    {
+      "path": "data/klip_p_2_pushup.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47ea91151f45175db2f75dff2a5b508d87fedb94",
+      "size": 8574686,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/47ea91151f45175db2f75dff2a5b508d87fedb94"
+    },
+    {
+      "path": "data/klip_p_pushup.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ded4e9fc6a169dd034974ba0b8ef5343d1e264bf",
+      "size": 8616947,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/ded4e9fc6a169dd034974ba0b8ef5343d1e264bf"
+    },
+    {
+      "path": "data/klip_squat.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "937e305361effae5720302790768f89c8634641c",
+      "size": 9249459,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/937e305361effae5720302790768f89c8634641c"
+    },
+    {
+      "path": "data/output_videos",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/output_videos/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/raw_videos",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/raw_videos/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "exercises",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b1b1392b0d160883c71ae3b9a0fc1d3b6af724f4",
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/b1b1392b0d160883c71ae3b9a0fc1d3b6af724f4"
+    },
+    {
+      "path": "exercises/pushup_analyzer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70c90467af2063ca97dea6c2a4f1f502d32c0d13",
+      "size": 10685,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/70c90467af2063ca97dea6c2a4f1f502d32c0d13"
+    },
+    {
+      "path": "exercises/registry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e441e9e6bb9ab548848f3678066f3542a4a0f4b",
+      "size": 2875,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/1e441e9e6bb9ab548848f3678066f3542a4a0f4b"
+    },
+    {
+      "path": "exercises/squat_analyzer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1b24d6372c04f0d36fd93f50923c805b002906c",
+      "size": 11563,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/e1b24d6372c04f0d36fd93f50923c805b002906c"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "311bcae5bbaa69bf8349c17ab361820e4c1ffe8f",
+      "size": 11346,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/311bcae5bbaa69bf8349c17ab361820e4c1ffe8f"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5c8472f84507e9ae4dc2ad747f100d962f4b0e5",
+      "size": 577,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/b5c8472f84507e9ae4dc2ad747f100d962f4b0e5"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "573e291fd039ff50bc9e58943c22ec8d0633160e",
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/573e291fd039ff50bc9e58943c22ec8d0633160e"
+    },
+    {
+      "path": "scripts/convert_to_gif.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6631af9bc2a5cf53f269d0c73edb3ca757a1081e",
+      "size": 1410,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/6631af9bc2a5cf53f269d0c73edb3ca757a1081e"
+    },
+    {
+      "path": "scripts/download_videos.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6976bf19d43b590de3f413174ff7d10613f1b6fd",
+      "size": 6664,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/6976bf19d43b590de3f413174ff7d10613f1b6fd"
+    },
+    {
+      "path": "scripts/score_evaluation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccba2e1bde696aeace0e37a1119c310a8e0ef4fb",
+      "size": 10066,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/ccba2e1bde696aeace0e37a1119c310a8e0ef4fb"
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dfa89eba0aac0c4965f1aac2b35b081870f4e681",
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/trees/dfa89eba0aac0c4965f1aac2b35b081870f4e681"
+    },
+    {
+      "path": "tests/synth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a38be0165aa2ec1a258af7758a8c1c617409205b",
+      "size": 7115,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/a38be0165aa2ec1a258af7758a8c1c617409205b"
+    },
+    {
+      "path": "tests/test_angle_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0f4183ef4a012f9d08c609b2f8570c41b754391",
+      "size": 6202,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/b0f4183ef4a012f9d08c609b2f8570c41b754391"
+    },
+    {
+      "path": "tests/test_banner_copy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58f5cce101844e902878640ab34aba9f19004659",
+      "size": 10844,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/58f5cce101844e902878640ab34aba9f19004659"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6389ea03de355930902a5a49162ed5ab71108871",
+      "size": 5043,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/6389ea03de355930902a5a49162ed5ab71108871"
+    },
+    {
+      "path": "tests/test_config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3df91dde1923dbead281eddd6a51757f5e9ee80a",
+      "size": 3731,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/3df91dde1923dbead281eddd6a51757f5e9ee80a"
+    },
+    {
+      "path": "tests/test_exercise_vocabulary.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62aeaea0f021c9260520d10b0dc1fecbfce05818",
+      "size": 9237,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/62aeaea0f021c9260520d10b0dc1fecbfce05818"
+    },
+    {
+      "path": "tests/test_hud_design.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc2a92d904c19014b932b43ca2b1ec26d8d53008",
+      "size": 13186,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/bc2a92d904c19014b932b43ca2b1ec26d8d53008"
+    },
+    {
+      "path": "tests/test_live_buffer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8805d6c48715e6fc834eec61cd9ca7b4cfdcfc6",
+      "size": 6259,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/b8805d6c48715e6fc834eec61cd9ca7b4cfdcfc6"
+    },
+    {
+      "path": "tests/test_pushup_analyzer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ade7ebcbb38ed124715c4fe2b5428a87335f8f8e",
+      "size": 5498,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/ade7ebcbb38ed124715c4fe2b5428a87335f8f8e"
+    },
+    {
+      "path": "tests/test_registry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cdb342e120c7dd9aa9b48fff87a96caec74e731",
+      "size": 2405,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/3cdb342e120c7dd9aa9b48fff87a96caec74e731"
+    },
+    {
+      "path": "tests/test_rep_counter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1faf910dfc50bd84c2cca79a00f75f6ea589168c",
+      "size": 12234,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/1faf910dfc50bd84c2cca79a00f75f6ea589168c"
+    },
+    {
+      "path": "tests/test_squat_analyzer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c29b5ae94debbcdc00ca82ac3189f7c5ced33d30",
+      "size": 11499,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/c29b5ae94debbcdc00ca82ac3189f7c5ced33d30"
+    },
+    {
+      "path": "tests/test_synth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4652dfcd7b14f8a1a258fe716c37a9968a0e2968",
+      "size": 7844,
+      "url": "https://api.github.com/repos/ArgyaSabih/exercise_form_analyzer/git/blobs/4652dfcd7b14f8a1a258fe716c37a9968a0e2968"
+    }
+  ],
+  "truncated": false,
+  "repo": "ArgyaSabih/exercise_form_analyzer"
+}

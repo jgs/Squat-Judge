@@ -1,0 +1,1031 @@
+{
+  "plan": {
+    "source": [
+      "https://zenodo.org/records/19550070",
+      "https://zenodo.org/records/23018128"
+    ],
+    "task": "standard_vs_explicit_shallow_not_ipf",
+    "partition": "train: p01-p04,p07-p20 excluding absent p14; val:p05,p21-p23; test:p06,p24-p29",
+    "features": "v4 normalized image xy, no source image aspect supplied",
+    "candidates": [
+      16,
+      32
+    ],
+    "seed": 20261024,
+    "max_epochs": 80,
+    "early_stopping": 10,
+    "selection": "macro source/class validation loss; zero validation shallow acceptances threshold; maximize worst-source standard recall then loss",
+    "test_policy": "first report after selecting weights and threshold, no retuning on test",
+    "production": "research only, do not replace v4 without independent barbell IPF labels",
+    "source_detector": "MediaPipe, version unspecified by publisher",
+    "balance_sources": true,
+    "evaluation_scope": "development/regression only: both test sets observed before this second design; no new blind accuracy claim",
+    "motivation": "Reduce domination by participants with many repetitions; training-only monotonic time variation; no inferred labels from new videos",
+    "balance_participants": true,
+    "temporal_warp": false,
+    "selection_policy": "Architecture, epoch and threshold from validation only; compare existing mixed candidate afterwards on already-seen regression sets",
+    "augmentation": "Shared-joint monotonic time interpolation increments uniform 0.8..1.2, endpoints retained; horizontal mirroring inherited",
+    "ablation": "participantes",
+    "design_note": "Separate effects of participant balancing and time augmentation; already observed regression set, no blind-test claim"
+  },
+  "experiments": [
+    {
+      "units": 16,
+      "selected_epoch": 14,
+      "epochs_run": 24,
+      "validation_balanced_loss": 0.30305707454681396,
+      "threshold": 0.6,
+      "deployable_threshold": true,
+      "validation": {
+        "n": 86,
+        "correct": 63,
+        "errors": 17,
+        "uncertain": 6,
+        "shallow": 10,
+        "standard": 76,
+        "false_accepts": 0,
+        "false_rejects": 17,
+        "binary_correct": 63
+      }
+    },
+    {
+      "units": 32,
+      "selected_epoch": 14,
+      "epochs_run": 24,
+      "validation_balanced_loss": 0.35444968938827515,
+      "threshold": 0.6,
+      "deployable_threshold": true,
+      "validation": {
+        "n": 86,
+        "correct": 63,
+        "errors": 15,
+        "uncertain": 8,
+        "shallow": 10,
+        "standard": 76,
+        "false_accepts": 0,
+        "false_rejects": 15,
+        "binary_correct": 64
+      }
+    }
+  ],
+  "source": [
+    "https://zenodo.org/records/19550070",
+    "https://zenodo.org/records/23018128"
+  ],
+  "source_archive_sha256": "0f3d739b23dd8ecc4b052eaefdf7762f467160f60ce1d8b0647c536ff2570410",
+  "feature_representation": {
+    "version": 4,
+    "detector": "mediapipe_holistic",
+    "landmarks": [
+      "visible_shoulder",
+      "visible_hip",
+      "visible_knee"
+    ],
+    "channels": [
+      "x",
+      "y"
+    ],
+    "coordinates": "image_normalized",
+    "centering": "visible_hip_xy",
+    "window": 30,
+    "sampling": "whole_clip_uniform_relative_phase_linear",
+    "side_selection": "maximum_joint_quality_over_complete_clip_no_switching",
+    "quality": {
+      "min_visibility": 0.5,
+      "max_missing_fraction": 0.2,
+      "min_frames": 30,
+      "max_internal_gap_fraction": 0.1
+    },
+    "scale_normalization": "median_shoulder_hip_norm_of_resampled_sequence",
+    "minimum_torso_norm": 0.02
+  },
+  "training_detector": "Publisher MediaPipe: exact detector/version and video aspect unspecified",
+  "selected_units": 32,
+  "threshold": 0.6,
+  "candidate_sha256": "ef21c365837a822bc0a7b4ebf1acae7e3d07fbffce645f61986bca71f2b384d7",
+  "reload_max_diff": 0.0,
+  "v4": {
+    "n": 108,
+    "correct": 88,
+    "errors": 18,
+    "uncertain": 2,
+    "shallow": 16,
+    "standard": 92,
+    "false_accepts": 0,
+    "false_rejects": 18,
+    "binary_correct": 89
+  },
+  "candidate": {
+    "n": 108,
+    "correct": 101,
+    "errors": 7,
+    "uncertain": 0,
+    "shallow": 16,
+    "standard": 92,
+    "false_accepts": 0,
+    "false_rejects": 7,
+    "binary_correct": 101
+  },
+  "observations": [
+    {
+      "clip": "00_Standard/p06_Standard_01.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9982920289039612,
+      "v4_score": 0.9993645548820496
+    },
+    {
+      "clip": "00_Standard/p06_Standard_02.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.998214602470398,
+      "v4_score": 0.9994415640830994
+    },
+    {
+      "clip": "00_Standard/p06_Standard_03.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9987189769744873,
+      "v4_score": 0.9994939565658569
+    },
+    {
+      "clip": "00_Standard/p06_Standard_04.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9983882904052734,
+      "v4_score": 0.9994660019874573
+    },
+    {
+      "clip": "00_Standard/p06_Standard_05.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9982784986495972,
+      "v4_score": 0.9994857311248779
+    },
+    {
+      "clip": "00_Standard/p06_Standard_06.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9977250695228577,
+      "v4_score": 0.9994128942489624
+    },
+    {
+      "clip": "00_Standard/p06_Standard_07.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9975971579551697,
+      "v4_score": 0.9993263483047485
+    },
+    {
+      "clip": "00_Standard/p06_Standard_08.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.997590184211731,
+      "v4_score": 0.9994538426399231
+    },
+    {
+      "clip": "00_Standard/p24_Standard_01.csv",
+      "person": "squat35:p24",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.996381402015686,
+      "v4_score": 0.9996067881584167
+    },
+    {
+      "clip": "00_Standard/p24_Standard_02.csv",
+      "person": "squat35:p24",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9950987696647644,
+      "v4_score": 0.9987803101539612
+    },
+    {
+      "clip": "00_Standard/p24_Standard_03.csv",
+      "person": "squat35:p24",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9931045174598694,
+      "v4_score": 0.9986409544944763
+    },
+    {
+      "clip": "00_Standard/p25_Standard_01.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.987054705619812,
+      "v4_score": 0.1694892942905426
+    },
+    {
+      "clip": "00_Standard/p25_Standard_02.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9727583527565002,
+      "v4_score": 0.9763243198394775
+    },
+    {
+      "clip": "00_Standard/p25_Standard_03.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9548689723014832,
+      "v4_score": 0.9847121238708496
+    },
+    {
+      "clip": "00_Standard/p25_Standard_04.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9664290547370911,
+      "v4_score": 0.8147472739219666
+    },
+    {
+      "clip": "00_Standard/p25_Standard_05.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9938274025917053,
+      "v4_score": 0.9975161552429199
+    },
+    {
+      "clip": "00_Standard/p25_Standard_06.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9992228746414185,
+      "v4_score": 0.9993973970413208
+    },
+    {
+      "clip": "00_Standard/p25_Standard_07.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9992953538894653,
+      "v4_score": 0.9995348453521729
+    },
+    {
+      "clip": "00_Standard/p25_Standard_08.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9991464614868164,
+      "v4_score": 0.999474823474884
+    },
+    {
+      "clip": "00_Standard/p25_Standard_09.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9990975856781006,
+      "v4_score": 0.9994590878486633
+    },
+    {
+      "clip": "00_Standard/p25_Standard_10.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9992051720619202,
+      "v4_score": 0.9994271993637085
+    },
+    {
+      "clip": "00_Standard/p25_Standard_11.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9993278980255127,
+      "v4_score": 0.9994660019874573
+    },
+    {
+      "clip": "00_Standard/p25_Standard_12.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9993140697479248,
+      "v4_score": 0.9994010925292969
+    },
+    {
+      "clip": "00_Standard/p25_Standard_13.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9993658661842346,
+      "v4_score": 0.9994739890098572
+    },
+    {
+      "clip": "00_Standard/p25_Standard_14.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9992187023162842,
+      "v4_score": 0.9994279742240906
+    },
+    {
+      "clip": "00_Standard/p25_Standard_15.csv",
+      "person": "squat35:p25",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9995111227035522,
+      "v4_score": 0.9993360638618469
+    },
+    {
+      "clip": "00_Standard/p26_Standard_01.csv",
+      "person": "squat35:p26",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.14896798133850098,
+      "v4_score": 0.364402174949646
+    },
+    {
+      "clip": "00_Standard/p26_Standard_02.csv",
+      "person": "squat35:p26",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.09294804185628891,
+      "v4_score": 0.06084681674838066
+    },
+    {
+      "clip": "00_Standard/p26_Standard_03.csv",
+      "person": "squat35:p26",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.8943210244178772,
+      "v4_score": 0.05844886228442192
+    },
+    {
+      "clip": "00_Standard/p26_Standard_04.csv",
+      "person": "squat35:p26",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.1181902214884758,
+      "v4_score": 0.0038301413878798485
+    },
+    {
+      "clip": "00_Standard/p26_Standard_05.csv",
+      "person": "squat35:p26",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.1006101593375206,
+      "v4_score": 0.0010250532068312168
+    },
+    {
+      "clip": "00_Standard/p26_Standard_06.csv",
+      "person": "squat35:p26",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.0906360074877739,
+      "v4_score": 0.001295639667659998
+    },
+    {
+      "clip": "00_Standard/p26_Standard_07.csv",
+      "person": "squat35:p26",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.08122061938047409,
+      "v4_score": 0.0005565350875258446
+    },
+    {
+      "clip": "00_Standard/p27_Standard_01.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9996713399887085,
+      "v4_score": 0.9996460676193237
+    },
+    {
+      "clip": "00_Standard/p27_Standard_02.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9995390176773071,
+      "v4_score": 0.9996614456176758
+    },
+    {
+      "clip": "00_Standard/p27_Standard_03.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9994895458221436,
+      "v4_score": 0.9996800422668457
+    },
+    {
+      "clip": "00_Standard/p27_Standard_04.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.999471127986908,
+      "v4_score": 0.999653697013855
+    },
+    {
+      "clip": "00_Standard/p27_Standard_05.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9993429780006409,
+      "v4_score": 0.9996849298477173
+    },
+    {
+      "clip": "00_Standard/p27_Standard_06.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9993582367897034,
+      "v4_score": 0.9996469020843506
+    },
+    {
+      "clip": "00_Standard/p27_Standard_07.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9993366599082947,
+      "v4_score": 0.9996517896652222
+    },
+    {
+      "clip": "00_Standard/p27_Standard_08.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9993220567703247,
+      "v4_score": 0.9996514320373535
+    },
+    {
+      "clip": "00_Standard/p27_Standard_09.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9993409514427185,
+      "v4_score": 0.9996448755264282
+    },
+    {
+      "clip": "00_Standard/p27_Standard_10.csv",
+      "person": "squat35:p27",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9993854761123657,
+      "v4_score": 0.9996446371078491
+    },
+    {
+      "clip": "00_Standard/p28_Standard_01.csv",
+      "person": "squat35:p28",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9997020363807678,
+      "v4_score": 0.9992225170135498
+    },
+    {
+      "clip": "00_Standard/p28_Standard_02.csv",
+      "person": "squat35:p28",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9996871948242188,
+      "v4_score": 0.999233603477478
+    },
+    {
+      "clip": "00_Standard/p28_Standard_03.csv",
+      "person": "squat35:p28",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9996943473815918,
+      "v4_score": 0.9991347193717957
+    },
+    {
+      "clip": "00_Standard/p28_Standard_04.csv",
+      "person": "squat35:p28",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9996911287307739,
+      "v4_score": 0.999188244342804
+    },
+    {
+      "clip": "00_Standard/p28_Standard_05.csv",
+      "person": "squat35:p28",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9996688365936279,
+      "v4_score": 0.9991570711135864
+    },
+    {
+      "clip": "00_Standard/p28_Standard_06.csv",
+      "person": "squat35:p28",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9995934367179871,
+      "v4_score": 0.9990831613540649
+    },
+    {
+      "clip": "00_Standard/p28_Standard_07.csv",
+      "person": "squat35:p28",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9996366500854492,
+      "v4_score": 0.9989486336708069
+    },
+    {
+      "clip": "00_Standard/p28_Standard_08.csv",
+      "person": "squat35:p28",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9996905326843262,
+      "v4_score": 0.9986585378646851
+    },
+    {
+      "clip": "00_Standard/p29_Standard_01.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9871407747268677,
+      "v4_score": 0.08169030398130417
+    },
+    {
+      "clip": "00_Standard/p29_Standard_02.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.8504019379615784,
+      "v4_score": 0.002430159132927656
+    },
+    {
+      "clip": "00_Standard/p29_Standard_03.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.8792627453804016,
+      "v4_score": 0.06706912815570831
+    },
+    {
+      "clip": "00_Standard/p29_Standard_04.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9901800155639648,
+      "v4_score": 0.9610284566879272
+    },
+    {
+      "clip": "00_Standard/p29_Standard_05.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9961689114570618,
+      "v4_score": 0.9986203908920288
+    },
+    {
+      "clip": "00_Standard/p29_Standard_06.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.8447843194007874,
+      "v4_score": 0.004214027430862188
+    },
+    {
+      "clip": "00_Standard/p29_Standard_07.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9916512370109558,
+      "v4_score": 0.991589367389679
+    },
+    {
+      "clip": "00_Standard/p29_Standard_08.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9160475134849548,
+      "v4_score": 0.004385488107800484
+    },
+    {
+      "clip": "00_Standard/p29_Standard_09.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9925035238265991,
+      "v4_score": 0.9955537915229797
+    },
+    {
+      "clip": "00_Standard/p29_Standard_10.csv",
+      "person": "squat35:p29",
+      "source_dataset": "squat35",
+      "label": 1,
+      "candidate_score": 0.9877574443817139,
+      "v4_score": 0.9527965784072876
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_01.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.026904860511422157,
+      "v4_score": 0.0003733915800694376
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_02.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.02791980654001236,
+      "v4_score": 0.000504460942465812
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_03.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.03143943101167679,
+      "v4_score": 0.0006177485920488834
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_04.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.03323730081319809,
+      "v4_score": 0.0006760806427337229
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_05.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.03833451494574547,
+      "v4_score": 0.0008436160278506577
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_06.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.05371033772826195,
+      "v4_score": 0.0017636517295613885
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_07.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.04114658758044243,
+      "v4_score": 0.0009456892730668187
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_08.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.033476073294878006,
+      "v4_score": 0.0007254442316479981
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_09.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.031026050448417664,
+      "v4_score": 0.0005953083164058626
+    },
+    {
+      "clip": "01_Err_Shallow/p06_Shallow_10.csv",
+      "person": "squat35:p06",
+      "source_dataset": "squat35",
+      "label": 0,
+      "candidate_score": 0.06132581830024719,
+      "v4_score": 0.002206617034971714
+    },
+    {
+      "clip": "ex6_Vasil_cam3:91-154",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9993508458137512,
+      "v4_score": 0.9995145797729492
+    },
+    {
+      "clip": "ex6_Vasil_cam3:166-223",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.998789370059967,
+      "v4_score": 0.9995204210281372
+    },
+    {
+      "clip": "ex6_Vasil_cam3:230-294",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9991633892059326,
+      "v4_score": 0.9996144771575928
+    },
+    {
+      "clip": "ex6_Vasil_cam3:801-855",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 0,
+      "candidate_score": 0.04344061762094498,
+      "v4_score": 0.0002312477008672431
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1174-1220",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.998475968837738,
+      "v4_score": 0.999504804611206
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1227-1272",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9956145286560059,
+      "v4_score": 0.999479353427887
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1484-1530",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9944408535957336,
+      "v4_score": 0.9994491934776306
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1536-1582",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.98184734582901,
+      "v4_score": 0.9991125464439392
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1588-1635",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9979245662689209,
+      "v4_score": 0.9994744658470154
+    },
+    {
+      "clip": "ex6_Vasil_cam3:1864-1921",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9518125653266907,
+      "v4_score": 0.021910984069108963
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2090-2145",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 0,
+      "candidate_score": 0.05005574971437454,
+      "v4_score": 0.00023659128055442125
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2475-2526",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9986420273780823,
+      "v4_score": 0.9995346069335938
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2533-2578",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9969803690910339,
+      "v4_score": 0.9994588494300842
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2752-2800",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9916315674781799,
+      "v4_score": 0.1706065684556961
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2814-2860",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.8743650913238525,
+      "v4_score": 0.0015906563494354486
+    },
+    {
+      "clip": "ex6_Vasil_cam3:2875-2925",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.8749879002571106,
+      "v4_score": 0.4101473391056061
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3147-3193",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 0,
+      "candidate_score": 0.014852579683065414,
+      "v4_score": 0.00015562016051262617
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3578-3630",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.11048643290996552,
+      "v4_score": 0.0008595748222433031
+    },
+    {
+      "clip": "ex6_Vasil_cam3:3639-3694",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9879962801933289,
+      "v4_score": 0.006356844678521156
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9148-9190",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9985190033912659,
+      "v4_score": 0.996434211730957
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9198-9237",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9888527393341064,
+      "v4_score": 0.9730231761932373
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9244-9283",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9968644976615906,
+      "v4_score": 0.9853264093399048
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9421-9457",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 0,
+      "candidate_score": 0.01202673465013504,
+      "v4_score": 0.0006443939637392759
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9596-9639",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9970011115074158,
+      "v4_score": 0.9848721027374268
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9645-9691",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9980171918869019,
+      "v4_score": 0.9890643954277039
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9808-9849",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9995142221450806,
+      "v4_score": 0.9988616704940796
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9856-9897",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9994157552719116,
+      "v4_score": 0.9983921647071838
+    },
+    {
+      "clip": "ex6_Vasil_cam1:9904-9946",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9994162321090698,
+      "v4_score": 0.9985463619232178
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10074-10108",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 0,
+      "candidate_score": 0.2754173278808594,
+      "v4_score": 0.56038898229599
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10252-10294",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9983944296836853,
+      "v4_score": 0.9943894743919373
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10302-10345",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.998872697353363,
+      "v4_score": 0.997421145439148
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10491-10531",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9994902610778809,
+      "v4_score": 0.9986898303031921
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10537-10579",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9994439482688904,
+      "v4_score": 0.9983435869216919
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10586-10627",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9993588328361511,
+      "v4_score": 0.9987558126449585
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10779-10812",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 0,
+      "candidate_score": 0.05878017097711563,
+      "v4_score": 0.34964799880981445
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10946-10984",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9993239641189575,
+      "v4_score": 0.99846351146698
+    },
+    {
+      "clip": "ex6_Vasil_cam1:10990-11032",
+      "person": "rehab26:Vasil",
+      "source_dataset": "rehab26",
+      "label": 1,
+      "candidate_score": 0.9995718598365784,
+      "v4_score": 0.9990991353988647
+    }
+  ],
+  "participant_counts": {
+    "train": 20,
+    "validation": 5,
+    "test": 8
+  },
+  "rejected": [
+    {
+      "source_dataset": "rehab26",
+      "clip": "ex6_Terka_cam1:10334-10376",
+      "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento."
+    }
+  ],
+  "source_ignored": [
+    "02_Err_GoodMorning/p01_GM_01.csv",
+    "02_Err_GoodMorning/p01_GM_02.csv",
+    "02_Err_GoodMorning/p01_GM_03.csv",
+    "02_Err_GoodMorning/p01_GM_04.csv",
+    "02_Err_GoodMorning/p01_GM_05.csv",
+    "02_Err_GoodMorning/p01_GM_06.csv",
+    "02_Err_GoodMorning/p01_GM_07.csv",
+    "02_Err_GoodMorning/p01_GM_08.csv",
+    "02_Err_GoodMorning/p01_GM_09.csv",
+    "02_Err_GoodMorning/p01_GM_10.csv"
+  ],
+  "production_decision": "Keep v4; new model is research only. No IPF-specific labels; new source original videos withheld.",
+  "limitations": [
+    "SQUAT35 portion of test has seven participants but shallow examples from only p06",
+    "Source standard/shallow labels are not IPF judgments",
+    "New SQUAT35 source original videos excluded by publisher; REHAB26 videos are available locally",
+    "Unknown source detector version and image aspect; no end-to-end video accuracy claim",
+    "No canonical application contract is emitted; this artifact is not deployable",
+    "Mixed comparison is development after prior observation of both sets",
+    "Participant groups are namespaced per source; real identity overlap across anonymous datasets cannot be verified",
+    "Mixed development test contains eight source participant groups and shallow examples from two groups"
+  ],
+  "evaluation_scope": "development/regression only: both test sets observed before this second design; no new blind accuracy claim"
+}

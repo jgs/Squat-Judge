@@ -1,0 +1,56 @@
+{
+  "sha": "bca44a5f9b8a509040acacd0d887031348fe42ae",
+  "url": "https://api.github.com/repos/Hannan-coder/Squat-Exercise-Recognition-DeepLearning-/git/trees/bca44a5f9b8a509040acacd0d887031348fe42ae",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "774368ffa5d8624cf9450c9999144ae8c8299220",
+      "size": 4016,
+      "url": "https://api.github.com/repos/Hannan-coder/Squat-Exercise-Recognition-DeepLearning-/git/blobs/774368ffa5d8624cf9450c9999144ae8c8299220"
+    },
+    {
+      "path": "nos.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6e816e68c90edbfac96435f460ec95cf89ed818",
+      "size": 28412,
+      "url": "https://api.github.com/repos/Hannan-coder/Squat-Exercise-Recognition-DeepLearning-/git/blobs/f6e816e68c90edbfac96435f460ec95cf89ed818"
+    },
+    {
+      "path": "reqmt.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c39b8d48a6e444af7614aca37f338eea3a15ed7",
+      "size": 124,
+      "url": "https://api.github.com/repos/Hannan-coder/Squat-Exercise-Recognition-DeepLearning-/git/blobs/8c39b8d48a6e444af7614aca37f338eea3a15ed7"
+    },
+    {
+      "path": "squat_feature_cols.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6321db813685ed507699e623f2b0e181f3cf38fe",
+      "size": 120,
+      "url": "https://api.github.com/repos/Hannan-coder/Squat-Exercise-Recognition-DeepLearning-/git/blobs/6321db813685ed507699e623f2b0e181f3cf38fe"
+    },
+    {
+      "path": "squat_gru_model.keras",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d71ddacf992882cebaf5f8e356d22ef83cfb66dd",
+      "size": 363872,
+      "url": "https://api.github.com/repos/Hannan-coder/Squat-Exercise-Recognition-DeepLearning-/git/blobs/d71ddacf992882cebaf5f8e356d22ef83cfb66dd"
+    },
+    {
+      "path": "squat_gru_scaler.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d280635f342d02e0e4a26eaff86905cee4aa1273",
+      "size": 767,
+      "url": "https://api.github.com/repos/Hannan-coder/Squat-Exercise-Recognition-DeepLearning-/git/blobs/d280635f342d02e0e4a26eaff86905cee4aa1273"
+    }
+  ],
+  "truncated": false,
+  "repo": "Hannan-coder/Squat-Exercise-Recognition-DeepLearning-"
+}

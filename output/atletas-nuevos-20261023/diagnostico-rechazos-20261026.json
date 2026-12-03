@@ -1,0 +1,5558 @@
+{
+  "scope": "Technical diagnosis of the same seen cohort; not new accuracy or independent labels.",
+  "source_result_sha256": "3af8262b8d79ee8195008898525f7329463cf098e8c6240ecab8653a5aaf6f2a",
+  "summary": {
+    "total": 100,
+    "rejected": 55,
+    "rejection_kind": {
+      "motion_gate_rejected": 12,
+      "side_quality_rejected": 43
+    },
+    "technical_blockers_best_available_side": {
+      "internal_gap_too_long": 25,
+      "more_than_20_percent_missing": 36
+    },
+    "landmark_visibility_over_20_percent_missing": {
+      "shoulder": 31,
+      "hip": 31,
+      "knee": 36
+    },
+    "rejected_with_no_pose_frames": 55,
+    "note": "Blockers can overlap. Low visibility does not prove anatomical occlusion or cause. No gates changed."
+  },
+  "rows": [
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+      "participant_group": "nihar-01",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.367,
+      "end": 3.967,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 120,
+        "no_pose_frames": 3,
+        "sides": {
+          "left": {
+            "usable_frames": 117,
+            "missing_fraction": 0.025000000000000022,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 3
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 12,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 113,
+            "missing_fraction": 0.05833333333333335,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 7
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 12,
+            "quality_blockers": []
+          }
+        },
+        "side_preparation": {
+          "frames": 120,
+          "usable_frames": 117,
+          "missing_fraction": 0.025000000000000022,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21355383098125458,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 14,
+          "descent_projection_change": 0.22559509775946307,
+          "recovery_projection_change": 0.22595568318675063,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+      "participant_group": "nihar-01",
+      "rep": 2,
+      "start": 3.967,
+      "bottom": 5.567,
+      "end": 7.667,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 110,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 110,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 11,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 91,
+            "missing_fraction": 0.17272727272727273,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 19
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 15,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 110,
+          "usable_frames": 110,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21210721135139465,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 13,
+          "descent_projection_change": 0.1554244447649047,
+          "recovery_projection_change": 0.15600057265549294,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+      "participant_group": "nihar-01",
+      "rep": 3,
+      "start": 7.667,
+      "bottom": 9.767,
+      "end": 11.3505,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 111,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 111,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 11,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 103,
+            "missing_fraction": 0.07207207207207211,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 8
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 9,
+            "allowed_gap": 11,
+            "quality_blockers": []
+          }
+        },
+        "side_preparation": {
+          "frames": 111,
+          "usable_frames": 111,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.20899933576583862,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 13,
+          "descent_projection_change": 0.18943043578649266,
+          "recovery_projection_change": 0.189713755452952,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+      "participant_group": "nihar-01",
+      "rep": 4,
+      "start": 11.3505,
+      "bottom": 12.934,
+      "end": 14.4845,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 94,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 94,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 9,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 93,
+            "missing_fraction": 0.010638297872340385,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 1
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 9,
+            "quality_blockers": []
+          }
+        },
+        "side_preparation": {
+          "frames": 94,
+          "usable_frames": 94,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21429473161697388,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 11,
+          "descent_projection_change": 0.20807165360788582,
+          "recovery_projection_change": 0.20910643061540435,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+      "participant_group": "nihar-01",
+      "rep": 5,
+      "start": 14.4845,
+      "bottom": 16.035,
+      "end": 18.401226748449897,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 118,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 118,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 11,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 85,
+            "missing_fraction": 0.2796610169491526,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 33
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 34,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 118,
+          "usable_frames": 118,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21096044778823853,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 7,
+          "descent_projection_change": 0.20400020364826954,
+          "recovery_projection_change": 0.20803332250574302,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+      "participant_group": "nihar-10",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.033,
+      "end": 4.1,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 122,
+        "no_pose_frames": 13,
+        "sides": {
+          "left": {
+            "usable_frames": 98,
+            "missing_fraction": 0.19672131147540983,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 24
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 8,
+            "allowed_gap": 12,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 63,
+            "missing_fraction": 0.48360655737704916,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 59
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 23,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 122,
+          "usable_frames": 98,
+          "missing_fraction": 0.19672131147540983,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.18486104905605316,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 28,
+          "descent": 0.01850789785385132,
+          "recovery": 0.0
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+      "participant_group": "nihar-10",
+      "rep": 2,
+      "start": 4.1,
+      "bottom": 6.167,
+      "end": 8.067,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 119,
+        "no_pose_frames": 8,
+        "sides": {
+          "left": {
+            "usable_frames": 98,
+            "missing_fraction": 0.17647058823529416,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 21
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 14,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 58,
+            "missing_fraction": 0.5126050420168067,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 61
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 30,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+      "participant_group": "nihar-10",
+      "rep": 3,
+      "start": 8.067,
+      "bottom": 9.967,
+      "end": 11.8505,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 114,
+        "no_pose_frames": 2,
+        "sides": {
+          "left": {
+            "usable_frames": 112,
+            "missing_fraction": 0.01754385964912286,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 2
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 11,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 83,
+            "missing_fraction": 0.27192982456140347,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 31
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 29,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 114,
+          "usable_frames": 112,
+          "missing_fraction": 0.01754385964912286,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.20071449875831604,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 1,
+          "descent": 0.0,
+          "recovery": 0.0038997530937194824
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+      "participant_group": "nihar-10",
+      "rep": 4,
+      "start": 11.8505,
+      "bottom": 13.734,
+      "end": 15.501000000000001,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 109,
+        "no_pose_frames": 9,
+        "sides": {
+          "left": {
+            "usable_frames": 100,
+            "missing_fraction": 0.08256880733944949,
+            "landmarks_below_visibility": {
+              "shoulder": 9,
+              "hip": 9,
+              "knee": 9
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 10,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 16,
+            "missing_fraction": 0.8532110091743119,
+            "landmarks_below_visibility": {
+              "shoulder": 9,
+              "hip": 9,
+              "knee": 93
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 88,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 109,
+          "usable_frames": 100,
+          "missing_fraction": 0.08256880733944949,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.19568753242492676,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 27,
+          "descent": 0.005232095718383789,
+          "recovery": 0.0
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+      "participant_group": "nihar-10",
+      "rep": 5,
+      "start": 15.501000000000001,
+      "bottom": 17.268,
+      "end": 18.9012600840056,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 103,
+        "no_pose_frames": 8,
+        "sides": {
+          "left": {
+            "usable_frames": 91,
+            "missing_fraction": 0.11650485436893199,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 12
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 7,
+            "allowed_gap": 10,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 18,
+            "missing_fraction": 0.8252427184466019,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 85
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 14,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 103,
+          "usable_frames": 91,
+          "missing_fraction": 0.11650485436893199,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.22826941311359406,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 1,
+          "descent": 0.0,
+          "recovery": 1.996691107749939
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+      "participant_group": "nihar-11",
+      "rep": 1,
+      "start": 0,
+      "bottom": 1.354,
+      "end": 2.833,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 158,
+        "no_pose_frames": 13,
+        "sides": {
+          "left": {
+            "usable_frames": 145,
+            "missing_fraction": 0.08227848101265822,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 13
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 13,
+            "allowed_gap": 15,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 5,
+            "missing_fraction": 0.9683544303797469,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 153
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 15,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 158,
+          "usable_frames": 145,
+          "missing_fraction": 0.08227848101265822,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.22012433409690857,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 14,
+          "descent_projection_change": 0.39629280116245,
+          "recovery_projection_change": 0.3958229148118857,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+      "participant_group": "nihar-11",
+      "rep": 2,
+      "start": 2.833,
+      "bottom": 4.312,
+      "end": 5.640000000000001,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 158,
+        "no_pose_frames": 1,
+        "sides": {
+          "left": {
+            "usable_frames": 157,
+            "missing_fraction": 0.006329113924050667,
+            "landmarks_below_visibility": {
+              "shoulder": 1,
+              "hip": 1,
+              "knee": 1
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 15,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 6,
+            "missing_fraction": 0.9620253164556962,
+            "landmarks_below_visibility": {
+              "shoulder": 1,
+              "hip": 1,
+              "knee": 152
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 15,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 158,
+          "usable_frames": 157,
+          "missing_fraction": 0.006329113924050667,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23140466213226318,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 15,
+          "descent_projection_change": 0.4815261094250043,
+          "recovery_projection_change": 0.48180886429437775,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+      "participant_group": "nihar-11",
+      "rep": 3,
+      "start": 5.640000000000001,
+      "bottom": 6.968,
+      "end": 8.1975,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 144,
+        "no_pose_frames": 2,
+        "sides": {
+          "left": {
+            "usable_frames": 142,
+            "missing_fraction": 0.01388888888888884,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 2
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 14,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 1,
+            "missing_fraction": 0.9930555555555556,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 143
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 14,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 144,
+          "usable_frames": 142,
+          "missing_fraction": 0.01388888888888884,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23431557416915894,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 15,
+          "descent_projection_change": 0.4050471878732562,
+          "recovery_projection_change": 0.4054558306013293,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+      "participant_group": "nihar-11",
+      "rep": 4,
+      "start": 8.1975,
+      "bottom": 9.427,
+      "end": 10.6745,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 139,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 139,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 13,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 9,
+            "missing_fraction": 0.935251798561151,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 130
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 13,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 139,
+          "usable_frames": 139,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23193006217479706,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 14,
+          "descent_projection_change": 0.4062620343059886,
+          "recovery_projection_change": 0.4064352437310328,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+      "participant_group": "nihar-11",
+      "rep": 5,
+      "start": 10.6745,
+      "bottom": 11.922,
+      "end": 13.543133096922501,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 161,
+        "no_pose_frames": 8,
+        "sides": {
+          "left": {
+            "usable_frames": 153,
+            "missing_fraction": 0.0496894409937888,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 8
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 9,
+            "allowed_gap": 16,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 12,
+            "missing_fraction": 0.9254658385093167,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 149
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 16,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 161,
+          "usable_frames": 153,
+          "missing_fraction": 0.0496894409937888,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21634218096733093,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 12,
+          "descent_projection_change": 0.38791088666324147,
+          "recovery_projection_change": 0.387600021910678,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+      "participant_group": "nihar-12",
+      "rep": 1,
+      "start": 0,
+      "bottom": 1.933,
+      "end": 3.3335,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 99,
+        "no_pose_frames": 21,
+        "sides": {
+          "left": {
+            "usable_frames": 78,
+            "missing_fraction": 0.21212121212121215,
+            "landmarks_below_visibility": {
+              "shoulder": 21,
+              "hip": 21,
+              "knee": 21
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 6,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 27,
+            "missing_fraction": 0.7272727272727273,
+            "landmarks_below_visibility": {
+              "shoulder": 21,
+              "hip": 21,
+              "knee": 72
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+      "participant_group": "nihar-12",
+      "rep": 2,
+      "start": 3.3335,
+      "bottom": 4.734,
+      "end": 6.3175,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 90,
+        "no_pose_frames": 9,
+        "sides": {
+          "left": {
+            "usable_frames": 81,
+            "missing_fraction": 0.09999999999999998,
+            "landmarks_below_visibility": {
+              "shoulder": 9,
+              "hip": 9,
+              "knee": 9
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 9,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 6,
+            "missing_fraction": 0.9333333333333333,
+            "landmarks_below_visibility": {
+              "shoulder": 9,
+              "hip": 9,
+              "knee": 84
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 90,
+          "usable_frames": 81,
+          "missing_fraction": 0.09999999999999998,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.22857363522052765,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 1,
+          "descent": 0.0,
+          "recovery": 1.9986528158187866
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+      "participant_group": "nihar-12",
+      "rep": 3,
+      "start": 6.3175,
+      "bottom": 7.901,
+      "end": 9.3845,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 92,
+        "no_pose_frames": 18,
+        "sides": {
+          "left": {
+            "usable_frames": 74,
+            "missing_fraction": 0.19565217391304346,
+            "landmarks_below_visibility": {
+              "shoulder": 18,
+              "hip": 18,
+              "knee": 18
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 12,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 18,
+              "hip": 18,
+              "knee": 92
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+      "participant_group": "nihar-12",
+      "rep": 4,
+      "start": 9.3845,
+      "bottom": 10.868,
+      "end": 12.301,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 88,
+        "no_pose_frames": 23,
+        "sides": {
+          "left": {
+            "usable_frames": 65,
+            "missing_fraction": 0.26136363636363635,
+            "landmarks_below_visibility": {
+              "shoulder": 23,
+              "hip": 23,
+              "knee": 23
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 9,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 23,
+              "hip": 23,
+              "knee": 88
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+      "participant_group": "nihar-12",
+      "rep": 5,
+      "start": 12.301,
+      "bottom": 13.734,
+      "end": 15.034335622374824,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 82,
+        "no_pose_frames": 12,
+        "sides": {
+          "left": {
+            "usable_frames": 70,
+            "missing_fraction": 0.14634146341463417,
+            "landmarks_below_visibility": {
+              "shoulder": 12,
+              "hip": 12,
+              "knee": 12
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 7,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 12,
+              "hip": 12,
+              "knee": 82
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 82,
+          "usable_frames": 70,
+          "missing_fraction": 0.14634146341463417,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.2196628898382187,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 14,
+          "descent_projection_change": 1.1511383931575512,
+          "recovery_projection_change": 1.156342117662988,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+      "participant_group": "nihar-13",
+      "rep": 1,
+      "start": 0,
+      "bottom": 1.886,
+      "end": 3.1625,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 189,
+        "no_pose_frames": 73,
+        "sides": {
+          "left": {
+            "usable_frames": 116,
+            "missing_fraction": 0.3862433862433863,
+            "landmarks_below_visibility": {
+              "shoulder": 73,
+              "hip": 73,
+              "knee": 73
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 18,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 16,
+            "missing_fraction": 0.9153439153439153,
+            "landmarks_below_visibility": {
+              "shoulder": 73,
+              "hip": 73,
+              "knee": 173
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 18,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+      "participant_group": "nihar-13",
+      "rep": 2,
+      "start": 3.1625,
+      "bottom": 4.439,
+      "end": 5.841,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 161,
+        "no_pose_frames": 3,
+        "sides": {
+          "left": {
+            "usable_frames": 158,
+            "missing_fraction": 0.018633540372670843,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 3
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 16,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 161
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 16,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 161,
+          "usable_frames": 158,
+          "missing_fraction": 0.018633540372670843,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.20954909920692444,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 22,
+          "descent_projection_change": 1.8220094870855696,
+          "recovery_projection_change": 1.8238774383033354,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+      "participant_group": "nihar-13",
+      "rep": 3,
+      "start": 5.841,
+      "bottom": 7.243,
+      "end": 8.561,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 163,
+        "no_pose_frames": 5,
+        "sides": {
+          "left": {
+            "usable_frames": 158,
+            "missing_fraction": 0.030674846625766916,
+            "landmarks_below_visibility": {
+              "shoulder": 5,
+              "hip": 5,
+              "knee": 5
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 16,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 5,
+              "hip": 5,
+              "knee": 163
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 16,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 163,
+          "usable_frames": 158,
+          "missing_fraction": 0.030674846625766916,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23305121064186096,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 20,
+          "descent_projection_change": 1.6770331798785802,
+          "recovery_projection_change": 1.6787548555000655,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+      "participant_group": "nihar-13",
+      "rep": 4,
+      "start": 8.561,
+      "bottom": 9.879,
+      "end": 11.181000000000001,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 156,
+        "no_pose_frames": 45,
+        "sides": {
+          "left": {
+            "usable_frames": 111,
+            "missing_fraction": 0.28846153846153844,
+            "landmarks_below_visibility": {
+              "shoulder": 45,
+              "hip": 45,
+              "knee": 45
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 21,
+            "allowed_gap": 15,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 45,
+              "hip": 45,
+              "knee": 156
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 15,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+      "participant_group": "nihar-13",
+      "rep": 5,
+      "start": 11.181000000000001,
+      "bottom": 12.483,
+      "end": 13.784356590958396,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 157,
+        "no_pose_frames": 15,
+        "sides": {
+          "left": {
+            "usable_frames": 142,
+            "missing_fraction": 0.09554140127388533,
+            "landmarks_below_visibility": {
+              "shoulder": 15,
+              "hip": 15,
+              "knee": 15
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 9,
+            "allowed_gap": 15,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 15,
+              "hip": 15,
+              "knee": 157
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 15,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 157,
+          "usable_frames": 142,
+          "missing_fraction": 0.09554140127388533,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.2345653921365738,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 14,
+          "descent_projection_change": 0.9886264431649049,
+          "recovery_projection_change": 0.9912119561678605,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+      "participant_group": "nihar-14",
+      "rep": 1,
+      "start": 0,
+      "bottom": 1.936,
+      "end": 3.1625,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 189,
+        "no_pose_frames": 136,
+        "sides": {
+          "left": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 136,
+              "hip": 136,
+              "knee": 189
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 18,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 40,
+            "missing_fraction": 0.7883597883597884,
+            "landmarks_below_visibility": {
+              "shoulder": 136,
+              "hip": 136,
+              "knee": 149
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 18,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+      "participant_group": "nihar-14",
+      "rep": 2,
+      "start": 3.1625,
+      "bottom": 4.389,
+      "end": 5.4825,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 139,
+        "no_pose_frames": 34,
+        "sides": {
+          "left": {
+            "usable_frames": 72,
+            "missing_fraction": 0.48201438848920863,
+            "landmarks_below_visibility": {
+              "shoulder": 34,
+              "hip": 34,
+              "knee": 67
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 35,
+            "allowed_gap": 13,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 40,
+            "missing_fraction": 0.7122302158273381,
+            "landmarks_below_visibility": {
+              "shoulder": 34,
+              "hip": 34,
+              "knee": 99
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 38,
+            "allowed_gap": 13,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+      "participant_group": "nihar-14",
+      "rep": 3,
+      "start": 5.4825,
+      "bottom": 6.576,
+      "end": 7.744,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 135,
+        "no_pose_frames": 21,
+        "sides": {
+          "left": {
+            "usable_frames": 93,
+            "missing_fraction": 0.3111111111111111,
+            "landmarks_below_visibility": {
+              "shoulder": 21,
+              "hip": 21,
+              "knee": 42
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 25,
+            "allowed_gap": 13,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 39,
+            "missing_fraction": 0.7111111111111111,
+            "landmarks_below_visibility": {
+              "shoulder": 21,
+              "hip": 21,
+              "knee": 96
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 7,
+            "allowed_gap": 13,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+      "participant_group": "nihar-14",
+      "rep": 4,
+      "start": 7.744,
+      "bottom": 8.912,
+      "end": 10.130500000000001,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 143,
+        "no_pose_frames": 18,
+        "sides": {
+          "left": {
+            "usable_frames": 125,
+            "missing_fraction": 0.12587412587412583,
+            "landmarks_below_visibility": {
+              "shoulder": 18,
+              "hip": 18,
+              "knee": 18
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 17,
+            "allowed_gap": 14,
+            "quality_blockers": [
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 23,
+            "missing_fraction": 0.8391608391608392,
+            "landmarks_below_visibility": {
+              "shoulder": 18,
+              "hip": 18,
+              "knee": 120
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 14,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+      "participant_group": "nihar-14",
+      "rep": 5,
+      "start": 10.130500000000001,
+      "bottom": 11.349,
+      "end": 12.60097469791041,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 149,
+        "no_pose_frames": 31,
+        "sides": {
+          "left": {
+            "usable_frames": 102,
+            "missing_fraction": 0.31543624161073824,
+            "landmarks_below_visibility": {
+              "shoulder": 31,
+              "hip": 31,
+              "knee": 47
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 26,
+            "allowed_gap": 14,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 29,
+            "missing_fraction": 0.8053691275167785,
+            "landmarks_below_visibility": {
+              "shoulder": 31,
+              "hip": 31,
+              "knee": 120
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 10,
+            "allowed_gap": 14,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+      "participant_group": "nihar-15",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.1,
+      "end": 3.2835,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 98,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 98,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 9,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 35,
+            "missing_fraction": 0.6428571428571428,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 63
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 48,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 98,
+          "usable_frames": 98,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23802265524864197,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 16,
+          "descent_projection_change": 0.5776903195189538,
+          "recovery_projection_change": 0.5664023054147869,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+      "participant_group": "nihar-15",
+      "rep": 2,
+      "start": 3.2835,
+      "bottom": 4.467,
+      "end": 5.449999999999999,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 65,
+        "no_pose_frames": 16,
+        "sides": {
+          "left": {
+            "usable_frames": 49,
+            "missing_fraction": 0.24615384615384617,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 16
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 65
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+      "participant_group": "nihar-15",
+      "rep": 3,
+      "start": 5.449999999999999,
+      "bottom": 6.433,
+      "end": 7.633,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 65,
+        "no_pose_frames": 5,
+        "sides": {
+          "left": {
+            "usable_frames": 60,
+            "missing_fraction": 0.07692307692307687,
+            "landmarks_below_visibility": {
+              "shoulder": 5,
+              "hip": 5,
+              "knee": 5
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 6,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 5,
+              "hip": 5,
+              "knee": 65
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 65,
+          "usable_frames": 60,
+          "missing_fraction": 0.07692307692307687,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23071593046188354,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 15,
+          "descent_projection_change": 0.9191057647347493,
+          "recovery_projection_change": 0.923504057646471,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+      "participant_group": "nihar-15",
+      "rep": 4,
+      "start": 7.633,
+      "bottom": 8.833,
+      "end": 10.05,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 73,
+        "no_pose_frames": 21,
+        "sides": {
+          "left": {
+            "usable_frames": 52,
+            "missing_fraction": 0.28767123287671237,
+            "landmarks_below_visibility": {
+              "shoulder": 21,
+              "hip": 21,
+              "knee": 21
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 13,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 21,
+              "hip": 21,
+              "knee": 73
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+      "participant_group": "nihar-15",
+      "rep": 5,
+      "start": 10.05,
+      "bottom": 11.267,
+      "end": 12.7,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 80,
+        "no_pose_frames": 4,
+        "sides": {
+          "left": {
+            "usable_frames": 76,
+            "missing_fraction": 0.050000000000000044,
+            "landmarks_below_visibility": {
+              "shoulder": 4,
+              "hip": 4,
+              "knee": 4
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 4,
+              "hip": 4,
+              "knee": 80
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 80,
+          "usable_frames": 76,
+          "missing_fraction": 0.050000000000000044,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.22695061564445496,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 13,
+          "descent_projection_change": 0.7101820703636619,
+          "recovery_projection_change": 0.7155458867310378,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+      "participant_group": "nihar-16",
+      "rep": 1,
+      "start": 0,
+      "bottom": 1.5,
+      "end": 2.6,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 77,
+        "no_pose_frames": 36,
+        "sides": {
+          "left": {
+            "usable_frames": 41,
+            "missing_fraction": 0.4675324675324676,
+            "landmarks_below_visibility": {
+              "shoulder": 36,
+              "hip": 36,
+              "knee": 36
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 14,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 36,
+              "hip": 36,
+              "knee": 77
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+      "participant_group": "nihar-16",
+      "rep": 2,
+      "start": 2.6,
+      "bottom": 3.7,
+      "end": 4.75,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 65,
+        "no_pose_frames": 9,
+        "sides": {
+          "left": {
+            "usable_frames": 56,
+            "missing_fraction": 0.1384615384615384,
+            "landmarks_below_visibility": {
+              "shoulder": 9,
+              "hip": 9,
+              "knee": 9
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 9,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 9,
+              "hip": 9,
+              "knee": 65
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+      "participant_group": "nihar-16",
+      "rep": 3,
+      "start": 4.75,
+      "bottom": 5.8,
+      "end": 6.983499999999999,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 67,
+        "no_pose_frames": 7,
+        "sides": {
+          "left": {
+            "usable_frames": 60,
+            "missing_fraction": 0.10447761194029848,
+            "landmarks_below_visibility": {
+              "shoulder": 7,
+              "hip": 7,
+              "knee": 7
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 6,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 7,
+              "hip": 7,
+              "knee": 67
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 67,
+          "usable_frames": 60,
+          "missing_fraction": 0.10447761194029848,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23295480012893677,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 20,
+          "descent_projection_change": 1.8814634259632332,
+          "recovery_projection_change": 1.8802906998887758,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+      "participant_group": "nihar-16",
+      "rep": 4,
+      "start": 6.983499999999999,
+      "bottom": 8.167,
+      "end": 9.3005,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 69,
+        "no_pose_frames": 7,
+        "sides": {
+          "left": {
+            "usable_frames": 62,
+            "missing_fraction": 0.10144927536231885,
+            "landmarks_below_visibility": {
+              "shoulder": 7,
+              "hip": 7,
+              "knee": 7
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 6,
+            "allowed_gap": 6,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 7,
+              "hip": 7,
+              "knee": 69
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 69,
+          "usable_frames": 62,
+          "missing_fraction": 0.10144927536231885,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21995119750499725,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 21,
+          "descent_projection_change": 1.8983903852456372,
+          "recovery_projection_change": 1.8982707139019435,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+      "participant_group": "nihar-16",
+      "rep": 5,
+      "start": 9.3005,
+      "bottom": 10.434,
+      "end": 11.934128941929462,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 80,
+        "no_pose_frames": 10,
+        "sides": {
+          "left": {
+            "usable_frames": 70,
+            "missing_fraction": 0.125,
+            "landmarks_below_visibility": {
+              "shoulder": 10,
+              "hip": 10,
+              "knee": 10
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 10,
+              "hip": 10,
+              "knee": 80
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 80,
+          "usable_frames": 70,
+          "missing_fraction": 0.125,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23374536633491516,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 19,
+          "descent_projection_change": 1.9565817703017698,
+          "recovery_projection_change": 1.955733380110202,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+      "participant_group": "nihar-17",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.233,
+      "end": 3.7,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 111,
+        "no_pose_frames": 66,
+        "sides": {
+          "left": {
+            "usable_frames": 45,
+            "missing_fraction": 0.5945945945945945,
+            "landmarks_below_visibility": {
+              "shoulder": 66,
+              "hip": 66,
+              "knee": 66
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 12,
+            "missing_fraction": 0.8918918918918919,
+            "landmarks_below_visibility": {
+              "shoulder": 66,
+              "hip": 66,
+              "knee": 99
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 8,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+      "participant_group": "nihar-17",
+      "rep": 2,
+      "start": 3.7,
+      "bottom": 5.167,
+      "end": 6.5335,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 86,
+        "no_pose_frames": 16,
+        "sides": {
+          "left": {
+            "usable_frames": 70,
+            "missing_fraction": 0.18604651162790697,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 16
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 11,
+            "missing_fraction": 0.872093023255814,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 75
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 86,
+          "usable_frames": 70,
+          "missing_fraction": 0.18604651162790697,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.20624396204948425,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 22,
+          "descent": 1.8758454322814941,
+          "recovery": 0.014605462551116943
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+      "participant_group": "nihar-17",
+      "rep": 3,
+      "start": 6.5335,
+      "bottom": 7.9,
+      "end": 9.2835,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 82,
+        "no_pose_frames": 6,
+        "sides": {
+          "left": {
+            "usable_frames": 76,
+            "missing_fraction": 0.07317073170731703,
+            "landmarks_below_visibility": {
+              "shoulder": 6,
+              "hip": 6,
+              "knee": 6
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 22,
+            "missing_fraction": 0.7317073170731707,
+            "landmarks_below_visibility": {
+              "shoulder": 6,
+              "hip": 6,
+              "knee": 60
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 43,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 82,
+          "usable_frames": 76,
+          "missing_fraction": 0.07317073170731703,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.1933877021074295,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 26,
+          "descent": 1.9491956233978271,
+          "recovery": 0.015628039836883545
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+      "participant_group": "nihar-17",
+      "rep": 4,
+      "start": 9.2835,
+      "bottom": 10.667,
+      "end": 11.966999999999999,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 81,
+        "no_pose_frames": 3,
+        "sides": {
+          "left": {
+            "usable_frames": 78,
+            "missing_fraction": 0.03703703703703709,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 3
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 25,
+            "missing_fraction": 0.691358024691358,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 56
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 81,
+          "usable_frames": 78,
+          "missing_fraction": 0.03703703703703709,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21787554025650024,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 1,
+          "descent": 0.0,
+          "recovery": 1.56937575340271
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+      "participant_group": "nihar-17",
+      "rep": 5,
+      "start": 11.966999999999999,
+      "bottom": 13.267,
+      "end": 14.4,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 73,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 73,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 7,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 73
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 73,
+          "usable_frames": 73,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21941661834716797,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 16,
+          "descent_projection_change": 1.1286427924840965,
+          "recovery_projection_change": 1.1412357853348216,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+      "participant_group": "nihar-18",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.467,
+      "end": 4.3005,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 129,
+        "no_pose_frames": 22,
+        "sides": {
+          "left": {
+            "usable_frames": 107,
+            "missing_fraction": 0.1705426356589147,
+            "landmarks_below_visibility": {
+              "shoulder": 22,
+              "hip": 22,
+              "knee": 22
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 7,
+            "allowed_gap": 12,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 5,
+            "missing_fraction": 0.9612403100775194,
+            "landmarks_below_visibility": {
+              "shoulder": 22,
+              "hip": 22,
+              "knee": 124
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 129,
+          "usable_frames": 107,
+          "missing_fraction": 0.1705426356589147,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21396444737911224,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 23,
+          "descent_projection_change": 1.986375211989993,
+          "recovery_projection_change": 1.986491006456881,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+      "participant_group": "nihar-18",
+      "rep": 2,
+      "start": 4.3005,
+      "bottom": 6.134,
+      "end": 7.867500000000001,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 107,
+        "no_pose_frames": 16,
+        "sides": {
+          "left": {
+            "usable_frames": 91,
+            "missing_fraction": 0.14953271028037385,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 16
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 6,
+            "allowed_gap": 10,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 2,
+            "missing_fraction": 0.9813084112149533,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 105
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 107,
+          "usable_frames": 91,
+          "missing_fraction": 0.14953271028037385,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.1618809849023819,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 17,
+          "descent_projection_change": 1.6243278615330636,
+          "recovery_projection_change": 1.624148541788671,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+      "participant_group": "nihar-18",
+      "rep": 3,
+      "start": 7.867500000000001,
+      "bottom": 9.601,
+      "end": 11.3345,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 104,
+        "no_pose_frames": 19,
+        "sides": {
+          "left": {
+            "usable_frames": 85,
+            "missing_fraction": 0.1826923076923077,
+            "landmarks_below_visibility": {
+              "shoulder": 19,
+              "hip": 19,
+              "knee": 19
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 9,
+            "allowed_gap": 10,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 40,
+            "missing_fraction": 0.6153846153846154,
+            "landmarks_below_visibility": {
+              "shoulder": 19,
+              "hip": 19,
+              "knee": 64
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 9,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 104,
+          "usable_frames": 85,
+          "missing_fraction": 0.1826923076923077,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.12860244512557983,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 21,
+          "descent_projection_change": 1.961591072829129,
+          "recovery_projection_change": 1.9623427756201415,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+      "participant_group": "nihar-18",
+      "rep": 4,
+      "start": 11.3345,
+      "bottom": 13.068,
+      "end": 14.8015,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 104,
+        "no_pose_frames": 12,
+        "sides": {
+          "left": {
+            "usable_frames": 92,
+            "missing_fraction": 0.11538461538461542,
+            "landmarks_below_visibility": {
+              "shoulder": 12,
+              "hip": 12,
+              "knee": 12
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 8,
+            "allowed_gap": 10,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 12,
+              "hip": 12,
+              "knee": 104
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 104,
+          "usable_frames": 92,
+          "missing_fraction": 0.11538461538461542,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.1462143212556839,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 22,
+          "descent_projection_change": 1.9810213994556147,
+          "recovery_projection_change": 1.9808434265535735,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+      "participant_group": "nihar-18",
+      "rep": 5,
+      "start": 14.8015,
+      "bottom": 16.535,
+      "end": 18.33455563704247,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 106,
+        "no_pose_frames": 8,
+        "sides": {
+          "left": {
+            "usable_frames": 98,
+            "missing_fraction": 0.07547169811320753,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 8
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 10,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 106
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 106,
+          "usable_frames": 98,
+          "missing_fraction": 0.07547169811320753,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.15619172155857086,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 22,
+          "descent_projection_change": 1.925012484737124,
+          "recovery_projection_change": 1.92472613018635,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+      "participant_group": "nihar-19",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.267,
+      "end": 4.167,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 125,
+        "no_pose_frames": 34,
+        "sides": {
+          "left": {
+            "usable_frames": 91,
+            "missing_fraction": 0.272,
+            "landmarks_below_visibility": {
+              "shoulder": 34,
+              "hip": 34,
+              "knee": 34
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 11,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 34,
+              "hip": 34,
+              "knee": 125
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+      "participant_group": "nihar-19",
+      "rep": 2,
+      "start": 4.167,
+      "bottom": 6.067,
+      "end": 7.9505,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 113,
+        "no_pose_frames": 27,
+        "sides": {
+          "left": {
+            "usable_frames": 86,
+            "missing_fraction": 0.23893805309734517,
+            "landmarks_below_visibility": {
+              "shoulder": 27,
+              "hip": 27,
+              "knee": 27
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 11,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 13,
+            "missing_fraction": 0.8849557522123894,
+            "landmarks_below_visibility": {
+              "shoulder": 27,
+              "hip": 27,
+              "knee": 100
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+      "participant_group": "nihar-19",
+      "rep": 3,
+      "start": 7.9505,
+      "bottom": 9.834,
+      "end": 11.717500000000001,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 113,
+        "no_pose_frames": 12,
+        "sides": {
+          "left": {
+            "usable_frames": 76,
+            "missing_fraction": 0.327433628318584,
+            "landmarks_below_visibility": {
+              "shoulder": 12,
+              "hip": 12,
+              "knee": 37
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 27,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 12,
+              "hip": 12,
+              "knee": 113
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+      "participant_group": "nihar-19",
+      "rep": 4,
+      "start": 11.717500000000001,
+      "bottom": 13.601,
+      "end": 15.534500000000001,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 115,
+        "no_pose_frames": 10,
+        "sides": {
+          "left": {
+            "usable_frames": 105,
+            "missing_fraction": 0.08695652173913049,
+            "landmarks_below_visibility": {
+              "shoulder": 10,
+              "hip": 10,
+              "knee": 10
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 11,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 33,
+            "missing_fraction": 0.7130434782608696,
+            "landmarks_below_visibility": {
+              "shoulder": 10,
+              "hip": 10,
+              "knee": 82
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 115,
+          "usable_frames": 105,
+          "missing_fraction": 0.08695652173913049,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.2373020499944687,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 14,
+          "descent_projection_change": 1.8855114039512717,
+          "recovery_projection_change": 1.8886417327039293,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+      "participant_group": "nihar-19",
+      "rep": 5,
+      "start": 15.534500000000001,
+      "bottom": 17.468,
+      "end": 19.034602306820453,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 105,
+        "no_pose_frames": 13,
+        "sides": {
+          "left": {
+            "usable_frames": 92,
+            "missing_fraction": 0.12380952380952381,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 13
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 10,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 18,
+            "missing_fraction": 0.8285714285714285,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 87
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 105,
+          "usable_frames": 92,
+          "missing_fraction": 0.12380952380952381,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.24279236793518066,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 18,
+          "descent_projection_change": 1.719499655163768,
+          "recovery_projection_change": 1.719966359860546,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+      "participant_group": "nihar-02",
+      "rep": 1,
+      "start": 0,
+      "bottom": 1.7,
+      "end": 2.8335,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 85,
+        "no_pose_frames": 2,
+        "sides": {
+          "left": {
+            "usable_frames": 83,
+            "missing_fraction": 0.02352941176470591,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 2
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 5,
+            "missing_fraction": 0.9411764705882353,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 80
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 85,
+          "usable_frames": 83,
+          "missing_fraction": 0.02352941176470591,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.1973327100276947,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 17,
+          "descent_projection_change": 0.3425388252043826,
+          "recovery_projection_change": 0.34130603540814464,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+      "participant_group": "nihar-02",
+      "rep": 2,
+      "start": 2.8335,
+      "bottom": 3.967,
+      "end": 5.0,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 65,
+        "no_pose_frames": 13,
+        "sides": {
+          "left": {
+            "usable_frames": 52,
+            "missing_fraction": 0.19999999999999996,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 13
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 6,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 13,
+            "missing_fraction": 0.8,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 52
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 65,
+          "usable_frames": 52,
+          "missing_fraction": 0.19999999999999996,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.18197721242904663,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 15,
+          "descent_projection_change": 0.43512363551710664,
+          "recovery_projection_change": 0.424925254221985,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+      "participant_group": "nihar-02",
+      "rep": 3,
+      "start": 5.0,
+      "bottom": 6.033,
+      "end": 7.0,
+      "previous_result": "uncertain",
+      "diagnostic": {
+        "raw_frames": 61,
+        "no_pose_frames": 4,
+        "sides": {
+          "left": {
+            "usable_frames": 57,
+            "missing_fraction": 0.06557377049180324,
+            "landmarks_below_visibility": {
+              "shoulder": 4,
+              "hip": 4,
+              "knee": 4
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 6,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 26,
+            "missing_fraction": 0.5737704918032787,
+            "landmarks_below_visibility": {
+              "shoulder": 4,
+              "hip": 4,
+              "knee": 35
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 61,
+          "usable_frames": 57,
+          "missing_fraction": 0.06557377049180324,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.17572838068008423,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 11,
+          "descent_projection_change": 0.303789470234725,
+          "recovery_projection_change": 0.33077679261522963,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+      "participant_group": "nihar-02",
+      "rep": 4,
+      "start": 7.0,
+      "bottom": 7.967,
+      "end": 8.8835,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 57,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 57,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 5,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 57
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 5,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 57,
+          "usable_frames": 57,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.19099679589271545,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 14,
+          "descent_projection_change": 0.38007301808516236,
+          "recovery_projection_change": 0.3815976673009881,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+      "participant_group": "nihar-02",
+      "rep": 5,
+      "start": 8.8835,
+      "bottom": 9.8,
+      "end": 10.9,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 61,
+        "no_pose_frames": 4,
+        "sides": {
+          "left": {
+            "usable_frames": 57,
+            "missing_fraction": 0.06557377049180324,
+            "landmarks_below_visibility": {
+              "shoulder": 4,
+              "hip": 4,
+              "knee": 4
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 6,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 9,
+            "missing_fraction": 0.8524590163934427,
+            "landmarks_below_visibility": {
+              "shoulder": 4,
+              "hip": 4,
+              "knee": 52
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 61,
+          "usable_frames": 57,
+          "missing_fraction": 0.06557377049180324,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.2136368602514267,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 9,
+          "descent_projection_change": 0.3166702619084185,
+          "recovery_projection_change": 0.31991831904975554,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+      "participant_group": "nihar-20",
+      "rep": 1,
+      "start": 0,
+      "bottom": 1.033,
+      "end": 2.4165,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 72,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 72,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 7,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 18,
+            "missing_fraction": 0.75,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 54
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 10,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 72,
+          "usable_frames": 72,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.18528826534748077,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 12,
+          "descent_projection_change": 0.7732037564044005,
+          "recovery_projection_change": 0.7718989002999269,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+      "participant_group": "nihar-20",
+      "rep": 2,
+      "start": 2.4165,
+      "bottom": 3.8,
+      "end": 5.2669999999999995,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 85,
+        "no_pose_frames": 3,
+        "sides": {
+          "left": {
+            "usable_frames": 82,
+            "missing_fraction": 0.03529411764705881,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 3
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 85
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 85,
+          "usable_frames": 82,
+          "missing_fraction": 0.03529411764705881,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21006706357002258,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 16,
+          "descent_projection_change": 0.5624370710742309,
+          "recovery_projection_change": 0.5634747335031423,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+      "participant_group": "nihar-20",
+      "rep": 3,
+      "start": 5.2669999999999995,
+      "bottom": 6.734,
+      "end": 8.2005,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 88,
+        "no_pose_frames": 13,
+        "sides": {
+          "left": {
+            "usable_frames": 75,
+            "missing_fraction": 0.1477272727272727,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 13
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 88
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 88,
+          "usable_frames": 75,
+          "missing_fraction": 0.1477272727272727,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.22338402271270752,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 13,
+          "descent_projection_change": 0.7152930965222766,
+          "recovery_projection_change": 0.7157556174718779,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+      "participant_group": "nihar-20",
+      "rep": 4,
+      "start": 8.2005,
+      "bottom": 9.667,
+      "end": 10.9175,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 82,
+        "no_pose_frames": 1,
+        "sides": {
+          "left": {
+            "usable_frames": 81,
+            "missing_fraction": 0.012195121951219523,
+            "landmarks_below_visibility": {
+              "shoulder": 1,
+              "hip": 1,
+              "knee": 1
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 1,
+              "hip": 1,
+              "knee": 82
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 82,
+          "usable_frames": 81,
+          "missing_fraction": 0.012195121951219523,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.21352720260620117,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 15,
+          "descent_projection_change": 0.593421589527203,
+          "recovery_projection_change": 0.5922692633553766,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+      "participant_group": "nihar-20",
+      "rep": 5,
+      "start": 10.9175,
+      "bottom": 12.168,
+      "end": 13.634242282818855,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 82,
+        "no_pose_frames": 6,
+        "sides": {
+          "left": {
+            "usable_frames": 76,
+            "missing_fraction": 0.07317073170731703,
+            "landmarks_below_visibility": {
+              "shoulder": 6,
+              "hip": 6,
+              "knee": 6
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 6,
+              "hip": 6,
+              "knee": 82
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 82,
+          "usable_frames": 76,
+          "missing_fraction": 0.07317073170731703,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.2205859124660492,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 16,
+          "descent_projection_change": 0.9037274655095657,
+          "recovery_projection_change": 0.9038901123585298,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+      "participant_group": "nihar-03",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.333,
+      "end": 3.783,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 113,
+        "no_pose_frames": 60,
+        "sides": {
+          "left": {
+            "usable_frames": 53,
+            "missing_fraction": 0.5309734513274336,
+            "landmarks_below_visibility": {
+              "shoulder": 60,
+              "hip": 60,
+              "knee": 60
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 7,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 60,
+              "hip": 60,
+              "knee": 113
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+      "participant_group": "nihar-03",
+      "rep": 2,
+      "start": 3.783,
+      "bottom": 5.233,
+      "end": 6.5665,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 83,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 83,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 83
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 83,
+          "usable_frames": 83,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.24660442769527435,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 13,
+          "descent_projection_change": 0.2878934130069263,
+          "recovery_projection_change": 0.2880789530369565,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+      "participant_group": "nihar-03",
+      "rep": 3,
+      "start": 6.5665,
+      "bottom": 7.9,
+      "end": 9.100000000000001,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 77,
+        "no_pose_frames": 12,
+        "sides": {
+          "left": {
+            "usable_frames": 65,
+            "missing_fraction": 0.1558441558441559,
+            "landmarks_below_visibility": {
+              "shoulder": 12,
+              "hip": 12,
+              "knee": 12
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 13,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 12,
+              "hip": 12,
+              "knee": 77
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+      "participant_group": "nihar-03",
+      "rep": 4,
+      "start": 9.100000000000001,
+      "bottom": 10.3,
+      "end": 11.467,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 72,
+        "no_pose_frames": 2,
+        "sides": {
+          "left": {
+            "usable_frames": 70,
+            "missing_fraction": 0.02777777777777779,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 2
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 7,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 15,
+            "missing_fraction": 0.7916666666666666,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 57
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 72,
+          "usable_frames": 70,
+          "missing_fraction": 0.02777777777777779,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23262836039066315,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 27,
+          "descent": 1.9784324169158936,
+          "recovery": 0.0
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+      "participant_group": "nihar-03",
+      "rep": 5,
+      "start": 11.467,
+      "bottom": 12.634,
+      "end": 13.766666666666667,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 69,
+        "no_pose_frames": 35,
+        "sides": {
+          "left": {
+            "usable_frames": 34,
+            "missing_fraction": 0.5072463768115942,
+            "landmarks_below_visibility": {
+              "shoulder": 35,
+              "hip": 35,
+              "knee": 35
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 12,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 24,
+            "missing_fraction": 0.6521739130434783,
+            "landmarks_below_visibility": {
+              "shoulder": 35,
+              "hip": 35,
+              "knee": 45
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 12,
+            "allowed_gap": 6,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+      "participant_group": "nihar-04",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.067,
+      "end": 3.4,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 102,
+        "no_pose_frames": 28,
+        "sides": {
+          "left": {
+            "usable_frames": 74,
+            "missing_fraction": 0.27450980392156865,
+            "landmarks_below_visibility": {
+              "shoulder": 28,
+              "hip": 28,
+              "knee": 28
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 11,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 3,
+            "missing_fraction": 0.9705882352941176,
+            "landmarks_below_visibility": {
+              "shoulder": 28,
+              "hip": 28,
+              "knee": 99
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+      "participant_group": "nihar-04",
+      "rep": 2,
+      "start": 3.4,
+      "bottom": 4.733,
+      "end": 5.883,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 75,
+        "no_pose_frames": 0,
+        "sides": {
+          "left": {
+            "usable_frames": 75,
+            "missing_fraction": 0.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 0
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 7,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 0,
+              "hip": 0,
+              "knee": 75
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 75,
+          "usable_frames": 75,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.23515355587005615,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 14,
+          "descent_projection_change": 0.6232425368917748,
+          "recovery_projection_change": 0.6230495473828154,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+      "participant_group": "nihar-04",
+      "rep": 3,
+      "start": 5.883,
+      "bottom": 7.033,
+      "end": 8.4665,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 77,
+        "no_pose_frames": 1,
+        "sides": {
+          "left": {
+            "usable_frames": 76,
+            "missing_fraction": 0.012987012987012991,
+            "landmarks_below_visibility": {
+              "shoulder": 1,
+              "hip": 1,
+              "knee": 1
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 7,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 1,
+              "hip": 1,
+              "knee": 77
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 77,
+          "usable_frames": 76,
+          "missing_fraction": 0.012987012987012991,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.2454107403755188,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 12,
+          "descent_projection_change": 0.7325540389739106,
+          "recovery_projection_change": 0.7346078662115848,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+      "participant_group": "nihar-04",
+      "rep": 4,
+      "start": 8.4665,
+      "bottom": 9.9,
+      "end": 11.2835,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 85,
+        "no_pose_frames": 2,
+        "sides": {
+          "left": {
+            "usable_frames": 83,
+            "missing_fraction": 0.02352941176470591,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 2
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 2,
+              "hip": 2,
+              "knee": 85
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 85,
+          "usable_frames": 83,
+          "missing_fraction": 0.02352941176470591,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.2304469347000122,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 11,
+          "descent_projection_change": 1.2765292565638005,
+          "recovery_projection_change": 1.2828954717814678,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+      "participant_group": "nihar-04",
+      "rep": 5,
+      "start": 11.2835,
+      "bottom": 12.667,
+      "end": 14.3,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 91,
+        "no_pose_frames": 19,
+        "sides": {
+          "left": {
+            "usable_frames": 72,
+            "missing_fraction": 0.20879120879120883,
+            "landmarks_below_visibility": {
+              "shoulder": 19,
+              "hip": 19,
+              "knee": 19
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 19,
+              "hip": 19,
+              "knee": 91
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+      "participant_group": "nihar-05",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.6,
+      "end": 4.1,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 123,
+        "no_pose_frames": 38,
+        "sides": {
+          "left": {
+            "usable_frames": 85,
+            "missing_fraction": 0.3089430894308943,
+            "landmarks_below_visibility": {
+              "shoulder": 38,
+              "hip": 38,
+              "knee": 38
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 39,
+            "missing_fraction": 0.6829268292682926,
+            "landmarks_below_visibility": {
+              "shoulder": 38,
+              "hip": 38,
+              "knee": 84
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+      "participant_group": "nihar-05",
+      "rep": 2,
+      "start": 4.1,
+      "bottom": 5.6,
+      "end": 7.05,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 89,
+        "no_pose_frames": 16,
+        "sides": {
+          "left": {
+            "usable_frames": 73,
+            "missing_fraction": 0.1797752808988764,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 16
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 9,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 22,
+            "missing_fraction": 0.752808988764045,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 67
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+      "participant_group": "nihar-05",
+      "rep": 3,
+      "start": 7.05,
+      "bottom": 8.5,
+      "end": 9.9335,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 87,
+        "no_pose_frames": 21,
+        "sides": {
+          "left": {
+            "usable_frames": 62,
+            "missing_fraction": 0.28735632183908044,
+            "landmarks_below_visibility": {
+              "shoulder": 21,
+              "hip": 21,
+              "knee": 25
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 7,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 55,
+            "missing_fraction": 0.367816091954023,
+            "landmarks_below_visibility": {
+              "shoulder": 21,
+              "hip": 21,
+              "knee": 32
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+      "participant_group": "nihar-05",
+      "rep": 4,
+      "start": 9.9335,
+      "bottom": 11.367,
+      "end": 12.7505,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 84,
+        "no_pose_frames": 24,
+        "sides": {
+          "left": {
+            "usable_frames": 60,
+            "missing_fraction": 0.2857142857142857,
+            "landmarks_below_visibility": {
+              "shoulder": 24,
+              "hip": 24,
+              "knee": 24
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 13,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 24,
+              "hip": 24,
+              "knee": 84
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+      "participant_group": "nihar-05",
+      "rep": 5,
+      "start": 12.7505,
+      "bottom": 14.134,
+      "end": 15.166666666666666,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 73,
+        "no_pose_frames": 29,
+        "sides": {
+          "left": {
+            "usable_frames": 44,
+            "missing_fraction": 0.3972602739726028,
+            "landmarks_below_visibility": {
+              "shoulder": 29,
+              "hip": 29,
+              "knee": 29
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 10,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 24,
+            "missing_fraction": 0.6712328767123288,
+            "landmarks_below_visibility": {
+              "shoulder": 29,
+              "hip": 29,
+              "knee": 49
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+      "participant_group": "nihar-06",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.767,
+      "end": 4.767,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 143,
+        "no_pose_frames": 16,
+        "sides": {
+          "left": {
+            "usable_frames": 127,
+            "missing_fraction": 0.11188811188811187,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 16
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 5,
+            "allowed_gap": 14,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 16,
+              "hip": 16,
+              "knee": 143
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 14,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 143,
+          "usable_frames": 127,
+          "missing_fraction": 0.11188811188811187,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.1599605828523636,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 15,
+          "descent": 0.09018558263778687,
+          "recovery": 0.3338496685028076
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+      "participant_group": "nihar-06",
+      "rep": 2,
+      "start": 4.767,
+      "bottom": 6.767,
+      "end": 8.8,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 121,
+        "no_pose_frames": 38,
+        "sides": {
+          "left": {
+            "usable_frames": 80,
+            "missing_fraction": 0.33884297520661155,
+            "landmarks_below_visibility": {
+              "shoulder": 38,
+              "hip": 38,
+              "knee": 41
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 81,
+            "missing_fraction": 0.3305785123966942,
+            "landmarks_below_visibility": {
+              "shoulder": 38,
+              "hip": 38,
+              "knee": 40
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+      "participant_group": "nihar-06",
+      "rep": 3,
+      "start": 8.8,
+      "bottom": 10.833,
+      "end": 12.9495,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 125,
+        "no_pose_frames": 49,
+        "sides": {
+          "left": {
+            "usable_frames": 72,
+            "missing_fraction": 0.42400000000000004,
+            "landmarks_below_visibility": {
+              "shoulder": 49,
+              "hip": 49,
+              "knee": 53
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 76,
+            "missing_fraction": 0.392,
+            "landmarks_below_visibility": {
+              "shoulder": 49,
+              "hip": 49,
+              "knee": 49
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+      "participant_group": "nihar-06",
+      "rep": 4,
+      "start": 12.9495,
+      "bottom": 15.066,
+      "end": 16.916,
+      "previous_result": "shallow_reference",
+      "diagnostic": {
+        "raw_frames": 119,
+        "no_pose_frames": 9,
+        "sides": {
+          "left": {
+            "usable_frames": 110,
+            "missing_fraction": 0.07563025210084029,
+            "landmarks_below_visibility": {
+              "shoulder": 9,
+              "hip": 9,
+              "knee": 9
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 1,
+            "allowed_gap": 11,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 28,
+            "missing_fraction": 0.7647058823529411,
+            "landmarks_below_visibility": {
+              "shoulder": 9,
+              "hip": 9,
+              "knee": 91
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 11,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 119,
+          "usable_frames": 110,
+          "missing_fraction": 0.07563025210084029,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.1633549928665161,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 13,
+          "descent_projection_change": 0.39013415359630954,
+          "recovery_projection_change": 0.4357788133350802,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+      "participant_group": "nihar-06",
+      "rep": 5,
+      "start": 16.916,
+      "bottom": 18.766,
+      "end": 20.733333333333334,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 115,
+        "no_pose_frames": 3,
+        "sides": {
+          "left": {
+            "usable_frames": 112,
+            "missing_fraction": 0.02608695652173909,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 3
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 11,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 19,
+            "missing_fraction": 0.8347826086956522,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 96
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 6,
+            "allowed_gap": 11,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 115,
+          "usable_frames": 112,
+          "missing_fraction": 0.02608695652173909,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.16422311961650848,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 28,
+          "descent": 1.9533723592758179,
+          "recovery": 0.0
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+      "participant_group": "nihar-07",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.8,
+      "end": 4.8335,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 145,
+        "no_pose_frames": 34,
+        "sides": {
+          "left": {
+            "usable_frames": 62,
+            "missing_fraction": 0.5724137931034483,
+            "landmarks_below_visibility": {
+              "shoulder": 34,
+              "hip": 34,
+              "knee": 83
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 48,
+            "allowed_gap": 14,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 100,
+            "missing_fraction": 0.31034482758620685,
+            "landmarks_below_visibility": {
+              "shoulder": 34,
+              "hip": 34,
+              "knee": 45
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 14,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+      "participant_group": "nihar-07",
+      "rep": 2,
+      "start": 4.8335,
+      "bottom": 6.867,
+      "end": 9.05,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 126,
+        "no_pose_frames": 15,
+        "sides": {
+          "left": {
+            "usable_frames": 93,
+            "missing_fraction": 0.26190476190476186,
+            "landmarks_below_visibility": {
+              "shoulder": 15,
+              "hip": 15,
+              "knee": 33
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 19,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 29,
+            "missing_fraction": 0.7698412698412699,
+            "landmarks_below_visibility": {
+              "shoulder": 15,
+              "hip": 15,
+              "knee": 97
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 19,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+      "participant_group": "nihar-07",
+      "rep": 3,
+      "start": 9.05,
+      "bottom": 11.233,
+      "end": 13.066500000000001,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 120,
+        "no_pose_frames": 13,
+        "sides": {
+          "left": {
+            "usable_frames": 87,
+            "missing_fraction": 0.275,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 33
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 16,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 71,
+            "missing_fraction": 0.4083333333333333,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 49
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 12,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+      "participant_group": "nihar-07",
+      "rep": 4,
+      "start": 13.066500000000001,
+      "bottom": 14.9,
+      "end": 17.0335,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 120,
+        "no_pose_frames": 5,
+        "sides": {
+          "left": {
+            "usable_frames": 90,
+            "missing_fraction": 0.25,
+            "landmarks_below_visibility": {
+              "shoulder": 5,
+              "hip": 5,
+              "knee": 30
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 26,
+            "allowed_gap": 12,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 99,
+            "missing_fraction": 0.17500000000000004,
+            "landmarks_below_visibility": {
+              "shoulder": 5,
+              "hip": 5,
+              "knee": 21
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 12,
+            "quality_blockers": []
+          }
+        },
+        "side_preparation": {
+          "frames": 120,
+          "usable_frames": 99,
+          "missing_fraction": 0.17500000000000004,
+          "visible_side": "right",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.1559990644454956,
+          "scale_normalized": true
+        },
+        "status": "motion_gate_rejected",
+        "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento.",
+        "motion_diagnostic": {
+          "bottom_phase_index": 27,
+          "descent": 1.9475979804992676,
+          "recovery": 0.008971691131591797
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+      "participant_group": "nihar-07",
+      "rep": 5,
+      "start": 17.0335,
+      "bottom": 19.167,
+      "end": 21.4,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 131,
+        "no_pose_frames": 3,
+        "sides": {
+          "left": {
+            "usable_frames": 84,
+            "missing_fraction": 0.3587786259541985,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 47
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 45,
+            "allowed_gap": 13,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 57,
+            "missing_fraction": 0.5648854961832062,
+            "landmarks_below_visibility": {
+              "shoulder": 3,
+              "hip": 3,
+              "knee": 74
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 35,
+            "allowed_gap": 13,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+      "participant_group": "nihar-08",
+      "rep": 1,
+      "start": 0,
+      "bottom": 1.6,
+      "end": 2.917,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 87,
+        "no_pose_frames": 8,
+        "sides": {
+          "left": {
+            "usable_frames": 79,
+            "missing_fraction": 0.09195402298850575,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 8
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 29,
+            "missing_fraction": 0.6666666666666667,
+            "landmarks_below_visibility": {
+              "shoulder": 8,
+              "hip": 8,
+              "knee": 58
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 2,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 87,
+          "usable_frames": 79,
+          "missing_fraction": 0.09195402298850575,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.22969451546669006,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 17,
+          "descent_projection_change": 0.40528819301172114,
+          "recovery_projection_change": 0.405497236638515,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+      "participant_group": "nihar-08",
+      "rep": 2,
+      "start": 2.917,
+      "bottom": 4.234,
+      "end": 5.6005,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 81,
+        "no_pose_frames": 33,
+        "sides": {
+          "left": {
+            "usable_frames": 48,
+            "missing_fraction": 0.40740740740740744,
+            "landmarks_below_visibility": {
+              "shoulder": 33,
+              "hip": 33,
+              "knee": 33
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 16,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 17,
+            "missing_fraction": 0.7901234567901234,
+            "landmarks_below_visibility": {
+              "shoulder": 33,
+              "hip": 33,
+              "knee": 64
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 16,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+      "participant_group": "nihar-08",
+      "rep": 3,
+      "start": 5.6005,
+      "bottom": 6.967,
+      "end": 8.384,
+      "previous_result": "standard_reference",
+      "diagnostic": {
+        "raw_frames": 83,
+        "no_pose_frames": 10,
+        "sides": {
+          "left": {
+            "usable_frames": 73,
+            "missing_fraction": 0.12048192771084343,
+            "landmarks_below_visibility": {
+              "shoulder": 10,
+              "hip": 10,
+              "knee": 10
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 6,
+            "allowed_gap": 8,
+            "quality_blockers": []
+          },
+          "right": {
+            "usable_frames": 0,
+            "missing_fraction": 1.0,
+            "landmarks_below_visibility": {
+              "shoulder": 10,
+              "hip": 10,
+              "knee": 83
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": null,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "side_preparation": {
+          "frames": 83,
+          "usable_frames": 73,
+          "missing_fraction": 0.12048192771084343,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.19839641451835632,
+          "scale_normalized": true
+        },
+        "motion": {
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 13,
+          "descent_projection_change": 0.31662670263048864,
+          "recovery_projection_change": 0.31665181883839943,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+        },
+        "status": "quality_passed"
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+      "participant_group": "nihar-08",
+      "rep": 4,
+      "start": 8.384,
+      "bottom": 9.801,
+      "end": 11.1845,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 84,
+        "no_pose_frames": 13,
+        "sides": {
+          "left": {
+            "usable_frames": 71,
+            "missing_fraction": 0.15476190476190477,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 13
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 10,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 2,
+            "missing_fraction": 0.9761904761904762,
+            "landmarks_below_visibility": {
+              "shoulder": 13,
+              "hip": 13,
+              "knee": 82
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+      "participant_group": "nihar-08",
+      "rep": 5,
+      "start": 11.1845,
+      "bottom": 12.568,
+      "end": 13.800920061337422,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 79,
+        "no_pose_frames": 28,
+        "sides": {
+          "left": {
+            "usable_frames": 51,
+            "missing_fraction": 0.35443037974683544,
+            "landmarks_below_visibility": {
+              "shoulder": 28,
+              "hip": 28,
+              "knee": 28
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 10,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 25,
+            "missing_fraction": 0.6835443037974683,
+            "landmarks_below_visibility": {
+              "shoulder": 28,
+              "hip": 28,
+              "knee": 54
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 10,
+            "allowed_gap": 7,
+            "quality_blockers": [
+              "fewer_than_30_usable_frames",
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+      "participant_group": "nihar-09",
+      "rep": 1,
+      "start": 0,
+      "bottom": 2.0,
+      "end": 3.467,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 104,
+        "no_pose_frames": 40,
+        "sides": {
+          "left": {
+            "usable_frames": 64,
+            "missing_fraction": 0.3846153846153846,
+            "landmarks_below_visibility": {
+              "shoulder": 40,
+              "hip": 40,
+              "knee": 40
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 8,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 62,
+            "missing_fraction": 0.40384615384615385,
+            "landmarks_below_visibility": {
+              "shoulder": 40,
+              "hip": 40,
+              "knee": 42
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 10,
+            "allowed_gap": 10,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+      "participant_group": "nihar-09",
+      "rep": 2,
+      "start": 3.467,
+      "bottom": 4.934,
+      "end": 6.484,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 90,
+        "no_pose_frames": 46,
+        "sides": {
+          "left": {
+            "usable_frames": 44,
+            "missing_fraction": 0.5111111111111111,
+            "landmarks_below_visibility": {
+              "shoulder": 46,
+              "hip": 46,
+              "knee": 46
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 12,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          },
+          "right": {
+            "usable_frames": 42,
+            "missing_fraction": 0.5333333333333333,
+            "landmarks_below_visibility": {
+              "shoulder": 46,
+              "hip": 46,
+              "knee": 48
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 12,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "more_than_20_percent_missing",
+              "internal_gap_too_long"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+      "participant_group": "nihar-09",
+      "rep": 3,
+      "start": 6.484,
+      "bottom": 8.034,
+      "end": 9.4175,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 88,
+        "no_pose_frames": 43,
+        "sides": {
+          "left": {
+            "usable_frames": 45,
+            "missing_fraction": 0.48863636363636365,
+            "landmarks_below_visibility": {
+              "shoulder": 43,
+              "hip": 43,
+              "knee": 43
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 6,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 45,
+            "missing_fraction": 0.48863636363636365,
+            "landmarks_below_visibility": {
+              "shoulder": 43,
+              "hip": 43,
+              "knee": 43
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 6,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+      "participant_group": "nihar-09",
+      "rep": 4,
+      "start": 9.4175,
+      "bottom": 10.801,
+      "end": 12.317499999999999,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 87,
+        "no_pose_frames": 38,
+        "sides": {
+          "left": {
+            "usable_frames": 49,
+            "missing_fraction": 0.4367816091954023,
+            "landmarks_below_visibility": {
+              "shoulder": 38,
+              "hip": 38,
+              "knee": 38
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 49,
+            "missing_fraction": 0.4367816091954023,
+            "landmarks_below_visibility": {
+              "shoulder": 38,
+              "hip": 38,
+              "knee": 38
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 4,
+            "allowed_gap": 8,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+      "participant_group": "nihar-09",
+      "rep": 5,
+      "start": 12.317499999999999,
+      "bottom": 13.834,
+      "end": 15.36769117941196,
+      "previous_result": "not_evaluable",
+      "diagnostic": {
+        "raw_frames": 92,
+        "no_pose_frames": 45,
+        "sides": {
+          "left": {
+            "usable_frames": 47,
+            "missing_fraction": 0.48913043478260865,
+            "landmarks_below_visibility": {
+              "shoulder": 45,
+              "hip": 45,
+              "knee": 45
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          },
+          "right": {
+            "usable_frames": 47,
+            "missing_fraction": 0.48913043478260865,
+            "landmarks_below_visibility": {
+              "shoulder": 45,
+              "hip": 45,
+              "knee": 45
+            },
+            "out_of_frame_frames": 0,
+            "longest_good_frame_index_gap": 3,
+            "allowed_gap": 9,
+            "quality_blockers": [
+              "more_than_20_percent_missing"
+            ]
+          }
+        },
+        "status": "side_quality_rejected",
+        "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+      }
+    }
+  ]
+}

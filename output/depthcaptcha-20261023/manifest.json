@@ -1,0 +1,836 @@
+{
+  "source": "https://gitlab.com/openpowerlifting/depthcaptcha",
+  "commit": "43400e3439416cb9f96ee9383ca25c2baf510f35",
+  "counts": {
+    "bad": 13,
+    "borderline": 8,
+    "good": 20
+  },
+  "code_license": "AGPL-3.0-or-later; third-party source code not executed or incorporated",
+  "image_rights": "Original authors retain copyright; source states educational fair use, not an open image license",
+  "exact_or_pixel_duplicates": [],
+  "near_duplicate_candidates": [],
+  "near_duplicate_scope": "dHash candidates only, not verified shared identities or repetitions",
+  "rows": [
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0001.jpg",
+      "source_path": "images/bad/0001.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 78149,
+      "sha256": "1619009ed09c062b3bf88d8145617e400eb86d704d0d4380ce993b8074ea3d38",
+      "git_blob_sha1": "a561a89155ad840b0abd377c305e4f609bb08d69",
+      "decoded_pixel_sha256": "dd99a8f948ab1bdb590eea840f0e731a17d9e0b50af0bb60470fa133d12877be",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "cccccdcccdcfd6f3",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0002.jpg",
+      "source_path": "images/bad/0002.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 61820,
+      "sha256": "68262e75551b582b4d85d9932c351853b69981d207edf0175c6a02d8763c7d2c",
+      "git_blob_sha1": "b5021914fa5a22c4530d1cb19aac46d05ea7982a",
+      "decoded_pixel_sha256": "e55fe054f7e35aa5abfa13ae7d0c4b3a1ec440d2c97576bfa751ee780180d0d1",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "c871929cb1717949",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0003.jpg",
+      "source_path": "images/bad/0003.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 53581,
+      "sha256": "3ba1f5942a2ba33c4ab7f718169e59fca3105248ccdc93a76cb2f8a64a65c529",
+      "git_blob_sha1": "4c63e69c4ad1e2ec9ba23fda402e4966ec08ba70",
+      "decoded_pixel_sha256": "2dfa6bc46dc46b3c625e16a064304ce4b2e8b799da24edeb4ae61bfb93c1d1e5",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "6c6ce458f8e86861",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0004.jpg",
+      "source_path": "images/bad/0004.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 58387,
+      "sha256": "8b7e2fef55f14507bcbc12ac8a0490bf4de22b964b753bc547ec39d7ff05e24e",
+      "git_blob_sha1": "a1f1a62857d469aa0aa31d1f2fdcf14fbd77f2ed",
+      "decoded_pixel_sha256": "014fddb6f993a1aa4913571a5ace11ec3a52eedcffa8248b20f58b145127a7da",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "6c46ce4e4e4a6cce",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0005.jpg",
+      "source_path": "images/bad/0005.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 55290,
+      "sha256": "f11e366f247a75e2bfff584435973259de171860e9b2f412b00823ce2920a778",
+      "git_blob_sha1": "0de47759eb35d11046ea39cc595922cbbfd4ba77",
+      "decoded_pixel_sha256": "02cc6c397858f79b35c3a97d0a16a2660ffadfcc6d62460738b40d013e1c8b54",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "d2d2d6a6776bebf3",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0006.jpg",
+      "source_path": "images/bad/0006.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 69561,
+      "sha256": "3a275162323513ca15876df36bbbec768b81325e6c870fb4753aeb35ad379a3f",
+      "git_blob_sha1": "c12759c75c5dfcd3e57a2df8adf10667eb7a340a",
+      "decoded_pixel_sha256": "05dc7a9dc4ba20cd156f64ef11b688ef486cd89e2c72150d681cde8f1f9693cb",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "54948c8cd4e9c89c",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0007.jpg",
+      "source_path": "images/bad/0007.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 53376,
+      "sha256": "6cd6327e4d3aac2bbfc5d9720c7faa72a2a9dfaf9cd71e77b45bcad87aa0301d",
+      "git_blob_sha1": "9adc169a1e7d6ee16afe1d27dcc80ed4a7b87e38",
+      "decoded_pixel_sha256": "ca3e8a0b1b8cb7fb8b08cedafdec049cf1ea205d1b43483c7ea8c2788b581134",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "5859ca72727668d8",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0008.jpg",
+      "source_path": "images/bad/0008.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 63133,
+      "sha256": "338f890ac3175a48ac2cd556362c91202338d06eb98b76c196be2da054a6cf37",
+      "git_blob_sha1": "9b7925c414f8d020322e8c731f912669f27c4ec3",
+      "decoded_pixel_sha256": "3ad2de40633a8ea9d86d05f9fe67d2bbd8c454d24119db7760a6bdc2e1096c8d",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "848e9a8c8cb29393",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0009.jpg",
+      "source_path": "images/bad/0009.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 84645,
+      "sha256": "2339ac193dcc0544d9ffc2108b4777e3e8ae1009abd6e4ea6268de799ef588d8",
+      "git_blob_sha1": "b33bb1a13a31011eca7fbbbeea3191a767aa2a3e",
+      "decoded_pixel_sha256": "630acd80d1437bb7457c5635f3ebd8bb456a5cf99f575a99e5314c1bfcc7ac79",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "9233164ccc4d69e8",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0010.jpg",
+      "source_path": "images/bad/0010.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 49070,
+      "sha256": "ccf650ce5f538a80866f35078800d6c854836ea5a8a4aa15a9d6c32b044017e1",
+      "git_blob_sha1": "1f65a7be4d04c3cdb0ec707c1c300b74cb17fe93",
+      "decoded_pixel_sha256": "ca50b9674ae137f863b27d0a71c0384f55f4c753876242d1af6b298b5bb63082",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "9393bd999adbd399",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0011.jpg",
+      "source_path": "images/bad/0011.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 55248,
+      "sha256": "ce26e36af7f0d69a83b725a72659e6afc74de1a384ea77b5dd1a27a5c06fde3f",
+      "git_blob_sha1": "02944cbb915e0b80d7e79ff05b32e599d41c38e1",
+      "decoded_pixel_sha256": "70ab99b0ab860c4d88106419984f5dd41ec0d86e63e652b0888f385b47104f21",
+      "image_size": [
+        552,
+        369
+      ],
+      "dhash": "c4e2cecced6d9898",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0012.jpg",
+      "source_path": "images/bad/0012.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 41960,
+      "sha256": "b88127df74d0754e5fc0f00895a723d10f571ec4747aacaeff073a158a94f274",
+      "git_blob_sha1": "f409d98d7663a5e9fb748cd7cc417cb9f3295e4b",
+      "decoded_pixel_sha256": "7ec3c596a7c7e63286c273d06009bafde08c85365d050c79eb7b095753049d5f",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "8ac0968e0fc4c4cc",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/bad/0013.jpg",
+      "source_path": "images/bad/0013.jpg",
+      "source_label": "bad",
+      "binary_depth_reference": 0,
+      "bytes": 46218,
+      "sha256": "6da26367a8a2fe1a1c3c54bf9e53d02df3de847970e9b092355d0d3945b72043",
+      "git_blob_sha1": "ccfd4c582334ed8b3de04df864f3c4b9e2b1544d",
+      "decoded_pixel_sha256": "2e1cb6c62dfce20364eb770039d9d3d766518b30b940943ec2c5ecc1e1cbd46c",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "cbc0c4ea2624f4b6",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0001.jpg",
+      "source_path": "images/borderline/0001.jpg",
+      "source_label": "borderline",
+      "binary_depth_reference": null,
+      "bytes": 56911,
+      "sha256": "21517faf7c7c9e9202bd1d675aafb7ed594aa0960d6d5e630474643bfc7d6b52",
+      "git_blob_sha1": "0b5290d497d005e739cd57d7cf31f83d5f9fdda0",
+      "decoded_pixel_sha256": "66fa596f99c858ff2388d74b99da5ae9005ea55fba6aa92d029608b9b9498e12",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "ebe97272323a1933",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0002.jpg",
+      "source_path": "images/borderline/0002.jpg",
+      "source_label": "borderline",
+      "binary_depth_reference": null,
+      "bytes": 51912,
+      "sha256": "093a64291d162e5818ee3448e178c20026125aae9840b194e28b3edec87db63f",
+      "git_blob_sha1": "8c01031b201dd1dbe94ceb6957172f4fd674a4a8",
+      "decoded_pixel_sha256": "a9311bcf9ad2a0a329d4258091f1c93b2bd9e3304b43eb688d2c26bd3765f3ff",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "2e361e4e0c4363e3",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0003.jpg",
+      "source_path": "images/borderline/0003.jpg",
+      "source_label": "borderline",
+      "binary_depth_reference": null,
+      "bytes": 53513,
+      "sha256": "170ee760ffbea14f9621d973ea54712f9fdc818e24b867b8c12cd73416ae3740",
+      "git_blob_sha1": "e7865df741d9bef000627167de0a9f27ca063dec",
+      "decoded_pixel_sha256": "75cad3192ba7acd0e9098590d7d01f1f74f56eed0d5adfd8e0a0d1288892a2fe",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "f1f2f33193367474",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0004.jpg",
+      "source_path": "images/borderline/0004.jpg",
+      "source_label": "borderline",
+      "binary_depth_reference": null,
+      "bytes": 63942,
+      "sha256": "4bbafe36237b4c0ea6969aea8ccbc9537ae3f3af0c43fae440f9dbce3768e944",
+      "git_blob_sha1": "bf3ba2864897f03130a2b3ac219f1ea9a5a46d73",
+      "decoded_pixel_sha256": "41ab36a7bac4d5c97ab4f72693ec34da4ed33979c865e8849ff2395468f81374",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "706c6e464e6662f2",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0005.jpg",
+      "source_path": "images/borderline/0005.jpg",
+      "source_label": "borderline",
+      "binary_depth_reference": null,
+      "bytes": 44639,
+      "sha256": "d61c3b1ad53e77f66a55b0f5a21e7ecc067291aecaaa83d6cdc43ee1728b3368",
+      "git_blob_sha1": "2ecc7848cd6a77f7c5736676a7ed8b4b79c69dc3",
+      "decoded_pixel_sha256": "5c77f1ac3fcd7361a860ab12063d59c78cd3632b9cb72f38c3ac0ed80430ed88",
+      "image_size": [
+        465,
+        310
+      ],
+      "dhash": "a9a9898b8eaeac34",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0006.jpg",
+      "source_path": "images/borderline/0006.jpg",
+      "source_label": "borderline",
+      "binary_depth_reference": null,
+      "bytes": 68646,
+      "sha256": "9d5390e64a6e169feef0b04d8f7ae68224899580883e18acbd442b20f9340fd6",
+      "git_blob_sha1": "3423e9de2d280486131b6c2eb1811fc472e5c34d",
+      "decoded_pixel_sha256": "8f5690dc1b0901f33662fd0c8a70450937ea15e0ccad394c4127b7b503cf68c1",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "7272de4a8e44664e",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0007.jpg",
+      "source_path": "images/borderline/0007.jpg",
+      "source_label": "borderline",
+      "binary_depth_reference": null,
+      "bytes": 72392,
+      "sha256": "8d19eb7e7f9a6d8fb3fafeed7e03023f43286affa51a613e184e0bf68cdd2334",
+      "git_blob_sha1": "7d32063cceb0669b68319054817a404980115b28",
+      "decoded_pixel_sha256": "ce3fe50ed759cb8a3faed0527e47d1897998accb835de40f10908306ca069ed8",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "33694b0d4f46c6c7",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/borderline/0008.jpg",
+      "source_path": "images/borderline/0008.jpg",
+      "source_label": "borderline",
+      "binary_depth_reference": null,
+      "bytes": 73095,
+      "sha256": "52623a07eddeb75cde4a00efbf67d6e7e2ba3a8aea500b722cda7a74ac330210",
+      "git_blob_sha1": "db357226670707d71cfba0e21df0bbaf671564ac",
+      "decoded_pixel_sha256": "10afbe595069bab0276d613fc303f0362f1898e300e8098334f75b6c867295b5",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "63e7c6aa362aac3e",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0001.jpg",
+      "source_path": "images/good/0001.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 68282,
+      "sha256": "9e4a2c1694509e1548d49bfeda00109a61fc0f822602f3028cd361ce7a60834f",
+      "git_blob_sha1": "c99ca24860842ca1c24c25ba4484569935a5bf6f",
+      "decoded_pixel_sha256": "fe5e867a61f6f952859f3241751b24e61d425ec13d60c06d7e291f0261d5555d",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "b0d484cca4333bba",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0002.jpg",
+      "source_path": "images/good/0002.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 55369,
+      "sha256": "aabd5aa56850c8584d8005edc594d338d82bb80ecfbcf77131e054d841312be0",
+      "git_blob_sha1": "8411e67fc87456997ce5169f353aa020defa7f1c",
+      "decoded_pixel_sha256": "b3194ddb87434dc658e64320e7d922d11db6faebf2dcc4a04422cafab5b7d006",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "064cce0e0d3333a6",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0003.jpg",
+      "source_path": "images/good/0003.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 91540,
+      "sha256": "81d231c32b96a3c79a25ee9036f0f725071fd16d67499f4986586ffbe79768bc",
+      "git_blob_sha1": "a1c98512e5002822a5d9202068606e905b9ee935",
+      "decoded_pixel_sha256": "8aeb060539ec947db5c56e3b50f0b9759c2df2e788f6661d554e866ed7586003",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "6c504e484c5e5c36",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0004.jpg",
+      "source_path": "images/good/0004.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 43126,
+      "sha256": "3d57732b6980ebfdf43b7321943d903b4e30d9a227101dc937948c210287a70b",
+      "git_blob_sha1": "ef0452310c15c0a01019cfc036a026f4fdf1f9cb",
+      "decoded_pixel_sha256": "5318482d1ccf3c714a49ed7637fd81952b346b78d7bd249bc7c095bed31c0138",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "b4b2337432336606",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0005.jpg",
+      "source_path": "images/good/0005.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 5553,
+      "sha256": "2becc2ad1ad903870b4925ec452505c13e0e54a2463ea10c922301b07a41fd23",
+      "git_blob_sha1": "d6d8317bd9d8ebf454ec5bdfdb216bc51893eabf",
+      "decoded_pixel_sha256": "85b0e283a7b3198ef77b70a2cd7a8b36b1e232833e59bcd0829bd994f67c038f",
+      "image_size": [
+        275,
+        184
+      ],
+      "dhash": "8ececebc9aded6dc",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0006.jpg",
+      "source_path": "images/good/0006.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 63837,
+      "sha256": "a7a94be8944a1f51b588b4966805158274dcf05a9b936db4f443db3570ec7ac5",
+      "git_blob_sha1": "76ab33fa2f2fd6c635587c86c224d04acf5e58c9",
+      "decoded_pixel_sha256": "59b5a9ad6c1a5e5fdcb593bfc3a2c2c3d1e02b3fd7afaf56938cb2d84618297a",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "f0551d8d4d484475",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0007.jpg",
+      "source_path": "images/good/0007.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 71401,
+      "sha256": "2c3f0b466ffc59ee50b779c9cd4d377c57109121cede6f777c6e95ff80e4d57c",
+      "git_blob_sha1": "ab8a2fdef5f7c67cc16c2daeac7ad14363bfe12c",
+      "decoded_pixel_sha256": "78a61ccca65fd8ed3b93d9f91d7dc79d5f39239473b039216fc90d37084b7e54",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "b7a7264e5475e5d5",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0008.jpg",
+      "source_path": "images/good/0008.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 64370,
+      "sha256": "fb068373c3129cb7fc68550c755568e2f253f4e9e72ac0be6709bef1fefc3f82",
+      "git_blob_sha1": "1633febe0d5b469e849248d1a9f8399394c1938c",
+      "decoded_pixel_sha256": "7f652f551282495d8aa07cab9d9457bd594588997b5336f610eb9e40c6332a63",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "d0d696ee6c6d0546",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0009.jpg",
+      "source_path": "images/good/0009.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 63385,
+      "sha256": "75ef4da49d50e327f2bb6921382549ed7dbe15a54d09bcf7ff210034015145e0",
+      "git_blob_sha1": "fa79d76d0e88df64d04ebbb6a8dd4ff035722993",
+      "decoded_pixel_sha256": "711ce9f832a08dac02ccfdb57de19a7d0d70f756a3c5aae2d70f9cfb06797296",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "cac2c6dbd3c7cbcb",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0010.jpg",
+      "source_path": "images/good/0010.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 80185,
+      "sha256": "a64c7dfe3c73f39e52ff0b23bd0e8429e1e724a3d7324b017dce33c1fe3fac1e",
+      "git_blob_sha1": "7b97e6732f2a0845bd38db0876ce8221af62a620",
+      "decoded_pixel_sha256": "c0101b52d4f050ba7ad65198354d65b51c537d5b7f981f784f24ceb52654fe31",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "485b970e46c6aca8",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0011.jpg",
+      "source_path": "images/good/0011.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 42429,
+      "sha256": "9248c03eefaad535eec92371485e1e4434a8bbf009889526192a5538b6aeaba6",
+      "git_blob_sha1": "757fa75793404b0a0177f8e8dee0025ac931dbe7",
+      "decoded_pixel_sha256": "6992e17b7a62402d1e914f3f023d50b81754ddfcc486277bdcd93725dab646dd",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "7c5c16ccecb96149",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0012.jpg",
+      "source_path": "images/good/0012.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 32540,
+      "sha256": "f507c8ace4f59f9165513d1dea5041d717f9020ab76ab07898ec40401e2830fd",
+      "git_blob_sha1": "b5f90e8effb391b74487e477903d457a73641dbb",
+      "decoded_pixel_sha256": "baf11f91b7f5f644d4732706aa47840e01bb548b482b19cee3c45d8c200fe317",
+      "image_size": [
+        498,
+        332
+      ],
+      "dhash": "d30b8f0f2b3b771f",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0013.jpg",
+      "source_path": "images/good/0013.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 51673,
+      "sha256": "25de30c0f3c4405d73f322f81bd5796341fabaa3d58c01318eea9c28b99ad565",
+      "git_blob_sha1": "4ffb64fc9b9c24f6e543e6d43feda7e75a76918b",
+      "decoded_pixel_sha256": "f8fff926a89cf84724a6fb7104616f7d3e6b40b47340ead7f26f899982e645bd",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "cdcd94a16068e937",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0014.jpg",
+      "source_path": "images/good/0014.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 59944,
+      "sha256": "748c54c026db43ce134f01c1f3570f34a75743434e22259cf35151ca1374cb7c",
+      "git_blob_sha1": "254f54c312bdcb133516bcfc80bdc7427446e9dc",
+      "decoded_pixel_sha256": "c5774903f98e3a4c23543ffefc22e760865a5756485e0ce412c0f53ddd79e08c",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "1f0e4e9e0c0d2c3c",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0015.jpg",
+      "source_path": "images/good/0015.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 69080,
+      "sha256": "c3795118a252750582011315f41c395d55ae714857c9c58848f773092c3127b0",
+      "git_blob_sha1": "ff79b1e6d18e08865f74cd5d7b541b3b016bcdb9",
+      "decoded_pixel_sha256": "4938d1a800065fbf65c9fc18fb2ddd0afa91029bc5a9733f2f7cdb49003de6ca",
+      "image_size": [
+        551,
+        367
+      ],
+      "dhash": "594b0fde575b6260",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0016.jpg",
+      "source_path": "images/good/0016.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 48173,
+      "sha256": "095a5ae9da88ebee64d87c5087b9cde0a31b1a4141eceb72d7f1e1697d73a0e8",
+      "git_blob_sha1": "580fd3b3ecaa9e95458fd96ddae7ab6da1cc22fc",
+      "decoded_pixel_sha256": "d523dabdbb43a784d35b2b94feb688c177e8e8cf7f6d4ed0e439d77ff63f12b9",
+      "image_size": [
+        553,
+        367
+      ],
+      "dhash": "536273735bd93436",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0017.jpg",
+      "source_path": "images/good/0017.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 72358,
+      "sha256": "90ae8d08066f036e02da7ee7aee05e912a0e3e73482c7242cd1b3bbaceb59dc3",
+      "git_blob_sha1": "828143574a825ed2f05c73c06c05d7aed7433642",
+      "decoded_pixel_sha256": "8ec7697356ddbbe202bca064a52ccbc07c7817aa4b9f697c2e0f65dc1861f7de",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "3676664e8a8c46ce",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0018.jpg",
+      "source_path": "images/good/0018.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 76565,
+      "sha256": "1fa261d46ca8de7e994c9ca89c4fd46db464a8787d737079451fb60be26dc968",
+      "git_blob_sha1": "8e04b4f82c272f4c66f462b120cc28950ce37708",
+      "decoded_pixel_sha256": "fc685be1f9022a3f5d2e5e953baca3bbb1b92094c5e786ff05037ed86aec1627",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "d2d20616a7a5c6c6",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0019.jpg",
+      "source_path": "images/good/0019.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 72462,
+      "sha256": "a3723c5211ff401b6f5f0f6708905b3f02bbb6334eb498d80cab1fa10d731dca",
+      "git_blob_sha1": "badf44affd261fd7fe3eae7e605848599c17908f",
+      "decoded_pixel_sha256": "15dc00c52acb2d63bcd0b6e69a93742fbe34c942428f20c9ba0fa6220b4fda97",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "736b470f8fcec6c6",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    },
+    {
+      "file": "data/datasets/depthcaptcha-20261023/repository/images/good/0020.jpg",
+      "source_path": "images/good/0020.jpg",
+      "source_label": "good",
+      "binary_depth_reference": 1,
+      "bytes": 46105,
+      "sha256": "ca2d5a310bc71a6d813b9c59fbab1379b05d4b482ef8c426eaaf677f1b1adcfc",
+      "git_blob_sha1": "19ff524f299dce1447243c3afb7e1756272e7751",
+      "decoded_pixel_sha256": "48a66c2313c9c75c7f00af1c0fa952c129a2ccdae70723c7daf07eca1a7c9035",
+      "image_size": [
+        600,
+        400
+      ],
+      "dhash": "bcad971b9d9d71e5",
+      "athlete_id": null,
+      "repetition_id": null,
+      "independent_review_validated": false,
+      "training_approved": false,
+      "temporal_model_eligible": false
+    }
+  ]
+}

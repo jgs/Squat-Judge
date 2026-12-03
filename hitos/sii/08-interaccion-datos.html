@@ -1,0 +1,130 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de modalidades, estados y datos</title><style>*{box-sizing:border-box}body{font:17px/1.7 system-ui,sans-serif;max-width:1080px;margin:auto;padding:36px 28px;color:#24343e;background:#f5f5f2}main{background:white;border:1px solid #d4dbdc;border-radius:7px;padding:32px}h1{font-size:34px;line-height:1.25}h2{font-size:24px;border-top:1px solid #d4dbdc;margin-top:32px;padding-top:20px}h3{font-size:20px}a{color:#28536b}pre{background:#eef2f3;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:14px/1.6 ui-monospace,monospace}p code,td code,li code{background:#eef2f3;padding:2px 4px}table{width:100%;border-collapse:collapse;font-size:14px;display:block;overflow:auto}th,td{padding:12px;border:1px solid #d4dbdc;vertical-align:top;text-align:left}th{background:#edf1f2}footer{font-size:14px;margin-top:25px}@media(max-width:600px){body{padding:15px}main{padding:20px}h1{font-size:28px}}@media print{body{padding:0;background:white;max-width:none;font-size:11px}main{border:0;padding:0}h1{font-size:24px}h2{font-size:18px;break-after:avoid}p,li{orphans:3;widows:3}table{display:table;overflow:visible;font-size:10px}tr{break-inside:avoid}pre{break-inside:avoid}nav,footer{display:none}a{color:inherit}}</style></head><body><nav><a href="index.html">← Dossier de hitos</a></nav><main><h1>Política de modalidades, estados y datos</h1>
+<p>Versión 2 · Describe la implementación actual, no una garantía de exactitud ni seguridad deportiva.</p>
+<h2>Modalidades: objetivo compartido y política de conflicto</h2>
+<table>
+<thead>
+<tr>
+<th>Fuente / salida</th>
+<th>Función real</th>
+<th>Estado compartido</th>
+<th>Si falta o falla</th>
+<th>Qué no se deduce</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Vídeo lateral y selección de textura</td>
+<td>Proponer trayectoria con OpenCV y permitir inspección</td>
+<td>Token privado, fotograma, puntos e intervalos del vídeo</td>
+<td>Parar si hay pérdida/ambigüedad; permitir corrección y marcas manuales</td>
+<td>La correlación no identifica semánticamente una barra</td>
+</tr>
+<tr>
+<td>Ratón, táctil y teclado</td>
+<td>Marcar, corregir, navegar y confirmar</td>
+<td>Mismo borrador React</td>
+<td>Campos numéricos y flechas como alternativa al clic</td>
+<td>Una coordenada elegida no verifica su exactitud</td>
+</tr>
+<tr>
+<td>Texto o reconocimiento local de voz</td>
+<td>Interpretar gramática limitada y preparar una acción revisable</td>
+<td>Sesión y vídeo actuales; borrador, fotograma u objetivo/percepción</td>
+<td>Mantener texto, rechazar contexto/índice inválido y conservar instrucción</td>
+<td>No guarda, no certifica puntos y no infiere dolor, esfuerzo o validez</td>
+</tr>
+<tr>
+<td>Percepción declarada respecto al objetivo</td>
+<td>Aportar información subjetiva a la comparación de ritmo</td>
+<td>Objetivo y percepción del borrador del vídeo</td>
+<td>Si no se indica, comparar tiempos sin inventar percepción</td>
+<td>No se mide esfuerzo a partir de esa categoría</td>
+</tr>
+<tr>
+<td>Tiempos de fases</td>
+<td>Duraciones calculadas con marcas originales del vídeo</td>
+<td>Puntos fiables, intervalos coherentes y tiempo confirmado</td>
+<td>Bloquear si falta tiempo/validez; pedir corrección</td>
+<td>No separa una pausa que no se ha marcado</td>
+</tr>
+<tr>
+<td>Texto y voz local de salida</td>
+<td>Comunicar comparación, error o resultado</td>
+<td>Mismo mensaje revisable</td>
+<td>Mantener texto cuando falta voz local</td>
+<td>La disponibilidad de una API no prueba calidad acústica</td>
+</tr>
+<tr>
+<td>Preferencias y guía</td>
+<td>Adaptar presentación y sugerir primer paso pendiente</td>
+<td>Tres preferencias explícitas y estado del borrador</td>
+<td>Usar memoria si falla almacenamiento; siempre permitir vista sin guía</td>
+<td>No clasifica experiencia, emoción o capacidades de la persona</td>
+</tr>
+</tbody></table>
+<p>La voz y el texto son <strong>entradas alternativas</strong> al mismo parser; por sí solas no constituyen fusión de información. La integración con visión consiste en que las órdenes actúan sobre el mismo contexto del vídeo. La comparación de ritmo combina tardíamente la duración visual con objetivo y percepción declarados. El diagrama de fusión refleja estas dos relaciones distintas.</p>
+<p>Regla actual: media de duración de subida frente a objetivo positivo; margen ±20 %. Sin percepción, se invita a añadirla. Con discrepancia, se muestran ambas fuentes y se sugiere revisar extremos y tiempo original. No se sobrescribe una medida para acomodarla a la percepción. La regla no modifica carga/descanso y no está validada como evaluación de fatiga.</p>
+<h2>Estados e invalidaciones</h2>
+<p>El diagrama de estados representa el flujo conceptual del borrador, no un enum único almacenado en el servidor. Se deriva de <code>video</code>, <code>points</code>, <code>intervals</code>, <code>analysis</code>, <code>dirty</code> y <code>reviewed</code>.</p>
+<ul>
+<li>Cargar/seleccionar fotograma no confirma puntos. Una imagen pendiente de carga bloquea su marcación.</li>
+<li>Pedir seguimiento solo crea propuestas. Incorporarlas requiere confirmación y conserva anotaciones previas, incluso oclusiones.</li>
+<li>Modificar anotaciones guardadas del borrador, referencia o fases invalida cálculo y revisión previos.</li>
+<li>Cambiar el objetivo/percepción del ritmo no cambia los puntos ni la medición de velocidad.</li>
+<li>Confirmar la revisión vuelve al formulario con una medición preparada; guardar la serie es otra acción.</li>
+<li>El resultado de una serie futura se enlaza antes de recalibrar, conservando la predicción previa.</li>
+<li>Navegar entre secciones conserva el borrador. Recargar pierde lo no guardado. Liberar/cambiar vídeo vacía su espacio de trabajo. Un lector que quede en el servidor tras una recarga puede mantenerse hasta su caducidad, no se afirma borrado inmediato.</li>
+</ul>
+<h2>Fronteras de datos y conservación</h2>
+<table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Ubicación / duración real</th>
+<th>Exportación y límites</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Preferencias de lectura</td>
+<td>Almacenamiento del navegador: texto grande, contraste, guía</td>
+<td>No contiene vídeo, historial ni percepción; se recuerda hasta cambiar/borrar datos del navegador</td>
+</tr>
+<tr>
+<td>Borrador, puntos no guardados, objetivo y percepción</td>
+<td>Memoria de la página, por sesión/modo y vídeo</td>
+<td>No sobrevive a recarga; objetivo/percepción no se guardan en el JSON</td>
+</tr>
+<tr>
+<td>Vídeo de trabajo de análisis</td>
+<td>Archivo temporal del servidor; token por navegador/modo; caduca tras 30 minutos sin peticiones de vídeo, con barrido periódico</td>
+<td>Se libera por acción/flujo normal o caducidad; un cierre abrupto puede dejar restos temporales</td>
+</tr>
+<tr>
+<td>Historial</td>
+<td>JSON local real/demo en la carpeta de datos configurada</td>
+<td>Incluye perfil, series, decisiones y evidencia guardada; no hay cifrado o autenticación de aplicación</td>
+</tr>
+<tr>
+<td>Vídeo conservado voluntariamente</td>
+<td>Archivo local enlazado por huella a la serie</td>
+<td>No va dentro del JSON exportado. No borrarlo sin comprobar qué serie lo referencia</td>
+</tr>
+<tr>
+<td>Clip de profundidad opcional</td>
+<td>Trabajo temporal en <code>data/runtime/depth-jobs</code>, procesado localmente</td>
+<td>Se elimina al terminar normalmente. Revisar restos tras fallos o cierres forzados</td>
+</tr>
+<tr>
+<td>Exportación</td>
+<td>Descarga JSON local del modo elegido</td>
+<td>Puede contener datos personales. Revisar/seudonimizar antes de compartir; «local» no significa «anónimo»</td>
+</tr>
+<tr>
+<td>Informe S12</td>
+<td>Carpeta nueva de prueba con manifest, vídeo, informe y exportación sintéticos</td>
+<td>No usarlo como prueba de usuarios ni precisión en atletas</td>
+</tr>
+</tbody></table>
+<p>El servidor está previsto para localhost y un solo usuario local. La cookie de espacio de trabajo separa vídeos temporales; no es un sistema de autenticación. No se han habilitado servicios externos para procesar estos vídeos o reconocer voz remotamente. No se suben datos por el mero hecho de exportar un JSON: compartirlo posteriormente es otra acción.</p>
+<h2>Verificación de accesibilidad pendiente</h2>
+<p>La implementación aporta etiquetas, foco visible, enlace de salto, teclado, texto mayor, contraste y preferencia de movimiento reducido. Falta registrar resultados de zoom/reflujo, orden de foco en móvil, lector de pantalla, contraste medido y uso real sin audio. No hay una certificación WCAG ni se afirma que todo usuario pueda completar la tarea.</p>
+</main><footer>Fuente editable: <a href="08-interaccion-datos.md">08-interaccion-datos.md</a> · Versión documental del 22/10/2026</footer></body></html>

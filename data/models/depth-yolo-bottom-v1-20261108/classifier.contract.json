@@ -1,0 +1,24 @@
+{
+  "architecture": "logistic_yolo_bottom_v1",
+  "features": "yolo_median5_pixel_geometry_mirror_invariant_v1",
+  "pose_sha256": "c6fa93dd1ee4a2c18c900a45c1d864a1c6f7aba75d84f91648a30b7fb641d212",
+  "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+  "threshold": 0.6,
+  "lower_threshold": 0.2,
+  "task": "REHAB26 standard versus explicitly shallow at observed bottom, not IPF certification",
+  "train_people": [
+    "Honza",
+    "Mima",
+    "Petra"
+  ],
+  "validation_people": [
+    "Terka"
+  ],
+  "test_people": [
+    "Vasil"
+  ],
+  "experimental": true,
+  "competition_valid": null,
+  "training_rows": 108,
+  "selection": "validation only; see output/yolo-profundidad-20261108/seleccion.json"
+}

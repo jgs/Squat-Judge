@@ -1,0 +1,2547 @@
+{
+  "protocol": "paired_pose_cpu_v1",
+  "date": "2026-11-08",
+  "sample_hz": 10,
+  "inputs": "Same decoded upright JPEG75 images; maximum side 640; no upscaling.",
+  "source_reference_sha256": "817e3141a14926eb7113e6ceda99d1ab5acf3c84eccb1853881a777bbc548383",
+  "scope": "Seen development intervals, not independent subjects or annotated keypoint accuracy.",
+  "cases": [
+    {
+      "case_id": "Caso 08",
+      "source": "data/datasets/athlete-tests-20261023/rishic3/data/mikeSquat.MOV",
+      "source_sha256": "6f133258ebb1b626893d2e1ea08ac99fcd82fbd070ef7247f33a4d4718fd6777",
+      "identity_group": "rishic3-identity-unverified",
+      "reviewer_label": "sufficient",
+      "start": 0.148,
+      "end": 3.762,
+      "reference_side": "right",
+      "reference_bottom": 1.3683333333333334,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-000.jpg",
+          "seconds": 0.148,
+          "width": 341,
+          "height": 640,
+          "sha256": "9589705a44c00d974f8edc52e6d3f3451851fb952a2c7c332f1e66ff053937f1"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-001.jpg",
+          "seconds": 0.248,
+          "width": 341,
+          "height": 640,
+          "sha256": "897c386c63cf000f224aceeb9134c81fb68017177d1a1f8c9a0020f091239069"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-002.jpg",
+          "seconds": 0.348,
+          "width": 341,
+          "height": 640,
+          "sha256": "0ce4ae3f0f503e57d851e9521c8e5c2355078809393f6463c6fbd19da2723ed7"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-003.jpg",
+          "seconds": 0.44800000000000006,
+          "width": 341,
+          "height": 640,
+          "sha256": "d1a48eac1d6fdbf8b384f7103e4815b2e6d5bd2c1b361ed63c663b96b5a866e3"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-004.jpg",
+          "seconds": 0.548,
+          "width": 341,
+          "height": 640,
+          "sha256": "a4613258301aa1e764603006676b75fbab55759784e606782f4ce65b3ce28555"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-005.jpg",
+          "seconds": 0.648,
+          "width": 341,
+          "height": 640,
+          "sha256": "fc6747e857d6191c82168ae0080bea151e5101984f287c9c11c57f170c0fc2f0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-006.jpg",
+          "seconds": 0.7480000000000001,
+          "width": 341,
+          "height": 640,
+          "sha256": "441071108c1b18b533780af590bbe550ebccc1076d8d59ad31484d4baf2e60c5"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-007.jpg",
+          "seconds": 0.8480000000000001,
+          "width": 341,
+          "height": 640,
+          "sha256": "286cf776ece23094fd944df1808648b0958b0dd4ba3f65bb478c7f5772bd2389"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-008.jpg",
+          "seconds": 0.9480000000000001,
+          "width": 341,
+          "height": 640,
+          "sha256": "985122f5f8e7743637928988d6532191bffb06597fa6ac2126973c5e8173080a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-009.jpg",
+          "seconds": 1.048,
+          "width": 341,
+          "height": 640,
+          "sha256": "5d5897e32101aaca868971bee5024a355faeb607c64d7e3e5ab8588a050be9d6"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-010.jpg",
+          "seconds": 1.148,
+          "width": 341,
+          "height": 640,
+          "sha256": "064f86caaa30593dbc8396cea3e24a70977cd4cb6fb550d0494bc7efd6ea59c8"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-011.jpg",
+          "seconds": 1.248,
+          "width": 341,
+          "height": 640,
+          "sha256": "2ef6aa24a2e413523ece4a39eb34ccd9538d63e78dc1bc8e228801c05e2cbe63"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-012.jpg",
+          "seconds": 1.348,
+          "width": 341,
+          "height": 640,
+          "sha256": "12fbaa85ee6c7959e82ee278679077a6e0d1e47ae50d29618b71803325917a6f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-013.jpg",
+          "seconds": 1.448,
+          "width": 341,
+          "height": 640,
+          "sha256": "93524ee93e0096074a96f2fa285187298422ce6d806b67e298e827bf06a656d0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-014.jpg",
+          "seconds": 1.548,
+          "width": 341,
+          "height": 640,
+          "sha256": "c646ec8b1ba333075c1de322c5d75471d4ca76d62d7b12814c50b21c422482fa"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-015.jpg",
+          "seconds": 1.648,
+          "width": 341,
+          "height": 640,
+          "sha256": "6f54138f76664b85470424649b235cb01860a698eb0148b4f91b84b1a8ad89ef"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-016.jpg",
+          "seconds": 1.748,
+          "width": 341,
+          "height": 640,
+          "sha256": "42cb2accc0f9ce42bf56097848b5cb8dbadebd7a45f4a4498403a7cc60ef928b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-017.jpg",
+          "seconds": 1.848,
+          "width": 341,
+          "height": 640,
+          "sha256": "7c7326afda6cf8a9bf5c6f63230089e5d1f02bc85b97283bef0f3e7b6d57692a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-018.jpg",
+          "seconds": 1.948,
+          "width": 341,
+          "height": 640,
+          "sha256": "2e547dd260fa1a93a67434deb7b5bc0b53a8cf5ef8997edc476e23753bae4586"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-019.jpg",
+          "seconds": 2.048,
+          "width": 341,
+          "height": 640,
+          "sha256": "8758155f308bd8ce07a358925e41d267f4f95f866c9d9614d97e253d50f160ae"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-020.jpg",
+          "seconds": 2.148,
+          "width": 341,
+          "height": 640,
+          "sha256": "4ca44feb63a1d519e854f56618c858ec1da9ab87b6bc0bb33eeec70b16e05f35"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-021.jpg",
+          "seconds": 2.248,
+          "width": 341,
+          "height": 640,
+          "sha256": "363ff3fd6d6b540f78e59732706c71cb90555d0111c294347d8403e3fff73859"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-022.jpg",
+          "seconds": 2.3480000000000003,
+          "width": 341,
+          "height": 640,
+          "sha256": "b58a7fef80287562c8c6a6a54caa296d364b44e92d324c80e3e6e9683814a831"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-023.jpg",
+          "seconds": 2.4480000000000004,
+          "width": 341,
+          "height": 640,
+          "sha256": "7e22637b267edb6852333e4dd94085a9b6167ca9b9ccd185c218e1a7c2d94343"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-024.jpg",
+          "seconds": 2.5480000000000005,
+          "width": 341,
+          "height": 640,
+          "sha256": "824f8b175c791792e62c56969b8ea41da35108fdb50c0a40398c050073a2a3b0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-025.jpg",
+          "seconds": 2.648,
+          "width": 341,
+          "height": 640,
+          "sha256": "6cb5bf95af60a4bbab0faffa5ee49ddad077538b3502a706dcb3b1d9fb3eaca9"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-026.jpg",
+          "seconds": 2.748,
+          "width": 341,
+          "height": 640,
+          "sha256": "b61981d84f868cf57bfb40595681dc8e0a657fc3bbfc73bcb6265c95dfb3b314"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-027.jpg",
+          "seconds": 2.8480000000000003,
+          "width": 341,
+          "height": 640,
+          "sha256": "72ada602540946672699a08cbe4eb5786bf652eac8b4255325dfc18bfac3c2ac"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-028.jpg",
+          "seconds": 2.9480000000000004,
+          "width": 341,
+          "height": 640,
+          "sha256": "e65853d60231bd64b0d9b8ff9ff5276e4d9cf90b7f1509d73c81f0a5682394ee"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-029.jpg",
+          "seconds": 3.0480000000000005,
+          "width": 341,
+          "height": 640,
+          "sha256": "1be9e75b613dcbf4e227ebc6dde2f05c6cc8ef2d8cffb41d81f4712f6ee1db1b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-030.jpg",
+          "seconds": 3.148,
+          "width": 341,
+          "height": 640,
+          "sha256": "c5166fe89384692387d4893b5c6d96f0afe00bf3b71d803578cabcc01f0661e5"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-031.jpg",
+          "seconds": 3.248,
+          "width": 341,
+          "height": 640,
+          "sha256": "ed3be62adf55704fed5818d032e9ee4a76e29e428ca30bed852455e7842d9793"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-032.jpg",
+          "seconds": 3.3480000000000003,
+          "width": 341,
+          "height": 640,
+          "sha256": "06dc4e3d495dbe18cf074b024460dee8e558728cf39b0c3c916d47951eacf44b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-033.jpg",
+          "seconds": 3.4480000000000004,
+          "width": 341,
+          "height": 640,
+          "sha256": "a03543058e5a510a72f4be0f32f3a5d243de876257d5a4a0264b595bcbcbe17c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-034.jpg",
+          "seconds": 3.5480000000000005,
+          "width": 341,
+          "height": 640,
+          "sha256": "20b12f9065cc91ee56a695206f7be672dae5f113e244457b5bbc68a670b31859"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\00-035.jpg",
+          "seconds": 3.648,
+          "width": 341,
+          "height": 640,
+          "sha256": "e9410d4f94198abfcb3d69ac51600203e5b3d417a14aaf447f61f433beae44d8"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 11",
+      "source": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedlowangle1.mov",
+      "source_sha256": "5113578edcec6407391f1247d7166a7f2c817cb60be36d7fac369a10b1fe2db9",
+      "identity_group": "rishic3-identity-unverified",
+      "reviewer_label": "sufficient",
+      "start": 0,
+      "end": 1.86,
+      "reference_side": "left",
+      "reference_bottom": 1.7666666666666668,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-000.jpg",
+          "seconds": 0.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "f0be6aab44e8fbc19128b3a25db5b2a3d3c5de1fd2379478ffbe1580ae4f9395"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-001.jpg",
+          "seconds": 0.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "df6fa2727950034a819d4bd56e4f47874340a91a37edc546aadd9704c8410680"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-002.jpg",
+          "seconds": 0.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "ae2be2e85cd4d7affa7c640bad82c4f768cdbf0906402571084a12f5a9929b1b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-003.jpg",
+          "seconds": 0.30000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "e3422af3079d7321a86fc09d6323e13d4bf4862e63d64df54b8d2a5b73ae1ff0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-004.jpg",
+          "seconds": 0.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "9e26311a769c855a1d24c008ffe9da7e70c3a7d8b7fdffeba2c48f7baf744603"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-005.jpg",
+          "seconds": 0.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "081c5291a6589bd2db0038df2eb0d648d2a73c3112d425b947fc7dee3c5d69ff"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-006.jpg",
+          "seconds": 0.6000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "6aa71820875af7bda128c80be2bf8ab076f0b16ccfcd7617f0d8eb2fa91b07f8"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-007.jpg",
+          "seconds": 0.7000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "f6c904e7df409312dffdb0448cd55303dacc9aac55d692f81b9d69ab259627fb"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-008.jpg",
+          "seconds": 0.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "1bc364239cd90089237f900f73b4cfbe3b88eed1728062d6b9b6caa2d94fc21c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-009.jpg",
+          "seconds": 0.9,
+          "width": 360,
+          "height": 640,
+          "sha256": "7b2a84dbeca2b2871ecc78e031d6c81c754199c8aa291265d67218ae6ba930a5"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-010.jpg",
+          "seconds": 1.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "520c0945b1cd954db0a4a4505d18cafef94d4403a9928fa53b5304755f3b5a40"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-011.jpg",
+          "seconds": 1.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "8550c3dfefe31407808d6ac82aa77bfd87e8d8d0adc01e2a793823750063ae55"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-012.jpg",
+          "seconds": 1.2000000000000002,
+          "width": 360,
+          "height": 640,
+          "sha256": "e1709ccd8d99b1bcba9966c09d8ff0f61b426246fe486d69dc6e092ef293f86f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-013.jpg",
+          "seconds": 1.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "7e9028ff29cb35722c425dbe5e7d3ff896fe8fb275af6d7f961130f35e69fce7"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-014.jpg",
+          "seconds": 1.4000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "8d4869304bd841f1ce0feb96e52f79b0bc837814033f7b2464d29cb38cc141cf"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-015.jpg",
+          "seconds": 1.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "e1c09ebc0ddf0b28a2cb54904e9cd97a8d6c5b4ebfc8d716a66d8a1bd16834bd"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-016.jpg",
+          "seconds": 1.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "541aa0a8eeb15d18fc9083f82596d2ec09fee6b8f0a5716c633efe79fd297808"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-017.jpg",
+          "seconds": 1.7000000000000002,
+          "width": 360,
+          "height": 640,
+          "sha256": "566f4ee62675f7571fbf8a9a0765107d3886ef3c1540016e10110e1689517cf5"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\01-018.jpg",
+          "seconds": 1.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "abf73a93dd82e16634e08bc119739dcf524701fefe0593d6024250cf5aa79481"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 09",
+      "source": "data/datasets/athlete-tests-20261023/03y/input_data/squat2_side.mp4",
+      "source_sha256": "ce77f0c72f67748bd1510f8fda78daf915f9f9470527e03d03cc0b34c0716952",
+      "identity_group": "03y-identity-unverified",
+      "reviewer_label": "sufficient",
+      "start": 0,
+      "end": 3.983,
+      "reference_side": "left",
+      "reference_bottom": 2.5833333333333335,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-000.jpg",
+          "seconds": 0.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "53b0766a1c27f556e878727b7885194a5e0ff368eaedb5318646426fb8304f9d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-001.jpg",
+          "seconds": 0.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "c50812f78a120a9641a91d065a26444a8f45d7215affb521ba79fac9afa47cee"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-002.jpg",
+          "seconds": 0.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "587d095ef42dc7d6afc9a56fee68b1d35754bc8f35ac3a0a42937f4e16940d53"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-003.jpg",
+          "seconds": 0.30000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "d1c561f0a05de97ab13be81da1d4699c2379977d42d18847a2ae747a2c86660d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-004.jpg",
+          "seconds": 0.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "ba5d364b5a7beef52f9630a306956e70faaf02e8696cf59de71229af6619edab"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-005.jpg",
+          "seconds": 0.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "9c06579e3a98074c9e712db8fca4d1e844aaa3689202fc8337ea0100714e5d24"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-006.jpg",
+          "seconds": 0.6000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "f34185dd0c049f3aa5bcd4d4af60cbd612ff0743c3dfd4c87d4d91f67346c83a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-007.jpg",
+          "seconds": 0.7000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "cb7be20935ab77c6442a478ef0f56649ac631e71b8016a19af54a134418998bb"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-008.jpg",
+          "seconds": 0.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "f05bb6b316b5c74eff19809ba0194ee3a1f091e8b161ff5681d3302c93231ffe"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-009.jpg",
+          "seconds": 0.9,
+          "width": 360,
+          "height": 640,
+          "sha256": "b3336b3cdaa3d12264a239f89f57568e8c55e7467284ed83cec4f3b09d7d7fcd"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-010.jpg",
+          "seconds": 1.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "e1365e17b0299842ae9a8c25c688132af206a52c74c188674e06e6392014c802"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-011.jpg",
+          "seconds": 1.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "0ef47d29acc492ff5c68cb67468c314c822618cf6712e03b0c4174f71b4e6f07"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-012.jpg",
+          "seconds": 1.2000000000000002,
+          "width": 360,
+          "height": 640,
+          "sha256": "33b2c6ac1810b5b58ed81c3f9813d8053e6706305313cc72f85c6d48868e6ed3"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-013.jpg",
+          "seconds": 1.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "1a12c78909e7b9a71797406d5e548c7ae02b3c291a6e9ee87404bddb1d4766b1"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-014.jpg",
+          "seconds": 1.4000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "d187f5522f9320bdc412a34874d107ed12bd85dd170f863a76183a76a6e0130a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-015.jpg",
+          "seconds": 1.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "9d3ae2123559ed5a2e4f626b0e455256422883fe70fc5ee0650f80801712c07d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-016.jpg",
+          "seconds": 1.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "bf61ff9b0799e82af94c24f8a1c68c0dce6e0af4772596bff463bd1eb891cab7"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-017.jpg",
+          "seconds": 1.7000000000000002,
+          "width": 360,
+          "height": 640,
+          "sha256": "fb0abc4236f4a94213f200cb303380052c30d7976caa91d078b098561090d154"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-018.jpg",
+          "seconds": 1.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "95ea3b855b5f848790ccec624f9043c6ad74bba0167b403cae4e6a6df532a400"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-019.jpg",
+          "seconds": 1.9000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "90ca54b615b8c69b35706d177bd6401784c5148a3c4d537204c7e5ffa5acc0cf"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-020.jpg",
+          "seconds": 2.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "a92d4cad1396cc021d5a32d95dff7c1e5de5095515427b0c4a5502a1a3ac963d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-021.jpg",
+          "seconds": 2.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "7289bc4a6f201f879af3bf598aea74dbf030cfe16107e70f43340fc097453e52"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-022.jpg",
+          "seconds": 2.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "c8255b739fdb47f893d5d42d87e8e7c8b87d4607688eaa6a417cfc1e3604c47f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-023.jpg",
+          "seconds": 2.3000000000000003,
+          "width": 360,
+          "height": 640,
+          "sha256": "471adc1919a26e852fa7842e21914c2a31decbf79b5699fa7e0b2f1e9aee8791"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-024.jpg",
+          "seconds": 2.4000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "9a4066d604fa00c3d2149f6f84571a9b323b8978a867f050df34d7b644be0dd4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-025.jpg",
+          "seconds": 2.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "e31e30246514c62a41b38551a9658191a62cf06229f1e556c8aec28ed76d18b5"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-026.jpg",
+          "seconds": 2.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "23a37dbf7b57487206b6e67ebee80f1e52e842354a8e6cbf50a1fadfcce12a64"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-027.jpg",
+          "seconds": 2.7,
+          "width": 360,
+          "height": 640,
+          "sha256": "f5e7b18db3394fe42b7e089ffc5c795395ef5c5b8ca0a464ed37591ee01950cd"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-028.jpg",
+          "seconds": 2.8000000000000003,
+          "width": 360,
+          "height": 640,
+          "sha256": "ec510ce8095033cd86d77fea574b73253dc9de0c11e38c545d89fa3d6d8ac7da"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-029.jpg",
+          "seconds": 2.9000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "596b508e411559ec8473fc42aeaaec06900dafb3f0d14a562f6acf3d9668b97f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-030.jpg",
+          "seconds": 3.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "94ce8c60524dce88cc6af5edd44c0f61df95f3dbddd341429f3033205de47211"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-031.jpg",
+          "seconds": 3.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "cafc484f9b546b63583d36f7db53a1241bbd6513dd749af6ad5fc2abefbe319a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-032.jpg",
+          "seconds": 3.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "2ace866f1dcf87169533b8cd5a0c06613566066da17dfff0ec3935e6036c0bb1"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-033.jpg",
+          "seconds": 3.3000000000000003,
+          "width": 360,
+          "height": 640,
+          "sha256": "e490881a4f92a14761c56f9affad6891286d861338502da6b582a0018cea3744"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-034.jpg",
+          "seconds": 3.4000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "4be3dacce1513fc7ad96aa75b6bd0896cda22a6c9aee7d99c2d261340b7b2c73"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-035.jpg",
+          "seconds": 3.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "701f5d801ab33c10662b845a122dd2abed1cfb6b87c16cf8ce199d582783d7d4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-036.jpg",
+          "seconds": 3.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "ffa5dd43fc3e9d1915b7e518e2e9971f86512fc65af4a2df8f9de56675310914"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-037.jpg",
+          "seconds": 3.7,
+          "width": 360,
+          "height": 640,
+          "sha256": "bb8bcffdc39bce10d2c8e4a6ba452626b3c7f0ddb8e28e745cff99b36c3e2f42"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-038.jpg",
+          "seconds": 3.8000000000000003,
+          "width": 360,
+          "height": 640,
+          "sha256": "7e5d11af51aab0360dcb942b9120dc79c5a6d3ffa006ecb9fafb60c46868d185"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\02-039.jpg",
+          "seconds": 3.9000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "18bccac8532b54e677e3b1f294b736c82093dabf8b9b26b36c2ad074671af3b0"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 01",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+      "source_sha256": "c278d89e8ea5cd5d41cbf6cf4d22c96a9a34e40688a7da532db25848483d293d",
+      "identity_group": "nihar-15",
+      "reviewer_label": "insufficient",
+      "start": 5.45,
+      "end": 7.633,
+      "reference_side": "left",
+      "reference_bottom": 6.633333333333333,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-000.jpg",
+          "seconds": 5.45,
+          "width": 640,
+          "height": 361,
+          "sha256": "db715581d1ff6ef65eee044e29535fd0087496d6e08da3b2f99a5a12f6022a83"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-001.jpg",
+          "seconds": 5.55,
+          "width": 640,
+          "height": 361,
+          "sha256": "3b966483feb6b3e08991ccd2563ef7e7cc3087bd73986d361e64b11c1a11f94e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-002.jpg",
+          "seconds": 5.6499999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "6f922f3172848ee6ca5e00e4fed7d94c07ad7b8647b241312cdef2c7d6af6be1"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-003.jpg",
+          "seconds": 5.749999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "9ee759aa742dcfa7c69792bc750aa85e1b81f849268e81f70594212be0b37ae6"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-004.jpg",
+          "seconds": 5.849999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "0b8d64baa8d180137d92025b6ad3c804c736e28e85caaaafffa67de2ea895f77"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-005.jpg",
+          "seconds": 5.949999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "5ae55f720f616aacb0c5f0f3f53e0203f32401e0340bbbdcbc488079671c4403"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-006.jpg",
+          "seconds": 6.049999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "475f9cb3da7d573cf6e15730f8be11290461630143339680dd7dac8513236812"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-007.jpg",
+          "seconds": 6.149999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "ed22e0cf2910cc86c7f959a3853991ac9de4a17fedea8d1dc14717b517f06e82"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-008.jpg",
+          "seconds": 6.249999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "56ee329987731e537dc08b54ed56283a305ad8276bc7ebbfa07b2cdbfd2ff7a3"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-009.jpg",
+          "seconds": 6.349999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "a2a1a30b34e2f1254da461ee3d44965bdc1c070ca6f765daef7edb0452f49add"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-010.jpg",
+          "seconds": 6.449999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "43ff973d9841f9049347c310622ba2c8dec960a83537daa935d6ee2d9c8386ce"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-011.jpg",
+          "seconds": 6.549999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "b95a8643f4e64f8b8cbc66a01a16d6b561d73169331a264282099d9c3288f73b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-012.jpg",
+          "seconds": 6.649999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "622bdfd4b0070410fa38abbd04846e60239438687686141163bc185f88b497dd"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-013.jpg",
+          "seconds": 6.749999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "159d5fcbda3012f4175ee8f7de537553422e4c72a6c02e488e5a3396fb1b88d9"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-014.jpg",
+          "seconds": 6.849999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "9e8f6bea8937497d773058fd6600042708933c2ba53db526d2e7b3e9ad354ca3"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-015.jpg",
+          "seconds": 6.949999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "ef0e780ef2b961942438009a4c1ac2ac8459165e12bf7789c454346053e5cf56"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-016.jpg",
+          "seconds": 7.0499999999999945,
+          "width": 640,
+          "height": 361,
+          "sha256": "cc3141abf173487cfa0e988007c949022c5b8a51201b1ff63c6b62a03ac3fd8c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-017.jpg",
+          "seconds": 7.149999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "6c8fd092a771dcbf1da0dda0f80d59792b827e80207deed853d429cdbd619b18"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-018.jpg",
+          "seconds": 7.249999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "c96b2316623bd4b000ce4508ffc16fe2ab142645f086be09abd0fade3171f320"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-019.jpg",
+          "seconds": 7.349999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "8becfb5794303360a0d4d88e8cc98e6514997123e0c0b2e52fd8e8f38c498615"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-020.jpg",
+          "seconds": 7.449999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "624763a8443539a7851562e49c17f80e9d56512421954f0dcfce96e1360f08f6"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\03-021.jpg",
+          "seconds": 7.549999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "eedfbadfaaafddcf6ace609fd4b8129ca35267526cf5d106eac574510c3056d5"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 05",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+      "source_sha256": "562059db6f6fec52ca7aaa2e1083b561abe5b7ef4229c42670953e85dd533f91",
+      "identity_group": "nihar-13",
+      "reviewer_label": "sufficient",
+      "start": 5.841,
+      "end": 8.561,
+      "reference_side": "left",
+      "reference_bottom": 7.259316122357024,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-000.jpg",
+          "seconds": 5.841,
+          "width": 640,
+          "height": 361,
+          "sha256": "b693b0ea944a2b87a0ac3128a62dbdcc81472d7253dbfc855fbc480e4d07ce8b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-001.jpg",
+          "seconds": 5.941,
+          "width": 640,
+          "height": 361,
+          "sha256": "0d3477fa2f4927cc8375765d1d0e585ef71623e24c121bd6cd0e4642b0b988cc"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-002.jpg",
+          "seconds": 6.0409999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "8e8778dcd5a43fb456c934393bef861e4993d4d87836c551ea3f30366a9ec93b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-003.jpg",
+          "seconds": 6.140999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "328b59aaad551cbdce41a550ba203a2ccb91ff1a873dbe06a4a1a714e7e77325"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-004.jpg",
+          "seconds": 6.240999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "8321d1ffa680c5ffc7a35b8f1725604db69e1c006e488afb7e63db9b91ade49c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-005.jpg",
+          "seconds": 6.340999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "a7b5c0761d2cc389e8a57836c9ecda89b4e5aa6503049ca83b4657b5246a6109"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-006.jpg",
+          "seconds": 6.440999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "f6ace1be10ed246478cab37afdf50d3f74a0d3ca40ab4e54e12952b91d7a1bbb"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-007.jpg",
+          "seconds": 6.540999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "5f812102517a858ec924fbafa76468616e69c2a60bb303cbee78804c2b8e7a9d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-008.jpg",
+          "seconds": 6.640999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "1ab1c951a5af63943ce6e8e38a62f0231c388cd3cb6cbce5074989098eb568c9"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-009.jpg",
+          "seconds": 6.740999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "bb6c349fad846d6a497e0e674350c38ddb7e370b2f5338ce4822acd5a880693a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-010.jpg",
+          "seconds": 6.840999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "0e0d25247eee8a6aeb3ea99a61230738d9512da2a363b76ebc58e7b3568485ed"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-011.jpg",
+          "seconds": 6.940999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "dcbc7e2f4f3a74a54b35b25568a111d2b962b72b0ff7c41d7a4b9eca6d575933"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-012.jpg",
+          "seconds": 7.040999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "db8596a9268a7be0eaeccd523e7870d8f46c13d76856a3b99c210bac307a097e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-013.jpg",
+          "seconds": 7.140999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "7f27e01e91cb883c61c596c419aaf26fb3c783ebceeceb4adb1c090c395f0a8f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-014.jpg",
+          "seconds": 7.240999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "6cdb569df35212b0aa62fca3a5fd02d8e9fe7e55a9b07a5d3124ced7c1469a3e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-015.jpg",
+          "seconds": 7.340999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "7e3cd5326bb49aba579370ec0ac5a3c1ecbf2efa66b133dbf844f4497f991702"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-016.jpg",
+          "seconds": 7.4409999999999945,
+          "width": 640,
+          "height": 361,
+          "sha256": "83aa01e4948069e9a3b40f7bf20aebfbb5eed119c9140059bf291afdb22f11c6"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-017.jpg",
+          "seconds": 7.540999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "02de8ad1927400a6132b89e80376609b810486b8bfdc7ceeef7b17c7fa3b4cf8"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-018.jpg",
+          "seconds": 7.640999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "17c11d721c68c0af61227410b384f7f277c745de62fb6457d58711238a22f79b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-019.jpg",
+          "seconds": 7.740999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "39d334610e75cc4ecfe04d7d99799e598f6d38c588bf85a7ecc11c892d6dfb65"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-020.jpg",
+          "seconds": 7.840999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "3fa03c3d54fd83622af788587cac059977fbd7188fe50e0bb3b7f59d02f00341"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-021.jpg",
+          "seconds": 7.940999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "31df2ab80ea4b6c018b63706badd99d5a65d2b2a8f8f41bbd95b6334f4465ed7"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-022.jpg",
+          "seconds": 8.040999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "31649d4b1d4a403fe046a5d2c14dcad50581301493bd0e982ae5cb2a6a193c8f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-023.jpg",
+          "seconds": 8.140999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "d7e53d5e8a52b0cb0b3fe3415c608c42db716a9babfe8622f472e57801c21c4a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-024.jpg",
+          "seconds": 8.240999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "842d8bc9d286660dcaff919621789424477d6597fbb85688e3a09fc66ce06ebb"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-025.jpg",
+          "seconds": 8.34099999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "aef5595a835f7d3f687b272ad3b886d327412e369c881e2a785f6d277bf3c814"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-026.jpg",
+          "seconds": 8.440999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "9372ccedc4d8f548e935d5c5ca0b67d5dfc15812d5fac42876b1bd7f0d50264e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\04-027.jpg",
+          "seconds": 8.54099999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "8c577331715050c2dd5d48ca968e1b2288d437de94252ba3df7ada9d342688cc"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 03",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+      "source_sha256": "b63367ea3885d7cddcf8ec1052328bf45f35e4c63c415d6d51336e158c4f4e72",
+      "identity_group": "nihar-17",
+      "reviewer_label": "sufficient",
+      "start": 6.534,
+      "end": 9.284,
+      "reference_side": "left",
+      "reference_bottom": 7.866666666666666,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-000.jpg",
+          "seconds": 6.534,
+          "width": 640,
+          "height": 361,
+          "sha256": "8c88cc2902557b01630892945a1e89e7fc009a8dcd0c19d69917863ae238301b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-001.jpg",
+          "seconds": 6.6339999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "fb2b7783ebf86f81e2c03617e413c9515a02e08f6ba9ad5f7b5f67bda039d3d1"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-002.jpg",
+          "seconds": 6.733999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "d6d66e8f518ec5a378d2223afc098c0c955dc9f7db4a91176010784305306beb"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-003.jpg",
+          "seconds": 6.833999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "1dd6c78965c1179c9fe2ad5c06fc31c3515e3823a13175c185d40ed5d2c8bb98"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-004.jpg",
+          "seconds": 6.933999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "69b3e67e6eb2b0416ed53763cdaf26b3935111cfd0b87fc79d98df25bf575425"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-005.jpg",
+          "seconds": 7.033999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "ab2e5b619244989ded867972e15f554f914215b5cd96f4c40d770e2adb082573"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-006.jpg",
+          "seconds": 7.133999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "fd4e8cb91719525e780c04e2c69a5d939c35c1e27f792d5ecfc8c66de1d7e889"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-007.jpg",
+          "seconds": 7.233999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "fbfd57238c543d38112f890a30514da284777577237a1b806799273162abbd58"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-008.jpg",
+          "seconds": 7.333999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "625b89542af039f225faff8d29c0fb737b919b520934d1be459f9ac517475423"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-009.jpg",
+          "seconds": 7.433999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "0874f2020358e8fd402182311cf7d55d2115d1306d9b71e103a32c58fb347607"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-010.jpg",
+          "seconds": 7.533999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "fbcfac08eebd6a8daede834c104245bf51cdf166ec3f40e70c4654c5ad58afa4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-011.jpg",
+          "seconds": 7.633999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "d4b26370f476653c4ecc31949073b0b0f6933ee936289e72d039530cc12f3892"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-012.jpg",
+          "seconds": 7.7339999999999955,
+          "width": 640,
+          "height": 361,
+          "sha256": "6129304644513ac57d6bea33b22faff9f08a220a408075662ef0bd3ff9efe29f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-013.jpg",
+          "seconds": 7.833999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "f8fd582193d1a5b9a4639237174eb829decb8d5ffd050229b4018efbfd92228e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-014.jpg",
+          "seconds": 7.933999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "64bab6f6f4c9427f3e8e0a4f85ab115ffac21d39fa575e448fdb0867e0663cb2"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-015.jpg",
+          "seconds": 8.033999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "bc98d2ea76326fcd58bf42f2d1c302aca1fc420e09afeea1185128398cb6a2f3"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-016.jpg",
+          "seconds": 8.133999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "2d1a43ede56349c4d7d4a7c00c95f75b136f75c071ca222b78316538eae5b8b4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-017.jpg",
+          "seconds": 8.233999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "f0390b01fb1043498e0829143065d74b4d29ec0fd8da8a881800a8460309642c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-018.jpg",
+          "seconds": 8.333999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "40a33255ee4eb1956f42d6fcf96f47db5ee722fc191edbaaf27a85733edba1e8"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-019.jpg",
+          "seconds": 8.433999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "b3bd1d1ef4dd9d172d6f709d87adb38f38be43128a1dc1fea35f5e3eea0a4855"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-020.jpg",
+          "seconds": 8.533999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "939b302496840b117e7529cb373201289cfc99cb5379362e58e587238ede3f2f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-021.jpg",
+          "seconds": 8.633999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "34788e9fa6709d10541b93291577adc7a105849f7e141580e3ab20086504b195"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-022.jpg",
+          "seconds": 8.733999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "b253d56e32ed567891a9ef6190f0a86b21f8635d3cddff85cecd2b3d728a05b4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-023.jpg",
+          "seconds": 8.833999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "3c430daa93ca61ee5dd75d9540c0cf5bcac01414da8dacd6009509ea1cca9bb9"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-024.jpg",
+          "seconds": 8.93399999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "d30954fdf19a0c2625c3f7cab5758a54f9f199114f9a17cb7ad541c7bde22353"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-025.jpg",
+          "seconds": 9.033999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "a031d927d7b00b372ede141ad6f861d1bba0dd5613d10077fdd166b7d5aa85a2"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-026.jpg",
+          "seconds": 9.13399999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "bac0cd49f9d353ebb01b3ad28ca7a5603018daffebd8ca5a2623f51f77dd70d8"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\05-027.jpg",
+          "seconds": 9.233999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "c54c4ec990283111b44cf151c7a1733d5afa35c110a349bc329f052f2216345f"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 10",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+      "source_sha256": "82160837ea83037d3060d421e9948effed2470d205b594f6bfa3adb0b24a45a7",
+      "identity_group": "nihar-20",
+      "reviewer_label": "insufficient",
+      "start": 5.267,
+      "end": 8.2,
+      "reference_side": "left",
+      "reference_bottom": 6.867124474964998,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-000.jpg",
+          "seconds": 5.267,
+          "width": 640,
+          "height": 361,
+          "sha256": "3522e79e87c9d55464104a320366c40d139e7106176dc20d950a3da393463009"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-001.jpg",
+          "seconds": 5.367,
+          "width": 640,
+          "height": 361,
+          "sha256": "f081cef2e6ba164381cf8876b500671e743ead821c9080d8598b288bb1421927"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-002.jpg",
+          "seconds": 5.467,
+          "width": 640,
+          "height": 361,
+          "sha256": "6c1b7dcc92e4077593ab2c76a6f4aa102d8da16583749bd3fe3f605c9d23dc97"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-003.jpg",
+          "seconds": 5.566999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "72ae2fe0da409350d7aaa28be225abcaaaa075efd0414e75b42066ed72c9e247"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-004.jpg",
+          "seconds": 5.666999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "7702af5eb0bfa9e39c288937417c6ff40fdfd48684f45405bf8671fc7f39a501"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-005.jpg",
+          "seconds": 5.766999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "a8c22247fd8125794b4fa00edd2f5246a40ced4bf92dda145280c19c9255e15d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-006.jpg",
+          "seconds": 5.866999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "f48b88256d7bd953d2690604e4b3fff0dbadba981248edc080be07c5ba9008dc"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-007.jpg",
+          "seconds": 5.966999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "01aaa16890a5f5386f3394679229e3f1ff6aaa4d03fae07d19a55bac6664356e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-008.jpg",
+          "seconds": 6.0669999999999975,
+          "width": 640,
+          "height": 361,
+          "sha256": "864ec9b816d42f7d9ada4e46de7471459078a06d972b2151253d3edd5af2a5b9"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-009.jpg",
+          "seconds": 6.166999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "5938b4a854a1ad59b90180e8d0ac8208dd2d990c70b6504d03246823eddc3624"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-010.jpg",
+          "seconds": 6.266999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "018eaf2d4e592ba0ea2dc107483944aa9fc6905541d883180769de745c6d1d45"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-011.jpg",
+          "seconds": 6.366999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "314af442c9ad594df4b7fb5e9f9013cbde5a755004f213fc7ba619b5a1cf0260"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-012.jpg",
+          "seconds": 6.466999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "e48830bec8ccb28221b90239a5d058bc168478563d0e3d2d83067727fa042fad"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-013.jpg",
+          "seconds": 6.566999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "1a049976e0b5864c1fbf07f96dfcfa422fc11642f6f17a63fb0dbf51d42343ea"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-014.jpg",
+          "seconds": 6.666999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "be0154270a619acd327121492a6d95ffa31e1049a6baf983ae0171aea4de1ede"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-015.jpg",
+          "seconds": 6.766999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "85ed9f565fe4034d1e2ac60286f33b31b76ee7145c37bbbf5ce04bffadc542ba"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-016.jpg",
+          "seconds": 6.866999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "f102f9a851da89bd1a525f9b9f724fed9e5636489a53603068bf782ed439d108"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-017.jpg",
+          "seconds": 6.966999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "c030374cac7bfa873a1cfe8bd4b7381d87323dfbd0bf960d79afed57eed199d4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-018.jpg",
+          "seconds": 7.066999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "653c0a73a0befdebeff9831c9c4250635616339541ad4cc0c16ce64967e0dd4f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-019.jpg",
+          "seconds": 7.166999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "722a64bd768ae2d15c30a4c237b7c03cafde91f3f5bc87f2d3aa8152a716d0e4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-020.jpg",
+          "seconds": 7.266999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "1e1344305be6c659c42f13c786b4caba4d027f044307df5c0044effbe47b925b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-021.jpg",
+          "seconds": 7.366999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "4eb25a28b85a77c3ed2a33b0e2674dcb9deec36c06b1bc0dd057102e623da4b0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-022.jpg",
+          "seconds": 7.4669999999999925,
+          "width": 640,
+          "height": 361,
+          "sha256": "6f51ce6fff3b046e630a16f9260b9a9079decaadb715704d5add086a3884053e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-023.jpg",
+          "seconds": 7.566999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "98cc5a4ba246410096c7461de21af2b2fbba7eb10c5c543b2e6c8e3de99708b4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-024.jpg",
+          "seconds": 7.666999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "a91d0243a40952630404d775c8b6d55906ca12fba979fc55ff4c35ff9eaa693b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-025.jpg",
+          "seconds": 7.7669999999999915,
+          "width": 640,
+          "height": 361,
+          "sha256": "b3183b91ee44fd7778395c8d3d818d59a2df5b75b4c3bd913119ab7002a92d81"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-026.jpg",
+          "seconds": 7.866999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "a0ded6da7b148d435d44642f1ec00ecf0649750191336ee5cf61d9f465f61960"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-027.jpg",
+          "seconds": 7.966999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "4b3ef84f60d582e4404d7045b9e5cadc48bbc4813eb5f1ed547361e0e9314069"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-028.jpg",
+          "seconds": 8.06699999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "adc404ee0c3db5301ce52213fc8bb716a56396d4a2f07445920f42ff3bd73312"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\06-029.jpg",
+          "seconds": 8.166999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "e4e7c178f72e0393b540795d3152f5770405fd71df7d9bfa4f57e8aa6d34d080"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 06",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+      "source_sha256": "5b7f251c946788b1272173bc2b40ff1a53bc28c0d7455099d9132ea69b72636c",
+      "identity_group": "nihar-18",
+      "reviewer_label": "sufficient",
+      "start": 7.868,
+      "end": 11.335,
+      "reference_side": "left",
+      "reference_bottom": 9.433962264150944,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-000.jpg",
+          "seconds": 7.868,
+          "width": 640,
+          "height": 361,
+          "sha256": "5cb509ec1a8b0793f9a5a09eaddfd20883f90d5b369cc29291bbcc4164f8dc9a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-001.jpg",
+          "seconds": 7.968,
+          "width": 640,
+          "height": 361,
+          "sha256": "2d3b2bdf17af86ca122183ea63665489cd32640b3a14bc829874257dafeabecd"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-002.jpg",
+          "seconds": 8.068,
+          "width": 640,
+          "height": 361,
+          "sha256": "1700c025869c55b3dfdcb89e29277c8e68d15267a132c3270265537c35d76a65"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-003.jpg",
+          "seconds": 8.168,
+          "width": 640,
+          "height": 361,
+          "sha256": "0f6e8fe3b97813c8fa9556cc3abbc51ad29f64ec2b6feb8f061f7855f5c904d5"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-004.jpg",
+          "seconds": 8.267999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "be6c397aaa921e2825f796b51d4ecd701ec694e83687f706af1a5a15f60a6ad4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-005.jpg",
+          "seconds": 8.367999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "81d16d6d54838b5143acfb529fab0ded8e33e90a85e023cffe5dc9500678f43e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-006.jpg",
+          "seconds": 8.467999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "f3780ea905d0f2bd23b599286f1b8b2c9953d6446f25e77cb97361dfc234671b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-007.jpg",
+          "seconds": 8.567999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "d6af61aeaa4bcb5bde9e59855f6e008b9f4c8bda62a4c6a6c1e471ab154a2d04"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-008.jpg",
+          "seconds": 8.667999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "96fa0723a119045f9937b346e51ace9084658f34fa76f9c62380f9825e2b6b10"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-009.jpg",
+          "seconds": 8.767999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "b35a48a28e18d7f200d406a50377325eb189013f3356ff16d3b09378f6d20a72"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-010.jpg",
+          "seconds": 8.867999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "1076849f5750a5eeb1881932c32276410451448d9cd773b086f0b046555f90f1"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-011.jpg",
+          "seconds": 8.967999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "f8da5a8e82d59b25c21777351cb2cdd29c98743d7f1d4ae43f5c46fffe0f23af"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-012.jpg",
+          "seconds": 9.067999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "b72b4042c55038dcab2226d50303c3f9d077d518172acad26a43ffc2ed18701e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-013.jpg",
+          "seconds": 9.167999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "82f10485564e96ccd807bd52c0bac7d312bd1c48aeb521e43a7fdf4a8753d84e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-014.jpg",
+          "seconds": 9.267999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "90ae4780297165a63ba8274a0b733db6b45af47e8d4b1946af7936ff7054a0e2"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-015.jpg",
+          "seconds": 9.367999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "ff6b50279b67e2c9d1cb5857a970de5938836d81f765c80459343a044bf0914a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-016.jpg",
+          "seconds": 9.467999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "8dfca491bc813d81ccfd26b6ccbb62cb952fb0867f6869e12f3bafa9f726563e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-017.jpg",
+          "seconds": 9.567999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "911e1c3130ccbd1d977d3329673d9fb553d416919926efc31739ae19318b0c95"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-018.jpg",
+          "seconds": 9.667999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "3af118ab228dd03a8079ac3247724b9bbae78602cf2fa175a373b95ec3bc5fac"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-019.jpg",
+          "seconds": 9.767999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "44aa38feca313003b5ee81cdfac34ddebcc9c21bc72f198e30016d6bfccdd221"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-020.jpg",
+          "seconds": 9.867999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "d96f891d704a45a32f587b99c5f903c63ee46d05e584b6ccca62aef5c6d61176"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-021.jpg",
+          "seconds": 9.967999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "133f20fe0a98c8dd7676ba7cf3c11c28b16f3e4582b28d4f647dc4977021a2a0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-022.jpg",
+          "seconds": 10.067999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "37266207981c5cc574a56062ee2a6a56e7242558d12da49b239de8fcbdd64c61"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-023.jpg",
+          "seconds": 10.167999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "359069cfd81dbc8acbd7026af3b2c1eb362b5204441abcd98b8d5d5a42c92264"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-024.jpg",
+          "seconds": 10.267999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "22e86ea8df218b95f938a6f1e18c2a3f87ee73ead74b58a7a5cf31128040c8b5"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-025.jpg",
+          "seconds": 10.367999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "4187a13bf591075d53a9a757ff9566eeb5878efe9e8bfd714a3d374ab464938c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-026.jpg",
+          "seconds": 10.467999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "26a052e67af16c1baef00bce72386c90725b1646c4ebafa71cb669ec898b1784"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-027.jpg",
+          "seconds": 10.56799999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "5564d0739567559a6960e60badd3a37dd979edffdfa2d849110f494fca78f722"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-028.jpg",
+          "seconds": 10.66799999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "3581169ec0c9e3f7ae4ad8e1cea41655ed878800a73c9c26e1270097d88f5b20"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-029.jpg",
+          "seconds": 10.76799999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "682a16c0005fb278479a400566a5d12deb02092b81c83b4da887a458528b82a9"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-030.jpg",
+          "seconds": 10.86799999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "e6bf1471bcfc743f06571ba7ddbeafb5d2c70158e864a89f844372d9ba80ffe6"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-031.jpg",
+          "seconds": 10.96799999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "7249e50a1815d70619d4b7e8949423c0711a4c2bfca8a43dee19803045d25e57"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-032.jpg",
+          "seconds": 11.067999999999989,
+          "width": 640,
+          "height": 361,
+          "sha256": "57a5517905aea5b1495546bfb151a88a4804fec253eab693636846114652d559"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-033.jpg",
+          "seconds": 11.167999999999989,
+          "width": 640,
+          "height": 361,
+          "sha256": "1d06998d994cd167e51794ad2251c8c7123e30fba08a8d8598e6c2732c578ef3"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\07-034.jpg",
+          "seconds": 11.267999999999988,
+          "width": 640,
+          "height": 361,
+          "sha256": "8197b498c4460a079cfb4c5d34d2b057fb12acca0e8470deaa814e56ea46a3cb"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 04",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+      "source_sha256": "8154123887c256fb55000827eaf05bcbb354393316036440191113ae1f4b4526",
+      "identity_group": "nihar-04",
+      "reviewer_label": "insufficient",
+      "start": 5.883,
+      "end": 8.466,
+      "reference_side": "left",
+      "reference_bottom": 7.033333333333333,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-000.jpg",
+          "seconds": 5.883,
+          "width": 640,
+          "height": 361,
+          "sha256": "78f0b081b6fcad2d451fa26dbc15f33acdff96df4e034049fa9a6014d6fda2be"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-001.jpg",
+          "seconds": 5.983,
+          "width": 640,
+          "height": 361,
+          "sha256": "7665bdba0724b90f1dbc01f86b99ca3c69923476e7eee47218259976c6a41cb0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-002.jpg",
+          "seconds": 6.082999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "f706520544dbdf44836d36b60bc95aa8142d65394c9b2ff21efc9c9d31f8cc2f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-003.jpg",
+          "seconds": 6.182999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "dc46a37253e0764345633dec063ff6f428ec6f047486cfd864a1ace27fadd0ab"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-004.jpg",
+          "seconds": 6.282999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "58e0741c23b344a69eee2dc4012434b7497f19072a5250f95718ea610e5dab9b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-005.jpg",
+          "seconds": 6.382999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "eb4a67e6058486fbce619deb5644ac573007c239a147b33333b644e4ac6c99ab"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-006.jpg",
+          "seconds": 6.482999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "784bb07e5c247418ae895a950ab5d179eb62a9d00abcb6aa3f1c659f41397e5e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-007.jpg",
+          "seconds": 6.5829999999999975,
+          "width": 640,
+          "height": 361,
+          "sha256": "1d288178c35d80fe1ae833229efe45378534cf47093837d23e503a85b36e1666"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-008.jpg",
+          "seconds": 6.682999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "904c6e5292d8478fe0644ae5141d951a0650abc8c00b5853cb807ad2a2a628a4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-009.jpg",
+          "seconds": 6.782999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "ae7f86955f81b5a0c94120a3520c24db78091be23124f3f91b4df66ae9e46c8c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-010.jpg",
+          "seconds": 6.8829999999999965,
+          "width": 640,
+          "height": 361,
+          "sha256": "56592dfd6c4209833760bc07bba020f105236e206358523b47f5072d360cb3ab"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-011.jpg",
+          "seconds": 6.982999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "c62f57a9d127b4f290abe9020847de6ac2cb9e7a44f6517a42c3949b2e96cdaf"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-012.jpg",
+          "seconds": 7.082999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "df61cf2d7e66a6204a26aa8869276d5e071c129090777c767895d5cbf60d2a76"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-013.jpg",
+          "seconds": 7.182999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "3d417c3b977638c09f5d375dc726c6d5462807bef54de8ed55af70fa99bef4e0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-014.jpg",
+          "seconds": 7.282999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "47eb54fcc8e01cf85443a4782925c41c8a7c46e6c218edaa8b6d6fc64681a6dd"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-015.jpg",
+          "seconds": 7.382999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "c19e5a5e82b2c65ca361446c80ad449ded9bc7e6d7c18fc8fdd99074702b1dec"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-016.jpg",
+          "seconds": 7.482999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "1c8c5901e18094743fe6e57722eba3e1b2f6c4dcafd6a3046cc59f3c10576d1d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-017.jpg",
+          "seconds": 7.582999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "afa59d9350fd822487e0d08084141ecc0a96b048f2f119f8d16ffd3dd3c6d00f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-018.jpg",
+          "seconds": 7.682999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "9c6505c93ed23b37e8fce7a96ab2281acfb1c920d7a4476e21bb374b4d30ebc7"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-019.jpg",
+          "seconds": 7.782999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "978b3144c765ad3127095fe0690f393cdc73767f2c2ef4e782a7d34db6a4b086"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-020.jpg",
+          "seconds": 7.882999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "b8192045922ce258e5afb67f667de7a7bca7c88fd641db267c9db7d8c70d7534"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-021.jpg",
+          "seconds": 7.9829999999999925,
+          "width": 640,
+          "height": 361,
+          "sha256": "7a328c080e89b482a18fa6b6f693c2c8e8c7a0803accb19326f76c78ccdc8d0c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-022.jpg",
+          "seconds": 8.082999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "dde1e124a63f6714455b2a437718b9d786a5d0a81bed4919dd451daab38be544"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-023.jpg",
+          "seconds": 8.182999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "2b41f5a72d5673b60dfbf8cf11ad918ff93251d3c577f93afe95f821118e7a8b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-024.jpg",
+          "seconds": 8.28299999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "cee8563f588d30c97bb467681b818b15740652a81b6d2de4c99e31fe58c0236e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\08-025.jpg",
+          "seconds": 8.382999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "01cc170087ed62f5d1dabccc701de630d708f25e4da6ce105decc79cdd64dec2"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 07",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+      "source_sha256": "4c7cff09f130cce9359a265a48a4df9feedcffa473e3fd0b87ea5822e8da750d",
+      "identity_group": "nihar-06",
+      "reviewer_label": "insufficient",
+      "start": 8.8,
+      "end": 12.95,
+      "reference_side": "right",
+      "reference_bottom": 10.866666666666667,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-000.jpg",
+          "seconds": 8.8,
+          "width": 640,
+          "height": 361,
+          "sha256": "a9afea02b202258ac60b6e8d98ede496209d12f0e7ddcd07b544ab1bc13cac9d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-001.jpg",
+          "seconds": 8.9,
+          "width": 640,
+          "height": 361,
+          "sha256": "4345b20c9cc3ba9f0759f9da01b2efc5b91dce5b297c7e73be22b079615c6573"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-002.jpg",
+          "seconds": 9.0,
+          "width": 640,
+          "height": 361,
+          "sha256": "32d4601267931f5555fc12dd291e4d202e88d0f28c4d004868393955e5e17ceb"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-003.jpg",
+          "seconds": 9.1,
+          "width": 640,
+          "height": 361,
+          "sha256": "46c1a7d564e49f1611be1007ff559bc822c8ec9a1f78994b11503909da55d7b9"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-004.jpg",
+          "seconds": 9.2,
+          "width": 640,
+          "height": 361,
+          "sha256": "f9e3c2b932cf9bd93265121b008dc1d49e20885c28bcf7369764bbd215f5ea48"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-005.jpg",
+          "seconds": 9.299999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "926ff8aa496b8d209a96cccce4b382b0b3d790b2b8f2265c5303ba1ebda13a5a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-006.jpg",
+          "seconds": 9.399999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "95af08799e876b9d831b03c7430834f579604b9217a1abfecf89784f1b70d167"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-007.jpg",
+          "seconds": 9.499999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "af1a095a6a07e14f23feb0a136b6ec4935ba9ff66e57f0f620d83256b346f1f0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-008.jpg",
+          "seconds": 9.599999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "3fe86a690e3209ee2cf5b856d9dd7e4fe2b3b6ea6a15737a6498125afd55501f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-009.jpg",
+          "seconds": 9.699999999999998,
+          "width": 640,
+          "height": 361,
+          "sha256": "84e9bdec8baf4b55f5df67f2c2d2cea1d263f7a7f8dd204c122af923886bc057"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-010.jpg",
+          "seconds": 9.799999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "80ec3d39cf4f3681293ff34a3f38ba95e1c96851e561cf11bf5e82b3304dff9a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-011.jpg",
+          "seconds": 9.899999999999997,
+          "width": 640,
+          "height": 361,
+          "sha256": "f30bba8b14beedc3a80d2ed418def2ae7bd64367afef77d223a4ba50e38032ee"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-012.jpg",
+          "seconds": 9.999999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "3220accd0b343b0a15d4eaf1d572a0af8919982122975e9cae57847e0756528a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-013.jpg",
+          "seconds": 10.099999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "339eee71a88e69e71a197d5efe35c76a451de026100ecd865e5d186c8bb0a609"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-014.jpg",
+          "seconds": 10.199999999999996,
+          "width": 640,
+          "height": 361,
+          "sha256": "b219fb008b0c8fd5fc1808dc88228edce45d36213808c4ca2f2572ec0583572b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-015.jpg",
+          "seconds": 10.299999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "ce4d40389b7e48185fbd1890614a7cd6059b93b23e79bcc5109a4c4168011b7b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-016.jpg",
+          "seconds": 10.399999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "a45eb98eff886966cf00d4ca039014764f54864a4a59a3bbfc7abfb7299d4d7e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-017.jpg",
+          "seconds": 10.499999999999995,
+          "width": 640,
+          "height": 361,
+          "sha256": "320328bac363e6521815468c9371d34c7268e0ecf735c0d662eee86c7b6fe374"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-018.jpg",
+          "seconds": 10.599999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "d4e2d38c034abfad064e583d45f0630535cfb4b71513db1b427bdd2453782618"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-019.jpg",
+          "seconds": 10.699999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "527b48e3a4032c0e1cc375aace01a71f3da46b25f0560f0d84227ff3f00cbd83"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-020.jpg",
+          "seconds": 10.799999999999994,
+          "width": 640,
+          "height": 361,
+          "sha256": "40ef845156eb9b2e57b6342092ef58405f424ea9f1300688d2211b1602a11368"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-021.jpg",
+          "seconds": 10.899999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "55bebddaae6bcf96deeb518575b953ceccf54dbc9fc3c39b49ac823598f7f4ae"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-022.jpg",
+          "seconds": 10.999999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "e986810f5d41d2d6113332b48f04a7f94aba9bf97718355dd43735fc41d3accf"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-023.jpg",
+          "seconds": 11.099999999999993,
+          "width": 640,
+          "height": 361,
+          "sha256": "2e1b40a102f3e30f6a9477fffe2af42a1fc37fbd1fbca0b5ae4f6fa5419e5f8c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-024.jpg",
+          "seconds": 11.199999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "42c8be3b22206c735189614267309a939df792bfbc12ec03a69d00ac22eb7790"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-025.jpg",
+          "seconds": 11.299999999999992,
+          "width": 640,
+          "height": 361,
+          "sha256": "5ecabafe3254b189e1bd5b1a878250948b61584a49626db8b1efd4691b57b8f4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-026.jpg",
+          "seconds": 11.399999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "a2311ad518af33403319333425b4b31c6186b57a78f60e545dbcc9ab2f9997b5"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-027.jpg",
+          "seconds": 11.499999999999991,
+          "width": 640,
+          "height": 361,
+          "sha256": "8fd4cc40e118aa03bede5d54eb3bb576f6c7e217d0dbcbac90ffd1267e6bf8e3"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-028.jpg",
+          "seconds": 11.59999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "9cc0153e257734bd4fbcb95ea74b779ad027125927fa26bf4fe9c8043def6459"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-029.jpg",
+          "seconds": 11.69999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "a609b9d74182091977e65e27ebab275bd38f8bd471428c2e645aab998325bd7f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-030.jpg",
+          "seconds": 11.79999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "cf9233b6080fa7d95ee37e7d9f0ccfb4fe1c56a83bb6b1db8eaf4a6a8b85c50f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-031.jpg",
+          "seconds": 11.89999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "f193f14a462c42f5a95ae5e973f7a17c02d26bd6496932c16012f1d460496914"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-032.jpg",
+          "seconds": 11.99999999999999,
+          "width": 640,
+          "height": 361,
+          "sha256": "9e8c1b31c62962705649ce6fc02d69166cac86824fb8ed040ffe73f6b69095bf"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-033.jpg",
+          "seconds": 12.099999999999989,
+          "width": 640,
+          "height": 361,
+          "sha256": "6aaff0736fca52ca5f673826c9d4ab5b4e619af1ec71c5f0171e6ec66c3d6375"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-034.jpg",
+          "seconds": 12.199999999999989,
+          "width": 640,
+          "height": 361,
+          "sha256": "092685ce3e9abd0f5d88d64c0f7fb3aee331ec9d97b51045ec71e9d17639c33c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-035.jpg",
+          "seconds": 12.299999999999988,
+          "width": 640,
+          "height": 361,
+          "sha256": "ddf61c00c02c6192c4a9b8a71ef942bd3f7ca6b64eea05092ffc133d23f734b3"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-036.jpg",
+          "seconds": 12.399999999999988,
+          "width": 640,
+          "height": 361,
+          "sha256": "66a0b0f708548b74ea0a84a7e51901e3042d8e70c5558caca5a4fcb00864101e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-037.jpg",
+          "seconds": 12.499999999999988,
+          "width": 640,
+          "height": 361,
+          "sha256": "da6bb2abe4fc9e3c8b1240479eacc49092e16f48370c966ab38fdee65ff12e7b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-038.jpg",
+          "seconds": 12.599999999999987,
+          "width": 640,
+          "height": 361,
+          "sha256": "034acf96d5c6bddc6a9a29e77bb888869daa666cdf5af0cacca55fe47244103d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-039.jpg",
+          "seconds": 12.699999999999987,
+          "width": 640,
+          "height": 361,
+          "sha256": "8320e5a0f091de1e4d841806a1cb17927a05cfd2490116221e43143c0271510d"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-040.jpg",
+          "seconds": 12.799999999999986,
+          "width": 640,
+          "height": 361,
+          "sha256": "2fb7804ad7b60998c666e5c52f7aa97ebcaa4c09c9e5c389b766e912d1ad39b9"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\09-041.jpg",
+          "seconds": 12.899999999999986,
+          "width": 640,
+          "height": 361,
+          "sha256": "163b48c331aaf4e916e41788a3bdde695c75a7d2cc320cc5ffd257b323ecb068"
+        }
+      ]
+    },
+    {
+      "case_id": "Caso 02",
+      "source": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/regression-one-squat.mp4",
+      "source_sha256": "e8eaaedd4a4100eddea69e25b36cd0444411cb207b370559f0de17a2ae1b9b33",
+      "identity_group": "shong-conservative-session-group",
+      "reviewer_label": "insufficient",
+      "start": 0,
+      "end": 3.557,
+      "reference_side": "left",
+      "reference_bottom": 1.9016666666666668,
+      "frames": [
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-000.jpg",
+          "seconds": 0.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "2b22e958a8f7b4478a2b4ffa2f5efc0cfad18fa6cf096b4fc83764f4d208625a"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-001.jpg",
+          "seconds": 0.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "3e7072b2a1a6d2b10766d072469db24b65d9f7b25779ee512d08f942c71d2ab5"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-002.jpg",
+          "seconds": 0.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "4d710aa85a91cfd22de3c20e63ae25e244d851790ed46a766ac5692972ce2be3"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-003.jpg",
+          "seconds": 0.30000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "e7c616cfe01e48bcd737fa4d78de323d21000c44b251574515587c0330705ece"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-004.jpg",
+          "seconds": 0.4,
+          "width": 360,
+          "height": 640,
+          "sha256": "7bf6373947ddbde607d88db24f03407cc1ce1f48d23a7705126be0f5f7a83926"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-005.jpg",
+          "seconds": 0.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "2dc7fe6d9de134a2117c9861363662cddae977e2dce4bb7c0d4c46134de154ec"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-006.jpg",
+          "seconds": 0.6000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "49c964160cdc920a965f095a1ef6479d68ad0dfc8532cadc6ee8e1ee6adbdad9"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-007.jpg",
+          "seconds": 0.7000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "a3a921a58c2409d6032f518fdb0ac2e34d3b206b5104c2135fe9a3936ee5fcdd"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-008.jpg",
+          "seconds": 0.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "388e0b91f4b1cd94688aea9d7c2bbc890438dc60e7f6b346cee3f43267d9e8fa"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-009.jpg",
+          "seconds": 0.9,
+          "width": 360,
+          "height": 640,
+          "sha256": "75cd82b8cf65876eef59e6f80727faa2e5f039f3d498306273ecb2dea53d7c17"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-010.jpg",
+          "seconds": 1.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "908d6c34db1f40052b819bd2026a29f3939bb9d9fb3d5285d9289f0820dc4f30"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-011.jpg",
+          "seconds": 1.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "b2262b0c4c5764e8d8e8f91ef9c657ad2936ec091a76032ad08fb359ba888619"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-012.jpg",
+          "seconds": 1.2000000000000002,
+          "width": 360,
+          "height": 640,
+          "sha256": "28d0f1b4c37140b685ec4a1f3fad0a1314e3270e11f4f2e709c96a5e92cb4fa4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-013.jpg",
+          "seconds": 1.3,
+          "width": 360,
+          "height": 640,
+          "sha256": "5fed7c5ecac1c541fc97316f1808b3eb1fa3974dfd8cf96a6c550276161b263e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-014.jpg",
+          "seconds": 1.4000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "05814cb8018dab074da62ddd00017d8d0cccc5db64e18e9d18f7ee6de9eae002"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-015.jpg",
+          "seconds": 1.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "fe77a18213c3f68ce079380b5a720f49409998247d128f7ad95bca1e7c00f581"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-016.jpg",
+          "seconds": 1.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "ce5c7a10139dc8357953df873e2c56b70f8104ebf390b298fe0f24ee2eb2812e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-017.jpg",
+          "seconds": 1.7000000000000002,
+          "width": 360,
+          "height": 640,
+          "sha256": "33912b3885836d9cc5c76986d513871a39b17580e57c6f588b27ad6112db697e"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-018.jpg",
+          "seconds": 1.8,
+          "width": 360,
+          "height": 640,
+          "sha256": "a9f6a03fa8af7cbe7ba2f17c3b191f205f97ebca61d972fb9447f50bb6f8f88f"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-019.jpg",
+          "seconds": 1.9000000000000001,
+          "width": 360,
+          "height": 640,
+          "sha256": "69958ad6ac5e04bfc52848b832c86c0f91492512cd950125cc51fda383c0cce8"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-020.jpg",
+          "seconds": 2.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "e2945ae2d8bad6b2ce52a3f3b50cd3dcb47e68374f5bfa6e45a300fd84333ce6"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-021.jpg",
+          "seconds": 2.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "2c75176a33c0581f5543a7e5a9162e42dedf08ee712e3a5b40bc95384cdee988"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-022.jpg",
+          "seconds": 2.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "bf2692ee505136605503d79e9ae301ef73d989fe29e3e91073b67256b7b1fa80"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-023.jpg",
+          "seconds": 2.3000000000000003,
+          "width": 360,
+          "height": 640,
+          "sha256": "c0ff1e9975c21aacb4b950a22a3a178b2c141feb23ea740babfd6cf456f95ae4"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-024.jpg",
+          "seconds": 2.4000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "242034c23a2f0e42d5ad1a80923e17fbf81f93cf4e59853181bcbf4085315d5b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-025.jpg",
+          "seconds": 2.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "9c6abeb3895600379b884d4f23cdb156be76a5ba944efad60907102e31111f64"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-026.jpg",
+          "seconds": 2.6,
+          "width": 360,
+          "height": 640,
+          "sha256": "d8b1238daa779bb572dace1277fed3698d9685715397c85a78a422f4ca1539b0"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-027.jpg",
+          "seconds": 2.7,
+          "width": 360,
+          "height": 640,
+          "sha256": "f8c50d0578120e891a4a34573409c248ecd9889038daf73e42c6d21bf611166b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-028.jpg",
+          "seconds": 2.8000000000000003,
+          "width": 360,
+          "height": 640,
+          "sha256": "017ba65231f68893b30d917483840502ca08c25db6546064b773cd3569c2500c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-029.jpg",
+          "seconds": 2.9000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "512caed18cbad73c5dd40173d117815e37ef860adcc83a88f78f581302d75a0c"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-030.jpg",
+          "seconds": 3.0,
+          "width": 360,
+          "height": 640,
+          "sha256": "df6c9533587fb441287e723085e183c18e639f4ebb34b058458d2b8130aec475"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-031.jpg",
+          "seconds": 3.1,
+          "width": 360,
+          "height": 640,
+          "sha256": "1a9af14d0da2624fc24471d61b99c3c784a215ff3178bada5b84cf7cfecf1c04"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-032.jpg",
+          "seconds": 3.2,
+          "width": 360,
+          "height": 640,
+          "sha256": "c2adec785a7b5933fa4c4b4e6210a4aaa3b418a0fb60754e6f34ea45fd94282b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-033.jpg",
+          "seconds": 3.3000000000000003,
+          "width": 360,
+          "height": 640,
+          "sha256": "652bf7b6284f4adcb342b7c1b05235c968b9d27d99e01be1335633c84bbabd2b"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-034.jpg",
+          "seconds": 3.4000000000000004,
+          "width": 360,
+          "height": 640,
+          "sha256": "4bbe8bb4bd9dbdff90fb0dc2c291b27ad5794e20aa08a99a4bff32efa08ffdb1"
+        },
+        {
+          "file": "data\\runtime\\pose-compare-20261108\\10-035.jpg",
+          "seconds": 3.5,
+          "width": 360,
+          "height": 640,
+          "sha256": "edc5695d28f24b0e77d25d6092f8dfd53240fc8cee80b0f00c923a88c0884774"
+        }
+      ]
+    }
+  ]
+}

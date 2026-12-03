@@ -1,0 +1,12 @@
+flowchart TD
+  PREF[Preferencias: tres booleanos] --> LS[LocalStorage del navegador]
+  BOR[Borrador de vídeo y ritmo] --> MEM[Memoria de página]
+  MEM -->|Recargar o liberar| PER[Perder datos no guardados]
+  VID[Vídeo de trabajo] --> TMP[Temporal local y token por navegador/modo]
+  TMP -->|Liberar o 30 min de inactividad con barrido periódico| FIN[Cerrar lector y retirar temporal en flujo normal]
+  MEM -->|Solo serie y evidencia, sin objetivo ni percepción| JSON[Historial JSON real/demo separados]
+  TMP -->|Si se solicita conservar| RET[Vídeo local enlazado por huella]
+  JSON --> EXP[Exportación JSON: revisar datos antes de compartir]
+  RET -.-> N[El vídeo no se incluye dentro del JSON exportado]
+  LS -.-> N2[No contiene historial, objetivo o percepción]
+  FIN -.-> N3[No se garantiza limpieza tras cierre abrupto]

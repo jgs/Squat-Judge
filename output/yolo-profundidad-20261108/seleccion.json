@@ -1,0 +1,1819 @@
+{
+  "selected": {
+    "C": 1,
+    "lower": 0.2,
+    "upper": 0.6,
+    "eligible": true,
+    "metrics": {
+      "n": 36,
+      "correct": 28,
+      "false_acceptance": 0,
+      "false_rejection": 6,
+      "uncertain": 2,
+      "not_evaluable": 0,
+      "coverage": 0.9444444444444444
+    },
+    "class_metrics": {
+      "0": {
+        "n": 6,
+        "correct": 6,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "uncertain": 0,
+        "not_evaluable": 0,
+        "coverage": 1.0
+      },
+      "1": {
+        "n": 30,
+        "correct": 22,
+        "false_acceptance": 0,
+        "false_rejection": 6,
+        "uncertain": 2,
+        "not_evaluable": 0,
+        "coverage": 0.9333333333333333
+      }
+    },
+    "false_acceptance_rate": 0.0,
+    "utility": 0.81
+  },
+  "grid": [
+    {
+      "C": 0.01,
+      "lower": 0.2,
+      "upper": 0.6,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 7,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "uncertain": 29,
+        "not_evaluable": 0,
+        "coverage": 0.19444444444444445
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 5,
+          "not_evaluable": 0,
+          "coverage": 0.16666666666666666
+        },
+        "1": {
+          "n": 30,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 24,
+          "not_evaluable": 0,
+          "coverage": 0.2
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.019999999999999987
+    },
+    {
+      "C": 0.01,
+      "lower": 0.2,
+      "upper": 0.7,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 2,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "uncertain": 34,
+        "not_evaluable": 0,
+        "coverage": 0.05555555555555555
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 5,
+          "not_evaluable": 0,
+          "coverage": 0.16666666666666666
+        },
+        "1": {
+          "n": 30,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 29,
+          "not_evaluable": 0,
+          "coverage": 0.03333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": -0.08000000000000002
+    },
+    {
+      "C": 0.01,
+      "lower": 0.2,
+      "upper": 0.8,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 1,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "uncertain": 35,
+        "not_evaluable": 0,
+        "coverage": 0.027777777777777776
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 5,
+          "not_evaluable": 0,
+          "coverage": 0.16666666666666666
+        },
+        "1": {
+          "n": 30,
+          "correct": 0,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 30,
+          "not_evaluable": 0,
+          "coverage": 0.0
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": -0.1
+    },
+    {
+      "C": 0.01,
+      "lower": 0.2,
+      "upper": 0.9,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 1,
+        "false_acceptance": 0,
+        "false_rejection": 0,
+        "uncertain": 35,
+        "not_evaluable": 0,
+        "coverage": 0.027777777777777776
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 5,
+          "not_evaluable": 0,
+          "coverage": 0.16666666666666666
+        },
+        "1": {
+          "n": 30,
+          "correct": 0,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 30,
+          "not_evaluable": 0,
+          "coverage": 0.0
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": -0.1
+    },
+    {
+      "C": 0.01,
+      "lower": 0.3,
+      "upper": 0.6,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 11,
+        "false_acceptance": 0,
+        "false_rejection": 1,
+        "uncertain": 24,
+        "not_evaluable": 0,
+        "coverage": 0.3333333333333333
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 5,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.8333333333333334
+        },
+        "1": {
+          "n": 30,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 1,
+          "uncertain": 23,
+          "not_evaluable": 0,
+          "coverage": 0.23333333333333334
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.415
+    },
+    {
+      "C": 0.01,
+      "lower": 0.3,
+      "upper": 0.7,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 6,
+        "false_acceptance": 0,
+        "false_rejection": 1,
+        "uncertain": 29,
+        "not_evaluable": 0,
+        "coverage": 0.19444444444444445
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 5,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.8333333333333334
+        },
+        "1": {
+          "n": 30,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 1,
+          "uncertain": 28,
+          "not_evaluable": 0,
+          "coverage": 0.06666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.31499999999999995
+    },
+    {
+      "C": 0.01,
+      "lower": 0.3,
+      "upper": 0.8,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 5,
+        "false_acceptance": 0,
+        "false_rejection": 1,
+        "uncertain": 30,
+        "not_evaluable": 0,
+        "coverage": 0.16666666666666666
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 5,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.8333333333333334
+        },
+        "1": {
+          "n": 30,
+          "correct": 0,
+          "false_acceptance": 0,
+          "false_rejection": 1,
+          "uncertain": 29,
+          "not_evaluable": 0,
+          "coverage": 0.03333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.29499999999999993
+    },
+    {
+      "C": 0.01,
+      "lower": 0.3,
+      "upper": 0.9,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 5,
+        "false_acceptance": 0,
+        "false_rejection": 1,
+        "uncertain": 30,
+        "not_evaluable": 0,
+        "coverage": 0.16666666666666666
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 5,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.8333333333333334
+        },
+        "1": {
+          "n": 30,
+          "correct": 0,
+          "false_acceptance": 0,
+          "false_rejection": 1,
+          "uncertain": 29,
+          "not_evaluable": 0,
+          "coverage": 0.03333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.29499999999999993
+    },
+    {
+      "C": 0.01,
+      "lower": 0.4,
+      "upper": 0.6,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 12,
+        "false_acceptance": 0,
+        "false_rejection": 4,
+        "uncertain": 20,
+        "not_evaluable": 0,
+        "coverage": 0.4444444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 4,
+          "uncertain": 20,
+          "not_evaluable": 0,
+          "coverage": 0.3333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.5
+    },
+    {
+      "C": 0.01,
+      "lower": 0.4,
+      "upper": 0.7,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 7,
+        "false_acceptance": 0,
+        "false_rejection": 4,
+        "uncertain": 25,
+        "not_evaluable": 0,
+        "coverage": 0.3055555555555556
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 4,
+          "uncertain": 25,
+          "not_evaluable": 0,
+          "coverage": 0.16666666666666666
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.4
+    },
+    {
+      "C": 0.01,
+      "lower": 0.4,
+      "upper": 0.8,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 6,
+        "false_acceptance": 0,
+        "false_rejection": 4,
+        "uncertain": 26,
+        "not_evaluable": 0,
+        "coverage": 0.2777777777777778
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 0,
+          "false_acceptance": 0,
+          "false_rejection": 4,
+          "uncertain": 26,
+          "not_evaluable": 0,
+          "coverage": 0.13333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.38
+    },
+    {
+      "C": 0.01,
+      "lower": 0.4,
+      "upper": 0.9,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 6,
+        "false_acceptance": 0,
+        "false_rejection": 4,
+        "uncertain": 26,
+        "not_evaluable": 0,
+        "coverage": 0.2777777777777778
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 0,
+          "false_acceptance": 0,
+          "false_rejection": 4,
+          "uncertain": 26,
+          "not_evaluable": 0,
+          "coverage": 0.13333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.38
+    },
+    {
+      "C": 0.1,
+      "lower": 0.2,
+      "upper": 0.6,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 27,
+        "false_acceptance": 0,
+        "false_rejection": 4,
+        "uncertain": 5,
+        "not_evaluable": 0,
+        "coverage": 0.8611111111111112
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 21,
+          "false_acceptance": 0,
+          "false_rejection": 4,
+          "uncertain": 5,
+          "not_evaluable": 0,
+          "coverage": 0.8333333333333334
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.8
+    },
+    {
+      "C": 0.1,
+      "lower": 0.2,
+      "upper": 0.7,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 19,
+        "false_acceptance": 0,
+        "false_rejection": 4,
+        "uncertain": 13,
+        "not_evaluable": 0,
+        "coverage": 0.6388888888888888
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 13,
+          "false_acceptance": 0,
+          "false_rejection": 4,
+          "uncertain": 13,
+          "not_evaluable": 0,
+          "coverage": 0.5666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.64
+    },
+    {
+      "C": 0.1,
+      "lower": 0.2,
+      "upper": 0.8,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 11,
+        "false_acceptance": 0,
+        "false_rejection": 4,
+        "uncertain": 21,
+        "not_evaluable": 0,
+        "coverage": 0.4166666666666667
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 5,
+          "false_acceptance": 0,
+          "false_rejection": 4,
+          "uncertain": 21,
+          "not_evaluable": 0,
+          "coverage": 0.3
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.48
+    },
+    {
+      "C": 0.1,
+      "lower": 0.2,
+      "upper": 0.9,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 7,
+        "false_acceptance": 0,
+        "false_rejection": 4,
+        "uncertain": 25,
+        "not_evaluable": 0,
+        "coverage": 0.3055555555555556
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 4,
+          "uncertain": 25,
+          "not_evaluable": 0,
+          "coverage": 0.16666666666666666
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.4
+    },
+    {
+      "C": 0.1,
+      "lower": 0.3,
+      "upper": 0.6,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 27,
+        "false_acceptance": 0,
+        "false_rejection": 5,
+        "uncertain": 4,
+        "not_evaluable": 0,
+        "coverage": 0.8888888888888888
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 21,
+          "false_acceptance": 0,
+          "false_rejection": 5,
+          "uncertain": 4,
+          "not_evaluable": 0,
+          "coverage": 0.8666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.7949999999999999
+    },
+    {
+      "C": 0.1,
+      "lower": 0.3,
+      "upper": 0.7,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 19,
+        "false_acceptance": 0,
+        "false_rejection": 5,
+        "uncertain": 12,
+        "not_evaluable": 0,
+        "coverage": 0.6666666666666666
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 13,
+          "false_acceptance": 0,
+          "false_rejection": 5,
+          "uncertain": 12,
+          "not_evaluable": 0,
+          "coverage": 0.6
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.635
+    },
+    {
+      "C": 0.1,
+      "lower": 0.3,
+      "upper": 0.8,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 11,
+        "false_acceptance": 0,
+        "false_rejection": 5,
+        "uncertain": 20,
+        "not_evaluable": 0,
+        "coverage": 0.4444444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 5,
+          "false_acceptance": 0,
+          "false_rejection": 5,
+          "uncertain": 20,
+          "not_evaluable": 0,
+          "coverage": 0.3333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.475
+    },
+    {
+      "C": 0.1,
+      "lower": 0.3,
+      "upper": 0.9,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 7,
+        "false_acceptance": 0,
+        "false_rejection": 5,
+        "uncertain": 24,
+        "not_evaluable": 0,
+        "coverage": 0.3333333333333333
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 5,
+          "uncertain": 24,
+          "not_evaluable": 0,
+          "coverage": 0.2
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.395
+    },
+    {
+      "C": 0.1,
+      "lower": 0.4,
+      "upper": 0.6,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 27,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 2,
+        "not_evaluable": 0,
+        "coverage": 0.9444444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 21,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 2,
+          "not_evaluable": 0,
+          "coverage": 0.9333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.785
+    },
+    {
+      "C": 0.1,
+      "lower": 0.4,
+      "upper": 0.7,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 19,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 10,
+        "not_evaluable": 0,
+        "coverage": 0.7222222222222222
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 13,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 10,
+          "not_evaluable": 0,
+          "coverage": 0.6666666666666666
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.625
+    },
+    {
+      "C": 0.1,
+      "lower": 0.4,
+      "upper": 0.8,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 11,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 18,
+        "not_evaluable": 0,
+        "coverage": 0.5
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 5,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 18,
+          "not_evaluable": 0,
+          "coverage": 0.4
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.46499999999999997
+    },
+    {
+      "C": 0.1,
+      "lower": 0.4,
+      "upper": 0.9,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 7,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 22,
+        "not_evaluable": 0,
+        "coverage": 0.3888888888888889
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 1,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 22,
+          "not_evaluable": 0,
+          "coverage": 0.26666666666666666
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.385
+    },
+    {
+      "C": 1,
+      "lower": 0.2,
+      "upper": 0.6,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 28,
+        "false_acceptance": 0,
+        "false_rejection": 6,
+        "uncertain": 2,
+        "not_evaluable": 0,
+        "coverage": 0.9444444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 22,
+          "false_acceptance": 0,
+          "false_rejection": 6,
+          "uncertain": 2,
+          "not_evaluable": 0,
+          "coverage": 0.9333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.81
+    },
+    {
+      "C": 1,
+      "lower": 0.2,
+      "upper": 0.7,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 27,
+        "false_acceptance": 0,
+        "false_rejection": 6,
+        "uncertain": 3,
+        "not_evaluable": 0,
+        "coverage": 0.9166666666666666
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 21,
+          "false_acceptance": 0,
+          "false_rejection": 6,
+          "uncertain": 3,
+          "not_evaluable": 0,
+          "coverage": 0.9
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.79
+    },
+    {
+      "C": 1,
+      "lower": 0.2,
+      "upper": 0.8,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 25,
+        "false_acceptance": 0,
+        "false_rejection": 6,
+        "uncertain": 5,
+        "not_evaluable": 0,
+        "coverage": 0.8611111111111112
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 19,
+          "false_acceptance": 0,
+          "false_rejection": 6,
+          "uncertain": 5,
+          "not_evaluable": 0,
+          "coverage": 0.8333333333333334
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.75
+    },
+    {
+      "C": 1,
+      "lower": 0.2,
+      "upper": 0.9,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 18,
+        "false_acceptance": 0,
+        "false_rejection": 6,
+        "uncertain": 12,
+        "not_evaluable": 0,
+        "coverage": 0.6666666666666666
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 12,
+          "false_acceptance": 0,
+          "false_rejection": 6,
+          "uncertain": 12,
+          "not_evaluable": 0,
+          "coverage": 0.6
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.61
+    },
+    {
+      "C": 1,
+      "lower": 0.3,
+      "upper": 0.6,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 28,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 1,
+        "not_evaluable": 0,
+        "coverage": 0.9722222222222222
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 22,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.9666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.8049999999999999
+    },
+    {
+      "C": 1,
+      "lower": 0.3,
+      "upper": 0.7,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 27,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 2,
+        "not_evaluable": 0,
+        "coverage": 0.9444444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 21,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 2,
+          "not_evaluable": 0,
+          "coverage": 0.9333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.785
+    },
+    {
+      "C": 1,
+      "lower": 0.3,
+      "upper": 0.8,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 25,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 4,
+        "not_evaluable": 0,
+        "coverage": 0.8888888888888888
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 19,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 4,
+          "not_evaluable": 0,
+          "coverage": 0.8666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.745
+    },
+    {
+      "C": 1,
+      "lower": 0.3,
+      "upper": 0.9,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 18,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 11,
+        "not_evaluable": 0,
+        "coverage": 0.6944444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 12,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 11,
+          "not_evaluable": 0,
+          "coverage": 0.6333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.605
+    },
+    {
+      "C": 1,
+      "lower": 0.4,
+      "upper": 0.6,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 28,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 1,
+        "not_evaluable": 0,
+        "coverage": 0.9722222222222222
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 22,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.9666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.8049999999999999
+    },
+    {
+      "C": 1,
+      "lower": 0.4,
+      "upper": 0.7,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 27,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 2,
+        "not_evaluable": 0,
+        "coverage": 0.9444444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 21,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 2,
+          "not_evaluable": 0,
+          "coverage": 0.9333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.785
+    },
+    {
+      "C": 1,
+      "lower": 0.4,
+      "upper": 0.8,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 25,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 4,
+        "not_evaluable": 0,
+        "coverage": 0.8888888888888888
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 19,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 4,
+          "not_evaluable": 0,
+          "coverage": 0.8666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.745
+    },
+    {
+      "C": 1,
+      "lower": 0.4,
+      "upper": 0.9,
+      "eligible": false,
+      "metrics": {
+        "n": 36,
+        "correct": 18,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 11,
+        "not_evaluable": 0,
+        "coverage": 0.6944444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 12,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 11,
+          "not_evaluable": 0,
+          "coverage": 0.6333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.605
+    },
+    {
+      "C": 10,
+      "lower": 0.2,
+      "upper": 0.6,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 28,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 1,
+        "not_evaluable": 0,
+        "coverage": 0.9722222222222222
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 22,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.9666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.8049999999999999
+    },
+    {
+      "C": 10,
+      "lower": 0.2,
+      "upper": 0.7,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 28,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 1,
+        "not_evaluable": 0,
+        "coverage": 0.9722222222222222
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 22,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.9666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.8049999999999999
+    },
+    {
+      "C": 10,
+      "lower": 0.2,
+      "upper": 0.8,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 27,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 2,
+        "not_evaluable": 0,
+        "coverage": 0.9444444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 21,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 2,
+          "not_evaluable": 0,
+          "coverage": 0.9333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.785
+    },
+    {
+      "C": 10,
+      "lower": 0.2,
+      "upper": 0.9,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 26,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 3,
+        "not_evaluable": 0,
+        "coverage": 0.9166666666666666
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 20,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 3,
+          "not_evaluable": 0,
+          "coverage": 0.9
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.765
+    },
+    {
+      "C": 10,
+      "lower": 0.3,
+      "upper": 0.6,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 28,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 1,
+        "not_evaluable": 0,
+        "coverage": 0.9722222222222222
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 22,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.9666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.8049999999999999
+    },
+    {
+      "C": 10,
+      "lower": 0.3,
+      "upper": 0.7,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 28,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 1,
+        "not_evaluable": 0,
+        "coverage": 0.9722222222222222
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 22,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.9666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.8049999999999999
+    },
+    {
+      "C": 10,
+      "lower": 0.3,
+      "upper": 0.8,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 27,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 2,
+        "not_evaluable": 0,
+        "coverage": 0.9444444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 21,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 2,
+          "not_evaluable": 0,
+          "coverage": 0.9333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.785
+    },
+    {
+      "C": 10,
+      "lower": 0.3,
+      "upper": 0.9,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 26,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 3,
+        "not_evaluable": 0,
+        "coverage": 0.9166666666666666
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 20,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 3,
+          "not_evaluable": 0,
+          "coverage": 0.9
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.765
+    },
+    {
+      "C": 10,
+      "lower": 0.4,
+      "upper": 0.6,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 28,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 1,
+        "not_evaluable": 0,
+        "coverage": 0.9722222222222222
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 22,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.9666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.8049999999999999
+    },
+    {
+      "C": 10,
+      "lower": 0.4,
+      "upper": 0.7,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 28,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 1,
+        "not_evaluable": 0,
+        "coverage": 0.9722222222222222
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 22,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 1,
+          "not_evaluable": 0,
+          "coverage": 0.9666666666666667
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.8049999999999999
+    },
+    {
+      "C": 10,
+      "lower": 0.4,
+      "upper": 0.8,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 27,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 2,
+        "not_evaluable": 0,
+        "coverage": 0.9444444444444444
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 21,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 2,
+          "not_evaluable": 0,
+          "coverage": 0.9333333333333333
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.785
+    },
+    {
+      "C": 10,
+      "lower": 0.4,
+      "upper": 0.9,
+      "eligible": true,
+      "metrics": {
+        "n": 36,
+        "correct": 26,
+        "false_acceptance": 0,
+        "false_rejection": 7,
+        "uncertain": 3,
+        "not_evaluable": 0,
+        "coverage": 0.9166666666666666
+      },
+      "class_metrics": {
+        "0": {
+          "n": 6,
+          "correct": 6,
+          "false_acceptance": 0,
+          "false_rejection": 0,
+          "uncertain": 0,
+          "not_evaluable": 0,
+          "coverage": 1.0
+        },
+        "1": {
+          "n": 30,
+          "correct": 20,
+          "false_acceptance": 0,
+          "false_rejection": 7,
+          "uncertain": 3,
+          "not_evaluable": 0,
+          "coverage": 0.9
+        }
+      },
+      "false_acceptance_rate": 0.0,
+      "utility": 0.765
+    }
+  ],
+  "training_eligible": 108,
+  "training_total": 108
+}

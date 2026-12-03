@@ -3,6 +3,14 @@ from pathlib import Path
 from streamlit.testing.v1 import AppTest
 
 
+def test_old_judge_stops_before_loading_incompatible_lstm():
+    path = Path(__file__).resolve().parents[1] / 'legacy' / 'app_original.py'
+    app = AppTest.from_file(str(path)).run(timeout=30)
+    assert not app.exception
+    assert any('Clasificador no evaluable' in error.value for error in app.error)
+    assert not app.button
+
+
 def test_all_empty_sections_render(tmp_path, monkeypatch):
     monkeypatch.setenv('GEMELO_DATA_DIR', str(tmp_path))
     app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / 'legacy' / 'app_streamlit.py')).run(timeout=20)

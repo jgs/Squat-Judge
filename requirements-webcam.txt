@@ -1,0 +1,4 @@
+# Optional webcam runtime; install in the Python used by the local server.
+# Holistic depth extraction continues in the separate requirements-pose.txt environment.
+ultralytics==8.4.50
+torch>=2.10,<3

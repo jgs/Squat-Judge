@@ -1,0 +1,24 @@
+{
+  "sha": "b2b46672e7957ca3e9ee83d5215ba96ee5e21214",
+  "url": "https://api.github.com/repos/p-spork/squatornot/git/trees/b2b46672e7957ca3e9ee83d5215ba96ee5e21214",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7faf403d915ca307532bb0eb9cceaf0214e8e5b",
+      "size": 4688,
+      "url": "https://api.github.com/repos/p-spork/squatornot/git/blobs/b7faf403d915ca307532bb0eb9cceaf0214e8e5b"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3ff3f37843e4af1b100eca463b892d562a8bd6e",
+      "size": 204,
+      "url": "https://api.github.com/repos/p-spork/squatornot/git/blobs/b3ff3f37843e4af1b100eca463b892d562a8bd6e"
+    }
+  ],
+  "truncated": false,
+  "repo": "p-spork/squatornot"
+}

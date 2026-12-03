@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 1060" role="img" aria-label="D07 · Estados conceptuales e invalidaciones">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1418" height="1058" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">D07 · Estados conceptuales e invalidaciones</text>
+<rect x="60" y="130" width="350" height="90" rx="9"/>
+<text x="235.0" y="182.0" text-anchor="middle" class="">
+<tspan x="235.0" dy="0">Sin vídeo</tspan>
+</text>
+<rect x="530" y="130" width="350" height="90" rx="9"/>
+<text x="705.0" y="170.0" text-anchor="middle" class="">
+<tspan x="705.0" dy="0">Indexando: esperar imagen y</tspan>
+<tspan x="705.0" dy="24">tiempos</tspan>
+</text>
+<rect x="1000" y="130" width="350" height="90" rx="9"/>
+<text x="1175.0" y="182.0" text-anchor="middle" class="">
+<tspan x="1175.0" dy="0">Borrador del vídeo disponible</tspan>
+</text>
+<rect x="1000" y="350" width="350" height="90" rx="9"/>
+<text x="1175.0" y="390.0" text-anchor="middle" class="">
+<tspan x="1175.0" dy="0">Propuestas pendientes: no son</tspan>
+<tspan x="1175.0" dy="24">puntos válidos</tspan>
+</text>
+<rect x="530" y="350" width="350" height="90" rx="9"/>
+<text x="705.0" y="390.0" text-anchor="middle" class="">
+<tspan x="705.0" dy="0">Anotaciones revisadas y fases</tspan>
+<tspan x="705.0" dy="24">preparadas</tspan>
+</text>
+<rect x="60" y="580" width="350" height="90" rx="9"/>
+<text x="235.0" y="620.0" text-anchor="middle" class="">
+<tspan x="235.0" dy="0">Calculando y validando</tspan>
+<tspan x="235.0" dy="24">referencia</tspan>
+</text>
+<rect x="530" y="580" width="350" height="90" rx="9"/>
+<text x="705.0" y="620.0" text-anchor="middle" class="">
+<tspan x="705.0" dy="0">Resultado calculado: revisión</tspan>
+<tspan x="705.0" dy="24">final pendiente</tspan>
+</text>
+<rect x="1000" y="580" width="350" height="90" rx="9"/>
+<text x="1175.0" y="620.0" text-anchor="middle" class="">
+<tspan x="1175.0" dy="0">Medición preparada en</tspan>
+<tspan x="1175.0" dy="24">formulario de serie</tspan>
+</text>
+<rect x="1000" y="830" width="350" height="90" rx="9"/>
+<text x="1175.0" y="870.0" text-anchor="middle" class="">
+<tspan x="1175.0" dy="0">Serie guardada; anotación</tspan>
+<tspan x="1175.0" dy="24">consumida</tspan>
+</text>
+<rect x="530" y="830" width="350" height="90" rx="9"/>
+<text x="705.0" y="870.0" text-anchor="middle" class="">
+<tspan x="705.0" dy="0">Vídeo liberado: volver a cargar</tspan>
+<tspan x="705.0" dy="24">para otra serie</tspan>
+</text>
+<rect x="60" y="830" width="350" height="90" rx="9"/>
+<text x="235.0" y="870.0" text-anchor="middle" class="">
+<tspan x="235.0" dy="0">Error explicado: corregir o</tspan>
+<tspan x="235.0" dy="24">cambiar grabación</tspan>
+</text>
+<polyline class="line" points="410,175 530,175"/>
+<text x="470" y="158" text-anchor="middle" class="small">
+<tspan x="470" dy="0">Cargar</tspan>
+</text>
+<polyline class="line" points="880,175 1000,175"/>
+<text x="940" y="158" text-anchor="middle" class="small">
+<tspan x="940" dy="0">Índice apto</tspan>
+</text>
+<polyline class="line" points="1175,220 1175,350"/>
+<text x="1260" y="285" text-anchor="middle" class="small">
+<tspan x="1260" dy="0">Pedir propuestas</tspan>
+</text>
+<polyline class="line" points="1000,395 880,395"/>
+<text x="940" y="325" text-anchor="middle" class="small">
+<tspan x="940" dy="0">Revisar e incorporar</tspan>
+</text>
+<polyline class="line" points="1175,220 1175,265 705,265 705,350"/>
+<text x="850" y="250" text-anchor="middle" class="small">
+<tspan x="850" dy="0">Marcas manuales</tspan>
+</text>
+<polyline class="line" points="530,395 235,395 235,580"/>
+<text x="300" y="495" text-anchor="middle" class="small">
+<tspan x="300" dy="0">Calcular</tspan>
+</text>
+<polyline class="line" points="410,625 530,625"/>
+<text x="470" y="608" text-anchor="middle" class="small">
+<tspan x="470" dy="0">Correcto</tspan>
+</text>
+<polyline class="line" points="880,625 1000,625"/>
+<text x="940" y="608" text-anchor="middle" class="small">
+<tspan x="940" dy="0">Confirmar</tspan>
+</text>
+<polyline class="line" points="1175,670 1175,830"/>
+<text x="1260" y="755" text-anchor="middle" class="small">
+<tspan x="1260" dy="0">Guardar serie</tspan>
+</text>
+<polyline class="line" points="1000,875 880,875"/>
+<text x="940" y="858" text-anchor="middle" class="small">
+<tspan x="940" dy="0">Liberar</tspan>
+</text>
+<polyline class="line" points="235,670 235,830"/>
+<text x="275" y="750" text-anchor="middle" class="small">
+<tspan x="275" dy="0">Error</tspan>
+</text>
+<polyline class="line" points="60,875 40,875 40,395 530,395"/>
+<polyline class="line" points="705,580 705,440"/>
+<text x="865" y="500" text-anchor="middle" class="small">
+<tspan x="865" dy="0">Editar anotación o</tspan>
+<tspan x="865" dy="24">referencia: invalidar</tspan>
+<tspan x="865" dy="24">cálculo</tspan>
+</text>
+<polyline class="line" points="1350,395 1380,395 1380,175 1350,175"/>
+<text x="710" y="980" text-anchor="middle" class="small">
+<tspan x="710" dy="0">Descartar propuestas vuelve al borrador. Navegar conserva el borrador; recargar pierde lo no guardado.</tspan>
+</text>
+<text x="710" y="1015" text-anchor="middle" class="small">
+<tspan x="710" dy="0">Objetivo/percepción no alteran la velocidad. Liberar/cambiar vídeo o caducidad exige cargarlo de nuevo.</tspan>
+</text>
+</svg>

@@ -1,0 +1,51 @@
+{
+  "status": "Resultado experimental; revisión humana necesaria",
+  "competition_valid": null,
+  "experimental": true,
+  "label": "Compatible con la clase «inválida» del conjunto local",
+  "score_valid": 0.06525801867246628,
+  "threshold": 0.6,
+  "quality": {
+    "frames": 43,
+    "usable_frames": 43,
+    "missing_fraction": 0.0,
+    "visible_side": "right",
+    "time_source": "video_timestamps",
+    "torso_scale": 0.14281566441059113,
+    "scale_normalized": true,
+    "temporal_motion_checked": true,
+    "bottom_phase_index": 13,
+    "descent_projection_change": 0.9782770879341871,
+    "recovery_projection_change": 0.9787738349919861,
+    "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+  },
+  "extraction": {
+    "extractor_protocol_version": 2,
+    "opencv_version": "4.11.0",
+    "mediapipe_version": "0.10.21",
+    "orientation_applied": true,
+    "detector": "holistic",
+    "rotation_degrees": 0,
+    "upright_size": [
+      1280,
+      720
+    ]
+  },
+  "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+  "athlete_disjoint": false,
+  "reason": "Sin validación por atleta ni revisión independiente de etiquetas; no certifica profundidad IPF.",
+  "comparison": {
+    "status": "Comparación experimental",
+    "model_name": "Candidata mixta",
+    "task": "mixed_standard_vs_shallow_research",
+    "class_prediction": "shallow_reference",
+    "agreement": "agree",
+    "same_pose_sequence": true,
+    "score_standard": 0.015671685338020325,
+    "threshold": 0.6,
+    "model_sha256": "152427c1845c26c84e80b663b04bbe001fa97459fc8b5b1d4f013325751f9b2e",
+    "experimental": true,
+    "competition_valid": null,
+    "reason": "Referencia académica de ejecución estándar frente a superficial. La comparación de desarrollo ya fue observada; no valida profundidad IPF."
+  }
+}

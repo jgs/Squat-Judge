@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 975" role="img" aria-label="D08 · Comandos revisados en contexto de vídeo">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#41535f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#20333e;font-size:19px}.title{font-size:30px;font-weight:bold}.small{font-size:16px}rect,ellipse{fill:#f5f7f7;stroke:#73838b;stroke-width:1.5}.line{fill:none;stroke:#41535f;stroke-width:1.5;marker-end:url(#arrow)}.life{stroke:#aab4b8;stroke-dasharray:6 5}</style>
+<rect x="1" y="1" width="1418" height="973" style="fill:white;stroke:#d5dcdf"/>
+<text x="40" y="48" class="title">D08 · Comandos revisados en contexto de vídeo</text>
+<rect x="25" y="82" width="230" height="62" rx="9"/>
+<text x="140.0" y="120.0" text-anchor="middle" class="">
+<tspan x="140.0" dy="0">Persona</tspan>
+</text>
+<path class="life" d="M140 145 V905"/>
+<rect x="305" y="82" width="230" height="62" rx="9"/>
+<text x="420.0" y="120.0" text-anchor="middle" class="">
+<tspan x="420.0" dy="0">Texto / voz local</tspan>
+</text>
+<path class="life" d="M420 145 V905"/>
+<rect x="585" y="82" width="230" height="62" rx="9"/>
+<text x="700.0" y="120.0" text-anchor="middle" class="">
+<tspan x="700.0" dy="0">Parser limitado</tspan>
+</text>
+<path class="life" d="M700 145 V905"/>
+<rect x="865" y="82" width="230" height="62" rx="9"/>
+<text x="980.0" y="120.0" text-anchor="middle" class="">
+<tspan x="980.0" dy="0">Borrador React</tspan>
+</text>
+<path class="life" d="M980 145 V905"/>
+<rect x="1145" y="82" width="230" height="62" rx="9"/>
+<text x="1260.0" y="120.0" text-anchor="middle" class="">
+<tspan x="1260.0" dy="0">Visor y ritmo</tspan>
+</text>
+<path class="life" d="M1260 145 V905"/>
+<polyline class="line" points="140,198 420,198"/>
+<text x="280.0" y="158" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">1. Escribir o activar voz</tspan>
+<tspan x="280.0" dy="24">local voluntariamente</tspan>
+</text>
+<polyline class="line" points="420,283 700,283"/>
+<text x="560.0" y="243" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">2. Texto de una instrucción</tspan>
+<tspan x="560.0" dy="24">limitada</tspan>
+</text>
+<polyline class="line" points="700,368 420,368" style="stroke-dasharray:5 4"/>
+<text x="560.0" y="328" text-anchor="middle" class="small">
+<tspan x="560.0" dy="0">3. Acción propuesta; aún sin</tspan>
+<tspan x="560.0" dy="24">aplicar</tspan>
+</text>
+<polyline class="line" points="140,453 420,453"/>
+<text x="280.0" y="413" text-anchor="middle" class="small">
+<tspan x="280.0" dy="0">4. Revisar y solicitar</tspan>
+<tspan x="280.0" dy="24">aplicar</tspan>
+</text>
+<polyline class="line" points="420,538 980,538"/>
+<text x="700.0" y="498" text-anchor="middle" class="small">
+<tspan x="700.0" dy="0">5. Comprobar sesión, vídeo e índice</tspan>
+</text>
+<polyline class="line" points="980,623 420,623" style="stroke-dasharray:5 4"/>
+<text x="700.0" y="583" text-anchor="middle" class="small">
+<tspan x="700.0" dy="0">6. Si falla: aviso; conservar instrucción</tspan>
+</text>
+<polyline class="line" points="980,708 1260,708"/>
+<text x="1120.0" y="668" text-anchor="middle" class="small">
+<tspan x="1120.0" dy="0">7. Si es válido: preparar</tspan>
+<tspan x="1120.0" dy="24">fotograma o ritmo</tspan>
+</text>
+<polyline class="line" points="1260,793 140,793" style="stroke-dasharray:5 4"/>
+<text x="700.0" y="753" text-anchor="middle" class="small">
+<tspan x="700.0" dy="0">8. Visor o comparación actualizados</tspan>
+</text>
+<polyline class="line" points="140,878 1260,878"/>
+<text x="700.0" y="838" text-anchor="middle" class="small">
+<tspan x="700.0" dy="0">9. Corregir con controles manuales</tspan>
+</text>
+<text x="710" y="947" text-anchor="middle" class="small">
+<tspan x="710" dy="0">Rutas condicionadas por validación. Sin voz local se mantiene texto; ninguna orden valida puntos ni guarda una serie.</tspan>
+</text>
+</svg>

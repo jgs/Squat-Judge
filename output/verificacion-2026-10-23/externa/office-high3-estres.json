@@ -1,0 +1,38 @@
+{
+  "case": {
+    "id": "office-high3",
+    "file": "OfficeSquat/Squat/paper_squat_tn_high3.avi",
+    "start": 0,
+    "end": 3.4,
+    "source_label": "high",
+    "independent_depth_label": null
+  },
+  "model_sha256": "fafa3cbb693a454fc3921b0830a18c8e2ec51a36654e7b13fccba018421582ff",
+  "protocol_sha256": "448810d61b09122168d72741103fbfada0421bd46f46ed449aa02a4df4f0d2ef",
+  "video_sha256": "4ef6e9070f28e388724f51db78ba463c1cb0e66dc2b015a04290032806738131",
+  "competition_valid": null,
+  "scope": "Diagnóstico fuera de condiciones; no resultado autorizado del flujo de usuario",
+  "user_flow": "No evaluable: plano lateral no confirmado; red no ejecutada en el flujo protegido",
+  "extraction": {
+    "extractor_protocol_version": 2,
+    "opencv_version": "4.11.0",
+    "mediapipe_version": "0.10.21",
+    "orientation_applied": true,
+    "rotation_degrees": 0,
+    "upright_size": [
+      640,
+      480
+    ]
+  },
+  "diagnostic_status": "Inferencia diagnóstica",
+  "score_valid": 0.0013719034614041448,
+  "quality": {
+    "frames": 82,
+    "usable_frames": 82,
+    "missing_fraction": 0.0,
+    "visible_side": "left",
+    "time_source": "video_timestamps"
+  },
+  "diagnostic_label": "Clase local inválida",
+  "elapsed_seconds": 5.970032999990508
+}

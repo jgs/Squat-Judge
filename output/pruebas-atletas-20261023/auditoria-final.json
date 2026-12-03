@@ -1,0 +1,16 @@
+{
+  "checks_passed": 494,
+  "videos": 42,
+  "newly_downloaded_content_relative_to_prior": 37,
+  "pose_process_failures": 0,
+  "processed": 42,
+  "intervals": 90,
+  "evaluable_intervals": 89,
+  "timestamp_anomalies": [
+    {
+      "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquatBB.MOV",
+      "nonincreasing_steps": 1
+    }
+  ],
+  "scope": "File integrity and execution audit only; not accuracy/IPF certification"
+}

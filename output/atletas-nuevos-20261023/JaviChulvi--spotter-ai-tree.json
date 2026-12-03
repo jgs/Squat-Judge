@@ -1,0 +1,527 @@
+{
+  "sha": "de0abe2ab76dfc217d4eb9ead7a9e5588d240ee4",
+  "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/de0abe2ab76dfc217d4eb9ead7a9e5588d240ee4",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "325a1bf001a8b1aabbeb3e188b1a55e60536c380",
+      "size": 890,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/325a1bf001a8b1aabbeb3e188b1a55e60536c380"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbc0384d21ba2d8ce140c9fea6b46a55aa75837f",
+      "size": 4012,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/cbc0384d21ba2d8ce140c9fea6b46a55aa75837f"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05e726d1b4201bc8c7716d2b058279676582e8c0",
+      "size": 465,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/05e726d1b4201bc8c7716d2b058279676582e8c0"
+    },
+    {
+      "path": "next.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9ffa3083ad279ecf95fd8eae59cb253e9a539c4",
+      "size": 133,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/e9ffa3083ad279ecf95fd8eae59cb253e9a539c4"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd39dcce89ded80d18008b317447890f9d6889b7",
+      "size": 282260,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/bd39dcce89ded80d18008b317447890f9d6889b7"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9310e02099c9562fd80d8c0c7abd8b654022ecaf",
+      "size": 748,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/9310e02099c9562fd80d8c0c7abd8b654022ecaf"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61e36849cf7cfa9f1f71b4a3964a4953e3e243d3",
+      "size": 94,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/61e36849cf7cfa9f1f71b4a3964a4953e3e243d3"
+    },
+    {
+      "path": "public",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6d55915619f01129acee223175b951ee29fc6679",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/6d55915619f01129acee223175b951ee29fc6679"
+    },
+    {
+      "path": "public/file.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "004145cddf3f9db91b57b9cb596683c8eb420862",
+      "size": 391,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/004145cddf3f9db91b57b9cb596683c8eb420862"
+    },
+    {
+      "path": "public/globe.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "567f17b0d7c7fb662c16d4357dd74830caf2dccb",
+      "size": 1035,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/567f17b0d7c7fb662c16d4357dd74830caf2dccb"
+    },
+    {
+      "path": "public/next.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5174b28c565c285e3e312ec5178be64fbeca8398",
+      "size": 1375,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/5174b28c565c285e3e312ec5178be64fbeca8398"
+    },
+    {
+      "path": "public/screenshot.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c3b73ed66da70fda0251cb592405caba674ab81",
+      "size": 1737851,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/5c3b73ed66da70fda0251cb592405caba674ab81"
+    },
+    {
+      "path": "public/vercel.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77053960334e2e34dc584dea8019925c3b4ccca9",
+      "size": 128,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/77053960334e2e34dc584dea8019925c3b4ccca9"
+    },
+    {
+      "path": "public/window.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2b2a44f6ebc70c450043c05a002e7a93ba5d651",
+      "size": 385,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/b2b2a44f6ebc70c450043c05a002e7a93ba5d651"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e2f20e865f0c38abb4b8b7efe88de68796e030c0",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/e2f20e865f0c38abb4b8b7efe88de68796e030c0"
+    },
+    {
+      "path": "scripts/dump_pose.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b3a1a4c329a99bd8ec85e948ede8b57cb62a8ec",
+      "size": 3748,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/4b3a1a4c329a99bd8ec85e948ede8b57cb62a8ec"
+    },
+    {
+      "path": "scripts/export_model.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ea1ed925be4627d998f3b9945ae2d210c9994e5",
+      "size": 1509,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/5ea1ed925be4627d998f3b9945ae2d210c9994e5"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "919c00cf6cd57f036462675aadcd0fac4bae5646",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/919c00cf6cd57f036462675aadcd0fac4bae5646"
+    },
+    {
+      "path": "src/app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6e174a48b3619d043dc5be0db3044c74d38d6c63",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/6e174a48b3619d043dc5be0db3044c74d38d6c63"
+    },
+    {
+      "path": "src/app/api",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3e3ecf960cf2d70abc95beb5aaa6cc28a98178d6",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/3e3ecf960cf2d70abc95beb5aaa6cc28a98178d6"
+    },
+    {
+      "path": "src/app/api/coach",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ff37e1f4050597490fcc3288248048e767d7e76b",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/ff37e1f4050597490fcc3288248048e767d7e76b"
+    },
+    {
+      "path": "src/app/api/coach/route.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2eb80b9d940a0079586a2f7cba05a711db00e6f5",
+      "size": 2179,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/2eb80b9d940a0079586a2f7cba05a711db00e6f5"
+    },
+    {
+      "path": "src/app/favicon.ico",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "718d6fea4835ec2d246af9800eddb7ffb276240c",
+      "size": 25931,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/718d6fea4835ec2d246af9800eddb7ffb276240c"
+    },
+    {
+      "path": "src/app/globals.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abc3cb49bcbd77ab3e6fcbbd95d3f25319a3af80",
+      "size": 1634,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/abc3cb49bcbd77ab3e6fcbbd95d3f25319a3af80"
+    },
+    {
+      "path": "src/app/history",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "327cdcaf27350e910d0592f7ea0850ef47662971",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/327cdcaf27350e910d0592f7ea0850ef47662971"
+    },
+    {
+      "path": "src/app/history/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1aa33f0ae1dd3920540b7ed7b961635af01294f",
+      "size": 5479,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/c1aa33f0ae1dd3920540b7ed7b961635af01294f"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08ab617e2f2f95bb489d25ebbc24a58f4a580f5c",
+      "size": 765,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/08ab617e2f2f95bb489d25ebbc24a58f4a580f5c"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cdc057c9687b081d07ef9e586b86566d0806803",
+      "size": 1258,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/0cdc057c9687b081d07ef9e586b86566d0806803"
+    },
+    {
+      "path": "src/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0e01667a0262bab8af5575fe992ea67377b0d9d5",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/0e01667a0262bab8af5575fe992ea67377b0d9d5"
+    },
+    {
+      "path": "src/components/squat",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a6c764f23660975e91774902cebf9e752734281e",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/a6c764f23660975e91774902cebf9e752734281e"
+    },
+    {
+      "path": "src/components/squat/SquatCoach.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7c261e723984e601c1df62b4cb9ef30ab859e93",
+      "size": 6265,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/a7c261e723984e601c1df62b4cb9ef30ab859e93"
+    },
+    {
+      "path": "src/components/squat/SquatModelStatus.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f44f6587b26899d0dc4140bc7cde0ac4437c6e39",
+      "size": 1788,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/f44f6587b26899d0dc4140bc7cde0ac4437c6e39"
+    },
+    {
+      "path": "src/components/squat/SquatRepHud.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b57d9c008e25fb236550ed76dfa292cc7ea27d45",
+      "size": 2243,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/b57d9c008e25fb236550ed76dfa292cc7ea27d45"
+    },
+    {
+      "path": "src/components/squat/SquatReport.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff699d99a76a6d67800d2d7fcf7d2e39c0392a12",
+      "size": 9218,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/ff699d99a76a6d67800d2d7fcf7d2e39c0392a12"
+    },
+    {
+      "path": "src/components/squat/SquatVideoStage.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c52549c8b45f3a6334ef19af3ff6e0fdec729e5",
+      "size": 8382,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/0c52549c8b45f3a6334ef19af3ff6e0fdec729e5"
+    },
+    {
+      "path": "src/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "933edcb6e38c20205381b64f334f9cdb884bf202",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/933edcb6e38c20205381b64f334f9cdb884bf202"
+    },
+    {
+      "path": "src/lib/analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cd2beaf70dd4d7f5a556f742ba569a91bd3e56ee",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/cd2beaf70dd4d7f5a556f742ba569a91bd3e56ee"
+    },
+    {
+      "path": "src/lib/analysis/keypoints.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50a0b60e8e8834731c103ec04538a61e3b55bdb3",
+      "size": 2224,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/50a0b60e8e8834731c103ec04538a61e3b55bdb3"
+    },
+    {
+      "path": "src/lib/analysis/reps.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e156b21ebcfba2ab0c486fe2d8fb816d27fc6bed",
+      "size": 7385,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/e156b21ebcfba2ab0c486fe2d8fb816d27fc6bed"
+    },
+    {
+      "path": "src/lib/analysis/squat",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6b015648f8b78cb04e2c36bfae63803bedeb8bcd",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/6b015648f8b78cb04e2c36bfae63803bedeb8bcd"
+    },
+    {
+      "path": "src/lib/analysis/squat/analyze.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "192349946e4d41b702228f47c4db65dfc0fcd2fd",
+      "size": 9282,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/192349946e4d41b702228f47c4db65dfc0fcd2fd"
+    },
+    {
+      "path": "src/lib/analysis/squat/form.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e05fcb2c90025830e5ee4d848b11961a7aee9898",
+      "size": 5310,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/e05fcb2c90025830e5ee4d848b11961a7aee9898"
+    },
+    {
+      "path": "src/lib/analysis/squat/realclip.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee2653cdc708d186353b4519a8c5eff0b7db2f30",
+      "size": 3843,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/ee2653cdc708d186353b4519a8c5eff0b7db2f30"
+    },
+    {
+      "path": "src/lib/analysis/squat/signals.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33989fb1c2df87150ef25e4709c97f59a275292c",
+      "size": 8324,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/33989fb1c2df87150ef25e4709c97f59a275292c"
+    },
+    {
+      "path": "src/lib/analysis/squat/squat.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cf7afea692247b0ce5fdf8ad2f222fbe5160447",
+      "size": 4414,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/9cf7afea692247b0ce5fdf8ad2f222fbe5160447"
+    },
+    {
+      "path": "src/lib/analysis/squat/summary.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ab57e52e56d89372a9b9e0e1872f724feae0862",
+      "size": 1675,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/1ab57e52e56d89372a9b9e0e1872f724feae0862"
+    },
+    {
+      "path": "src/lib/analysis/util.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acbb3106b09d5c3747d64831f12bf9279918952a",
+      "size": 2396,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/acbb3106b09d5c3747d64831f12bf9279918952a"
+    },
+    {
+      "path": "src/lib/coach",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a2cb853d00b928291234193689a1c706144598fd",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/a2cb853d00b928291234193689a1c706144598fd"
+    },
+    {
+      "path": "src/lib/coach/prompt.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "238d6f8f2859a9cf0e89e8d050871fb61dc65dc4",
+      "size": 2884,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/238d6f8f2859a9cf0e89e8d050871fb61dc65dc4"
+    },
+    {
+      "path": "src/lib/coach/schema.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d0484aa2feab7494a2eb0dadda6ef39f6e4ad5b",
+      "size": 2774,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/8d0484aa2feab7494a2eb0dadda6ef39f6e4ad5b"
+    },
+    {
+      "path": "src/lib/config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "876e1ed784a1318a49ba8317939d2e5a91e1a05a",
+      "size": 5030,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/876e1ed784a1318a49ba8317939d2e5a91e1a05a"
+    },
+    {
+      "path": "src/lib/db",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "787a1da5871a365bb8d8338269c662d4adbc364c",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/787a1da5871a365bb8d8338269c662d4adbc364c"
+    },
+    {
+      "path": "src/lib/db/history.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c23f1cfd0cf9a1853118e2c6a3bc99324d3b9306",
+      "size": 1420,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/c23f1cfd0cf9a1853118e2c6a3bc99324d3b9306"
+    },
+    {
+      "path": "src/lib/pose",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "283ff3ff57199821251891cd4a556c3cab0c31a4",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/283ff3ff57199821251891cd4a556c3cab0c31a4"
+    },
+    {
+      "path": "src/lib/pose/decode.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "324261e822c42e4f359f4a4d1405f95837b6c4fc",
+      "size": 4192,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/324261e822c42e4f359f4a4d1405f95837b6c4fc"
+    },
+    {
+      "path": "src/lib/pose/model.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a6fb86f7409ee292bba84a6995a438f43faea5f",
+      "size": 1569,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/8a6fb86f7409ee292bba84a6995a438f43faea5f"
+    },
+    {
+      "path": "src/lib/pose/pose.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fff87de2b059a3cd7aa22fa8ba9ab39364e8479",
+      "size": 3647,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/1fff87de2b059a3cd7aa22fa8ba9ab39364e8479"
+    },
+    {
+      "path": "src/lib/pose/preprocess.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a02c3971694dbf83555fd196b1eeff90d564e8ac",
+      "size": 1580,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/a02c3971694dbf83555fd196b1eeff90d564e8ac"
+    },
+    {
+      "path": "src/lib/pose/smoothing.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3dfa2a14666c4f1d73ea83b20c33e2a77f403f3d",
+      "size": 1826,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/3dfa2a14666c4f1d73ea83b20c33e2a77f403f3d"
+    },
+    {
+      "path": "src/lib/pose/tracker.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8a0de31157c9ed7d26707783c03ab3eda9a887e",
+      "size": 2527,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/d8a0de31157c9ed7d26707783c03ab3eda9a887e"
+    },
+    {
+      "path": "src/lib/pose/tracker.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7eb65b76720e971ffed719a81017c7b4ccdcb747",
+      "size": 3490,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/7eb65b76720e971ffed719a81017c7b4ccdcb747"
+    },
+    {
+      "path": "src/lib/store",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "422eb0180782e133c858f94dcbdb0685d7c4f841",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/422eb0180782e133c858f94dcbdb0685d7c4f841"
+    },
+    {
+      "path": "src/lib/store/squatSession.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd5e4e823fb526231366e109d89a90679d8e5d96",
+      "size": 1726,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/bd5e4e823fb526231366e109d89a90679d8e5d96"
+    },
+    {
+      "path": "src/workers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f572e811569dd57507ecd5d996c4535d359aa728",
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/trees/f572e811569dd57507ecd5d996c4535d359aa728"
+    },
+    {
+      "path": "src/workers/pose.worker.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0d6a9d0b7284cdc710c3940dab86b40a2dc35c1",
+      "size": 2962,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/d0d6a9d0b7284cdc710c3940dab86b40a2dc35c1"
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf9c65d3e0676a0169374d827f7abb97497789ef",
+      "size": 670,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/cf9c65d3e0676a0169374d827f7abb97497789ef"
+    },
+    {
+      "path": "vitest.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1433e6ef3830880059578e1136bed71e765842b",
+      "size": 156,
+      "url": "https://api.github.com/repos/JaviChulvi/spotter-ai/git/blobs/c1433e6ef3830880059578e1136bed71e765842b"
+    }
+  ],
+  "truncated": false,
+  "repo": "JaviChulvi/spotter-ai"
+}

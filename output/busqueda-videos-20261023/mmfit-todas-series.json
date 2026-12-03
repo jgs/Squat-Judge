@@ -1,0 +1,2434 @@
+[
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w12-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.399999999999977,
+    "source_video": "w12_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w12_rgb.mp4/content",
+    "source_start": 240.43333333333334,
+    "source_end_exclusive": 257.8333333333333,
+    "source_md5_expected": "md5:e36092104fc685b87e4a53f5e35f151e",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "0cf088bbcdb2daeb9df54a2817473a8e08ebcecfda895710cd77be8b1bcd3418",
+    "bytes": 12897810,
+    "fps": 30.0,
+    "frames": 522,
+    "duration": 17.4,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 261,
+        "decoded": true
+      },
+      {
+        "frame": 521,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w12-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 18.26666666666668,
+    "source_video": "w12_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w12_rgb.mp4/content",
+    "source_start": 193.73333333333332,
+    "source_end_exclusive": 212.0,
+    "source_md5_expected": "md5:e36092104fc685b87e4a53f5e35f151e",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "140225da83183934e58b72df87be4eb7baad2402e990b9a3b2c310abe0ccb78e",
+    "bytes": 13505786,
+    "fps": 30.0,
+    "frames": 548,
+    "duration": 18.266666666666666,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 274,
+        "decoded": true
+      },
+      {
+        "frame": 547,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w12-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 18.0,
+    "source_video": "w12_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w12_rgb.mp4/content",
+    "source_start": 298.8333333333333,
+    "source_end_exclusive": 316.8333333333333,
+    "source_md5_expected": "md5:e36092104fc685b87e4a53f5e35f151e",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "aeb3c22a81d2a00104174d882523f4306c08adc78f8406f338d9590618fc2347",
+    "bytes": 13315081,
+    "fps": 30.0,
+    "frames": 540,
+    "duration": 18.0,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 270,
+        "decoded": true
+      },
+      {
+        "frame": 539,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w13-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 18.23333333333332,
+    "source_video": "w13_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w13_rgb.mp4/content",
+    "source_start": 182.9,
+    "source_end_exclusive": 201.13333333333333,
+    "source_md5_expected": "md5:7b4b668bfee34adb9eef6002c0ef3957",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "dd848dda5cdf52f721648e378445b436913dfb53639a9462bd992ec402c104bb",
+    "bytes": 13853594,
+    "fps": 30.0,
+    "frames": 547,
+    "duration": 18.233333333333334,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 273,
+        "decoded": true
+      },
+      {
+        "frame": 546,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w13-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 18.5,
+    "source_video": "w13_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w13_rgb.mp4/content",
+    "source_start": 230.66666666666666,
+    "source_end_exclusive": 249.16666666666666,
+    "source_md5_expected": "md5:7b4b668bfee34adb9eef6002c0ef3957",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "e16e461e2b82e622c83d23ed7d1a994fc9d91c13ff0dd3b14a6ee9bb75591ba8",
+    "bytes": 13991760,
+    "fps": 30.0,
+    "frames": 555,
+    "duration": 18.5,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 277,
+        "decoded": true
+      },
+      {
+        "frame": 554,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w13-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 16.833333333333314,
+    "source_video": "w13_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w13_rgb.mp4/content",
+    "source_start": 307.93333333333334,
+    "source_end_exclusive": 324.76666666666665,
+    "source_md5_expected": "md5:7b4b668bfee34adb9eef6002c0ef3957",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "ae960f47f27a11e9afbeb04d92020dc76c1a333b4cb97fbe4ffffb7f976f2747",
+    "bytes": 13080153,
+    "fps": 30.0,
+    "frames": 505,
+    "duration": 16.833333333333332,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 252,
+        "decoded": true
+      },
+      {
+        "frame": 504,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w14-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.0,
+    "source_video": "w14_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w14_rgb.mp4/content",
+    "source_start": 54.2,
+    "source_end_exclusive": 71.2,
+    "source_md5_expected": "md5:1ab99377cdf25903a06fcc2c60125077",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "43ce1771b7fed9d4fd7d80cd72d9e84180cde1602d1846b82b3e52de00228f7a",
+    "bytes": 12504279,
+    "fps": 30.0,
+    "frames": 510,
+    "duration": 17.0,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 255,
+        "decoded": true
+      },
+      {
+        "frame": 509,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w14-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.099999999999994,
+    "source_video": "w14_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w14_rgb.mp4/content",
+    "source_start": 97.93333333333334,
+    "source_end_exclusive": 115.03333333333333,
+    "source_md5_expected": "md5:1ab99377cdf25903a06fcc2c60125077",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "66e14239d38fd842672f16f2f12af0dc0015d6525fd372a6f79875ca58f1d228",
+    "bytes": 12652759,
+    "fps": 30.0,
+    "frames": 513,
+    "duration": 17.1,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 256,
+        "decoded": true
+      },
+      {
+        "frame": 512,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w14-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 16.899999999999977,
+    "source_video": "w14_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w14_rgb.mp4/content",
+    "source_start": 155.33333333333334,
+    "source_end_exclusive": 172.23333333333332,
+    "source_md5_expected": "md5:1ab99377cdf25903a06fcc2c60125077",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "81a89e4f4d98dd4ca9f590d18bb94a0e14a427b7eee714a6892aa51fdb50bdce",
+    "bytes": 12351198,
+    "fps": 30.0,
+    "frames": 507,
+    "duration": 16.9,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 253,
+        "decoded": true
+      },
+      {
+        "frame": 506,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w15-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 23.69999999999999,
+    "source_video": "w15_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w15_rgb.mp4/content",
+    "source_start": 135.93333333333334,
+    "source_end_exclusive": 159.63333333333333,
+    "source_md5_expected": "md5:d032b203f0b5f534046e0b60d5d5a486",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "8e08d50b56d5c0f4f2ea3de2cc59da7172d8cb81580987663f5b46fa81ad1a15",
+    "bytes": 18296177,
+    "fps": 30.0,
+    "frames": 711,
+    "duration": 23.7,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 355,
+        "decoded": true
+      },
+      {
+        "frame": 710,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w15-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 24.43333333333331,
+    "source_video": "w15_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w15_rgb.mp4/content",
+    "source_start": 233.46666666666667,
+    "source_end_exclusive": 257.9,
+    "source_md5_expected": "md5:d032b203f0b5f534046e0b60d5d5a486",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "dc19c2c2caab3c1c52ad7748e7ff3f689bffd4bb12cf52a9f2c1a9540faec299",
+    "bytes": 18983686,
+    "fps": 30.0,
+    "frames": 733,
+    "duration": 24.433333333333334,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 366,
+        "decoded": true
+      },
+      {
+        "frame": 732,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w16-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 22.200000000000003,
+    "source_video": "w16_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w16_rgb.mp4/content",
+    "source_start": 125.73333333333333,
+    "source_end_exclusive": 147.93333333333334,
+    "source_md5_expected": "md5:fb72897e28c1481a0ca93a0716b3e238",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "04ea645a84f645ad32bb79dc96b5016aa95f7dd97016e07cb484e54b3cf38728",
+    "bytes": 12740162,
+    "fps": 30.0,
+    "frames": 666,
+    "duration": 22.2,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 333,
+        "decoded": true
+      },
+      {
+        "frame": 665,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w16-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 18.866666666666674,
+    "source_video": "w16_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w16_rgb.mp4/content",
+    "source_start": 193.96666666666667,
+    "source_end_exclusive": 212.83333333333334,
+    "source_md5_expected": "md5:fb72897e28c1481a0ca93a0716b3e238",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "23e2c1471a31e863fa151c02b4625cc178ac6247942c1a439aecb1b8f6ccf355",
+    "bytes": 10716845,
+    "fps": 30.0,
+    "frames": 566,
+    "duration": 18.866666666666667,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 283,
+        "decoded": true
+      },
+      {
+        "frame": 565,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w16-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.900000000000006,
+    "source_video": "w16_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w16_rgb.mp4/content",
+    "source_start": 247.1,
+    "source_end_exclusive": 265.0,
+    "source_md5_expected": "md5:fb72897e28c1481a0ca93a0716b3e238",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "9cf1d61f5092170ac1aca4472abbbcda45c53e2031023afc17370ec551fbb747",
+    "bytes": 10370887,
+    "fps": 30.0,
+    "frames": 537,
+    "duration": 17.9,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 268,
+        "decoded": true
+      },
+      {
+        "frame": 536,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w17-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 23.599999999999994,
+    "source_video": "w17_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w17_rgb.mp4/content",
+    "source_start": 76.5,
+    "source_end_exclusive": 100.1,
+    "source_md5_expected": "md5:97b36eff9989b797368040d1ef8d4ebb",
+    "full_source_retained": true,
+    "publisher_repetitions": 11,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "78aa211698ee69c0894e7930ba80e2f1eb1682cf5494a5dd3d31a485c628543b",
+    "bytes": 11745811,
+    "fps": 30.0,
+    "frames": 708,
+    "duration": 23.6,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 354,
+        "decoded": true
+      },
+      {
+        "frame": 707,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w17-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 13.699999999999989,
+    "source_video": "w17_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w17_rgb.mp4/content",
+    "source_start": 134.26666666666668,
+    "source_end_exclusive": 147.96666666666667,
+    "source_md5_expected": "md5:97b36eff9989b797368040d1ef8d4ebb",
+    "full_source_retained": true,
+    "publisher_repetitions": 7,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "00fe678589be0d597dfadcb7478b1e0821f21450c2c9d56b9690f2141b93d977",
+    "bytes": 6631988,
+    "fps": 30.0,
+    "frames": 411,
+    "duration": 13.7,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 205,
+        "decoded": true
+      },
+      {
+        "frame": 410,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w17-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 21.633333333333354,
+    "source_video": "w17_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w17_rgb.mp4/content",
+    "source_start": 176.16666666666666,
+    "source_end_exclusive": 197.8,
+    "source_md5_expected": "md5:97b36eff9989b797368040d1ef8d4ebb",
+    "full_source_retained": true,
+    "publisher_repetitions": 11,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "3519f774b6a25808ce6b809040eaf0f575da3f0531d1d834c7376377b25b0b58",
+    "bytes": 10385048,
+    "fps": 30.0,
+    "frames": 649,
+    "duration": 21.633333333333333,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 324,
+        "decoded": true
+      },
+      {
+        "frame": 648,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w17-squat-set-4.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 19.96666666666667,
+    "source_video": "w17_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w17_rgb.mp4/content",
+    "source_start": 220.2,
+    "source_end_exclusive": 240.16666666666666,
+    "source_md5_expected": "md5:97b36eff9989b797368040d1ef8d4ebb",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "dbeabe5fa5f577fbf6074a21ff511d4b34f442aeea23fbdef7b53daed41c092a",
+    "bytes": 9365910,
+    "fps": 30.0,
+    "frames": 599,
+    "duration": 19.966666666666665,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 299,
+        "decoded": true
+      },
+      {
+        "frame": 598,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w15-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 21.433333333333337,
+    "source_video": "w15_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w15_rgb.mp4/content",
+    "source_start": 309.8333333333333,
+    "source_end_exclusive": 331.26666666666665,
+    "source_md5_expected": "md5:d032b203f0b5f534046e0b60d5d5a486",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "095c7924c96fe8cbe7ba321406191ce92209016bbcf2c383be300fb6b80d0cd6",
+    "bytes": 16638640,
+    "fps": 30.0,
+    "frames": 643,
+    "duration": 21.433333333333334,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 321,
+        "decoded": true
+      },
+      {
+        "frame": 642,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w18-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 23.83333333333333,
+    "source_video": "w18_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w18_rgb.mp4/content",
+    "source_start": 59.5,
+    "source_end_exclusive": 83.33333333333333,
+    "source_md5_expected": "md5:9f20bdd81af23c9e5205ecb5514660ee",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "e5647f05a3eee2c5ee112c3c9c95ef1e5c93b920a91cdec3d0ccc48038d54ba8",
+    "bytes": 14048906,
+    "fps": 30.0,
+    "frames": 715,
+    "duration": 23.833333333333332,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 357,
+        "decoded": true
+      },
+      {
+        "frame": 714,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w18-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 25.299999999999997,
+    "source_video": "w18_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w18_rgb.mp4/content",
+    "source_start": 118.86666666666666,
+    "source_end_exclusive": 144.16666666666666,
+    "source_md5_expected": "md5:9f20bdd81af23c9e5205ecb5514660ee",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "40cdfffc130a0364b6ada03527afebc19ec071cd2526249580889ee962e2be12",
+    "bytes": 15423662,
+    "fps": 30.0,
+    "frames": 759,
+    "duration": 25.3,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 379,
+        "decoded": true
+      },
+      {
+        "frame": 758,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w19-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 16.53333333333334,
+    "source_video": "w19_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w19_rgb.mp4/content",
+    "source_start": 33.8,
+    "source_end_exclusive": 50.333333333333336,
+    "source_md5_expected": "md5:5d5f8dd6434deffba8842cfefe0101db",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "f465b919616dd184a5e0b5e99ab5627d70257422dae2fe6c090f102317f43a0e",
+    "bytes": 7822998,
+    "fps": 30.0,
+    "frames": 496,
+    "duration": 16.533333333333335,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 248,
+        "decoded": true
+      },
+      {
+        "frame": 495,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w19-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 16.200000000000003,
+    "source_video": "w19_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w19_rgb.mp4/content",
+    "source_start": 82.3,
+    "source_end_exclusive": 98.5,
+    "source_md5_expected": "md5:5d5f8dd6434deffba8842cfefe0101db",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "65effe15aeee9a44fef1e0d3b757335251d599e5ff8f8bb3aa2cdfa63aafaace",
+    "bytes": 8491658,
+    "fps": 30.0,
+    "frames": 486,
+    "duration": 16.2,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 243,
+        "decoded": true
+      },
+      {
+        "frame": 485,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w19-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 15.800000000000011,
+    "source_video": "w19_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w19_rgb.mp4/content",
+    "source_start": 128.96666666666667,
+    "source_end_exclusive": 144.76666666666668,
+    "source_md5_expected": "md5:5d5f8dd6434deffba8842cfefe0101db",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "c625ce4b4439d2bd2fba6d64d4c9d0f6a96f34d7a45a7cdeb520eb07285a12b3",
+    "bytes": 7465122,
+    "fps": 30.0,
+    "frames": 474,
+    "duration": 15.8,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 237,
+        "decoded": true
+      },
+      {
+        "frame": 473,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w20-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 26.60000000000001,
+    "source_video": "w20_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w20_rgb.mp4/content",
+    "source_start": 72.6,
+    "source_end_exclusive": 99.2,
+    "source_md5_expected": "md5:83ca04239fb6d6d6db90092f43776bb4",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "5b6fa9dd44d5640779b7f4ba28626ee15a82a5ae9166d0b20ac8f753a46171bd",
+    "bytes": 12166421,
+    "fps": 30.0,
+    "frames": 798,
+    "duration": 26.6,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 399,
+        "decoded": true
+      },
+      {
+        "frame": 797,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w20-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 26.400000000000006,
+    "source_video": "w20_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w20_rgb.mp4/content",
+    "source_start": 134.23333333333332,
+    "source_end_exclusive": 160.63333333333333,
+    "source_md5_expected": "md5:83ca04239fb6d6d6db90092f43776bb4",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "2f14865ccb444f3cb41397df52266c6d21eb31541eb1443a935830ce6003d361",
+    "bytes": 14303015,
+    "fps": 30.0,
+    "frames": 792,
+    "duration": 26.4,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 396,
+        "decoded": true
+      },
+      {
+        "frame": 791,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w20-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 28.30000000000001,
+    "source_video": "w20_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w20_rgb.mp4/content",
+    "source_start": 219.96666666666667,
+    "source_end_exclusive": 248.26666666666668,
+    "source_md5_expected": "md5:83ca04239fb6d6d6db90092f43776bb4",
+    "full_source_retained": true,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "9559f648a3c1ec7a4f3c156c888928502b54994fad66e6e391b9a34180e5749c",
+    "bytes": 19647237,
+    "fps": 30.0,
+    "frames": 849,
+    "duration": 28.3,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 424,
+        "decoded": true
+      },
+      {
+        "frame": 848,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w00-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 15.333333333333343,
+    "source_video": "w00_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w00_rgb.mp4/content",
+    "source_start": 134.66666666666666,
+    "source_end_exclusive": 150.0,
+    "source_md5_expected": "md5:faa0eadb0766a982d6c58f9a900dba48",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "4e8ed796f5594147112fd4bae495d25966503641b726ce8a50e40ab7bd94d757",
+    "bytes": 12345815,
+    "fps": 30.0,
+    "frames": 460,
+    "duration": 15.333333333333334,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 230,
+        "decoded": true
+      },
+      {
+        "frame": 459,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w18-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 24.76666666666665,
+    "source_video": "w18_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w18_rgb.mp4/content",
+    "source_start": 255.43333333333334,
+    "source_end_exclusive": 280.2,
+    "source_md5_expected": "md5:9f20bdd81af23c9e5205ecb5514660ee",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "1566dae4605ed02b56e0ebb66b2ce52addf7e8d64bdd816979bc8099bf7019ca",
+    "bytes": 14706392,
+    "fps": 30.0,
+    "frames": 743,
+    "duration": 24.766666666666666,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 371,
+        "decoded": true
+      },
+      {
+        "frame": 742,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w00-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 16.433333333333337,
+    "source_video": "w00_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w00_rgb.mp4/content",
+    "source_start": 181.16666666666666,
+    "source_end_exclusive": 197.6,
+    "source_md5_expected": "md5:faa0eadb0766a982d6c58f9a900dba48",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "60df41230fb5474d50ffbe7900dac1c3b4debd84f5aff1d96e791e278231b169",
+    "bytes": 12968488,
+    "fps": 30.0,
+    "frames": 493,
+    "duration": 16.433333333333334,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 246,
+        "decoded": true
+      },
+      {
+        "frame": 492,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w00-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 16.166666666666686,
+    "source_video": "w00_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w00_rgb.mp4/content",
+    "source_start": 240.0,
+    "source_end_exclusive": 256.1666666666667,
+    "source_md5_expected": "md5:faa0eadb0766a982d6c58f9a900dba48",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "66348454e0bd81121d487a9012512d6e19c38cc7b280fec99d54d1a5649665fb",
+    "bytes": 12745049,
+    "fps": 30.0,
+    "frames": 485,
+    "duration": 16.166666666666668,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 242,
+        "decoded": true
+      },
+      {
+        "frame": 484,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w01-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 16.166666666666657,
+    "source_video": "w01_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w01_rgb.mp4/content",
+    "source_start": 70.43333333333334,
+    "source_end_exclusive": 86.6,
+    "source_md5_expected": "md5:e2cd7332fbd22535b2bd606c15be6cb5",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "fde04f526f70468e7a66984cd732821e7732550707e6fa08c9f7e40fbe643aad",
+    "bytes": 12984799,
+    "fps": 30.0,
+    "frames": 485,
+    "duration": 16.166666666666668,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 242,
+        "decoded": true
+      },
+      {
+        "frame": 484,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w01-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.566666666666663,
+    "source_video": "w01_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w01_rgb.mp4/content",
+    "source_start": 107.0,
+    "source_end_exclusive": 124.56666666666666,
+    "source_md5_expected": "md5:e2cd7332fbd22535b2bd606c15be6cb5",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "5a08367da44a4f11f0af4084e5118ffe0ce23b56a490b2f07b54c0bf860c6073",
+    "bytes": 13741940,
+    "fps": 30.0,
+    "frames": 527,
+    "duration": 17.566666666666666,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 263,
+        "decoded": true
+      },
+      {
+        "frame": 526,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w01-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.633333333333326,
+    "source_video": "w01_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w01_rgb.mp4/content",
+    "source_start": 169.53333333333333,
+    "source_end_exclusive": 187.16666666666666,
+    "source_md5_expected": "md5:e2cd7332fbd22535b2bd606c15be6cb5",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "08ab967f4a7eec067e8b943b80286ded3a658daf5112990bb8ed49b673f32cfd",
+    "bytes": 14050445,
+    "fps": 30.0,
+    "frames": 529,
+    "duration": 17.633333333333333,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 264,
+        "decoded": true
+      },
+      {
+        "frame": 528,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w02-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 21.633333333333326,
+    "source_video": "w02_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w02_rgb.mp4/content",
+    "source_start": 83.16666666666667,
+    "source_end_exclusive": 104.8,
+    "source_md5_expected": "md5:fc468d615d6924afc94650f92fe4dbca",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "49396ee9d282619dd0bda42ec9f28c430ae054c869614dcf09702eb4d0d135b1",
+    "bytes": 17077173,
+    "fps": 30.0,
+    "frames": 649,
+    "duration": 21.633333333333333,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 324,
+        "decoded": true
+      },
+      {
+        "frame": 648,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w02-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 22.066666666666677,
+    "source_video": "w02_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w02_rgb.mp4/content",
+    "source_start": 117.33333333333333,
+    "source_end_exclusive": 139.4,
+    "source_md5_expected": "md5:fc468d615d6924afc94650f92fe4dbca",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "f0dea270590e2ea48ab9b6efc96d01f7f7c88daf6cafb42c05d445f817892fec",
+    "bytes": 17389883,
+    "fps": 30.0,
+    "frames": 662,
+    "duration": 22.066666666666666,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 331,
+        "decoded": true
+      },
+      {
+        "frame": 661,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w03-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 16.60000000000001,
+    "source_video": "w03_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w03_rgb.mp4/content",
+    "source_start": 126.76666666666667,
+    "source_end_exclusive": 143.36666666666667,
+    "source_md5_expected": "md5:aa72110b5628207d2af09b9f44d8e456",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "781406fef52c7a954b14940efbc56fbdb5c3476bd1a8cf07bd8f551b1fd4ad0f",
+    "bytes": 12456395,
+    "fps": 30.0,
+    "frames": 498,
+    "duration": 16.6,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 249,
+        "decoded": true
+      },
+      {
+        "frame": 497,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w02-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 22.03333333333333,
+    "source_video": "w02_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w02_rgb.mp4/content",
+    "source_start": 170.3,
+    "source_end_exclusive": 192.33333333333334,
+    "source_md5_expected": "md5:fc468d615d6924afc94650f92fe4dbca",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "57709c14d901870efcd0449356776344e6b4fb7bcd5a8cb128e92c3cac9b7661",
+    "bytes": 17442300,
+    "fps": 30.0,
+    "frames": 661,
+    "duration": 22.033333333333335,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 330,
+        "decoded": true
+      },
+      {
+        "frame": 660,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w03-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 16.400000000000006,
+    "source_video": "w03_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w03_rgb.mp4/content",
+    "source_start": 156.93333333333334,
+    "source_end_exclusive": 173.33333333333334,
+    "source_md5_expected": "md5:aa72110b5628207d2af09b9f44d8e456",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "62c4de72a16d473d097ee90e95d7fed69cd0fa5bb093c8cd759339b1857f9818",
+    "bytes": 12615777,
+    "fps": 30.0,
+    "frames": 492,
+    "duration": 16.4,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 246,
+        "decoded": true
+      },
+      {
+        "frame": 491,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w03-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 15.933333333333337,
+    "source_video": "w03_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w03_rgb.mp4/content",
+    "source_start": 185.83333333333334,
+    "source_end_exclusive": 201.76666666666668,
+    "source_md5_expected": "md5:aa72110b5628207d2af09b9f44d8e456",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "98443e7cbe901ffd2212cb39408b7c53b9571cfb4140da6e24fd5fd23b0b4312",
+    "bytes": 12299551,
+    "fps": 30.0,
+    "frames": 478,
+    "duration": 15.933333333333334,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 239,
+        "decoded": true
+      },
+      {
+        "frame": 477,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w04-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 23.83333333333333,
+    "source_video": "w04_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w04_rgb.mp4/content",
+    "source_start": 96.63333333333334,
+    "source_end_exclusive": 120.46666666666667,
+    "source_md5_expected": "md5:10d50220d63aba111e5234ce92444499",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "e988b7dc3afd321c89f8e6cb6e3251ceac8a2eb974226d2274f0bab350f8a3d3",
+    "bytes": 19005740,
+    "fps": 30.0,
+    "frames": 715,
+    "duration": 23.833333333333332,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 357,
+        "decoded": true
+      },
+      {
+        "frame": 714,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w04-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 26.26666666666668,
+    "source_video": "w04_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w04_rgb.mp4/content",
+    "source_start": 135.66666666666666,
+    "source_end_exclusive": 161.93333333333334,
+    "source_md5_expected": "md5:10d50220d63aba111e5234ce92444499",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "289153e3b195a26920ee857b11dcfd41cf0cd6d327d2fecf4abba6a5c06d29fa",
+    "bytes": 20835405,
+    "fps": 30.0,
+    "frames": 788,
+    "duration": 26.266666666666666,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 394,
+        "decoded": true
+      },
+      {
+        "frame": 787,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w05-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.5,
+    "source_video": "w05_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w05_rgb.mp4/content",
+    "source_start": 94.33333333333333,
+    "source_end_exclusive": 111.83333333333333,
+    "source_md5_expected": "md5:d1dc24a6de76c7242c88f30a9974b353",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "b60c7ac888c4b705aadcd8d4e1ddb1606e8d760202a1885d46228f0adefe93e0",
+    "bytes": 13507936,
+    "fps": 30.0,
+    "frames": 525,
+    "duration": 17.5,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 262,
+        "decoded": true
+      },
+      {
+        "frame": 524,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w04-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 24.400000000000006,
+    "source_video": "w04_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w04_rgb.mp4/content",
+    "source_start": 201.4,
+    "source_end_exclusive": 225.8,
+    "source_md5_expected": "md5:10d50220d63aba111e5234ce92444499",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "fbdb4335c17b0b7cc376863efd2ff5f962b4079ca9dcb6339c10d65ef6e766c5",
+    "bytes": 19329773,
+    "fps": 30.0,
+    "frames": 732,
+    "duration": 24.4,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 366,
+        "decoded": true
+      },
+      {
+        "frame": 731,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w05-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.266666666666666,
+    "source_video": "w05_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w05_rgb.mp4/content",
+    "source_start": 121.16666666666667,
+    "source_end_exclusive": 138.43333333333334,
+    "source_md5_expected": "md5:d1dc24a6de76c7242c88f30a9974b353",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "aab4511ca9af41a39932540415d12355569d81b169e8b19efbd711cfed0715e7",
+    "bytes": 13391746,
+    "fps": 30.0,
+    "frames": 518,
+    "duration": 17.266666666666666,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 259,
+        "decoded": true
+      },
+      {
+        "frame": 517,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w05-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 19.96666666666667,
+    "source_video": "w05_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w05_rgb.mp4/content",
+    "source_start": 170.4,
+    "source_end_exclusive": 190.36666666666667,
+    "source_md5_expected": "md5:d1dc24a6de76c7242c88f30a9974b353",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "2b727e5a99759d327dfbb9ca287f8142e1d819a4774206e16d14c8bde3bc8487",
+    "bytes": 15395656,
+    "fps": 30.0,
+    "frames": 599,
+    "duration": 19.966666666666665,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 299,
+        "decoded": true
+      },
+      {
+        "frame": 598,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w06-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 18.39999999999999,
+    "source_video": "w06_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w06_rgb.mp4/content",
+    "source_start": 62.46666666666667,
+    "source_end_exclusive": 80.86666666666666,
+    "source_md5_expected": "md5:4086843b14853e11020575679bc7c131",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "8a8291a21b783deb886fd3458e31d51c5a945050597a6e5d6bae9d584e0bf82e",
+    "bytes": 13367047,
+    "fps": 30.0,
+    "frames": 552,
+    "duration": 18.4,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 276,
+        "decoded": true
+      },
+      {
+        "frame": 551,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w06-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 19.066666666666663,
+    "source_video": "w06_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w06_rgb.mp4/content",
+    "source_start": 102.63333333333334,
+    "source_end_exclusive": 121.7,
+    "source_md5_expected": "md5:4086843b14853e11020575679bc7c131",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "43a6d0a572c332ac463b49ed904aa042fe014ec7e5009fa3fa8e664f9f07e944",
+    "bytes": 14382181,
+    "fps": 30.0,
+    "frames": 572,
+    "duration": 19.066666666666666,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 286,
+        "decoded": true
+      },
+      {
+        "frame": 571,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w06-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 19.69999999999999,
+    "source_video": "w06_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w06_rgb.mp4/content",
+    "source_start": 142.96666666666667,
+    "source_end_exclusive": 162.66666666666666,
+    "source_md5_expected": "md5:4086843b14853e11020575679bc7c131",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "2de6742229e968a72483e23c99c91441b693c802e76f107e0bfcc1132c407680",
+    "bytes": 14705115,
+    "fps": 30.0,
+    "frames": 591,
+    "duration": 19.7,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 295,
+        "decoded": true
+      },
+      {
+        "frame": 590,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w07-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 26.099999999999994,
+    "source_video": "w07_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w07_rgb.mp4/content",
+    "source_start": 91.66666666666667,
+    "source_end_exclusive": 117.76666666666667,
+    "source_md5_expected": "md5:5b1c4323dc96f66c0d8114d8a03b8193",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "fbb1c81783803f36c4ea59417f256633db30689cf364ada8a62cefad4c822373",
+    "bytes": 19110282,
+    "fps": 30.0,
+    "frames": 783,
+    "duration": 26.1,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 391,
+        "decoded": true
+      },
+      {
+        "frame": 782,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w07-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 22.900000000000006,
+    "source_video": "w07_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w07_rgb.mp4/content",
+    "source_start": 149.4,
+    "source_end_exclusive": 172.3,
+    "source_md5_expected": "md5:5b1c4323dc96f66c0d8114d8a03b8193",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "03333397676176fc05fe2713a4afaffe2fa3f30a0de7557ffc1c83905ee78809",
+    "bytes": 16375062,
+    "fps": 30.0,
+    "frames": 687,
+    "duration": 22.9,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 343,
+        "decoded": true
+      },
+      {
+        "frame": 686,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w07-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 22.866666666666674,
+    "source_video": "w07_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w07_rgb.mp4/content",
+    "source_start": 188.63333333333333,
+    "source_end_exclusive": 211.5,
+    "source_md5_expected": "md5:5b1c4323dc96f66c0d8114d8a03b8193",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "65fe72d9425476cf48449d24252c2a19a91fe14c6cb071e12a7889331428dfc6",
+    "bytes": 16441496,
+    "fps": 30.0,
+    "frames": 686,
+    "duration": 22.866666666666667,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 343,
+        "decoded": true
+      },
+      {
+        "frame": 685,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w08-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.233333333333334,
+    "source_video": "w08_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w08_rgb.mp4/content",
+    "source_start": 65.93333333333334,
+    "source_end_exclusive": 83.16666666666667,
+    "source_md5_expected": "md5:c979c65627c5eb494cdf308345af295f",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "8a86a6176e9420aa9984ed42efb9757ad6aafe6aa383b1903dfce0cc2570729a",
+    "bytes": 12633784,
+    "fps": 30.0,
+    "frames": 517,
+    "duration": 17.233333333333334,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 258,
+        "decoded": true
+      },
+      {
+        "frame": 516,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w08-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.5,
+    "source_video": "w08_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w08_rgb.mp4/content",
+    "source_start": 100.2,
+    "source_end_exclusive": 117.7,
+    "source_md5_expected": "md5:c979c65627c5eb494cdf308345af295f",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "090d772d3ce4ded4a08975cf447843b3c026373ec88b74af2ddaa9385ff13555",
+    "bytes": 13059109,
+    "fps": 30.0,
+    "frames": 525,
+    "duration": 17.5,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 262,
+        "decoded": true
+      },
+      {
+        "frame": 524,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w08-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 17.099999999999994,
+    "source_video": "w08_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w08_rgb.mp4/content",
+    "source_start": 141.3,
+    "source_end_exclusive": 158.4,
+    "source_md5_expected": "md5:c979c65627c5eb494cdf308345af295f",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "e143415b810d9f5c6620fd9c4fa84d92b9f6938e49592c1b12dc6c9532499830",
+    "bytes": 12513247,
+    "fps": 30.0,
+    "frames": 513,
+    "duration": 17.1,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 256,
+        "decoded": true
+      },
+      {
+        "frame": 512,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w09-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 25.266666666666666,
+    "source_video": "w09_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w09_rgb.mp4/content",
+    "source_start": 125.16666666666667,
+    "source_end_exclusive": 150.43333333333334,
+    "source_md5_expected": "md5:a6342991353b6dea5f2d92928dc0bbd7",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "1f137dc1fcbdc6298276339f655b792b6b1373db45d82ffeaf0f1d0424acab7e",
+    "bytes": 16925744,
+    "fps": 30.0,
+    "frames": 758,
+    "duration": 25.266666666666666,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 379,
+        "decoded": true
+      },
+      {
+        "frame": 757,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w09-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 21.30000000000001,
+    "source_video": "w09_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w09_rgb.mp4/content",
+    "source_start": 261.2,
+    "source_end_exclusive": 282.5,
+    "source_md5_expected": "md5:a6342991353b6dea5f2d92928dc0bbd7",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "acc69a8b2a5a6904c2cb7e9f923a16979bca353f0abc555d529fa0a0788f3354",
+    "bytes": 15276997,
+    "fps": 30.0,
+    "frames": 639,
+    "duration": 21.3,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 319,
+        "decoded": true
+      },
+      {
+        "frame": 638,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w10-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 19.299999999999997,
+    "source_video": "w10_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w10_rgb.mp4/content",
+    "source_start": 90.13333333333334,
+    "source_end_exclusive": 109.43333333333334,
+    "source_md5_expected": "md5:59177e4f4d5aa23f8b97f1440a4167e4",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "c4f1091079beb6e5371828a06f6efa5218d11be774a5f192b90946ca979b469b",
+    "bytes": 13055419,
+    "fps": 30.0,
+    "frames": 579,
+    "duration": 19.3,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 289,
+        "decoded": true
+      },
+      {
+        "frame": 578,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w09-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 23.933333333333337,
+    "source_video": "w09_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w09_rgb.mp4/content",
+    "source_start": 382.3,
+    "source_end_exclusive": 406.23333333333335,
+    "source_md5_expected": "md5:a6342991353b6dea5f2d92928dc0bbd7",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "9e9ae7d54e12efdf97424b7d9fb148c0a9367fb170ec624707c05449f520985d",
+    "bytes": 16773517,
+    "fps": 30.0,
+    "frames": 718,
+    "duration": 23.933333333333334,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 359,
+        "decoded": true
+      },
+      {
+        "frame": 717,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w10-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 18.299999999999997,
+    "source_video": "w10_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w10_rgb.mp4/content",
+    "source_start": 125.36666666666666,
+    "source_end_exclusive": 143.66666666666666,
+    "source_md5_expected": "md5:59177e4f4d5aa23f8b97f1440a4167e4",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "76e823feea092755bc81e9c1bf1af72f604495babf3bf0b07501ae3f882ee7f3",
+    "bytes": 12271838,
+    "fps": 30.0,
+    "frames": 549,
+    "duration": 18.3,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 274,
+        "decoded": true
+      },
+      {
+        "frame": 548,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w10-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 20.633333333333354,
+    "source_video": "w10_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w10_rgb.mp4/content",
+    "source_start": 161.66666666666666,
+    "source_end_exclusive": 182.3,
+    "source_md5_expected": "md5:59177e4f4d5aa23f8b97f1440a4167e4",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "708c9e875cd0440b0bbfe6696a4bec5e56f35caec902703375e22564eb879a52",
+    "bytes": 13555929,
+    "fps": 30.0,
+    "frames": 619,
+    "duration": 20.633333333333333,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 309,
+        "decoded": true
+      },
+      {
+        "frame": 618,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w11-squat-set-1.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 25.46666666666667,
+    "source_video": "w11_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w11_rgb.mp4/content",
+    "source_start": 102.06666666666666,
+    "source_end_exclusive": 127.53333333333333,
+    "source_md5_expected": "md5:b72f32ae0e03c160a79cf5d03b2a379d",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "45e6eb9fb724ac353d9c37efb516aa20d724957e11f97866b3422e8ef53c0cf3",
+    "bytes": 16788775,
+    "fps": 30.0,
+    "frames": 764,
+    "duration": 25.466666666666665,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 382,
+        "decoded": true
+      },
+      {
+        "frame": 763,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w11-squat-set-2.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 24.899999999999977,
+    "source_video": "w11_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w11_rgb.mp4/content",
+    "source_start": 196.3,
+    "source_end_exclusive": 221.2,
+    "source_md5_expected": "md5:b72f32ae0e03c160a79cf5d03b2a379d",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "4c738ac23c3f58a7618380fdbe9808d1a012eaeba16c7f8c810616e77aed04f8",
+    "bytes": 16363494,
+    "fps": 30.0,
+    "frames": 747,
+    "duration": 24.9,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 373,
+        "decoded": true
+      },
+      {
+        "frame": 746,
+        "decoded": true
+      }
+    ]
+  },
+  {
+    "file": "data/datasets/mmfit-20261023/squat-clips/w11-squat-set-3.mp4",
+    "source_family": "mmfit",
+    "view": "pending_review",
+    "subject_id": null,
+    "start": 0,
+    "end": 23.30000000000001,
+    "source_video": "w11_rgb.mp4",
+    "source_url": "https://zenodo.org/api/records/7672767/files/w11_rgb.mp4/content",
+    "source_start": 290.9,
+    "source_end_exclusive": 314.2,
+    "source_md5_expected": "md5:b72f32ae0e03c160a79cf5d03b2a379d",
+    "full_source_retained": false,
+    "publisher_repetitions": 10,
+    "segmentation": "standing_proposals_need_review",
+    "depth_label": null,
+    "license": "CC-BY-4.0",
+    "training_depth_eligible": false,
+    "sha256": "08adc687433428876558a6c36ef6420b1095e403cca83cb0efa56e7aad2773dc",
+    "bytes": 15103615,
+    "fps": 30.0,
+    "frames": 699,
+    "duration": 23.3,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 349,
+        "decoded": true
+      },
+      {
+        "frame": 698,
+        "decoded": true
+      }
+    ]
+  }
+]

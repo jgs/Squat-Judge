@@ -1,0 +1,1044 @@
+{
+  "scope": "Fresh detector per selected repetition, matching application extraction/preparation/motion gates. Provisional assistant visual references are not independent expert ground truth.",
+  "model_sha256": {
+    "v4": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+    "mixed_previous": "152427c1845c26c84e80b663b04bbe001fa97459fc8b5b1d4f013325751f9b2e",
+    "v6": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e"
+  },
+  "thresholds": {
+    "v4": 0.6,
+    "mixed_previous": 0.6,
+    "v6": 0.6
+  },
+  "summary": {
+    "v4": {
+      "all_twenty": {
+        "shallow_reference": 3,
+        "not_evaluable": 9,
+        "standard_reference": 7,
+        "uncertain": 1
+      },
+      "provisional_visual_audit": {
+        "agreement_with_provisional_visual_reference": 3,
+        "not_evaluable": 7,
+        "unscored_visual_ambiguity": 7,
+        "apparent_false_acceptance_requires_independent_review": 2,
+        "uncertain": 1
+      }
+    },
+    "mixed_previous": {
+      "all_twenty": {
+        "shallow_reference": 7,
+        "not_evaluable": 9,
+        "standard_reference": 4
+      },
+      "provisional_visual_audit": {
+        "agreement_with_provisional_visual_reference": 5,
+        "not_evaluable": 7,
+        "unscored_visual_ambiguity": 7,
+        "apparent_false_acceptance_requires_independent_review": 1
+      }
+    },
+    "v6": {
+      "all_twenty": {
+        "shallow_reference": 1,
+        "standard_reference": 10,
+        "not_evaluable": 9
+      },
+      "provisional_visual_audit": {
+        "agreement_with_provisional_visual_reference": 1,
+        "apparent_false_acceptance_requires_independent_review": 5,
+        "not_evaluable": 7,
+        "unscored_visual_ambiguity": 7
+      }
+    }
+  },
+  "rows": [
+    {
+      "participant_group": "nihar-01",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+      "start": 7.667,
+      "end": 11.3505,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-01.npz",
+      "sha256": "e58a5ad3d305c8b57bc990ee5f17423c70d1aefcef8f387a1dbf1b986ae2981b",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "score": 0.0001574383641127497,
+          "quality": {
+            "frames": 111,
+            "usable_frames": 110,
+            "missing_fraction": 0.009009009009009028,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.21043817698955536,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.19333182735091348,
+            "recovery_projection_change": 0.19402334872397808,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "mixed_previous": {
+          "score": 0.00486220046877861,
+          "quality": {
+            "frames": 111,
+            "usable_frames": 110,
+            "missing_fraction": 0.009009009009009028,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.21043817698955536,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.19333182735091348,
+            "recovery_projection_change": 0.19402334872397808,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "v6": {
+          "score": 0.005782480351626873,
+          "quality": {
+            "frames": 111,
+            "usable_frames": 110,
+            "missing_fraction": 0.009009009009009028,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.11878205835819244,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 14,
+            "descent_projection_change": 0.388566507128816,
+            "recovery_projection_change": 0.39073478477884405,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        }
+      },
+      "raw_frames": 111
+    },
+    {
+      "participant_group": "nihar-10",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+      "start": 8.067,
+      "end": 11.8505,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-10.npz",
+      "sha256": "9685eb37101b23e293ca4bee0bcec9d18e11d67f2cd51b9b433b7c68681dd629",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "score": 0.0008867979631759226,
+          "quality": {
+            "frames": 114,
+            "usable_frames": 114,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23612970113754272,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.723375867382469,
+            "recovery_projection_change": 0.7240044063186233,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "mixed_previous": {
+          "score": 0.01944821886718273,
+          "quality": {
+            "frames": 114,
+            "usable_frames": 114,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23612970113754272,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.723375867382469,
+            "recovery_projection_change": 0.7240044063186233,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "v6": {
+          "score": 0.9992607235908508,
+          "quality": {
+            "frames": 114,
+            "usable_frames": 114,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13816004991531372,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.8346913473629182,
+            "recovery_projection_change": 0.8366477116387346,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 114
+    },
+    {
+      "participant_group": "nihar-11",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+      "start": 5.640000000000001,
+      "end": 8.1975,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-11.npz",
+      "sha256": "94a6c00fc136394889b95c544d0d1c7c4ce6a29d222cd129871c7a9245044e87",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "score": 0.0007152102771215141,
+          "quality": {
+            "frames": 144,
+            "usable_frames": 144,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2363554835319519,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.4014563833116509,
+            "recovery_projection_change": 0.40149456114724824,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "mixed_previous": {
+          "score": 0.008231226354837418,
+          "quality": {
+            "frames": 144,
+            "usable_frames": 144,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2363554835319519,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.4014563833116509,
+            "recovery_projection_change": 0.40149456114724824,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "v6": {
+          "score": 0.9991689920425415,
+          "quality": {
+            "frames": 144,
+            "usable_frames": 144,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13754437863826752,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.6110830062975732,
+            "recovery_projection_change": 0.6112029147448588,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 144
+    },
+    {
+      "participant_group": "nihar-12",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+      "start": 6.3175,
+      "end": 9.3845,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-12.npz",
+      "sha256": "8248fe22dad8f99f559087fe2304261ffc802b936bb8e5af207fa6ef750f7c8f",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "mixed_previous": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      },
+      "raw_frames": 92
+    },
+    {
+      "participant_group": "nihar-14",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+      "start": 5.4825,
+      "end": 7.744,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-14.npz",
+      "sha256": "4ccaaebc6e11b18d453afbf1a9228b40b77dd2ce74e96b6f08a4721a69b44c2e",
+      "reference": "standard_reference",
+      "predictions": {
+        "v4": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "mixed_previous": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      },
+      "raw_frames": 135
+    },
+    {
+      "participant_group": "nihar-13",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+      "start": 5.841,
+      "end": 8.561,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-13.npz",
+      "sha256": "56ab32ee0ce4e56aa43c6c17e6e1b550d91a28f075b5b7e50d82fbe53baef1c0",
+      "reference": null,
+      "predictions": {
+        "v4": {
+          "score": 0.9997671246528625,
+          "quality": {
+            "frames": 163,
+            "usable_frames": 149,
+            "missing_fraction": 0.08588957055214719,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19646914303302765,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 22,
+            "descent_projection_change": 1.8559143278059338,
+            "recovery_projection_change": 1.8606138414966877,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "mixed_previous": {
+          "score": 0.993617057800293,
+          "quality": {
+            "frames": 163,
+            "usable_frames": 149,
+            "missing_fraction": 0.08588957055214719,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.19646914303302765,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 22,
+            "descent_projection_change": 1.8559143278059338,
+            "recovery_projection_change": 1.8606138414966877,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "v6": {
+          "score": 0.9543198347091675,
+          "quality": {
+            "frames": 163,
+            "usable_frames": 149,
+            "missing_fraction": 0.08588957055214719,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1147119402885437,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 22,
+            "descent_projection_change": 1.6687220931570157,
+            "recovery_projection_change": 1.6828708006913065,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 163
+    },
+    {
+      "participant_group": "nihar-15",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+      "start": 5.449999999999999,
+      "end": 7.633,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-15.npz",
+      "sha256": "81c47f4a504a25b9ec8bac26e5c5217b70d30ad1353668be8ca30f047dad5e43",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "score": 0.9998103976249695,
+          "quality": {
+            "frames": 65,
+            "usable_frames": 60,
+            "missing_fraction": 0.07692307692307687,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.22780242562294006,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.9171457612651264,
+            "recovery_projection_change": 0.923504063965299,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "mixed_previous": {
+          "score": 0.06860511749982834,
+          "quality": {
+            "frames": 65,
+            "usable_frames": 60,
+            "missing_fraction": 0.07692307692307687,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.22780242562294006,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.9171457612651264,
+            "recovery_projection_change": 0.923504063965299,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "v6": {
+          "score": 0.9983851909637451,
+          "quality": {
+            "frames": 65,
+            "usable_frames": 60,
+            "missing_fraction": 0.07692307692307687,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13413232564926147,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.9148094876457487,
+            "recovery_projection_change": 0.9333090445105987,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 65
+    },
+    {
+      "participant_group": "nihar-16",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+      "start": 4.75,
+      "end": 6.983499999999999,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-16.npz",
+      "sha256": "4fbc827b949b67683b032a23727cc5bbf0ee137be40a3643a9c10ad1bb4cf3ba",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "score": 0.9998014569282532,
+          "quality": {
+            "frames": 67,
+            "usable_frames": 57,
+            "missing_fraction": 0.14925373134328357,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.21292586624622345,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 19,
+            "descent_projection_change": 1.8217271116433253,
+            "recovery_projection_change": 1.8208019766982355,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "mixed_previous": {
+          "score": 0.8899202346801758,
+          "quality": {
+            "frames": 67,
+            "usable_frames": 57,
+            "missing_fraction": 0.14925373134328357,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.21292586624622345,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 19,
+            "descent_projection_change": 1.8217271116433253,
+            "recovery_projection_change": 1.8208019766982355,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "v6": {
+          "score": 0.8473113775253296,
+          "quality": {
+            "frames": 67,
+            "usable_frames": 57,
+            "missing_fraction": 0.14925373134328357,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.12028952687978745,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 19,
+            "descent_projection_change": 1.6292748808448874,
+            "recovery_projection_change": 1.62638757775135,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 67
+    },
+    {
+      "participant_group": "nihar-17",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+      "start": 6.5335,
+      "end": 9.2835,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-17.npz",
+      "sha256": "6210d875dbda4333b967659588092c9a1ce3e1a0510f6ad19a421fb6baf6f8b0",
+      "reference": null,
+      "predictions": {
+        "v4": {
+          "result": "not_evaluable",
+          "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento."
+        },
+        "mixed_previous": {
+          "result": "not_evaluable",
+          "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento."
+        },
+        "v6": {
+          "result": "not_evaluable",
+          "reason": "No se observa una bajada y una recuperación completas. Delimita una sola repetición de pie a pie y revisa el seguimiento."
+        }
+      },
+      "raw_frames": 82
+    },
+    {
+      "participant_group": "nihar-18",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+      "start": 7.867500000000001,
+      "end": 11.3345,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-18.npz",
+      "sha256": "8f6df2dd06c2ea15a841e1cd5810317bb9a324779bfd789623f61d44cf5f2355",
+      "reference": null,
+      "predictions": {
+        "v4": {
+          "score": 0.9998739957809448,
+          "quality": {
+            "frames": 104,
+            "usable_frames": 86,
+            "missing_fraction": 0.17307692307692313,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13005927205085754,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 21,
+            "descent_projection_change": 1.9604597700835162,
+            "recovery_projection_change": 1.9623427784346332,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "mixed_previous": {
+          "score": 0.9999890327453613,
+          "quality": {
+            "frames": 104,
+            "usable_frames": 86,
+            "missing_fraction": 0.17307692307692313,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13005927205085754,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 21,
+            "descent_projection_change": 1.9604597700835162,
+            "recovery_projection_change": 1.9623427784346332,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "v6": {
+          "score": 0.9990806579589844,
+          "quality": {
+            "frames": 104,
+            "usable_frames": 86,
+            "missing_fraction": 0.17307692307692313,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.08731870353221893,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 21,
+            "descent_projection_change": 1.8875991622718034,
+            "recovery_projection_change": 1.8934547490682938,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 104
+    },
+    {
+      "participant_group": "nihar-02",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+      "start": 5.0,
+      "end": 7.0,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-02.npz",
+      "sha256": "1d37e13b1323625d6a8ef587474bee7ec782f8db4ab2c04c240c9f4754541d93",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "score": 0.5632143020629883,
+          "quality": {
+            "frames": 61,
+            "usable_frames": 57,
+            "missing_fraction": 0.06557377049180324,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17572838068008423,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.303789470234725,
+            "recovery_projection_change": 0.33077679261522963,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "uncertain"
+        },
+        "mixed_previous": {
+          "score": 0.005330885294824839,
+          "quality": {
+            "frames": 61,
+            "usable_frames": 57,
+            "missing_fraction": 0.06557377049180324,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17572838068008423,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.303789470234725,
+            "recovery_projection_change": 0.33077679261522963,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "v6": {
+          "score": 0.9993133544921875,
+          "quality": {
+            "frames": 61,
+            "usable_frames": 57,
+            "missing_fraction": 0.06557377049180324,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.12133390456438065,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.46612850101967607,
+            "recovery_projection_change": 0.5435704816994996,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 61
+    },
+    {
+      "participant_group": "nihar-19",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+      "start": 7.9505,
+      "end": 11.717500000000001,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-19.npz",
+      "sha256": "8173e4874afa99f7c59b5eb1a6686bb844c341e2c300d1db3aa61e80aaf074aa",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "mixed_previous": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      },
+      "raw_frames": 113
+    },
+    {
+      "participant_group": "nihar-20",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+      "start": 5.2669999999999995,
+      "end": 8.2005,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-20.npz",
+      "sha256": "354995ae6aa0e2c8dea688a6a6f581dba4971708b9273bf407b9ad9258f64bed",
+      "reference": null,
+      "predictions": {
+        "v4": {
+          "score": 0.996976375579834,
+          "quality": {
+            "frames": 88,
+            "usable_frames": 75,
+            "missing_fraction": 0.1477272727272727,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.22338402271270752,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7152930965222766,
+            "recovery_projection_change": 0.7157556174718779,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "mixed_previous": {
+          "score": 0.013294124975800514,
+          "quality": {
+            "frames": 88,
+            "usable_frames": 75,
+            "missing_fraction": 0.1477272727272727,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.22338402271270752,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.7152930965222766,
+            "recovery_projection_change": 0.7157556174718779,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "v6": {
+          "score": 0.994572103023529,
+          "quality": {
+            "frames": 88,
+            "usable_frames": 75,
+            "missing_fraction": 0.1477272727272727,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.12755650281906128,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 13,
+            "descent_projection_change": 0.8298429434357394,
+            "recovery_projection_change": 0.8312821541174147,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 88
+    },
+    {
+      "participant_group": "nihar-03",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+      "start": 6.5665,
+      "end": 9.100000000000001,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-03.npz",
+      "sha256": "7d87706f8929e5a883bccbb0c27a1681575108fb996fe4bd85195c42bcb9519f",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "mixed_previous": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      },
+      "raw_frames": 77
+    },
+    {
+      "participant_group": "nihar-04",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+      "start": 5.883,
+      "end": 8.4665,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-04.npz",
+      "sha256": "247a84bd890f680cbae8eaa2390157bbf1814fd4bcd3be6094a54236817ea50f",
+      "reference": null,
+      "predictions": {
+        "v4": {
+          "score": 0.9131913781166077,
+          "quality": {
+            "frames": 77,
+            "usable_frames": 75,
+            "missing_fraction": 0.025974025974025983,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23658624291419983,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7161123833600751,
+            "recovery_projection_change": 0.7212260221679766,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "mixed_previous": {
+          "score": 0.009132935665547848,
+          "quality": {
+            "frames": 77,
+            "usable_frames": 75,
+            "missing_fraction": 0.025974025974025983,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23658624291419983,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7161123833600751,
+            "recovery_projection_change": 0.7212260221679766,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "shallow_reference"
+        },
+        "v6": {
+          "score": 0.9993083477020264,
+          "quality": {
+            "frames": 77,
+            "usable_frames": 75,
+            "missing_fraction": 0.025974025974025983,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13941971957683563,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.8126930719578522,
+            "recovery_projection_change": 0.8281174356831436,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 77
+    },
+    {
+      "participant_group": "nihar-05",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+      "start": 7.05,
+      "end": 9.9335,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-05.npz",
+      "sha256": "d09897550c69c114c09b2855e806a336e29bf87aecf8e136131444bb5301faf8",
+      "reference": null,
+      "predictions": {
+        "v4": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "mixed_previous": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      },
+      "raw_frames": 87
+    },
+    {
+      "participant_group": "nihar-06",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+      "start": 8.8,
+      "end": 12.9495,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-06.npz",
+      "sha256": "b30faaa4ebcedf4c0aa33060d814d768075a8f682ec179442e816e255012d298",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "mixed_previous": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      },
+      "raw_frames": 125
+    },
+    {
+      "participant_group": "nihar-07",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+      "start": 9.05,
+      "end": 13.066500000000001,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-07.npz",
+      "sha256": "7e556f0c47b259f7b952a1175189e4f402c48b915bfef864c134cf66d44852d0",
+      "reference": null,
+      "predictions": {
+        "v4": {
+          "score": 0.7518507242202759,
+          "quality": {
+            "frames": 120,
+            "usable_frames": 110,
+            "missing_fraction": 0.08333333333333337,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16778883337974548,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 23,
+            "descent_projection_change": 1.8916583750295843,
+            "recovery_projection_change": 1.2551392669909602,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "mixed_previous": {
+          "score": 0.8460766673088074,
+          "quality": {
+            "frames": 120,
+            "usable_frames": 110,
+            "missing_fraction": 0.08333333333333337,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16778883337974548,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 23,
+            "descent_projection_change": 1.8916583750295843,
+            "recovery_projection_change": 1.2551392669909602,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        },
+        "v6": {
+          "score": 0.9814342260360718,
+          "quality": {
+            "frames": 120,
+            "usable_frames": 110,
+            "missing_fraction": 0.08333333333333337,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.10543056577444077,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 848,
+            "image_height": 478,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 23,
+            "descent_projection_change": 1.7392758464205675,
+            "recovery_projection_change": 0.9612779149009225,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "result": "standard_reference"
+        }
+      },
+      "raw_frames": 120
+    },
+    {
+      "participant_group": "nihar-08",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+      "start": 5.6005,
+      "end": 8.384,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-08.npz",
+      "sha256": "9bb0159e1f9a2ddf7549cf3b8bc6cd97a385479cb072ec8a18640fb0d986d63d",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "mixed_previous": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      },
+      "raw_frames": 83
+    },
+    {
+      "participant_group": "nihar-09",
+      "source": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+      "start": 6.484,
+      "end": 9.4175,
+      "pose": "data/datasets/atletas-nuevos-20261023/fresh-third-reps/nihar-09.npz",
+      "sha256": "c02f7abadb5f95a6ea52644c6da98d1f1a0832bfd0383936b5839c025db9e432",
+      "reference": "shallow_reference",
+      "predictions": {
+        "v4": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "mixed_previous": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "result": "not_evaluable",
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      },
+      "raw_frames": 88
+    }
+  ]
+}

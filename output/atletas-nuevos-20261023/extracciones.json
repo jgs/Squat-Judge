@@ -1,0 +1,147 @@
+[
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/first-rep.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/a8185f1904c3892ff0c8d573.npz",
+    "pose_sha256": "e73b492c345fc48ce94697505927141dff112ee5b30c8d246f3b304d96b0b9ec"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/regression-one-squat.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/e8eaaedd4a4100eddea69e25.npz",
+    "pose_sha256": "366ad07b9dc0cd0efd372eba4043c57502246935b6e80ecb8bfa16b10205459d"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/five-squats.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/830620b0fb48ce84e4f369ca.npz",
+    "pose_sha256": "edc4aa326e1d7995a0cfaae147d60ce1b29d9a2ca36ad529727de5e8583635c0"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/1d76b7ebda556e5d4e655ad2.npz",
+    "pose_sha256": "d9cfeff693822d76d2252769fe01507e83d376726f1eddcf3e483f176eeb5a50"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/mmnasser2000/DepthChecker/data/squatOneRep.mov",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/eb8f458873b5a0f7c65ea6b0.npz",
+    "pose_sha256": "409e53148b352250e200b385b6455d0f0349804ab1fc0d9d265bb072021bdf82"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/ae461e8c7b9519fc0096d32e.npz",
+    "pose_sha256": "6b64700d562bf9f50a76d9cb19f37ac8be2800f0ebbafb25d251c27444977a30"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/d2f3327fb5d07abd76c110b5.npz",
+    "pose_sha256": "75335b7aa5b30f66632e6aa829c59600226ec5769e55787006e1c62b3528cf02"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/fee869f259418c7a7f2ad517.npz",
+    "pose_sha256": "e2f88c0295e8243f37cce9256a81e607fac9a5b7300517e75ba2da9cfeac5879"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/c278d89e8ea5cd5d41cbf6cf.npz",
+    "pose_sha256": "dbc1db3d277ccce5747412e5d9f1613fb0f45545d62679dcbc4279de3c292205"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/5c612ce5079cfd76d724d12d.npz",
+    "pose_sha256": "c26f4667788a9e81d634b8ac6f4e489ee8c8a21fe91e508fb560b896eab8652a"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/562059db6f6fec52ca7aaa2e.npz",
+    "pose_sha256": "cc1adc5c3434d38660738471d700d72ffb78cf6e520ef0b6308506f52d968047"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/51c427395d94875ef39db699.npz",
+    "pose_sha256": "3ab7ad1587c76e3d2db522b2083d171e1c4735cddb3e6d4588f41c5ef6cde9a7"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/b63367ea3885d7cddcf8ec10.npz",
+    "pose_sha256": "0069d6d5ad76751c1a34743ace71e477f0151f6928f20bb10a915f8470c397ba"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/5b7f251c946788b1272173bc.npz",
+    "pose_sha256": "40453bc3d7fc0378393dcf1cd8547e83531bee22b6ac7743ab82cc666bfff262"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/a9b6840271a5e856b894ff96.npz",
+    "pose_sha256": "0624ae866e68629ee1c23bff22e8d9399e2b94053058952d321ae5ed531facd5"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/ab84f778ad2f70a607bdec30.npz",
+    "pose_sha256": "628756b819534b68f4dda800b11aea42a11c43662190d9d6f8c4cc3e9692e8ed"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/82160837ea83037d3060d421.npz",
+    "pose_sha256": "5aa8a6b7bedfe2d8b6f9067d930f65024510e6fd522bc5a0fcb62c86cc5c881f"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/2a4bdbc6d652a9f075e9a510.npz",
+    "pose_sha256": "267aa18d39f771c194a1432e0c27a89af821071688aa1d04d05d3aaea4258120"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/8154123887c256fb55000827.npz",
+    "pose_sha256": "4ff31220c8f408cde14d00aa276602d92b611ec81c582717964e1b66ee9ef540"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/c69f39c0cab4cf07996e3c68.npz",
+    "pose_sha256": "6ef08771363c2fbe2cba7cbb5cfc3b08c35d52c6293272eef3fc4f6558f9f6c3"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/4c7cff09f130cce9359a265a.npz",
+    "pose_sha256": "edb4ee7eb35908151af8b3ebd9ffd93507162899e03b263f17e6ad9b31dd697d"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/e23ea1c7af3b5706bef35df1.npz",
+    "pose_sha256": "cadb4633d64902df6d110c8d658d815944fe47185d4e4e12eba186a31eab1b19"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/54b1919d0b82b101b159400b.npz",
+    "pose_sha256": "2e2bd51c62dd28062c0c7062a0003fe04d67d7071b15013ee87b0d00f8c567b9"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/e97e05e041fd14912fab3c3c.npz",
+    "pose_sha256": "803b1bfbca6374df7162e403f85d3c04cc84b1b1055183ee63823fb2fb040806"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/4921644-hd_1066_1920_25fps.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/46758b8602ea3d5e0609cb9a.npz",
+    "pose_sha256": "140da57f856ce4a06cc8ecc3ff68bebcdae1a159322ce1411df607b5d87d1f31"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_7409527107392507179_v3.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/a175cbac10a02f6e0a04e885.npz",
+    "pose_sha256": "f5f4b7e43fcb1fcbb5797c954ab70ba2a795393be84df276f1dbcfd4a001336c"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_6968938566894357765_v3.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/6c001468b0c33e11e01c50b6.npz",
+    "pose_sha256": "1a3f22f6e553936a87ca4c6fea7996e4a25dfc52f39d84ab00c093882fa41314"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_7296248303375633706_v3.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/45df6ee1ed9fda6773ee3bb5.npz",
+    "pose_sha256": "56364ea039523e1cf2337240e9affc78fc43c2c7d575d9214b9ffad3dabb914e"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_7530268008854408462_v3.mp4",
+    "pose": "data/datasets/atletas-nuevos-20261023/poses/883166485c15f4463917f0cc.npz",
+    "pose_sha256": "0f09c15c043d07cf64369722aeb7a18957ea420ebd8cad513a0b0dce6ac6473d"
+  }
+]

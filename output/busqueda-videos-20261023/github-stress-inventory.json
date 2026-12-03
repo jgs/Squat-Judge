@@ -1,0 +1,236 @@
+{
+  "sha": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+  "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/trees/71ccd3494434204753e6e207a25a4503ae0a5d15",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d80d6802ea246e2cfbdbf608c1c880a121fe02d7",
+      "size": 58,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/d80d6802ea246e2cfbdbf608c1c880a121fe02d7"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "239d6e92a9c145e26d53f7e1aff0307e61531a3f",
+      "size": 4001,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/239d6e92a9c145e26d53f7e1aff0307e61531a3f"
+    },
+    {
+      "path": "assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5393dd38b7b0a96240007926076cccc641f915a6",
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/trees/5393dd38b7b0a96240007926076cccc641f915a6"
+    },
+    {
+      "path": "assets/ideal_squatting.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c37e85dc7c7cb1636f614a42ef1ecd107b1184f9",
+      "size": 203933,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/c37e85dc7c7cb1636f614a42ef1ecd107b1184f9"
+    },
+    {
+      "path": "assets/low_light.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25944f0f1b0cc6361bb55b7bc4eaaadd8a315d86",
+      "size": 159276,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/25944f0f1b0cc6361bb55b7bc4eaaadd8a315d86"
+    },
+    {
+      "path": "assets/valgus_in.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09ed5e053c3d83df32466a97b60c604df988e7f1",
+      "size": 230929,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/09ed5e053c3d83df32466a97b60c604df988e7f1"
+    },
+    {
+      "path": "assets/valgus_out.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3821048d316c66b5e92150f4a09b77bafead7c78",
+      "size": 225432,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/3821048d316c66b5e92150f4a09b77bafead7c78"
+    },
+    {
+      "path": "assets/very_dark.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e87f14de61e0c55e65c7831d27bbb2366d61b5ac",
+      "size": 121971,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/e87f14de61e0c55e65c7831d27bbb2366d61b5ac"
+    },
+    {
+      "path": "assets/very_shallow_rep_not_being_counted.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb73eb53ec2a8af1f05ae9c662147e9fbdf51f01",
+      "size": 203156,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/cb73eb53ec2a8af1f05ae9c662147e9fbdf51f01"
+    },
+    {
+      "path": "dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "024584a28ae7d1f0aff1ba6030ce11481320a1b6",
+      "size": 3355,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/024584a28ae7d1f0aff1ba6030ce11481320a1b6"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dd6036072eed7b2c5e4650c6f00621c11b5b0a5b",
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/trees/dd6036072eed7b2c5e4650c6f00621c11b5b0a5b"
+    },
+    {
+      "path": "docs/COM 322 mabdullah.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1373b6c80fcf562fc3d46c402fb1bdf1f7980b94",
+      "size": 983799,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/1373b6c80fcf562fc3d46c402fb1bdf1f7980b94"
+    },
+    {
+      "path": "evaluate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6011ee4107de22d8cc16586cad9ec5731d1c9e1",
+      "size": 24535,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/b6011ee4107de22d8cc16586cad9ec5731d1c9e1"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48625519cd49c01d17f70fa0602379c7134a4da7",
+      "size": 16167,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/48625519cd49c01d17f70fa0602379c7134a4da7"
+    },
+    {
+      "path": "pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d29ca53bd17cc1451d3434404ea4fe31b943be2",
+      "size": 12988,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/9d29ca53bd17cc1451d3434404ea4fe31b943be2"
+    },
+    {
+      "path": "pose_landmarker_lite.task",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09576a930167d58ba3cd759a1521a1f7b159b0f2",
+      "size": 5777746,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/09576a930167d58ba3cd759a1521a1f7b159b0f2"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1407ab536e0ad271ed50ae450ad3e570e629b01",
+      "size": 37,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/d1407ab536e0ad271ed50ae450ad3e570e629b01"
+    },
+    {
+      "path": "sample_squats",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c92552b0f9f23984fdb4f3c379a0a6a447d34017",
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/trees/c92552b0f9f23984fdb4f3c379a0a6a447d34017"
+    },
+    {
+      "path": "sample_squats/bright_to_dark_to_bright.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bff822b2ffd5079a39ee4f357845ed918d67502d",
+      "size": 61640826,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/bff822b2ffd5079a39ee4f357845ed918d67502d"
+    },
+    {
+      "path": "sample_squats/ground_truth.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "979871b8c009a3c9f699176f51567e7ad81872f8",
+      "size": 9058,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/979871b8c009a3c9f699176f51567e7ad81872f8"
+    },
+    {
+      "path": "sample_squats/heavy_occlusion.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16bc0b4bd71f26f8009b88acf3c2951cedb805ed",
+      "size": 55669195,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/16bc0b4bd71f26f8009b88acf3c2951cedb805ed"
+    },
+    {
+      "path": "sample_squats/hero_clip.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d5951ce25c1d39235e835f601f180ec652519fb",
+      "size": 42427009,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/0d5951ce25c1d39235e835f601f180ec652519fb"
+    },
+    {
+      "path": "sample_squats/low_light.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83edaea586987594231cb70846a8ae49c9acfa49",
+      "size": 25689110,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/83edaea586987594231cb70846a8ae49c9acfa49"
+    },
+    {
+      "path": "sample_squats/occluded.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4eb4bce9a279c1e1eecce852de5bee99cdc4c1e",
+      "size": 39429628,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/d4eb4bce9a279c1e1eecce852de5bee99cdc4c1e"
+    },
+    {
+      "path": "sample_squats/shallow.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26c94a6798f73f668f52082552b35d4f13aebc27",
+      "size": 36942012,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/26c94a6798f73f668f52082552b35d4f13aebc27"
+    },
+    {
+      "path": "sample_squats/valgus_in.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc27e378238a6f9e1d1d7dbda5abf1c1e67954df",
+      "size": 32815819,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/bc27e378238a6f9e1d1d7dbda5abf1c1e67954df"
+    },
+    {
+      "path": "sample_squats/valgus_out.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d3a15ff3c1fcc70f77e4ae362f7ba4c4d38dbb3",
+      "size": 61816278,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/7d3a15ff3c1fcc70f77e4ae362f7ba4c4d38dbb3"
+    },
+    {
+      "path": "sample_squats/very_dark.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f9fd5144536b021f400541cab9bad589b84336e",
+      "size": 23672217,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/9f9fd5144536b021f400541cab9bad589b84336e"
+    },
+    {
+      "path": "sample_squats/very_heavy_occlusion.mov",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "901a7b297354e29110e407a777de118c0c43556a",
+      "size": 26825483,
+      "url": "https://api.github.com/repos/mabdullah1010/real-time-squat-correction-cv/git/blobs/901a7b297354e29110e407a777de118c0c43556a"
+    }
+  ],
+  "truncated": false
+}

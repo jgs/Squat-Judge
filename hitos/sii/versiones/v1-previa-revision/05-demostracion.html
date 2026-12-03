@@ -1,0 +1,106 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S12 · Escenario de demostración de principio a fin</title><style>*{box-sizing:border-box}body{font:17px/1.7 system-ui,sans-serif;max-width:1080px;margin:auto;padding:36px 28px;color:#24343e;background:#f5f5f2}main{background:white;border:1px solid #d4dbdc;border-radius:7px;padding:32px}h1{font-size:34px;line-height:1.25}h2{font-size:24px;border-top:1px solid #d4dbdc;margin-top:32px;padding-top:20px}h3{font-size:20px}a{color:#28536b}pre{background:#eef2f3;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:14px/1.6 ui-monospace,monospace}p code,td code,li code{background:#eef2f3;padding:2px 4px}table{width:100%;border-collapse:collapse;font-size:14px;display:block;overflow:auto}th,td{padding:12px;border:1px solid #d4dbdc;vertical-align:top;text-align:left}th{background:#edf1f2}footer{font-size:14px;margin-top:25px}@media(max-width:600px){body{padding:15px}main{padding:20px}h1{font-size:28px}}@media print{body{padding:0;background:white;max-width:none;font-size:11px}main{border:0;padding:0}h1{font-size:24px}h2{font-size:18px;break-after:avoid}p,li{orphans:3;widows:3}table{display:table;overflow:visible;font-size:10px}tr{break-inside:avoid}pre{break-inside:avoid}nav,footer{display:none}a{color:inherit}}</style></head><body><nav><a href="index.html">← Dossier de hitos</a></nav><main><h1>S12 · Escenario de demostración de principio a fin</h1>
+<h2>Objetivo y límites</h2>
+<p>Demostrar que la persona puede pasar de un vídeo a una trayectoria revisada, delimitar una repetición, contrastar ritmo y percepción, registrar una serie, decidir y observar la siguiente. El caso usa una textura animada y registros sintéticos, no un atleta. Las magnitudes espaciales y las referencias de dispositivo son simuladas. No demuestra precisión en gimnasio ni una prueba con usuarios.</p>
+<p>Se elige este escenario porque funciona sin descargar modelos ni depender de cámara, micrófono o voz local. El análisis de profundidad es una extensión opcional fuera de este recorrido. El sistema seguirá mostrando texto cuando el navegador no tenga voz española local.</p>
+<h2>Preparación</h2>
+<p>Requisitos básicos: Python 3.11+, Node 22.12+, dependencias del proyecto. La primera instalación necesita acceso a los registros de paquetes; después el recorrido funciona localmente.</p>
+<pre><code class="language-powershell">python -m pip install -r requirements.txt
+npm ci
+npm run build
+python demo_sii.py
+</code></pre>
+<p>El lanzador imprime la carpeta nueva de esta ejecución y la ruta absoluta de <code>movimiento-sintetico.mp4</code>. Mantenga esa terminal abierta y visite <code>http://127.0.0.1:8001</code>. Cada lanzamiento utiliza otra carpeta: no borra ni sustituye historiales anteriores. Puede elegir otro puerto con <code>--port 8003</code>. Para generar solo los archivos: <code>python demo_sii.py --prepare-only</code>.</p>
+<h2>Recorrido manual verificable</h2>
+<table>
+<thead>
+<tr>
+<th>Paso</th>
+<th>Acción en la aplicación</th>
+<th>Resultado que debe observarse</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Active Modo demostración.</td>
+<td>Banner de datos sintéticos y sesión de demostración seleccionada con seis series de referencia.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Abra Comandos por voz o texto. Escriba «Prepara una serie de 60 kilos y 3 repeticiones» y aplique tras revisar. Cambie Repeticiones a 1 en el formulario para este clip.</td>
+<td>Sesión actual, borrador con 60 kg y una repetición; no se guarda todavía. El texto exacto usa una gramática limitada.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pulse Analizar el vídeo de esta serie y cargue el archivo impreso por el lanzador.</td>
+<td>61 fotogramas indexados; el archivo es una textura animada de prueba.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>En el fotograma 0 introduzca X=120 e Y=60. En Seguir la barra desde la cruz, indique final 60 y solicite propuestas.</td>
+<td>61 puntos propuestos, motivo de fin y tiempo de cálculo. No son válidos automáticamente.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Recorra propuestas, al menos 0, 15, 30, 45 y 60, y revise la textura en el visor. Confirme revisión e incorpore.</td>
+<td>Cruz en la textura, puntos incorporados y trayectoria de bajada y subida. La tabla larga queda plegada.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Seleccione inicio=0, fondo/inicio subida=30 y final=60; añada el intervalo.</td>
+<td>Una repetición delimitada.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Para esta simulación, referencia Y superior=0, inferior=100, longitud=0,5 m, procedencia Medida directamente y detalle «SIMULACIÓN: 100 píxeles representan 0,5 m; no es una medida física». Confirme plano/longitud y tiempo original únicamente como parámetros del ejemplo sintético.</td>
+<td>Campos completos para ejercitar el cálculo. Estos valores no son una medida real ni un protocolo válido con atletas. Nunca trasladarlos a una grabación real.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>En Ritmo de las repeticiones use objetivo de subida=1 s y percepción rápida.</td>
+<td>Bajada 1,50 s, subida 1,50 s y total 3,00 s. Se comunica la discrepancia respecto al objetivo, conservando ambas fuentes.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Si hay una voz local es-ES, pulse Escuchar revisión del ritmo. Si no, lea el texto.</td>
+<td>Lectura o mensaje de voz no disponible; el resultado permanece visible. No es requisito de éxito de la demo básica.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Pulse Calcular y revisar resultados. Revise todas las repeticiones, confirme y vuelva al registro.</td>
+<td>Velocidad sintética aproximada 0,267 m/s; borrador con una repetición y medición preparada.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Compruebe 60 kg, una repetición y descanso 180 s; guarde la serie. No conserve el vídeo si no lo necesita.</td>
+<td>Serie guardada como sintética y recomendación con motivos; no se certifica profundidad.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Registre Modificar, carga 60 kg y descanso 180 s, con motivo «Decisión de demostración».</td>
+<td>Decisión guardada y borrador siguiente preparado; versión/predicción previas conservadas.</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Registre otra serie de 60 kg, una repetición y 180 s; procedencia Dispositivo independiente, nombre «Simulador de demostración, no medición real» y velocidad <code>0,27</code>.</td>
+<td>La siguiente serie sintética se enlaza a la decisión de la anterior.</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Abra Historial y validación y exporte JSON.</td>
+<td>Dos series nuevas, decisión vinculada al resultado futuro, datos sintéticos identificados y predicción previa conservada.</td>
+</tr>
+</tbody></table>
+<p>No recargue ni cierre la pestaña durante el análisis: las anotaciones y borradores no guardados viven en memoria. Si abandona una preparación, pulse Cambiar vídeo y liberar la caché antes de cargar otro. Para reiniciar la demo, detenga el lanzador con Ctrl+C y ejecútelo de nuevo; se crea otro historial aislado.</p>
+<h2>Un fallo recuperable para mostrar</h2>
+<p>Como ampliación de interacción, active «Texto más grande» y «Contraste alto» en «Lectura y guía de uso». Compruebe que «Tu siguiente paso» cambia al cargar el vídeo y revisar puntos. Con el clip cargado, aplique «Ve al fotograma 30», «Pon el objetivo de subida en 1 segundo» y «He sentido la subida rápida» desde los comandos; deben preparar el visor y la comparación sin guardar una serie. Intente «Ve al fotograma 999»: debe rechazarse sin mover el visor y conservando el texto para corregirlo. Las preferencias de lectura pueden desactivarse al terminar.</p>
+<p>Antes del paso 4, ponga X=10, Y=10 y solicite seguimiento hasta 60. Esa zona es uniforme o está próxima al borde y debe producir un mensaje sin crear anotaciones ni series. Corrija X=120, Y=60 y reintente. También puede descartar las propuestas y marcar puntos manualmente. Así se muestra la recuperación ante fallo sin editar código.</p>
+<h2>Verificación automática reproducible</h2>
+<pre><code class="language-powershell">python -m pip install -r requirements-dev.txt
+python demo_sii.py --check
+</code></pre>
+<p>La verificación crea otra ejecución aislada, llama a la API y comprueba indexación, propuestas pendientes, fallo recuperable, rechazo antes de revisión, cálculo, persistencia, decisión, siguiente resultado y exportación. Genera <code>verificacion.json</code> y <code>exportacion-demo.json</code> junto al vídeo. La revisión de puntos se simula explícitamente en ese recorrido automático. La prueba de integración también está en <code>tests/test_sii_milestones.py</code>.</p>
+<p>La comparación de ritmo y percepción vive en React y no tiene endpoint propio: se verifica con <code>npm test</code> y con los pasos 6–9 del recorrido manual. El esqueleto S09 tiene otra prueba específica. Las pruebas no sustituyen la observación de usuarios.</p>
+<h2>Registro de ejecución</h2>
+<p>El estado de cada comprobación automática queda en el informe generado; no se incluye un informe de éxito ficticio en este documento. Para una prueba manual, anote fecha/dispositivo, versión ejecutada, pasos completados, latencias observadas, errores y evidencia visual. Indique si cámara, micrófono y síntesis local se probaron realmente o quedaron fuera. No invente participantes o mediciones.</p>
+<p>Ejecución de integración del 22/10/2026: 27 comprobaciones aprobadas. Se conserva una copia del <a href="evidencias/s12-verificacion.json">informe real de esa ejecución</a>. Este informe verifica API/motor y simula la confirmación humana; no acredita una sesión con participantes ni una prueba de dispositivos sensoriales.</p>
+</main><footer>Fuente editable: <a href="05-demostracion.md">05-demostracion.md</a> · Versión documental del 22/10/2026</footer></body></html>

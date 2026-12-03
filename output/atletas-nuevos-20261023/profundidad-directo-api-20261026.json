@@ -1,0 +1,27 @@
+{
+  "source": "data\\datasets\\athlete-tests-20261023\\03y\\input_data\\squat3.mp4",
+  "timestamps": [
+    3.5,
+    3.625,
+    3.75,
+    3.875,
+    4
+  ],
+  "physical_webcam_tested": false,
+  "response_seconds": 3.797,
+  "result": {
+    "experimental": true,
+    "competition_valid": null,
+    "retained_frames": false,
+    "method": "live_bottom_five_observations",
+    "task": "bottom_standard_vs_shallow",
+    "reason": "Estimaci\u00f3n de profundidad del fondo observado. Revisa el resultado; no certifica la validez completa del intento.",
+    "verdict": "sufficient",
+    "title": "Profundidad suficiente seg\u00fan el modelo",
+    "model_sha256": "4c4cc52822a65faf6ef6ad074b57b468fa22991fb2c5fbb556b5f74a0d26134a",
+    "score_valid_reference": 0.9687304358799043,
+    "bottom_seconds": 3.75,
+    "support_frames": 5,
+    "detector": "Holistic 0.10.21 \u00b7 im\u00e1genes independientes"
+  }
+}

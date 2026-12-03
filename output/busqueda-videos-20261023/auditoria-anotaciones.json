@@ -1,0 +1,9 @@
+{
+  "schema": "manual_depth_review_audit_v1",
+  "input_observations": 0,
+  "rejected_observations": [],
+  "intervals": [],
+  "independent_review_validated": false,
+  "training_approved": false,
+  "interval_matching": "Exact file and start/end seconds; different boundaries require manual reconciliation."
+}

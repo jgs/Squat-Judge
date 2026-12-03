@@ -1,0 +1,88 @@
+{
+  "scope": "Seen development regressions plus fresh actual worker execution, not independent accuracy.",
+  "cached_regression_intervals": 132,
+  "actual_video_executions": 2,
+  "policy_applied_to_worker": true,
+  "model_weights_unchanged": true,
+  "results": [
+    {
+      "case_id": "Caso 01",
+      "result": {
+        "status": "No evaluable",
+        "competition_valid": null,
+        "experimental": true,
+        "reason": "Las posiciones de las articulaciones cambian de forma poco fiable durante la repetición. Revisa el encuadre y el seguimiento de hombro, cadera y rodilla.",
+        "reason_code": "unstable_tracking"
+      }
+    },
+    {
+      "case_id": "Caso 09",
+      "result": {
+        "status": "Resultado experimental; revisión humana necesaria",
+        "competition_valid": null,
+        "experimental": true,
+        "label": "Compatible con la clase «válida» del conjunto local",
+        "score_valid": 0.9985455274581909,
+        "threshold": 0.6,
+        "quality": {
+          "frames": 239,
+          "usable_frames": 239,
+          "missing_fraction": 0.0,
+          "visible_side": "left",
+          "time_source": "video_timestamps",
+          "torso_scale": 0.20713597536087036,
+          "scale_normalized": true,
+          "temporal_motion_checked": true,
+          "bottom_phase_index": 18,
+          "descent_projection_change": 1.1855243534335287,
+          "recovery_projection_change": 0.6765666791643701,
+          "scope": "Heurística de intervalo y seguimiento; no medición de profundidad",
+          "tracking_geometry_checked": true,
+          "tracking_geometry_policy_version": 1,
+          "tracking_limb_diagnostics": {
+            "torso": {
+              "minimum_ratio": 0.8168962336795922,
+              "suspicious_frames": 0,
+              "longest_contiguous_seconds": 0.0
+            },
+            "thigh": {
+              "minimum_ratio": 0.7663680939995953,
+              "suspicious_frames": 0,
+              "longest_contiguous_seconds": 0.0
+            }
+          },
+          "tracking_geometry_scope": "Control de seguimiento proyectado; no mide profundidad anatómica"
+        },
+        "extraction": {
+          "extractor_protocol_version": 2,
+          "opencv_version": "4.11.0",
+          "mediapipe_version": "0.10.21",
+          "orientation_applied": true,
+          "detector": "holistic",
+          "rotation_degrees": 0,
+          "upright_size": [
+            1080,
+            1920
+          ]
+        },
+        "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+        "athlete_disjoint": false,
+        "reason": "Sin validación por atleta ni revisión independiente de etiquetas; no certifica profundidad IPF.",
+        "comparison": {
+          "status": "Comparación experimental",
+          "model_name": "Candidata mixta",
+          "task": "mixed_standard_vs_shallow_research",
+          "class_prediction": "standard_reference",
+          "agreement": "agree",
+          "same_pose_sequence": true,
+          "score_standard": 0.9999145269393921,
+          "threshold": 0.6,
+          "model_sha256": "152427c1845c26c84e80b663b04bbe001fa97459fc8b5b1d4f013325751f9b2e",
+          "experimental": true,
+          "competition_valid": null,
+          "reason": "Referencia académica de ejecución estándar frente a superficial. La comparación de desarrollo ya fue observada; no valida profundidad IPF."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "sha": "e948f3949d89463ff7b5d6ab5c3fc1c911dd6085",
+  "url": "https://api.github.com/repos/SaifSeddik/Virtual-Coaching-dataset-/git/trees/e948f3949d89463ff7b5d6ab5c3fc1c911dd6085",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c391bc22f078e32bb475f9469fe82911cc503718",
+      "size": 2142,
+      "url": "https://api.github.com/repos/SaifSeddik/Virtual-Coaching-dataset-/git/blobs/c391bc22f078e32bb475f9469fe82911cc503718"
+    },
+    {
+      "path": "Slides.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d62ad389709e1d22a327490c47fbf890a0e6ec6",
+      "size": 1899983,
+      "url": "https://api.github.com/repos/SaifSeddik/Virtual-Coaching-dataset-/git/blobs/9d62ad389709e1d22a327490c47fbf890a0e6ec6"
+    },
+    {
+      "path": "Slides.pptx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "558821b7522a12d66c3be06dc763f6023f865e2c",
+      "size": 8017369,
+      "url": "https://api.github.com/repos/SaifSeddik/Virtual-Coaching-dataset-/git/blobs/558821b7522a12d66c3be06dc763f6023f865e2c"
+    },
+    {
+      "path": "TimeSeriesGenerator.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ec0c94c66b55e79e85b0d2518c88900990cd134",
+      "size": 506952,
+      "url": "https://api.github.com/repos/SaifSeddik/Virtual-Coaching-dataset-/git/blobs/7ec0c94c66b55e79e85b0d2518c88900990cd134"
+    }
+  ],
+  "truncated": false,
+  "repo": "SaifSeddik/Virtual-Coaching-dataset-"
+}

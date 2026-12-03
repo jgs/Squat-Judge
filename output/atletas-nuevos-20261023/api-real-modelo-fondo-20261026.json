@@ -1,0 +1,73 @@
+{
+  "status": "Resultado experimental del punto más bajo; revisión humana necesaria",
+  "competition_valid": null,
+  "experimental": true,
+  "label": "Compatible con la clase «válida» del conjunto local",
+  "task": "bottom_standard_vs_shallow",
+  "decision_basis": "bottom_features",
+  "bottom": {
+    "timestamp_seconds": 2.5833333333333335,
+    "extracted_pose_index": 155,
+    "support_frames": 5,
+    "support_start_seconds": 2.55,
+    "support_end_seconds": 2.6166666666666667,
+    "visible_side": "left",
+    "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+    "joint_center_gap_thigh_ratio": 0.3710257295865425,
+    "observed_joint_relation": "hip_below_knee",
+    "interior_tracking_missing_frames": 0,
+    "fully_observed_interior": true,
+    "competition_valid": null,
+    "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+  },
+  "score_valid": 0.9997934600659938,
+  "threshold": 0.6,
+  "quality": {
+    "frames": 239,
+    "usable_frames": 239,
+    "missing_fraction": 0.0,
+    "visible_side": "left",
+    "time_source": "video_timestamps",
+    "torso_scale": 0.20713597536087036,
+    "scale_normalized": true,
+    "temporal_motion_checked": true,
+    "bottom_phase_index": 18,
+    "descent_projection_change": 1.1855243534335287,
+    "recovery_projection_change": 0.6765666791643701,
+    "scope": "Heurística de intervalo y seguimiento; no medición de profundidad",
+    "tracking_geometry_checked": true,
+    "tracking_geometry_policy_version": 1,
+    "tracking_limb_diagnostics": {
+      "torso": {
+        "minimum_ratio": 0.8168962336795922,
+        "suspicious_frames": 0,
+        "longest_contiguous_seconds": 0.0
+      },
+      "thigh": {
+        "minimum_ratio": 0.7663680939995953,
+        "suspicious_frames": 0,
+        "longest_contiguous_seconds": 0.0
+      }
+    },
+    "tracking_geometry_scope": "Control de seguimiento proyectado; no mide profundidad anatómica"
+  },
+  "extraction": {
+    "extractor_protocol_version": 2,
+    "opencv_version": "4.11.0",
+    "mediapipe_version": "0.10.21",
+    "orientation_applied": true,
+    "detector": "holistic",
+    "rotation_degrees": 0,
+    "upright_size": [
+      1080,
+      1920
+    ]
+  },
+  "model_sha256": "4c4cc52822a65faf6ef6ad074b57b468fa22991fb2c5fbb556b5f74a0d26134a",
+  "reason": "Modelo estático entrenado con referencias REHAB26 en el fondo observado. No mide directamente las superficies anatómicas IPF; puntuación no calibrada.",
+  "interval": {
+    "start": 0.0,
+    "end": 3.983
+  },
+  "retained_video": false
+}

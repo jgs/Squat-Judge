@@ -1,0 +1,7 @@
+{
+  "rule": "Solo bloquear una sugerencia positiva cuando el decil inferior de la proyección vertical de fémur visible supera 0.5; nunca convertir esta regla en aceptación automática o certificación",
+  "threshold": 0.5,
+  "meaning": "Contradicción geométrica fuerte: proyección de fémur > mitad de su longitud; heurística para pedir revisión humana, no medición IPF",
+  "applicability": "Contratos locales V3/V4 que sugieren profundidad válida. No aplicar a criterio de rehabilitación REHAB26",
+  "evaluation": "Regresión sobre material ya observado; no estimación nueva independiente"
+}

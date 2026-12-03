@@ -1,0 +1,16 @@
+{
+  "scope": "Contact-sheet inspection; conservative content grouping by clothing and scene, no verified athlete identities or repetition identities",
+  "related_content_groups": [
+    {
+      "files": ["images/bad/0009.jpg", "images/good/0010.jpg"],
+      "reason": "Similar competition scene and red/black lifting outfit; keep together if any future split is made"
+    },
+    {
+      "files": ["images/borderline/0006.jpg", "images/good/0017.jpg", "images/good/0019.jpg"],
+      "reason": "Closely related scene, clothing and foreground spotter composition; same source session/attempt cannot be ruled out"
+    }
+  ],
+  "grouping_exhaustive": false,
+  "athlete_disjoint_split_verified": false,
+  "notes": "No exact/pixel duplicate or low-distance dHash pair was found. That does not establish independent people or attempts. Some images crop anatomical landmarks or contain spotters; detector visibility is not human verification."
+}

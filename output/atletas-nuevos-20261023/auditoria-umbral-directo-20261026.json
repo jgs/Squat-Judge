@@ -1,0 +1,95 @@
+{
+  "scope": "Seen development features, not new webcam evidence or independent validation. No threshold selected on test.",
+  "model_sha256": "4c4cc52822a65faf6ef6ad074b57b468fa22991fb2c5fbb556b5f74a0d26134a",
+  "results": [
+    {
+      "split": "validation",
+      "lower": 0.4,
+      "sufficient_threshold": 0.6,
+      "n": 35,
+      "false_rejection": 8,
+      "false_acceptance": 0,
+      "correct_shallow": 5,
+      "correct_good": 14,
+      "uncertain": 8
+    },
+    {
+      "split": "validation",
+      "lower": 0.5,
+      "sufficient_threshold": 0.6,
+      "n": 35,
+      "false_rejection": 11,
+      "false_acceptance": 0,
+      "correct_shallow": 5,
+      "correct_good": 14,
+      "uncertain": 5
+    },
+    {
+      "split": "validation",
+      "lower": 0.55,
+      "sufficient_threshold": 0.6,
+      "n": 35,
+      "false_rejection": 13,
+      "false_acceptance": 0,
+      "correct_shallow": 5,
+      "correct_good": 14,
+      "uncertain": 3
+    },
+    {
+      "split": "validation",
+      "lower": 0.6,
+      "sufficient_threshold": 0.6,
+      "n": 35,
+      "false_rejection": 16,
+      "false_acceptance": 0,
+      "correct_shallow": 5,
+      "correct_good": 14,
+      "uncertain": 0
+    },
+    {
+      "split": "test",
+      "lower": 0.4,
+      "sufficient_threshold": 0.6,
+      "n": 37,
+      "false_rejection": 0,
+      "false_acceptance": 1,
+      "correct_shallow": 3,
+      "correct_good": 31,
+      "uncertain": 2
+    },
+    {
+      "split": "test",
+      "lower": 0.5,
+      "sufficient_threshold": 0.6,
+      "n": 37,
+      "false_rejection": 0,
+      "false_acceptance": 1,
+      "correct_shallow": 4,
+      "correct_good": 31,
+      "uncertain": 1
+    },
+    {
+      "split": "test",
+      "lower": 0.55,
+      "sufficient_threshold": 0.6,
+      "n": 37,
+      "false_rejection": 0,
+      "false_acceptance": 1,
+      "correct_shallow": 5,
+      "correct_good": 31,
+      "uncertain": 0
+    },
+    {
+      "split": "test",
+      "lower": 0.6,
+      "sufficient_threshold": 0.6,
+      "n": 37,
+      "false_rejection": 0,
+      "false_acceptance": 1,
+      "correct_shallow": 5,
+      "correct_good": 31,
+      "uncertain": 0
+    }
+  ],
+  "decision": "Retain global thresholds; offer explicit session-only references instead of globally forcing uncertain cases negative."
+}

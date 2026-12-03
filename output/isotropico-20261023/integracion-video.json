@@ -1,0 +1,509 @@
+{
+  "scope": "Fresh per-interval detector; re-encoded matched original/padded clips. Already observed source references, not independent IPF accuracy.",
+  "videos": [
+    {
+      "name": "rehab-1",
+      "reference": 1,
+      "provenance": {
+        "frames": 43,
+        "fps": 30.0,
+        "source": "data\\datasets\\rehab26\\local-holistic-holdout\\clip-29.mp4",
+        "first_frame": 0,
+        "last_frame": 42,
+        "file": "data/datasets/rehab26/isotropic-local/video-checks/rehab-1-control.mp4",
+        "sha256": "1fc3f77c5e88f03ba0b9f482249b15a7c587bb617efa0dcdce90858a55c03150",
+        "padded": false,
+        "scope": "Re-encoded without frame insertion; padding retains body pixels before encoding"
+      },
+      "results": {
+        "v4": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase \u00abv\u00e1lida\u00bb del conjunto local",
+          "score_valid": 0.9943339824676514,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14510038495063782,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7876876990455893,
+            "recovery_projection_change": 0.8608816426499459,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              1080,
+              1920
+            ]
+          },
+          "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        },
+        "v6": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase \u00abv\u00e1lida\u00bb del conjunto local",
+          "score_valid": 0.9928662776947021,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13227510452270508,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 1080,
+            "image_height": 1920,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7341099139051825,
+            "recovery_projection_change": 0.759171241478797,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              1080,
+              1920
+            ]
+          },
+          "model_sha256": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        }
+      }
+    },
+    {
+      "name": "rehab-1",
+      "reference": 1,
+      "provenance": {
+        "frames": 43,
+        "fps": 30.0,
+        "source": "data\\datasets\\rehab26\\local-holistic-holdout\\clip-29.mp4",
+        "first_frame": 0,
+        "last_frame": 42,
+        "file": "data/datasets/rehab26/isotropic-local/video-checks/rehab-1-padded.mp4",
+        "sha256": "2ecc297ac52bbe4dede1eb3a148ea37cda847e449964526e2438df4f91ab69cb",
+        "padded": true,
+        "scope": "Re-encoded without frame insertion; padding retains body pixels before encoding"
+      },
+      "results": {
+        "v4": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase \u00abinv\u00e1lida\u00bb del conjunto local",
+          "score_valid": 0.014987325295805931,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13090237975120544,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7026808152280475,
+            "recovery_projection_change": 0.7254259173258748,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              2160,
+              1920
+            ]
+          },
+          "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        },
+        "v6": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase \u00abv\u00e1lida\u00bb del conjunto local",
+          "score_valid": 0.9931398034095764,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 43,
+            "usable_frames": 43,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.11761324107646942,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 2160,
+            "image_height": 1920,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 12,
+            "descent_projection_change": 0.7253211935436387,
+            "recovery_projection_change": 0.7538429985193542,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              2160,
+              1920
+            ]
+          },
+          "model_sha256": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        }
+      }
+    },
+    {
+      "name": "rehab-0",
+      "reference": 0,
+      "provenance": {
+        "frames": 35,
+        "fps": 30.0,
+        "source": "data\\datasets\\rehab26\\local-holistic-holdout\\clip-28.mp4",
+        "first_frame": 0,
+        "last_frame": 34,
+        "file": "data/datasets/rehab26/isotropic-local/video-checks/rehab-0-control.mp4",
+        "sha256": "545d4c0098535cdded73869583b2a36e7eb5ec25be187a45e3a9ed6210d4c698",
+        "padded": false,
+        "scope": "Re-encoded without frame insertion; padding retains body pixels before encoding"
+      },
+      "results": {
+        "v4": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "No concluyente",
+          "score_valid": 0.5122135877609253,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 35,
+            "usable_frames": 35,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14622032642364502,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.48049372062368284,
+            "recovery_projection_change": 0.5816777286565797,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              1080,
+              1920
+            ]
+          },
+          "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        },
+        "v6": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase \u00abinv\u00e1lida\u00bb del conjunto local",
+          "score_valid": 0.05707046762108803,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 35,
+            "usable_frames": 35,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13343332707881927,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 1080,
+            "image_height": 1920,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.33188793144428763,
+            "recovery_projection_change": 0.3676212357920441,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              1080,
+              1920
+            ]
+          },
+          "model_sha256": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        }
+      }
+    },
+    {
+      "name": "rehab-0",
+      "reference": 0,
+      "provenance": {
+        "frames": 35,
+        "fps": 30.0,
+        "source": "data\\datasets\\rehab26\\local-holistic-holdout\\clip-28.mp4",
+        "first_frame": 0,
+        "last_frame": 34,
+        "file": "data/datasets/rehab26/isotropic-local/video-checks/rehab-0-padded.mp4",
+        "sha256": "cb93832f9e9bb10c1993c9cce31c4f7f8db407089268ecb8ee3f7be8b0223ae7",
+        "padded": true,
+        "scope": "Re-encoded without frame insertion; padding retains body pixels before encoding"
+      },
+      "results": {
+        "v4": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase \u00abinv\u00e1lida\u00bb del conjunto local",
+          "score_valid": 0.00022500513296108693,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 35,
+            "usable_frames": 35,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.13237357139587402,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.29911438326593864,
+            "recovery_projection_change": 0.3266080922618665,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              2160,
+              1920
+            ]
+          },
+          "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        },
+        "v6": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase \u00abinv\u00e1lida\u00bb del conjunto local",
+          "score_valid": 0.08180831372737885,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 35,
+            "usable_frames": 35,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.11868692934513092,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 2160,
+            "image_height": 1920,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.336251942556699,
+            "recovery_projection_change": 0.3706673914809284,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              2160,
+              1920
+            ]
+          },
+          "model_sha256": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        }
+      }
+    },
+    {
+      "name": "cfrep-valid",
+      "reference": "publisher_combined_valid",
+      "provenance": {
+        "frames": 45,
+        "fps": 30.0,
+        "source": "data\\datasets\\athlete-tests-20261023\\lc-leonardo\\CFRep\\squat_side_m32_9_3.mp4",
+        "first_frame": 4,
+        "last_frame": 48,
+        "file": "data/datasets/rehab26/isotropic-local/video-checks/cfrep-valid-control.mp4",
+        "sha256": "96aaa0ca93258d7a598818df1096fb3d4535cf2509cc42a529325d11084cb6f4",
+        "padded": false,
+        "scope": "Re-encoded without frame insertion; padding retains body pixels before encoding"
+      },
+      "results": {
+        "v4": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase \u00abv\u00e1lida\u00bb del conjunto local",
+          "score_valid": 0.9992590546607971,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1456361711025238,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.9806150391231906,
+            "recovery_projection_change": 0.9807936498358565,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              1280,
+              720
+            ]
+          },
+          "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        },
+        "v6": {
+          "status": "Resultado experimental; revisi\u00f3n humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase \u00abv\u00e1lida\u00bb del conjunto local",
+          "score_valid": 0.9888560175895691,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 45,
+            "usable_frames": 45,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.08854439854621887,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 1280,
+            "image_height": 720,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 15,
+            "descent_projection_change": 0.986019741345608,
+            "recovery_projection_change": 0.9865802415804192,
+            "scope": "Heur\u00edstica de intervalo y seguimiento; no medici\u00f3n de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              1280,
+              720
+            ]
+          },
+          "model_sha256": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e",
+          "athlete_disjoint": false,
+          "reason": "Sin validaci\u00f3n por atleta ni revisi\u00f3n independiente de etiquetas; no certifica profundidad IPF."
+        }
+      }
+    },
+    {
+      "name": "cfrep-valid",
+      "reference": "publisher_combined_valid",
+      "provenance": {
+        "frames": 45,
+        "fps": 30.0,
+        "source": "data\\datasets\\athlete-tests-20261023\\lc-leonardo\\CFRep\\squat_side_m32_9_3.mp4",
+        "first_frame": 4,
+        "last_frame": 48,
+        "file": "data/datasets/rehab26/isotropic-local/video-checks/cfrep-valid-padded.mp4",
+        "sha256": "6974a2b6e8ba7c7175e76474412a2f7800de7380a8799c8b9f73d6ed1c85eaf1",
+        "padded": true,
+        "scope": "Re-encoded without frame insertion; padding retains body pixels before encoding"
+      },
+      "results": {
+        "v4": {
+          "status": "No evaluable",
+          "competition_valid": null,
+          "experimental": true,
+          "reason": "Ning\u00fan lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "status": "No evaluable",
+          "competition_valid": null,
+          "experimental": true,
+          "reason": "Ning\u00fan lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      }
+    }
+  ]
+}

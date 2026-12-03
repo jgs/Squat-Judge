@@ -1,6 +1,14 @@
 import cv2
 import numpy as np
 from ultralytics import YOLO
+from pathlib import Path
+from pose_classifier import model_status, normalize_yolo
+
+classifier_status = model_status(Path(__file__).resolve().parent / 'modelo_squat_biomecanico.h5')
+if not classifier_status['ready']:
+    print('[CLASIFICADOR] No evaluable: ' + classifier_status['reason'])
+    raise SystemExit(2)
+
 from tensorflow.keras.models import load_model
 import pyttsx3
 import threading
@@ -106,9 +114,12 @@ while cap.isOpened():
             hip_left = kp_data[11*3 : 11*3+3]
             hip_right = kp_data[12*3 : 12*3+3]
             hip_center = (hip_left + hip_right) / 2
-            kp_normalized = kp_data.copy()
-            for i in range(17):
-                kp_normalized[i*3 : i*3+3] -= hip_center
+            try:
+                kp_normalized = normalize_yolo(atleta_kp, frame.shape[1], frame.shape[0])
+            except ValueError:
+                sequence.clear()
+                last_verdict = 'No evaluable: postura incompleta'
+                continue
             sequence.append(kp_normalized)
         
         if len(sequence) > 30:
@@ -126,7 +137,7 @@ while cap.isOpened():
             # Squat initiation trigger
             if height_delta > 120 and state == "IDLE":
                 state = "DESCENDING"
-                best_confidence = 0.0
+                best_confidence = 1.0
                 hud_color = (100, 149, 237)  # Cornflower blue
                 last_verdict = 'Analizando repetición…'
             
@@ -138,8 +149,7 @@ while cap.isOpened():
                     seq_array = np.pad(seq_array, ((0, pad_len), (0, 0)), 'constant')
                 
                 pred = model_ia.predict(np.expand_dims(seq_array, axis=0), verbose=0)[0]
-                if pred[0] > best_confidence:
-                    best_confidence = pred[0]
+                best_confidence = min(best_confidence, float(pred[1]))
             
             # Squat completion
             if height_delta < 40 and state == "DESCENDING":
@@ -148,7 +158,7 @@ while cap.isOpened():
                 state = "IDLE"
                 
                 # --- [FIX] STRICT VERDICT HIERARCHY ---
-                depth_valid = True if best_confidence > 0.50 else False
+                depth_valid = True if best_confidence >= 0.60 else False
                 
                 dx = abs(h_x - c_x)
                 dy = abs(h_y - c_y)
@@ -171,9 +181,9 @@ while cap.isOpened():
                     hud_color = (0, 0, 255)  # Red for safety failure
                     coach_habla(diagnostico["feedback"][0])
                 else:
-                    last_verdict = 'Sin avisos de reglas; no garantiza seguridad'
+                    last_verdict = 'Profundidad compatible (experimental); revisar levantamiento'
                     hud_color = (0, 255, 0)  # Green
-                    coach_habla('Sin avisos de reglas experimentales.')
+                    coach_habla('Revisión humana necesaria para confirmar la validez del levantamiento.')
 
     # --- HUD RENDERING ---
     cv2.putText(frame_final, f'Repeticiones: {rep_count}', (20, 50), cv2.FONT_HERSHEY_SIMPLEX, 1.5, (255, 255, 255), 4)

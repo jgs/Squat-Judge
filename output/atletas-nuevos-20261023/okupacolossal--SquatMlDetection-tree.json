@@ -1,0 +1,103 @@
+{
+  "sha": "a610985ab254a164849e6c4739b95c81daac9bcb",
+  "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/trees/a610985ab254a164849e6c4739b95c81daac9bcb",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ad90b76b66a8f697636b7dfb7dfeea7eaf87698",
+      "size": 313,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/7ad90b76b66a8f697636b7dfb7dfeea7eaf87698"
+    },
+    {
+      "path": "AngleDetection.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62e5ba066f208fefc055c40037cb3538049e5852",
+      "size": 14364,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/62e5ba066f208fefc055c40037cb3538049e5852"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31a810d4788ce034539a4a6650cb5a725e50419e",
+      "size": 6565,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/31a810d4788ce034539a4a6650cb5a725e50419e"
+    },
+    {
+      "path": "VideoExamples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c9cdc71145e59e43d527fd61ddf2f8e9e2171182",
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/trees/c9cdc71145e59e43d527fd61ddf2f8e9e2171182"
+    },
+    {
+      "path": "VideoExamples/4921644-hd_1066_1920_25fps.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b8c27c9cee7bdb1eea00ae204370417362b5103",
+      "size": 4386344,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/6b8c27c9cee7bdb1eea00ae204370417362b5103"
+    },
+    {
+      "path": "VideoExamples/snaptik_6968938566894357765_v3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d110d8b7d299c1e91238c19b22f8c8ac59126513",
+      "size": 2037546,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/d110d8b7d299c1e91238c19b22f8c8ac59126513"
+    },
+    {
+      "path": "VideoExamples/snaptik_7296248303375633706_v3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cf3b02127ff17dd35a0f04ca2866860b4bd5e54",
+      "size": 3254361,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/7cf3b02127ff17dd35a0f04ca2866860b4bd5e54"
+    },
+    {
+      "path": "VideoExamples/snaptik_7409527107392507179_v3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb78854b5c82722d5aedde387f0ebbac31425fd5",
+      "size": 1028591,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/eb78854b5c82722d5aedde387f0ebbac31425fd5"
+    },
+    {
+      "path": "VideoExamples/snaptik_7530268008854408462_v3.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5d7d7e730486d8e872b47b94a47e18ef7a94f3a",
+      "size": 2407322,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/f5d7d7e730486d8e872b47b94a47e18ef7a94f3a"
+    },
+    {
+      "path": "data.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cc7eed248663a6b47019714113e2d5323f80518",
+      "size": 4164,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/2cc7eed248663a6b47019714113e2d5323f80518"
+    },
+    {
+      "path": "rep_grading_model.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f8426d3ae70f7eee6ba5b81dea26d3ea16fd02d",
+      "size": 718,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/6f8426d3ae70f7eee6ba5b81dea26d3ea16fd02d"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df90ef156637bccd92a459e23c399706a26dcda5",
+      "size": 101,
+      "url": "https://api.github.com/repos/okupacolossal/SquatMlDetection/git/blobs/df90ef156637bccd92a459e23c399706a26dcda5"
+    }
+  ],
+  "truncated": false,
+  "repo": "okupacolossal/SquatMlDetection"
+}

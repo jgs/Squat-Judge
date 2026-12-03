@@ -1,0 +1,1518 @@
+[
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/Hantuch/BIOM9541-final/Documentation/WhatsApp Video 2025-10-29 at 12.28.23 PM.mp4",
+    "repo": "Hantuch/BIOM9541-final",
+    "commit": "7961befbc95e5333aa90a2fc10555f2f719cda16",
+    "source": "https://raw.githubusercontent.com/Hantuch/BIOM9541-final/7961befbc95e5333aa90a2fc10555f2f719cda16/Documentation/WhatsApp%20Video%202025-10-29%20at%2012.28.23%20PM.mp4",
+    "bytes": 1038246,
+    "sha256": "ca4b5b3c5b672251cb78ec40503d4fb25b06c0d24263ed665bf2db8623e60acf",
+    "git_blob_sha1": "0b14c9029f4dcdba10f9aa080744bafd959c074f",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.840425531914892,
+    "frames": 187,
+    "duration": 6.266666666666667,
+    "width": 848,
+    "height": 480,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/Hantuch/BIOM9541-final/Results/Deep_Side.mp4",
+    "repo": "Hantuch/BIOM9541-final",
+    "commit": "7961befbc95e5333aa90a2fc10555f2f719cda16",
+    "source": "https://raw.githubusercontent.com/Hantuch/BIOM9541-final/7961befbc95e5333aa90a2fc10555f2f719cda16/Results/Deep_Side.mp4",
+    "bytes": 1030485,
+    "sha256": "3fd013a3af22a95af11c594494066c555e80440bbd7ab659abdc2e03a077f3f1",
+    "git_blob_sha1": "6cf001bb99c58b7c6a9a0a7370408d378871767c",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 90,
+    "duration": 3.0,
+    "width": 720,
+    "height": 1080,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/Hantuch/BIOM9541-final/Results/Shallow_Side.mp4",
+    "repo": "Hantuch/BIOM9541-final",
+    "commit": "7961befbc95e5333aa90a2fc10555f2f719cda16",
+    "source": "https://raw.githubusercontent.com/Hantuch/BIOM9541-final/7961befbc95e5333aa90a2fc10555f2f719cda16/Results/Shallow_Side.mp4",
+    "bytes": 1857467,
+    "sha256": "ebe414018e1487a0ab241183017285f25563f96516e4f1b886983b8f1c8e4274",
+    "git_blob_sha1": "d1b7c0607d327627656a88d4a046a70284d81466",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 90,
+    "duration": 3.0,
+    "width": 720,
+    "height": 1080,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/first-rep.mp4",
+    "repo": "shong/squatcheck-v2",
+    "commit": "0826a6e6e6a2ec85c6883f55b4870ed90ca58922",
+    "source": "https://raw.githubusercontent.com/shong/squatcheck-v2/0826a6e6e6a2ec85c6883f55b4870ed90ca58922/samples/first-rep.mp4",
+    "bytes": 1777492,
+    "sha256": "a8185f1904c3892ff0c8d57351baa01b6ac28da6b01048a8b54070ea4bb779b8",
+    "git_blob_sha1": "945373a6b67a646d6f278db42e7ef1cd6d7c154c",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 102,
+    "duration": 3.4,
+    "width": 480,
+    "height": 854,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/five-squats.mp4",
+    "repo": "shong/squatcheck-v2",
+    "commit": "0826a6e6e6a2ec85c6883f55b4870ed90ca58922",
+    "source": "https://raw.githubusercontent.com/shong/squatcheck-v2/0826a6e6e6a2ec85c6883f55b4870ed90ca58922/samples/five-squats.mp4",
+    "bytes": 10023958,
+    "sha256": "830620b0fb48ce84e4f369cab0f2c20c4b88a711b47cd61c7778eaeff59fe91f",
+    "git_blob_sha1": "0b05de0a348fe7fa4ca57d4550d644b062b42745",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 585,
+    "duration": 19.5,
+    "width": 480,
+    "height": 854,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/regression-one-squat.mp4",
+    "repo": "shong/squatcheck-v2",
+    "commit": "0826a6e6e6a2ec85c6883f55b4870ed90ca58922",
+    "source": "https://raw.githubusercontent.com/shong/squatcheck-v2/0826a6e6e6a2ec85c6883f55b4870ed90ca58922/samples/regression-one-squat.mp4",
+    "bytes": 3531509,
+    "sha256": "e8eaaedd4a4100eddea69e25b36cd0444411cb207b370559f0de17a2ae1b9b33",
+    "git_blob_sha1": "f9f1d0ea0f487f27562fda478c1fb97436e391ff",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.08356545961003,
+    "frames": 108,
+    "duration": 3.59,
+    "width": 720,
+    "height": 1280,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/mmnasser2000/DepthChecker/data/squatOneRep.mov",
+    "repo": "mmnasser2000/DepthChecker",
+    "commit": "1d65a53979d8c48f42cb09b663eb76f6000cb96f",
+    "source": "https://raw.githubusercontent.com/mmnasser2000/DepthChecker/1d65a53979d8c48f42cb09b663eb76f6000cb96f/data/squatOneRep.mov",
+    "bytes": 18440159,
+    "sha256": "eb8f458873b5a0f7c65ea6b0f644632faa7ea6d421fdab36effb48b4ba90504f",
+    "git_blob_sha1": "924894195e24c5caa2b33a2ed957eca3274d311e",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.46685878962536,
+    "frames": 409,
+    "duration": 13.88,
+    "width": 1920,
+    "height": 1440,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person1.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person1.mp4",
+    "bytes": 3582259,
+    "sha256": "1d76b7ebda556e5d4e655ad25042c8c45a765ebbe7ea7f28cc36ce4fe15de415",
+    "git_blob_sha1": "46b96c8aae2c32e16bdc5f9d148ad1bf3923f11a",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.998,
+    "frames": 553,
+    "duration": 18.43456230415361,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.367,
+        "start": 0,
+        "end": 3.967,
+        "publisher_start": 1.533,
+        "publisher_end": 2.667,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 5.567,
+        "start": 3.967,
+        "end": 7.667,
+        "publisher_start": 5.2,
+        "publisher_end": 6.234,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 9.767,
+        "start": 7.667,
+        "end": 11.3505,
+        "publisher_start": 8.767,
+        "publisher_end": 10.001,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 12.934,
+        "start": 11.3505,
+        "end": 14.4845,
+        "publisher_start": 12.101,
+        "publisher_end": 13.268,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 16.035,
+        "start": 14.4845,
+        "end": 18.401226748449897,
+        "publisher_start": 15.168,
+        "publisher_end": 16.268,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-01"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person10.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person10.mp4",
+    "bytes": 3420204,
+    "sha256": "ae461e8c7b9519fc0096d32e2eb885c6ab247fa7d5f41f3e5e58a66d730250e2",
+    "git_blob_sha1": "7b636043249464ac9c7a4d59e927a35cf1f5e23a",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.998,
+    "frames": 568,
+    "duration": 18.934595639709315,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.033,
+        "start": 0,
+        "end": 4.1,
+        "publisher_start": 1.167,
+        "publisher_end": 2.434,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 6.167,
+        "start": 4.1,
+        "end": 8.067,
+        "publisher_start": 5.634,
+        "publisher_end": 6.567,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 9.967,
+        "start": 8.067,
+        "end": 11.8505,
+        "publisher_start": 9.601,
+        "publisher_end": 10.668,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 13.734,
+        "start": 11.8505,
+        "end": 15.501000000000001,
+        "publisher_start": 13.234,
+        "publisher_end": 14.268,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 17.268,
+        "start": 15.501000000000001,
+        "end": 18.9012600840056,
+        "publisher_start": 16.735,
+        "publisher_end": 17.868,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-10"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person11.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person11.mp4",
+    "bytes": 4122715,
+    "sha256": "fee869f259418c7a7f2ad5172bce2727c36e2a8b871e3bec8c21188be026d32a",
+    "git_blob_sha1": "87fc7c4c783122a0b26b216b7f03337599036a9b",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 56.117,
+    "frames": 761,
+    "duration": 13.560953008892136,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 1.354,
+        "start": 0,
+        "end": 2.833,
+        "publisher_start": 1.069,
+        "publisher_end": 1.729,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 4.312,
+        "start": 2.833,
+        "end": 5.640000000000001,
+        "publisher_start": 4.081,
+        "publisher_end": 4.598,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 6.968,
+        "start": 5.640000000000001,
+        "end": 8.1975,
+        "publisher_start": 6.7,
+        "publisher_end": 7.288,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 9.427,
+        "start": 8.1975,
+        "end": 10.6745,
+        "publisher_start": 9.231,
+        "publisher_end": 9.73,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 11.922,
+        "start": 10.6745,
+        "end": 13.543133096922501,
+        "publisher_start": 11.69,
+        "publisher_end": 12.225,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-11"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person12.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person12.mp4",
+    "bytes": 3397298,
+    "sha256": "d2f3327fb5d07abd76c110b5c2e1c3b66ebd7064688b5a28093f9111125e3a32",
+    "git_blob_sha1": "35a94a6d84edec9351ccb3b5ac8caf275d4afd9f",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.998,
+    "frames": 452,
+    "duration": 15.067671178078538,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 1.933,
+        "start": 0,
+        "end": 3.3335,
+        "publisher_start": 1.6,
+        "publisher_end": 2.267,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 4.734,
+        "start": 3.3335,
+        "end": 6.3175,
+        "publisher_start": 4.234,
+        "publisher_end": 5.0,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 7.901,
+        "start": 6.3175,
+        "end": 9.3845,
+        "publisher_start": 7.434,
+        "publisher_end": 8.134,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 10.868,
+        "start": 9.3845,
+        "end": 12.301,
+        "publisher_start": 10.301,
+        "publisher_end": 11.101,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 13.734,
+        "start": 12.301,
+        "end": 15.034335622374824,
+        "publisher_start": 13.301,
+        "publisher_end": 14.001,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-12"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person13.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person13.mp4",
+    "bytes": 5158760,
+    "sha256": "562059db6f6fec52ca7aaa2e1083b561abe5b7ef4229c42670953e85dd533f91",
+    "git_blob_sha1": "df976d879b66c5ee24fd96f3cfccf6a2d71817ff",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 59.923,
+    "frames": 827,
+    "duration": 13.801044673998298,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 1.886,
+        "start": 0,
+        "end": 3.1625,
+        "publisher_start": 1.519,
+        "publisher_end": 2.253,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 4.439,
+        "start": 3.1625,
+        "end": 5.841,
+        "publisher_start": 4.205,
+        "publisher_end": 4.806,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 7.243,
+        "start": 5.841,
+        "end": 8.561,
+        "publisher_start": 6.926,
+        "publisher_end": 7.443,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 9.879,
+        "start": 8.561,
+        "end": 11.181000000000001,
+        "publisher_start": 9.579,
+        "publisher_end": 10.146,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 12.483,
+        "start": 11.181000000000001,
+        "end": 13.784356590958396,
+        "publisher_start": 12.082,
+        "publisher_end": 12.75,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-13"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person14.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person14.mp4",
+    "bytes": 3798637,
+    "sha256": "5c612ce5079cfd76d724d12d044d23e188bd07d3f834cb7bfe4df277af3c9a1d",
+    "git_blob_sha1": "975d8716125fd25ad90f6aa39b6565e7a31b6599",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 59.916,
+    "frames": 756,
+    "duration": 12.617664730622872,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 1.936,
+        "start": 0,
+        "end": 3.1625,
+        "publisher_start": 1.619,
+        "publisher_end": 2.186,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 4.389,
+        "start": 3.1625,
+        "end": 5.4825,
+        "publisher_start": 4.106,
+        "publisher_end": 4.59,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 6.576,
+        "start": 5.4825,
+        "end": 7.744,
+        "publisher_start": 6.309,
+        "publisher_end": 6.776,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 8.912,
+        "start": 7.744,
+        "end": 10.130500000000001,
+        "publisher_start": 8.612,
+        "publisher_end": 9.113,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 11.349,
+        "start": 10.130500000000001,
+        "end": 12.60097469791041,
+        "publisher_start": 11.049,
+        "publisher_end": 11.533,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-14"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person15.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person15.mp4",
+    "bytes": 3225645,
+    "sha256": "c278d89e8ea5cd5d41cbf6cf4d22c96a9a34e40688a7da532db25848483d293d",
+    "git_blob_sha1": "220729dbfe39de313cda451610541f1f6a7033d6",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 382,
+    "duration": 12.733333333333333,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.1,
+        "start": 0,
+        "end": 3.2835,
+        "publisher_start": 1.533,
+        "publisher_end": 2.467,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 4.467,
+        "start": 3.2835,
+        "end": 5.449999999999999,
+        "publisher_start": 3.733,
+        "publisher_end": 4.767,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 6.433,
+        "start": 5.449999999999999,
+        "end": 7.633,
+        "publisher_start": 6.167,
+        "publisher_end": 6.9,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 8.833,
+        "start": 7.633,
+        "end": 10.05,
+        "publisher_start": 8.367,
+        "publisher_end": 9.3,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 11.267,
+        "start": 10.05,
+        "end": 12.7,
+        "publisher_start": 10.933,
+        "publisher_end": 11.8,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-15"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person16.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person16.mp4",
+    "bytes": 2728298,
+    "sha256": "51c427395d94875ef39db6992a9a9ce0b26ea7c3f511d8ba86f4d73c367c0c7b",
+    "git_blob_sha1": "48600835fb6079e5a2aae490e4d9ca834429889b",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.998,
+    "frames": 359,
+    "duration": 11.967464497633175,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 1.5,
+        "start": 0,
+        "end": 2.6,
+        "publisher_start": 1.1,
+        "publisher_end": 1.833,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 3.7,
+        "start": 2.6,
+        "end": 4.75,
+        "publisher_start": 3.367,
+        "publisher_end": 4.034,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 5.8,
+        "start": 4.75,
+        "end": 6.983499999999999,
+        "publisher_start": 5.5,
+        "publisher_end": 6.167,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 8.167,
+        "start": 6.983499999999999,
+        "end": 9.3005,
+        "publisher_start": 7.834,
+        "publisher_end": 8.467,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 10.434,
+        "start": 9.3005,
+        "end": 11.934128941929462,
+        "publisher_start": 10.101,
+        "publisher_end": 10.801,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-16"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person17.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person17.mp4",
+    "bytes": 3369519,
+    "sha256": "b63367ea3885d7cddcf8ec1052328bf45f35e4c63c415d6d51336e158c4f4e72",
+    "git_blob_sha1": "b3928910d157b266fbd56e3dc55fe20b59e3b7c7",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 433,
+    "duration": 14.433333333333334,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.233,
+        "start": 0,
+        "end": 3.7,
+        "publisher_start": 1.7,
+        "publisher_end": 2.5,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 5.167,
+        "start": 3.7,
+        "end": 6.5335,
+        "publisher_start": 4.567,
+        "publisher_end": 5.4,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 7.9,
+        "start": 6.5335,
+        "end": 9.2835,
+        "publisher_start": 7.367,
+        "publisher_end": 8.2,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 10.667,
+        "start": 9.2835,
+        "end": 11.966999999999999,
+        "publisher_start": 10.1,
+        "publisher_end": 10.933,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 13.267,
+        "start": 11.966999999999999,
+        "end": 14.4,
+        "publisher_start": 12.7,
+        "publisher_end": 13.767,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-17"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person18.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person18.mp4",
+    "bytes": 3649921,
+    "sha256": "5b7f251c946788b1272173bc2b40ff1a53bc28c0d7455099d9132ea69b72636c",
+    "git_blob_sha1": "c76772f877a5252ecc56a78994404840924977b2",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.998,
+    "frames": 551,
+    "duration": 18.367891192746182,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.467,
+        "start": 0,
+        "end": 4.3005,
+        "publisher_start": 2.0,
+        "publisher_end": 2.867,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 6.134,
+        "start": 4.3005,
+        "end": 7.867500000000001,
+        "publisher_start": 5.567,
+        "publisher_end": 6.434,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 9.601,
+        "start": 7.867500000000001,
+        "end": 11.3345,
+        "publisher_start": 8.967,
+        "publisher_end": 10.101,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 13.068,
+        "start": 11.3345,
+        "end": 14.8015,
+        "publisher_start": 12.501,
+        "publisher_end": 13.534,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 16.535,
+        "start": 14.8015,
+        "end": 18.33455563704247,
+        "publisher_start": 15.935,
+        "publisher_end": 17.001,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-18"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person19.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person19.mp4",
+    "bytes": 4047866,
+    "sha256": "ab84f778ad2f70a607bdec30fcded309425b639f29305cba285d2defff1f7865",
+    "git_blob_sha1": "c42dc33093732e99e0343b26f070b4a0104bf21c",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.998,
+    "frames": 572,
+    "duration": 19.06793786252417,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.267,
+        "start": 0,
+        "end": 4.167,
+        "publisher_start": 1.767,
+        "publisher_end": 2.567,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 6.067,
+        "start": 4.167,
+        "end": 7.9505,
+        "publisher_start": 5.6,
+        "publisher_end": 6.467,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 9.834,
+        "start": 7.9505,
+        "end": 11.717500000000001,
+        "publisher_start": 9.334,
+        "publisher_end": 10.167,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 13.601,
+        "start": 11.717500000000001,
+        "end": 15.534500000000001,
+        "publisher_start": 13.201,
+        "publisher_end": 14.068,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 17.468,
+        "start": 15.534500000000001,
+        "end": 19.034602306820453,
+        "publisher_start": 17.068,
+        "publisher_end": 17.835,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-19"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person2.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person2.mp4",
+    "bytes": 2688695,
+    "sha256": "a9b6840271a5e856b894ff96dc26b0817d9866d8608110100b59269b20e55382",
+    "git_blob_sha1": "53535f452afcebae03f9c7d321a0bce7d3d55606",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 328,
+    "duration": 10.933333333333334,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 1.7,
+        "start": 0,
+        "end": 2.8335,
+        "publisher_start": 1.433,
+        "publisher_end": 2.2,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 3.967,
+        "start": 2.8335,
+        "end": 5.0,
+        "publisher_start": 3.5,
+        "publisher_end": 4.3,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 6.033,
+        "start": 5.0,
+        "end": 7.0,
+        "publisher_start": 5.533,
+        "publisher_end": 6.333,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 7.967,
+        "start": 7.0,
+        "end": 8.8835,
+        "publisher_start": 7.467,
+        "publisher_end": 8.267,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 9.8,
+        "start": 8.8835,
+        "end": 10.9,
+        "publisher_start": 9.367,
+        "publisher_end": 10.033,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-02"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person20.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person20.mp4",
+    "bytes": 2452306,
+    "sha256": "82160837ea83037d3060d421e9948effed2470d205b594f6bfa3adb0b24a45a7",
+    "git_blob_sha1": "ca85fb9a66d4f9bbe34b52a72567a76aa249a2c8",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.998,
+    "frames": 410,
+    "duration": 13.667577838522568,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 1.033,
+        "start": 0,
+        "end": 2.4165,
+        "publisher_start": 0.833,
+        "publisher_end": 1.267,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 3.8,
+        "start": 2.4165,
+        "end": 5.2669999999999995,
+        "publisher_start": 3.634,
+        "publisher_end": 4.234,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 6.734,
+        "start": 5.2669999999999995,
+        "end": 8.2005,
+        "publisher_start": 6.501,
+        "publisher_end": 7.067,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 9.667,
+        "start": 8.2005,
+        "end": 10.9175,
+        "publisher_start": 9.334,
+        "publisher_end": 9.901,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 12.168,
+        "start": 10.9175,
+        "end": 13.634242282818855,
+        "publisher_start": 12.001,
+        "publisher_end": 12.534,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-20"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person3.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person3.mp4",
+    "bytes": 3366220,
+    "sha256": "2a4bdbc6d652a9f075e9a510b60b4c5276afd68a4fa0cd4db1f32c2d7083cbd0",
+    "git_blob_sha1": "6c492b877a6e03540c73c18598cc0305f43907f3",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 414,
+    "duration": 13.8,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.333,
+        "start": 0,
+        "end": 3.783,
+        "publisher_start": 1.9,
+        "publisher_end": 2.8,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 5.233,
+        "start": 3.783,
+        "end": 6.5665,
+        "publisher_start": 4.733,
+        "publisher_end": 5.533,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 7.9,
+        "start": 6.5665,
+        "end": 9.100000000000001,
+        "publisher_start": 7.334,
+        "publisher_end": 8.3,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 10.3,
+        "start": 9.100000000000001,
+        "end": 11.467,
+        "publisher_start": 9.734,
+        "publisher_end": 10.7,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 12.634,
+        "start": 11.467,
+        "end": 13.766666666666667,
+        "publisher_start": 12.234,
+        "publisher_end": 13.067,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-03"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person4.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person4.mp4",
+    "bytes": 3283817,
+    "sha256": "8154123887c256fb55000827eaf05bcbb354393316036440191113ae1f4b4526",
+    "git_blob_sha1": "7f9549993bb6f382bb5523028bc4b85026dc018b",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 430,
+    "duration": 14.333333333333334,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.067,
+        "start": 0,
+        "end": 3.4,
+        "publisher_start": 1.467,
+        "publisher_end": 2.467,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 4.733,
+        "start": 3.4,
+        "end": 5.883,
+        "publisher_start": 4.2,
+        "publisher_end": 5.1,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 7.033,
+        "start": 5.883,
+        "end": 8.4665,
+        "publisher_start": 6.633,
+        "publisher_end": 7.367,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 9.9,
+        "start": 8.4665,
+        "end": 11.2835,
+        "publisher_start": 9.2,
+        "publisher_end": 10.267,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 12.667,
+        "start": 11.2835,
+        "end": 14.3,
+        "publisher_start": 12.1,
+        "publisher_end": 13.067,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-04"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person5.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person5.mp4",
+    "bytes": 3713000,
+    "sha256": "c69f39c0cab4cf07996e3c6856fa49c82f1cba71032f45accde3d158a231f950",
+    "git_blob_sha1": "21cd35b51a5fc8cc3ae3e5b8ef6f79d31ee23693",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 456,
+    "duration": 15.2,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.6,
+        "start": 0,
+        "end": 4.1,
+        "publisher_start": 1.633,
+        "publisher_end": 2.867,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 5.6,
+        "start": 4.1,
+        "end": 7.05,
+        "publisher_start": 5.133,
+        "publisher_end": 5.967,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 8.5,
+        "start": 7.05,
+        "end": 9.9335,
+        "publisher_start": 8.1,
+        "publisher_end": 8.934,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 11.367,
+        "start": 9.9335,
+        "end": 12.7505,
+        "publisher_start": 11.067,
+        "publisher_end": 11.7,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 14.134,
+        "start": 12.7505,
+        "end": 15.166666666666666,
+        "publisher_start": 13.567,
+        "publisher_end": 14.467,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-05"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person6.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person6.mp4",
+    "bytes": 4839060,
+    "sha256": "4c7cff09f130cce9359a265a48a4df9feedcffa473e3fd0b87ea5822e8da750d",
+    "git_blob_sha1": "559b2303e13f9995f22848bd847d2fdc0d643e12",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 623,
+    "duration": 20.766666666666666,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.767,
+        "start": 0,
+        "end": 4.767,
+        "publisher_start": 1.567,
+        "publisher_end": 3.3,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 6.767,
+        "start": 4.767,
+        "end": 8.8,
+        "publisher_start": 5.867,
+        "publisher_end": 7.267,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 10.833,
+        "start": 8.8,
+        "end": 12.9495,
+        "publisher_start": 10.033,
+        "publisher_end": 11.133,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 15.066,
+        "start": 12.9495,
+        "end": 16.916,
+        "publisher_start": 13.733,
+        "publisher_end": 15.4,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 18.766,
+        "start": 16.916,
+        "end": 20.733333333333334,
+        "publisher_start": 17.833,
+        "publisher_end": 19.566,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-06"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person7.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person7.mp4",
+    "bytes": 4051628,
+    "sha256": "54b1919d0b82b101b159400bce3f477e2ea8ae1a27af3974c3d32152e3438710",
+    "git_blob_sha1": "6ce276c5e1c28d68436a7c88159159eeb10f3420",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 643,
+    "duration": 21.433333333333334,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.8,
+        "start": 0,
+        "end": 4.8335,
+        "publisher_start": 2.3,
+        "publisher_end": 3.367,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 6.867,
+        "start": 4.8335,
+        "end": 9.05,
+        "publisher_start": 6.433,
+        "publisher_end": 7.5,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 11.233,
+        "start": 9.05,
+        "end": 13.066500000000001,
+        "publisher_start": 10.667,
+        "publisher_end": 11.6,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 14.9,
+        "start": 13.066500000000001,
+        "end": 17.0335,
+        "publisher_start": 14.433,
+        "publisher_end": 15.233,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 19.167,
+        "start": 17.0335,
+        "end": 21.4,
+        "publisher_start": 18.6,
+        "publisher_end": 19.8,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-07"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person8.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person8.mp4",
+    "bytes": 3386263,
+    "sha256": "e23ea1c7af3b5706bef35df1336529447d58e1c35644f386653833121ba52fa8",
+    "git_blob_sha1": "475ea1bf2fb9815611a0a9bb889c24de8def859f",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.998,
+    "frames": 415,
+    "duration": 13.834255617041135,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 1.6,
+        "start": 0,
+        "end": 2.917,
+        "publisher_start": 1.267,
+        "publisher_end": 2.0,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 4.234,
+        "start": 2.917,
+        "end": 5.6005,
+        "publisher_start": 3.867,
+        "publisher_end": 4.667,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 6.967,
+        "start": 5.6005,
+        "end": 8.384,
+        "publisher_start": 6.701,
+        "publisher_end": 7.367,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 9.801,
+        "start": 8.384,
+        "end": 11.1845,
+        "publisher_start": 9.434,
+        "publisher_end": 10.234,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 12.568,
+        "start": 11.1845,
+        "end": 13.800920061337422,
+        "publisher_start": 12.234,
+        "publisher_end": 12.901,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-08"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/nihar787airobotics/squat_dataset_publication/data/raw/side/side_person9.mp4",
+    "repo": "nihar787airobotics/squat_dataset_publication",
+    "commit": "d02c8a8872b89c4de4e1aec1fb8d474c106a0e30",
+    "source": "https://raw.githubusercontent.com/nihar787airobotics/squat_dataset_publication/d02c8a8872b89c4de4e1aec1fb8d474c106a0e30/data/raw/side/side_person9.mp4",
+    "bytes": 3550520,
+    "sha256": "e97e05e041fd14912fab3c3ce423433872dfa6b4a749256c495a2a35f252abd7",
+    "git_blob_sha1": "520a08bd2bb661909b7c2d988fbbb3cb8a697924",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 29.998,
+    "frames": 462,
+    "duration": 15.401026735115673,
+    "width": 848,
+    "height": 478,
+    "annotations": [
+      {
+        "rep": 1,
+        "bottom": 2.0,
+        "start": 0,
+        "end": 3.467,
+        "publisher_start": 1.733,
+        "publisher_end": 2.167,
+        "depth_label": null
+      },
+      {
+        "rep": 2,
+        "bottom": 4.934,
+        "start": 3.467,
+        "end": 6.484,
+        "publisher_start": 4.5,
+        "publisher_end": 5.134,
+        "depth_label": null
+      },
+      {
+        "rep": 3,
+        "bottom": 8.034,
+        "start": 6.484,
+        "end": 9.4175,
+        "publisher_start": 7.367,
+        "publisher_end": 8.234,
+        "depth_label": null
+      },
+      {
+        "rep": 4,
+        "bottom": 10.801,
+        "start": 9.4175,
+        "end": 12.317499999999999,
+        "publisher_start": 10.401,
+        "publisher_end": 11.268,
+        "depth_label": null
+      },
+      {
+        "rep": 5,
+        "bottom": 13.834,
+        "start": 12.317499999999999,
+        "end": 15.36769117941196,
+        "publisher_start": 13.368,
+        "publisher_end": 14.001,
+        "depth_label": null
+      }
+    ],
+    "cohort": true,
+    "participant_group": "nihar-09"
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/4921644-hd_1066_1920_25fps.mp4",
+    "repo": "okupacolossal/SquatMlDetection",
+    "commit": "a610985ab254a164849e6c4739b95c81daac9bcb",
+    "source": "https://raw.githubusercontent.com/okupacolossal/SquatMlDetection/a610985ab254a164849e6c4739b95c81daac9bcb/VideoExamples/4921644-hd_1066_1920_25fps.mp4",
+    "bytes": 4386344,
+    "sha256": "46758b8602ea3d5e0609cb9ad4336ece76f1dbaca30d54bd5ff42b3700b2167d",
+    "git_blob_sha1": "6b8c27c9cee7bdb1eea00ae204370417362b5103",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 25.0,
+    "frames": 183,
+    "duration": 7.32,
+    "width": 1066,
+    "height": 1920,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_6968938566894357765_v3.mp4",
+    "repo": "okupacolossal/SquatMlDetection",
+    "commit": "a610985ab254a164849e6c4739b95c81daac9bcb",
+    "source": "https://raw.githubusercontent.com/okupacolossal/SquatMlDetection/a610985ab254a164849e6c4739b95c81daac9bcb/VideoExamples/snaptik_6968938566894357765_v3.mp4",
+    "bytes": 2037546,
+    "sha256": "6c001468b0c33e11e01c50b651d85c2eafd488376ee4489d024248c90bee5b09",
+    "git_blob_sha1": "d110d8b7d299c1e91238c19b22f8c8ac59126513",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 670,
+    "duration": 22.333333333333332,
+    "width": 576,
+    "height": 1024,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_7296248303375633706_v3.mp4",
+    "repo": "okupacolossal/SquatMlDetection",
+    "commit": "a610985ab254a164849e6c4739b95c81daac9bcb",
+    "source": "https://raw.githubusercontent.com/okupacolossal/SquatMlDetection/a610985ab254a164849e6c4739b95c81daac9bcb/VideoExamples/snaptik_7296248303375633706_v3.mp4",
+    "bytes": 3254361,
+    "sha256": "45df6ee1ed9fda6773ee3bb5d203d150b85b71487d1df65ed21b4e3c170969e2",
+    "git_blob_sha1": "7cf3b02127ff17dd35a0f04ca2866860b4bd5e54",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 691,
+    "duration": 23.033333333333335,
+    "width": 576,
+    "height": 1024,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_7409527107392507179_v3.mp4",
+    "repo": "okupacolossal/SquatMlDetection",
+    "commit": "a610985ab254a164849e6c4739b95c81daac9bcb",
+    "source": "https://raw.githubusercontent.com/okupacolossal/SquatMlDetection/a610985ab254a164849e6c4739b95c81daac9bcb/VideoExamples/snaptik_7409527107392507179_v3.mp4",
+    "bytes": 1028591,
+    "sha256": "a175cbac10a02f6e0a04e885dfbc67692772105f52d696b0717d8c4e1d6f6f51",
+    "git_blob_sha1": "eb78854b5c82722d5aedde387f0ebbac31425fd5",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 366,
+    "duration": 12.2,
+    "width": 574,
+    "height": 1022,
+    "annotations": [],
+    "cohort": false
+  },
+  {
+    "file": "data/datasets/atletas-nuevos-20261023/okupacolossal/SquatMlDetection/VideoExamples/snaptik_7530268008854408462_v3.mp4",
+    "repo": "okupacolossal/SquatMlDetection",
+    "commit": "a610985ab254a164849e6c4739b95c81daac9bcb",
+    "source": "https://raw.githubusercontent.com/okupacolossal/SquatMlDetection/a610985ab254a164849e6c4739b95c81daac9bcb/VideoExamples/snaptik_7530268008854408462_v3.mp4",
+    "bytes": 2407322,
+    "sha256": "883166485c15f4463917f0cc6a5bb6df36ab09411500709bae82844daccf0ab5",
+    "git_blob_sha1": "f5d7d7e730486d8e872b47b94a47e18ef7a94f3a",
+    "training_approved": false,
+    "media_license": "No explicit media license located; local inspection only",
+    "fps": 30.0,
+    "frames": 692,
+    "duration": 23.066666666666666,
+    "width": 576,
+    "height": 1024,
+    "annotations": [],
+    "cohort": false
+  }
+]

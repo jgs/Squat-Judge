@@ -1,0 +1,22 @@
+sequenceDiagram
+  actor P as Persona
+  participant R as React
+  participant A as FastAPI
+  participant M as Motor del gemelo
+  participant H as Historial JSON
+  P->>R: Consultar recomendación
+  R->>A: GET state de sesión
+  A->>M: Ajustar modelo y recomendar
+  A-->>R: Propuesta, motivos y versión
+  P->>R: Aceptar / modificar / rechazar
+  R->>A: POST decisions con versión e If-Match
+  A->>H: Conservar predicción previa y decisión
+  A-->>R: Preparar siguiente borrador
+  P->>R: Registrar siguiente serie realizada
+  R->>A: POST sets con If-Match
+  A->>M: Enlazar resultado antes de reajustar
+  A->>H: Guardar resultado y nuevo modelo
+  A-->>R: Historial actualizado
+  P->>R: Exportar
+  R->>A: GET export
+  A-->>R: JSON del modo seleccionado

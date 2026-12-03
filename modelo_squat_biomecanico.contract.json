@@ -1,0 +1,27 @@
+{
+  "model_sha256": "c088903f859fa759e8221e25d77f48985f3a59b595e8e5427111a381cfb1e984",
+  "classes": {
+    "0": "Invalid",
+    "1": "Valid"
+  },
+  "features": {
+    "version": 1,
+    "detector": "mediapipe_pose",
+    "landmarks": 17,
+    "channels": [
+      "x",
+      "y",
+      "z"
+    ],
+    "coordinates": "image_normalized",
+    "centering": "hip_xyz",
+    "window": 30
+  },
+  "validation": {
+    "reviewed": false,
+    "athlete_disjoint": false,
+    "report": ""
+  },
+  "provenance": "Contrato inferido del cuaderno 2_Entrenamiento_IA.ipynb; no acredita que el artefacto haya sido validado fuera de muestra.",
+  "notes": "Este modelo no es compatible con YOLO x/y/confianza. No cambiar este contrato para forzar compatibilidad: requiere reentrenamiento y evaluación."
+}

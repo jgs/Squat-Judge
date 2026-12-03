@@ -1,0 +1,19 @@
+flowchart TD
+  V[Visión: puntos y fases revisados] --> B[Borrador del vídeo actual]
+  T[Texto o voz local: entradas alternativas] --> P[Parser limitado y propuesta]
+  P --> H{Revisión humana y contexto válido}
+  H -->|Sí| B
+  H -->|No| E[Aviso; conservar instrucción para corregir]
+  S[Objetivo y percepción declarados] --> B
+  B --> Q{Tiempo original y fases fiables}
+  Q -->|No| R[Pedir revisión sin inventar duración]
+  Q -->|Sí| C[Media de subida frente a objetivo, margen del 20 por ciento]
+  C --> U{Percepción indicada}
+  U -->|No| I[Mostrar comparación e invitar a declarar percepción]
+  U -->|Sí| K{Coinciden fuentes}
+  K -->|Sí| Y[Mostrar tiempos y coincidencia]
+  K -->|No| N[Conservar ambas fuentes y explicar discrepancia]
+  I --> O[Texto o síntesis local opcional]
+  Y --> O
+  N --> O
+  O --> D[Persona decide corregir o continuar]

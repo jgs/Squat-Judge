@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SII · Esqueleto mínimo</title>
+<style>body{font:18px/1.6 system-ui;max-width:760px;margin:50px auto;padding:24px;color:#24313a;background:#f4f3ef}main{padding:30px;background:white;border:1px solid #bbb}label,input,button{display:block;font:inherit}input{box-sizing:border-box;width:100%;padding:10px;margin:8px 0 18px}button{padding:10px 18px}pre{white-space:pre-wrap}small{display:block}</style>
+<main><p>Hito S09 · Prototipo independiente</p><h1>Esqueleto mínimo ejecutable</h1>
+<p>Comprueba el recorrido navegador → API → respuesta visible. Los módulos de visión, voz y fusión están pendientes en este prototipo.</p>
+<p id="status" role="status">Consultando la API…</p>
+<form><label for="instruction">Instrucción de prueba</label><input id="instruction" maxlength="200" required placeholder="Abre el análisis">
+<button>Enviar al servidor local</button></form><p id="reply" aria-live="polite"></p>
+<small>No se graba audio, no se analiza vídeo y no se guarda el texto. La aplicación completa está en la raíz del proyecto.</small></main>
+<script>
+const status = document.querySelector('#status'), reply = document.querySelector('#reply');
+fetch('/api/status').then(r => {if(!r.ok) throw Error(); return r.json();}).then(data => {
+  status.textContent = data.ready ? 'API conectada · interfaz y servidor operativos.' : 'API sin preparar.';
+}).catch(() => {status.textContent = 'No se pudo conectar. Revisa el servidor local.';});
+document.querySelector('form').addEventListener('submit', async event => {
+  event.preventDefault(); const button = event.currentTarget.querySelector('button'); button.disabled = true;
+  try {
+    const response = await fetch('/api/interaction', {method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({text:document.querySelector('input').value})});
+    if(!response.ok) throw Error(); const data = await response.json();
+    reply.textContent = [data.message,data.limitation].filter(Boolean).join(' ');
+  } catch {reply.textContent = 'No llegó una respuesta válida. Puedes reintentar sin recargar.';}
+  finally {button.disabled = false;}
+});
+</script></html>

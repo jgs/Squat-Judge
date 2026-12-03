@@ -1,0 +1,23 @@
+sequenceDiagram
+  actor P as Persona
+  participant I as Texto o voz local
+  participant G as Parser limitado
+  participant R as Borrador React
+  participant V as Visor y ritmo
+  P->>I: Escribir o activar escucha voluntariamente
+  alt Voz local no disponible
+    I-->>P: Mantener entrada textual
+  else Entrada disponible
+    I->>G: Instrucción textual
+    G-->>I: Propuesta revisable
+    P->>I: Aplicar tras revisar
+    I->>R: Comprobar sesión, vídeo e índice
+    alt Contexto o índice no válidos
+      R-->>I: Rechazo explicado
+      I-->>P: Conservar instrucción para corregir
+    else Acción válida
+      R->>V: Preparar fotograma, objetivo o percepción
+      V-->>P: Resultado visible y editable
+    end
+  end
+  Note over R,V: No confirmar puntos, no calcular ni guardar una serie por voz

@@ -1,0 +1,19 @@
+{
+  "architecture": "logistic_bottom_v1",
+  "features": "median_5_frames_at_observed_hip_bottom_pixel_torso_normalized_6",
+  "model_sha256": "4c4cc52822a65faf6ef6ad074b57b468fa22991fb2c5fbb556b5f74a0d26134a",
+  "threshold": 0.6,
+  "lower_threshold": 0.4,
+  "task": "bottom_standard_vs_shallow",
+  "label_source": "REHAB26 standard vs explicit shallow, not IPF certification",
+  "selected_l2": 10.0,
+  "validation_loss": 0.39906248128975935,
+  "classes": {
+    "0": "Invalid",
+    "1": "Valid"
+  },
+  "input_dimensions": 6,
+  "detector": "holistic",
+  "mediapipe_version": "0.10.21",
+  "pedro_used_for_training": false
+}

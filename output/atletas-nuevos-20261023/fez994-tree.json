@@ -1,0 +1,24 @@
+{
+  "sha": "c617cea5b8142ce0ed19c9aaa367a06fb6a48199",
+  "url": "https://api.github.com/repos/fez994/Squat_Depth_Check/git/trees/c617cea5b8142ce0ed19c9aaa367a06fb6a48199",
+  "tree": [
+    {
+      "path": ".DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02486b3619cf33d9e16833cd542f27f13ad5d142",
+      "size": 6148,
+      "url": "https://api.github.com/repos/fez994/Squat_Depth_Check/git/blobs/02486b3619cf33d9e16833cd542f27f13ad5d142"
+    },
+    {
+      "path": "Squat Depth Prediction from live feed.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3962334e11d32b4a59e84f6e947225e43c466d5",
+      "size": 12882,
+      "url": "https://api.github.com/repos/fez994/Squat_Depth_Check/git/blobs/a3962334e11d32b4a59e84f6e947225e43c466d5"
+    }
+  ],
+  "truncated": false,
+  "repo": "fez994/Squat_Depth_Check"
+}

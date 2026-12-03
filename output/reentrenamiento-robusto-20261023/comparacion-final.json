@@ -1,0 +1,2477 @@
+{
+  "scope": "Already-observed development/regression; source labels are not independent IPF judgments",
+  "models": {
+    "v4": {
+      "sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+      "threshold": 0.6,
+      "units": 16,
+      "partitions": {
+        "train": {
+          "overall": {
+            "n": 320,
+            "correct": 286,
+            "errors": 30,
+            "uncertain": 4,
+            "shallow": 41,
+            "standard": 279,
+            "false_accepts": 5,
+            "false_rejects": 25,
+            "binary_correct": 287
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 108,
+              "correct": 90,
+              "errors": 15,
+              "uncertain": 3,
+              "shallow": 18,
+              "standard": 90,
+              "false_accepts": 1,
+              "false_rejects": 14,
+              "binary_correct": 91
+            },
+            "squat35": {
+              "n": 212,
+              "correct": 196,
+              "errors": 15,
+              "uncertain": 1,
+              "shallow": 23,
+              "standard": 189,
+              "false_accepts": 4,
+              "false_rejects": 11,
+              "binary_correct": 196
+            }
+          },
+          "by_person": {
+            "rehab26:Honza": {
+              "n": 36,
+              "correct": 34,
+              "errors": 1,
+              "uncertain": 1,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 34
+            },
+            "rehab26:Mima": {
+              "n": 36,
+              "correct": 30,
+              "errors": 5,
+              "uncertain": 1,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 1,
+              "false_rejects": 4,
+              "binary_correct": 31
+            },
+            "rehab26:Petra": {
+              "n": 36,
+              "correct": 26,
+              "errors": 9,
+              "uncertain": 1,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 9,
+              "binary_correct": 26
+            },
+            "squat35:p01": {
+              "n": 17,
+              "correct": 17,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 3,
+              "standard": 14,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 17
+            },
+            "squat35:p02": {
+              "n": 12,
+              "correct": 12,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 3,
+              "standard": 9,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 12
+            },
+            "squat35:p03": {
+              "n": 27,
+              "correct": 26,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 11,
+              "standard": 16,
+              "false_accepts": 1,
+              "false_rejects": 0,
+              "binary_correct": 26
+            },
+            "squat35:p04": {
+              "n": 16,
+              "correct": 12,
+              "errors": 4,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 10,
+              "false_accepts": 3,
+              "false_rejects": 1,
+              "binary_correct": 12
+            },
+            "squat35:p07": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p08": {
+              "n": 5,
+              "correct": 5,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 5,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 5
+            },
+            "squat35:p09": {
+              "n": 7,
+              "correct": 5,
+              "errors": 2,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 2,
+              "binary_correct": 5
+            },
+            "squat35:p10": {
+              "n": 4,
+              "correct": 4,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 4,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 4
+            },
+            "squat35:p11": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p12": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p13": {
+              "n": 6,
+              "correct": 0,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 0
+            },
+            "squat35:p15": {
+              "n": 19,
+              "correct": 19,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 19,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 19
+            },
+            "squat35:p16": {
+              "n": 38,
+              "correct": 38,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 38,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 38
+            },
+            "squat35:p17": {
+              "n": 6,
+              "correct": 3,
+              "errors": 2,
+              "uncertain": 1,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 2,
+              "binary_correct": 3
+            },
+            "squat35:p18": {
+              "n": 14,
+              "correct": 14,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 14,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 14
+            },
+            "squat35:p19": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p20": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            }
+          }
+        },
+        "validation": {
+          "overall": {
+            "n": 86,
+            "correct": 58,
+            "errors": 24,
+            "uncertain": 4,
+            "shallow": 10,
+            "standard": 76,
+            "false_accepts": 0,
+            "false_rejects": 24,
+            "binary_correct": 58
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 35,
+              "correct": 20,
+              "errors": 15,
+              "uncertain": 0,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 15,
+              "binary_correct": 20
+            },
+            "squat35": {
+              "n": 51,
+              "correct": 38,
+              "errors": 9,
+              "uncertain": 4,
+              "shallow": 5,
+              "standard": 46,
+              "false_accepts": 0,
+              "false_rejects": 9,
+              "binary_correct": 38
+            }
+          },
+          "by_person": {
+            "rehab26:Terka": {
+              "n": 35,
+              "correct": 20,
+              "errors": 15,
+              "uncertain": 0,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 15,
+              "binary_correct": 20
+            },
+            "squat35:p05": {
+              "n": 18,
+              "correct": 15,
+              "errors": 1,
+              "uncertain": 2,
+              "shallow": 5,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 15
+            },
+            "squat35:p21": {
+              "n": 12,
+              "correct": 6,
+              "errors": 5,
+              "uncertain": 1,
+              "shallow": 0,
+              "standard": 12,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 6
+            },
+            "squat35:p22": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p23": {
+              "n": 13,
+              "correct": 9,
+              "errors": 3,
+              "uncertain": 1,
+              "shallow": 0,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 3,
+              "binary_correct": 9
+            }
+          }
+        },
+        "test": {
+          "overall": {
+            "n": 108,
+            "correct": 88,
+            "errors": 18,
+            "uncertain": 2,
+            "shallow": 16,
+            "standard": 92,
+            "false_accepts": 0,
+            "false_rejects": 18,
+            "binary_correct": 89
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 37,
+              "correct": 30,
+              "errors": 5,
+              "uncertain": 2,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 31
+            },
+            "squat35": {
+              "n": 71,
+              "correct": 58,
+              "errors": 13,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 61,
+              "false_accepts": 0,
+              "false_rejects": 13,
+              "binary_correct": 58
+            }
+          },
+          "by_person": {
+            "rehab26:Vasil": {
+              "n": 37,
+              "correct": 30,
+              "errors": 5,
+              "uncertain": 2,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 31
+            },
+            "squat35:p06": {
+              "n": 18,
+              "correct": 18,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 18
+            },
+            "squat35:p24": {
+              "n": 3,
+              "correct": 3,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 3,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 3
+            },
+            "squat35:p25": {
+              "n": 15,
+              "correct": 14,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 15,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 14
+            },
+            "squat35:p26": {
+              "n": 7,
+              "correct": 0,
+              "errors": 7,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 7,
+              "binary_correct": 0
+            },
+            "squat35:p27": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p28": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p29": {
+              "n": 10,
+              "correct": 5,
+              "errors": 5,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 5
+            }
+          }
+        }
+      },
+      "time_consistency_diagnostic": {
+        "original_intervals": 108,
+        "variants_per_interval": 5,
+        "intervals_with_any_changed_prediction": 5,
+        "scope": "Prediction consistency only; interpolated variants are not new labeled examples or new people"
+      }
+    },
+    "mixed_previous": {
+      "sha256": "152427c1845c26c84e80b663b04bbe001fa97459fc8b5b1d4f013325751f9b2e",
+      "threshold": 0.6,
+      "units": 32,
+      "partitions": {
+        "train": {
+          "overall": {
+            "n": 320,
+            "correct": 304,
+            "errors": 7,
+            "uncertain": 9,
+            "shallow": 41,
+            "standard": 279,
+            "false_accepts": 0,
+            "false_rejects": 7,
+            "binary_correct": 307
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 108,
+              "correct": 105,
+              "errors": 1,
+              "uncertain": 2,
+              "shallow": 18,
+              "standard": 90,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 106
+            },
+            "squat35": {
+              "n": 212,
+              "correct": 199,
+              "errors": 6,
+              "uncertain": 7,
+              "shallow": 23,
+              "standard": 189,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 201
+            }
+          },
+          "by_person": {
+            "rehab26:Honza": {
+              "n": 36,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "rehab26:Mima": {
+              "n": 36,
+              "correct": 33,
+              "errors": 1,
+              "uncertain": 2,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 34
+            },
+            "rehab26:Petra": {
+              "n": 36,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "squat35:p01": {
+              "n": 17,
+              "correct": 17,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 3,
+              "standard": 14,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 17
+            },
+            "squat35:p02": {
+              "n": 12,
+              "correct": 12,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 3,
+              "standard": 9,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 12
+            },
+            "squat35:p03": {
+              "n": 27,
+              "correct": 25,
+              "errors": 0,
+              "uncertain": 2,
+              "shallow": 11,
+              "standard": 16,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 27
+            },
+            "squat35:p04": {
+              "n": 16,
+              "correct": 16,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 16
+            },
+            "squat35:p07": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p08": {
+              "n": 5,
+              "correct": 5,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 5,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 5
+            },
+            "squat35:p09": {
+              "n": 7,
+              "correct": 4,
+              "errors": 0,
+              "uncertain": 3,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 4
+            },
+            "squat35:p10": {
+              "n": 4,
+              "correct": 4,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 4,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 4
+            },
+            "squat35:p11": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p12": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p13": {
+              "n": 6,
+              "correct": 0,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 0
+            },
+            "squat35:p15": {
+              "n": 19,
+              "correct": 19,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 19,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 19
+            },
+            "squat35:p16": {
+              "n": 38,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 2,
+              "shallow": 0,
+              "standard": 38,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "squat35:p17": {
+              "n": 6,
+              "correct": 6,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 6
+            },
+            "squat35:p18": {
+              "n": 14,
+              "correct": 14,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 14,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 14
+            },
+            "squat35:p19": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p20": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            }
+          }
+        },
+        "validation": {
+          "overall": {
+            "n": 86,
+            "correct": 63,
+            "errors": 19,
+            "uncertain": 4,
+            "shallow": 10,
+            "standard": 76,
+            "false_accepts": 0,
+            "false_rejects": 19,
+            "binary_correct": 63
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 35,
+              "correct": 30,
+              "errors": 5,
+              "uncertain": 0,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 30
+            },
+            "squat35": {
+              "n": 51,
+              "correct": 33,
+              "errors": 14,
+              "uncertain": 4,
+              "shallow": 5,
+              "standard": 46,
+              "false_accepts": 0,
+              "false_rejects": 14,
+              "binary_correct": 33
+            }
+          },
+          "by_person": {
+            "rehab26:Terka": {
+              "n": 35,
+              "correct": 30,
+              "errors": 5,
+              "uncertain": 0,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 30
+            },
+            "squat35:p05": {
+              "n": 18,
+              "correct": 15,
+              "errors": 1,
+              "uncertain": 2,
+              "shallow": 5,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 15
+            },
+            "squat35:p21": {
+              "n": 12,
+              "correct": 5,
+              "errors": 6,
+              "uncertain": 1,
+              "shallow": 0,
+              "standard": 12,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 5
+            },
+            "squat35:p22": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p23": {
+              "n": 13,
+              "correct": 5,
+              "errors": 7,
+              "uncertain": 1,
+              "shallow": 0,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 7,
+              "binary_correct": 5
+            }
+          }
+        },
+        "test": {
+          "overall": {
+            "n": 108,
+            "correct": 101,
+            "errors": 7,
+            "uncertain": 0,
+            "shallow": 16,
+            "standard": 92,
+            "false_accepts": 0,
+            "false_rejects": 7,
+            "binary_correct": 101
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 37,
+              "correct": 36,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 36
+            },
+            "squat35": {
+              "n": 71,
+              "correct": 65,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 61,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 65
+            }
+          },
+          "by_person": {
+            "rehab26:Vasil": {
+              "n": 37,
+              "correct": 36,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 36
+            },
+            "squat35:p06": {
+              "n": 18,
+              "correct": 18,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 18
+            },
+            "squat35:p24": {
+              "n": 3,
+              "correct": 3,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 3,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 3
+            },
+            "squat35:p25": {
+              "n": 15,
+              "correct": 15,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 15,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 15
+            },
+            "squat35:p26": {
+              "n": 7,
+              "correct": 1,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 1
+            },
+            "squat35:p27": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p28": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p29": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            }
+          }
+        }
+      },
+      "time_consistency_diagnostic": {
+        "original_intervals": 108,
+        "variants_per_interval": 5,
+        "intervals_with_any_changed_prediction": 3,
+        "scope": "Prediction consistency only; interpolated variants are not new labeled examples or new people"
+      }
+    },
+    "participant_and_time": {
+      "sha256": "3e604ff7afe6cfa918a487983bb9a5464f0f99c4afa82dc8ea0deb0e9064cbae",
+      "threshold": 0.6,
+      "units": 32,
+      "partitions": {
+        "train": {
+          "overall": {
+            "n": 320,
+            "correct": 291,
+            "errors": 14,
+            "uncertain": 15,
+            "shallow": 41,
+            "standard": 279,
+            "false_accepts": 2,
+            "false_rejects": 12,
+            "binary_correct": 293
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 108,
+              "correct": 104,
+              "errors": 2,
+              "uncertain": 2,
+              "shallow": 18,
+              "standard": 90,
+              "false_accepts": 1,
+              "false_rejects": 1,
+              "binary_correct": 104
+            },
+            "squat35": {
+              "n": 212,
+              "correct": 187,
+              "errors": 12,
+              "uncertain": 13,
+              "shallow": 23,
+              "standard": 189,
+              "false_accepts": 1,
+              "false_rejects": 11,
+              "binary_correct": 189
+            }
+          },
+          "by_person": {
+            "rehab26:Honza": {
+              "n": 36,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "rehab26:Mima": {
+              "n": 36,
+              "correct": 32,
+              "errors": 2,
+              "uncertain": 2,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 1,
+              "false_rejects": 1,
+              "binary_correct": 32
+            },
+            "rehab26:Petra": {
+              "n": 36,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "squat35:p01": {
+              "n": 17,
+              "correct": 16,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 3,
+              "standard": 14,
+              "false_accepts": 1,
+              "false_rejects": 0,
+              "binary_correct": 16
+            },
+            "squat35:p02": {
+              "n": 12,
+              "correct": 12,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 3,
+              "standard": 9,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 12
+            },
+            "squat35:p03": {
+              "n": 27,
+              "correct": 25,
+              "errors": 0,
+              "uncertain": 2,
+              "shallow": 11,
+              "standard": 16,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 27
+            },
+            "squat35:p04": {
+              "n": 16,
+              "correct": 16,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 16
+            },
+            "squat35:p07": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p08": {
+              "n": 5,
+              "correct": 5,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 5,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 5
+            },
+            "squat35:p09": {
+              "n": 7,
+              "correct": 2,
+              "errors": 2,
+              "uncertain": 3,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 2,
+              "binary_correct": 2
+            },
+            "squat35:p10": {
+              "n": 4,
+              "correct": 4,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 4,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 4
+            },
+            "squat35:p11": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p12": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p13": {
+              "n": 6,
+              "correct": 0,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 0
+            },
+            "squat35:p15": {
+              "n": 19,
+              "correct": 19,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 19,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 19
+            },
+            "squat35:p16": {
+              "n": 38,
+              "correct": 27,
+              "errors": 3,
+              "uncertain": 8,
+              "shallow": 0,
+              "standard": 38,
+              "false_accepts": 0,
+              "false_rejects": 3,
+              "binary_correct": 27
+            },
+            "squat35:p17": {
+              "n": 6,
+              "correct": 6,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 6
+            },
+            "squat35:p18": {
+              "n": 14,
+              "correct": 14,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 14,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 14
+            },
+            "squat35:p19": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p20": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            }
+          }
+        },
+        "validation": {
+          "overall": {
+            "n": 86,
+            "correct": 65,
+            "errors": 17,
+            "uncertain": 4,
+            "shallow": 10,
+            "standard": 76,
+            "false_accepts": 0,
+            "false_rejects": 17,
+            "binary_correct": 65
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 35,
+              "correct": 29,
+              "errors": 5,
+              "uncertain": 1,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 29
+            },
+            "squat35": {
+              "n": 51,
+              "correct": 36,
+              "errors": 12,
+              "uncertain": 3,
+              "shallow": 5,
+              "standard": 46,
+              "false_accepts": 0,
+              "false_rejects": 12,
+              "binary_correct": 36
+            }
+          },
+          "by_person": {
+            "rehab26:Terka": {
+              "n": 35,
+              "correct": 29,
+              "errors": 5,
+              "uncertain": 1,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 29
+            },
+            "squat35:p05": {
+              "n": 18,
+              "correct": 18,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 5,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 18
+            },
+            "squat35:p21": {
+              "n": 12,
+              "correct": 5,
+              "errors": 5,
+              "uncertain": 2,
+              "shallow": 0,
+              "standard": 12,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 5
+            },
+            "squat35:p22": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p23": {
+              "n": 13,
+              "correct": 5,
+              "errors": 7,
+              "uncertain": 1,
+              "shallow": 0,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 7,
+              "binary_correct": 5
+            }
+          }
+        },
+        "test": {
+          "overall": {
+            "n": 108,
+            "correct": 97,
+            "errors": 9,
+            "uncertain": 2,
+            "shallow": 16,
+            "standard": 92,
+            "false_accepts": 2,
+            "false_rejects": 7,
+            "binary_correct": 97
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 37,
+              "correct": 32,
+              "errors": 3,
+              "uncertain": 2,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 2,
+              "false_rejects": 1,
+              "binary_correct": 32
+            },
+            "squat35": {
+              "n": 71,
+              "correct": 65,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 61,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 65
+            }
+          },
+          "by_person": {
+            "rehab26:Vasil": {
+              "n": 37,
+              "correct": 32,
+              "errors": 3,
+              "uncertain": 2,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 2,
+              "false_rejects": 1,
+              "binary_correct": 32
+            },
+            "squat35:p06": {
+              "n": 18,
+              "correct": 18,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 18
+            },
+            "squat35:p24": {
+              "n": 3,
+              "correct": 3,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 3,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 3
+            },
+            "squat35:p25": {
+              "n": 15,
+              "correct": 15,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 15,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 15
+            },
+            "squat35:p26": {
+              "n": 7,
+              "correct": 1,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 1
+            },
+            "squat35:p27": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p28": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p29": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            }
+          }
+        }
+      },
+      "time_consistency_diagnostic": {
+        "original_intervals": 108,
+        "variants_per_interval": 5,
+        "intervals_with_any_changed_prediction": 4,
+        "scope": "Prediction consistency only; interpolated variants are not new labeled examples or new people"
+      }
+    },
+    "participant_only": {
+      "sha256": "ef21c365837a822bc0a7b4ebf1acae7e3d07fbffce645f61986bca71f2b384d7",
+      "threshold": 0.6,
+      "units": 32,
+      "partitions": {
+        "train": {
+          "overall": {
+            "n": 320,
+            "correct": 306,
+            "errors": 9,
+            "uncertain": 5,
+            "shallow": 41,
+            "standard": 279,
+            "false_accepts": 2,
+            "false_rejects": 7,
+            "binary_correct": 307
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 108,
+              "correct": 107,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 18,
+              "standard": 90,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 107
+            },
+            "squat35": {
+              "n": 212,
+              "correct": 199,
+              "errors": 8,
+              "uncertain": 5,
+              "shallow": 23,
+              "standard": 189,
+              "false_accepts": 2,
+              "false_rejects": 6,
+              "binary_correct": 200
+            }
+          },
+          "by_person": {
+            "rehab26:Honza": {
+              "n": 36,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "rehab26:Mima": {
+              "n": 36,
+              "correct": 35,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 35
+            },
+            "rehab26:Petra": {
+              "n": 36,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "squat35:p01": {
+              "n": 17,
+              "correct": 16,
+              "errors": 0,
+              "uncertain": 1,
+              "shallow": 3,
+              "standard": 14,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 17
+            },
+            "squat35:p02": {
+              "n": 12,
+              "correct": 12,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 3,
+              "standard": 9,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 12
+            },
+            "squat35:p03": {
+              "n": 27,
+              "correct": 25,
+              "errors": 2,
+              "uncertain": 0,
+              "shallow": 11,
+              "standard": 16,
+              "false_accepts": 2,
+              "false_rejects": 0,
+              "binary_correct": 25
+            },
+            "squat35:p04": {
+              "n": 16,
+              "correct": 16,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 16
+            },
+            "squat35:p07": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p08": {
+              "n": 5,
+              "correct": 5,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 5,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 5
+            },
+            "squat35:p09": {
+              "n": 7,
+              "correct": 5,
+              "errors": 0,
+              "uncertain": 2,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 5
+            },
+            "squat35:p10": {
+              "n": 4,
+              "correct": 4,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 4,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 4
+            },
+            "squat35:p11": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p12": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p13": {
+              "n": 6,
+              "correct": 0,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 0
+            },
+            "squat35:p15": {
+              "n": 19,
+              "correct": 19,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 19,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 19
+            },
+            "squat35:p16": {
+              "n": 38,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 2,
+              "shallow": 0,
+              "standard": 38,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "squat35:p17": {
+              "n": 6,
+              "correct": 6,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 6
+            },
+            "squat35:p18": {
+              "n": 14,
+              "correct": 14,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 14,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 14
+            },
+            "squat35:p19": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p20": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            }
+          }
+        },
+        "validation": {
+          "overall": {
+            "n": 86,
+            "correct": 63,
+            "errors": 15,
+            "uncertain": 8,
+            "shallow": 10,
+            "standard": 76,
+            "false_accepts": 0,
+            "false_rejects": 15,
+            "binary_correct": 64
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 35,
+              "correct": 29,
+              "errors": 5,
+              "uncertain": 1,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 29
+            },
+            "squat35": {
+              "n": 51,
+              "correct": 34,
+              "errors": 10,
+              "uncertain": 7,
+              "shallow": 5,
+              "standard": 46,
+              "false_accepts": 0,
+              "false_rejects": 10,
+              "binary_correct": 35
+            }
+          },
+          "by_person": {
+            "rehab26:Terka": {
+              "n": 35,
+              "correct": 29,
+              "errors": 5,
+              "uncertain": 1,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 5,
+              "binary_correct": 29
+            },
+            "squat35:p05": {
+              "n": 18,
+              "correct": 16,
+              "errors": 0,
+              "uncertain": 2,
+              "shallow": 5,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 17
+            },
+            "squat35:p21": {
+              "n": 12,
+              "correct": 4,
+              "errors": 6,
+              "uncertain": 2,
+              "shallow": 0,
+              "standard": 12,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 4
+            },
+            "squat35:p22": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p23": {
+              "n": 13,
+              "correct": 6,
+              "errors": 4,
+              "uncertain": 3,
+              "shallow": 0,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 4,
+              "binary_correct": 6
+            }
+          }
+        },
+        "test": {
+          "overall": {
+            "n": 108,
+            "correct": 101,
+            "errors": 7,
+            "uncertain": 0,
+            "shallow": 16,
+            "standard": 92,
+            "false_accepts": 0,
+            "false_rejects": 7,
+            "binary_correct": 101
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 37,
+              "correct": 36,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 36
+            },
+            "squat35": {
+              "n": 71,
+              "correct": 65,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 61,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 65
+            }
+          },
+          "by_person": {
+            "rehab26:Vasil": {
+              "n": 37,
+              "correct": 36,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 36
+            },
+            "squat35:p06": {
+              "n": 18,
+              "correct": 18,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 18
+            },
+            "squat35:p24": {
+              "n": 3,
+              "correct": 3,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 3,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 3
+            },
+            "squat35:p25": {
+              "n": 15,
+              "correct": 15,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 15,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 15
+            },
+            "squat35:p26": {
+              "n": 7,
+              "correct": 1,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 1
+            },
+            "squat35:p27": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p28": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p29": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            }
+          }
+        }
+      },
+      "time_consistency_diagnostic": {
+        "original_intervals": 108,
+        "variants_per_interval": 5,
+        "intervals_with_any_changed_prediction": 0,
+        "scope": "Prediction consistency only; interpolated variants are not new labeled examples or new people"
+      }
+    },
+    "time_only": {
+      "sha256": "befafa31a47a1b3b37cc51fcbbe145c3dc723a2098ab0657ad7e1cc8cf3ba97c",
+      "threshold": 0.6,
+      "units": 16,
+      "partitions": {
+        "train": {
+          "overall": {
+            "n": 320,
+            "correct": 308,
+            "errors": 8,
+            "uncertain": 4,
+            "shallow": 41,
+            "standard": 279,
+            "false_accepts": 1,
+            "false_rejects": 7,
+            "binary_correct": 310
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 108,
+              "correct": 107,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 18,
+              "standard": 90,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 107
+            },
+            "squat35": {
+              "n": 212,
+              "correct": 201,
+              "errors": 7,
+              "uncertain": 4,
+              "shallow": 23,
+              "standard": 189,
+              "false_accepts": 1,
+              "false_rejects": 6,
+              "binary_correct": 203
+            }
+          },
+          "by_person": {
+            "rehab26:Honza": {
+              "n": 36,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "rehab26:Mima": {
+              "n": 36,
+              "correct": 35,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 1,
+              "binary_correct": 35
+            },
+            "rehab26:Petra": {
+              "n": 36,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "squat35:p01": {
+              "n": 17,
+              "correct": 16,
+              "errors": 0,
+              "uncertain": 1,
+              "shallow": 3,
+              "standard": 14,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 17
+            },
+            "squat35:p02": {
+              "n": 12,
+              "correct": 12,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 3,
+              "standard": 9,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 12
+            },
+            "squat35:p03": {
+              "n": 27,
+              "correct": 25,
+              "errors": 1,
+              "uncertain": 1,
+              "shallow": 11,
+              "standard": 16,
+              "false_accepts": 1,
+              "false_rejects": 0,
+              "binary_correct": 26
+            },
+            "squat35:p04": {
+              "n": 16,
+              "correct": 16,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 16
+            },
+            "squat35:p07": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p08": {
+              "n": 5,
+              "correct": 5,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 5,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 5
+            },
+            "squat35:p09": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p10": {
+              "n": 4,
+              "correct": 4,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 4,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 4
+            },
+            "squat35:p11": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p12": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p13": {
+              "n": 6,
+              "correct": 0,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 0
+            },
+            "squat35:p15": {
+              "n": 19,
+              "correct": 19,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 19,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 19
+            },
+            "squat35:p16": {
+              "n": 38,
+              "correct": 36,
+              "errors": 0,
+              "uncertain": 2,
+              "shallow": 0,
+              "standard": 38,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "squat35:p17": {
+              "n": 6,
+              "correct": 6,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 6,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 6
+            },
+            "squat35:p18": {
+              "n": 14,
+              "correct": 14,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 14,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 14
+            },
+            "squat35:p19": {
+              "n": 7,
+              "correct": 7,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 7
+            },
+            "squat35:p20": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            }
+          }
+        },
+        "validation": {
+          "overall": {
+            "n": 86,
+            "correct": 70,
+            "errors": 13,
+            "uncertain": 3,
+            "shallow": 10,
+            "standard": 76,
+            "false_accepts": 0,
+            "false_rejects": 13,
+            "binary_correct": 70
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 35,
+              "correct": 31,
+              "errors": 4,
+              "uncertain": 0,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 4,
+              "binary_correct": 31
+            },
+            "squat35": {
+              "n": 51,
+              "correct": 39,
+              "errors": 9,
+              "uncertain": 3,
+              "shallow": 5,
+              "standard": 46,
+              "false_accepts": 0,
+              "false_rejects": 9,
+              "binary_correct": 39
+            }
+          },
+          "by_person": {
+            "rehab26:Terka": {
+              "n": 35,
+              "correct": 31,
+              "errors": 4,
+              "uncertain": 0,
+              "shallow": 5,
+              "standard": 30,
+              "false_accepts": 0,
+              "false_rejects": 4,
+              "binary_correct": 31
+            },
+            "squat35:p05": {
+              "n": 18,
+              "correct": 18,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 5,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 18
+            },
+            "squat35:p21": {
+              "n": 12,
+              "correct": 7,
+              "errors": 3,
+              "uncertain": 2,
+              "shallow": 0,
+              "standard": 12,
+              "false_accepts": 0,
+              "false_rejects": 3,
+              "binary_correct": 7
+            },
+            "squat35:p22": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p23": {
+              "n": 13,
+              "correct": 6,
+              "errors": 6,
+              "uncertain": 1,
+              "shallow": 0,
+              "standard": 13,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 6
+            }
+          }
+        },
+        "test": {
+          "overall": {
+            "n": 108,
+            "correct": 101,
+            "errors": 7,
+            "uncertain": 0,
+            "shallow": 16,
+            "standard": 92,
+            "false_accepts": 1,
+            "false_rejects": 6,
+            "binary_correct": 101
+          },
+          "by_source": {
+            "rehab26": {
+              "n": 37,
+              "correct": 36,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 1,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "squat35": {
+              "n": 71,
+              "correct": 65,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 61,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 65
+            }
+          },
+          "by_person": {
+            "rehab26:Vasil": {
+              "n": 37,
+              "correct": 36,
+              "errors": 1,
+              "uncertain": 0,
+              "shallow": 6,
+              "standard": 31,
+              "false_accepts": 1,
+              "false_rejects": 0,
+              "binary_correct": 36
+            },
+            "squat35:p06": {
+              "n": 18,
+              "correct": 18,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 10,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 18
+            },
+            "squat35:p24": {
+              "n": 3,
+              "correct": 3,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 3,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 3
+            },
+            "squat35:p25": {
+              "n": 15,
+              "correct": 15,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 15,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 15
+            },
+            "squat35:p26": {
+              "n": 7,
+              "correct": 1,
+              "errors": 6,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 7,
+              "false_accepts": 0,
+              "false_rejects": 6,
+              "binary_correct": 1
+            },
+            "squat35:p27": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            },
+            "squat35:p28": {
+              "n": 8,
+              "correct": 8,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 8,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 8
+            },
+            "squat35:p29": {
+              "n": 10,
+              "correct": 10,
+              "errors": 0,
+              "uncertain": 0,
+              "shallow": 0,
+              "standard": 10,
+              "false_accepts": 0,
+              "false_rejects": 0,
+              "binary_correct": 10
+            }
+          }
+        }
+      },
+      "time_consistency_diagnostic": {
+        "original_intervals": 108,
+        "variants_per_interval": 5,
+        "intervals_with_any_changed_prediction": 4,
+        "scope": "Prediction consistency only; interpolated variants are not new labeled examples or new people"
+      }
+    }
+  },
+  "normalized_cross_partition_duplicates": {
+    "train/validation": 0,
+    "train/test": 0,
+    "validation/test": 0
+  },
+  "production_weights_changed": false,
+  "comparison_weights_changed": false
+}

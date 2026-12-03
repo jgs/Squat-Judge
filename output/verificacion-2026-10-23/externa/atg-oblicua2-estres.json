@@ -1,0 +1,37 @@
+{
+  "case": {
+    "id": "atg-oblicua2",
+    "file": "ATG_IMG_0441.mov",
+    "start": 7,
+    "end": 11.5,
+    "independent_depth_label": null
+  },
+  "model_sha256": "fafa3cbb693a454fc3921b0830a18c8e2ec51a36654e7b13fccba018421582ff",
+  "protocol_sha256": "448810d61b09122168d72741103fbfada0421bd46f46ed449aa02a4df4f0d2ef",
+  "video_sha256": "027c91a565cd05d8d16641e8e392f3e4b56ca7cf05895ecddd69da5617bc6422",
+  "competition_valid": null,
+  "scope": "Diagnóstico fuera de condiciones; no resultado autorizado del flujo de usuario",
+  "user_flow": "No evaluable: plano lateral no confirmado; red no ejecutada en el flujo protegido",
+  "extraction": {
+    "extractor_protocol_version": 2,
+    "opencv_version": "4.11.0",
+    "mediapipe_version": "0.10.21",
+    "orientation_applied": true,
+    "rotation_degrees": 90,
+    "upright_size": [
+      1080,
+      1920
+    ]
+  },
+  "diagnostic_status": "Inferencia diagnóstica",
+  "score_valid": 0.4173468053340912,
+  "quality": {
+    "frames": 136,
+    "usable_frames": 136,
+    "missing_fraction": 0.0,
+    "visible_side": "left",
+    "time_source": "video_timestamps"
+  },
+  "diagnostic_label": "No concluyente",
+  "elapsed_seconds": 13.663113399990834
+}

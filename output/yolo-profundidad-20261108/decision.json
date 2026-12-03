@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-08",
+  "model_sha256": "b6bff8eb8d6f6cd58789022c4f4ccc39786c33200d9ca18d1989ea1d0446d403",
+  "status": "research_only_not_recommended_for_depth_judgement",
+  "production_default_changed": false,
+  "reason": "The candidate accepts 4 of the 5 Pedro-labelled shallow cases as sufficient. Better REHAB26 coverage does not justify replacing the default.",
+  "rehab37": {"correct": 31, "false_acceptance": 1, "false_rejection": 2, "uncertain": 3, "not_evaluable": 0},
+  "pedro11": {"correct": 3, "false_acceptance": 4, "false_rejection": 0, "uncertain": 0, "not_evaluable": 4},
+  "next_data_requirement": "Training and independent athlete-disjoint evaluation with labels matching the intended competition-depth task. Do not fit thresholds to Pedro diagnostic results.",
+  "scope": "No physical webcam, prospective independent validation or IPF certification was established. Existing default is also known to abstain on Pedro; retaining it does not establish its reliability."
+}

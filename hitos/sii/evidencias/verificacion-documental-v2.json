@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "scope": "Integridad documental; no evaluacion de usuarios ni certificacion de accesibilidad",
+  "html_pages_including_archive": 20,
+  "svg_files_including_archive": 17,
+  "current_diagrams": 9,
+  "current_svg_sheets": 13,
+  "requirements": 29,
+  "use_cases": 9,
+  "wireframes": 8,
+  "links_anchors_language_alt_and_svg_xml": "checked",
+  "empty_results_templates": {
+    "observaciones.csv": true,
+    "hallazgos.csv": true,
+    "revisiones-docentes.csv": true,
+    "contribuciones.csv": true
+  },
+  "errors": []
+}

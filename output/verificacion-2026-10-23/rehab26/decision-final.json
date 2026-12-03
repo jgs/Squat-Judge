@@ -1,0 +1,60 @@
+{
+  "default_model": "v4 normalized with observable interval checks",
+  "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+  "reason": "More decisive and correct responses than v3 on new local reference benchmark; v5 and geometric variants did not show stronger generalization",
+  "local_benchmark": {
+    "v3": {
+      "total": 37,
+      "model_inferences": 37,
+      "decisive": 7,
+      "uncertain": 30,
+      "not_evaluable": 0,
+      "coverage": 0.1891891891891892,
+      "correct_decisive": 6,
+      "selective_accuracy": 0.8571428571428571,
+      "false_accept": 0,
+      "false_reject": 1,
+      "binary_metrics_on_inferred_only": {
+        "n": 37,
+        "true_invalid": 6,
+        "false_accept": 0,
+        "false_reject": 31,
+        "true_valid": 0,
+        "accuracy": 0.16216216216216217,
+        "invalid_count": 6,
+        "valid_count": 31,
+        "threshold": 0.9699823260307313
+      }
+    },
+    "v4": {
+      "total": 37,
+      "model_inferences": 37,
+      "decisive": 35,
+      "uncertain": 2,
+      "not_evaluable": 0,
+      "coverage": 0.9459459459459459,
+      "correct_decisive": 30,
+      "selective_accuracy": 0.8571428571428571,
+      "false_accept": 0,
+      "false_reject": 5,
+      "binary_metrics_on_inferred_only": {
+        "n": 37,
+        "true_invalid": 6,
+        "false_accept": 0,
+        "false_reject": 6,
+        "true_valid": 25,
+        "accuracy": 0.8378378378378378,
+        "invalid_count": 6,
+        "valid_count": 31,
+        "threshold": 0.6
+      }
+    }
+  },
+  "limitations": [
+    "No IPF-labelled test",
+    "One person in local benchmark",
+    "Known internal legacy false acceptance remains",
+    "No perfect accuracy claim",
+    "Physical camera and voice untested"
+  ]
+}

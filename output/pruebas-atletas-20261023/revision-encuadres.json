@@ -1,0 +1,254 @@
+[
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat1.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat2_side.mp4",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat3.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat4.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat5.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat_fail.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/03y/input_data/squat_uni.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m1_6_7.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m2_8_6.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m3_12_0.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": "cfrep:m3_m32_unverified"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_m4_5_7.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_w1_9_3.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_w2_5_7.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_diag_w4_10_3.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m1_9_4.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m2_13_0.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m3_9_3.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": "cfrep:m3_m32_unverified"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_m4_6_6.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_w1_9_3.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_w2_9_3.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_front_w4_12_0.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m1_12_0.mp4",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m2_9_3.mp4",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m32_9_3.mp4",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": "cfrep:m3_m32_unverified"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m3_11_0.mp4",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": "cfrep:m3_m32_unverified"
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_m4_11_1.mp4",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w1_12_0.mp4",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w2_12_0.mp4",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/lc-leonardo/CFRep/squat_side_w4_7_6.mp4",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/kevinSquat.MOV",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/mikeSquat.MOV",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rchighangle1.mov",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rchighangle2.mov",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rclowangle1.mov",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rclowangle2.mov",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedhighangle1.mov",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedhighangle2.mov",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rcmedlowangle1.mov",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquat2.mp4",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquatBB.MOV",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/data/rishiSquatSM.MOV",
+    "view": "side_candidate",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  },
+  {
+    "file": "data/datasets/athlete-tests-20261023/rishic3/squatExample.mov",
+    "view": "excluded_non_side",
+    "scope": "Contact-sheet screening at 10/50/90 percent; missing seek samples and occlusion retained as limitations, no depth labels",
+    "source_identity_group": null
+  }
+]

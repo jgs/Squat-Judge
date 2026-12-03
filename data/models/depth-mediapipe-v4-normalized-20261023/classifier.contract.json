@@ -1,0 +1,44 @@
+{
+  "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+  "features": {
+    "version": 4,
+    "detector": "mediapipe_holistic",
+    "landmarks": [
+      "visible_shoulder",
+      "visible_hip",
+      "visible_knee"
+    ],
+    "channels": [
+      "x",
+      "y"
+    ],
+    "coordinates": "image_normalized",
+    "centering": "visible_hip_xy",
+    "window": 30,
+    "sampling": "whole_clip_uniform_relative_phase_linear",
+    "side_selection": "maximum_joint_quality_over_complete_clip_no_switching",
+    "quality": {
+      "min_visibility": 0.5,
+      "max_missing_fraction": 0.2,
+      "min_frames": 30,
+      "max_internal_gap_fraction": 0.1
+    },
+    "scale_normalization": "median_shoulder_hip_norm_of_resampled_sequence",
+    "minimum_torso_norm": 0.02
+  },
+  "architecture": {
+    "type": "lstm_depth_v2",
+    "units": 16,
+    "features": 6
+  },
+  "classes": {
+    "0": "Invalid",
+    "1": "Valid"
+  },
+  "threshold": 0.6,
+  "validation": {
+    "reviewed": false,
+    "athlete_disjoint": false,
+    "report": "training-report.json"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "created": "2026-01-26T17:29:59.265077+00:00",
+  "modified": "2026-01-26T17:29:59.778709+00:00",
+  "id": 18377667,
+  "conceptrecid": "18377666",
+  "doi": "10.5281/zenodo.18377667",
+  "conceptdoi": "10.5281/zenodo.18377666",
+  "doi_url": "https://doi.org/10.5281/zenodo.18377667",
+  "metadata": {
+    "title": "A Synchronized Marker-based and Markerless Motion Capture Dataset",
+    "doi": "10.5281/zenodo.18377667",
+    "publication_date": "2026-01-26",
+    "description": "<p>This study establishes a dataset designed to validate the accuracy of markerless motion capture systems. Data were collected from 21 male university students majoring in physical education. For each participant, data were acquired synchronously using two distinct systems: (1) a calibrated, high-precision optical motion capture system (OptiTrack) utilizing seven cameras to record anatomical markers at 120 Hz;&nbsp; (2) a computer vision-based markerless system using two smartphones to capture motion data at 30 Hz. The protocol encompassed seven fundamental fitness movements&mdash;including slow walking, fast walking, running, squats, lunges, and jumping jacks&mdash;to ensure diversity in both movement intensity and kinematic structure. To facilitate data reproducibility and further research, we provide the raw optical marker coordinates (in C3D format) serving as the ground truth, alongside the synchronized video data.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Capital University of Physical Education and Sports",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Optical motion capture system",
+      "computer vision",
+      "physical activities"
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "18377666"
+          }
+        }
+      ]
+    }
+  },
+  "title": "A Synchronized Marker-based and Markerless Motion Capture Dataset",
+  "links": {
+    "self": "https://zenodo.org/api/records/18377667",
+    "self_html": "https://zenodo.org/records/18377667",
+    "preview_html": "https://zenodo.org/records/18377667?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.18377667",
+    "self_doi": "https://doi.org/10.5281/zenodo.18377667",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18377667",
+    "reserve_doi": "https://zenodo.org/api/records/18377667/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/18377666",
+    "parent_html": "https://zenodo.org/records/18377666",
+    "parent_doi": "https://doi.org/10.5281/zenodo.18377666",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18377666",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:18377667/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:18377667/sequence/default",
+    "files": "https://zenodo.org/api/records/18377667/files",
+    "media_files": "https://zenodo.org/api/records/18377667/media-files",
+    "latest": "https://zenodo.org/api/records/18377667/versions/latest",
+    "latest_html": "https://zenodo.org/records/18377667/latest",
+    "versions": "https://zenodo.org/api/records/18377667/versions",
+    "draft": "https://zenodo.org/api/records/18377667/draft",
+    "access_links": "https://zenodo.org/api/records/18377667/access/links",
+    "access_grants": "https://zenodo.org/api/records/18377667/access/grants",
+    "access_users": "https://zenodo.org/api/records/18377667/access/users",
+    "access_request": "https://zenodo.org/api/records/18377667/access/request",
+    "access": "https://zenodo.org/api/records/18377667/access",
+    "communities": "https://zenodo.org/api/records/18377667/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/18377667/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/18377667/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/18377667/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/18377667/quota-increase",
+    "requests": "https://zenodo.org/api/records/18377667/requests"
+  },
+  "updated": "2026-01-26T17:29:59.778709+00:00",
+  "recid": "18377667",
+  "revision": 4,
+  "files": [
+    {
+      "id": "b13364a0-b96e-4185-9409-e33dae6c49fd",
+      "key": "01_participant_metadata.zip",
+      "size": 10315,
+      "checksum": "md5:394dda1748369c139bd9d2d5b86b8268",
+      "links": {
+        "self": "https://zenodo.org/api/records/18377667/files/01_participant_metadata.zip/content"
+      }
+    },
+    {
+      "id": "e463171d-cc79-4486-8a7f-0956fd9395eb",
+      "key": "02_marker_based_data.zip",
+      "size": 654188118,
+      "checksum": "md5:b86d930761d3cd85105376559f6e1880",
+      "links": {
+        "self": "https://zenodo.org/api/records/18377667/files/02_marker_based_data.zip/content"
+      }
+    },
+    {
+      "id": "32382add-d133-47bf-897b-61e2946f4d38",
+      "key": "03_markerless_data.zip",
+      "size": 485784173,
+      "checksum": "md5:cb3a5d235bf847196466adac8281e754",
+      "links": {
+        "self": "https://zenodo.org/api/records/18377667/files/03_markerless_data.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1526850"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 1499,
+    "unique_downloads": 513,
+    "views": 731,
+    "unique_views": 670,
+    "version_downloads": 38,
+    "version_unique_downloads": 37,
+    "version_unique_views": 251,
+    "version_views": 262
+  },
+  "state": "done",
+  "submitted": true
+}

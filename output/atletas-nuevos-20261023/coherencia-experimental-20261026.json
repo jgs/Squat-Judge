@@ -1,0 +1,260 @@
+{
+  "scope": "Development diagnostic on observed cases only; NOT activated in application. Not a detector of anatomical depth and not independently validated.",
+  "policy": {
+    "reference": "90th percentile visible 2D limb length in real pixels",
+    "suspicious_ratio_below": 0.35,
+    "min_contiguous_seconds": 0.08,
+    "notes": "Generous projected-length heuristic, selected for investigation after seeing tracking failures. View changes, foreshortening and real motion may trigger it; independent validation required."
+  },
+  "rows": [
+    {
+      "participant_group": "nihar-01",
+      "previous_prediction": "shallow_reference",
+      "provisional_reference": "shallow_reference",
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.8897726775219001,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          },
+          "thigh": {
+            "minimum_ratio": 0.9110754207213724,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": false
+      }
+    },
+    {
+      "participant_group": "nihar-10",
+      "previous_prediction": "shallow_reference",
+      "provisional_reference": "shallow_reference",
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.8425059233982337,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          },
+          "thigh": {
+            "minimum_ratio": 0.9245373933542191,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": false
+      }
+    },
+    {
+      "participant_group": "nihar-11",
+      "previous_prediction": "shallow_reference",
+      "provisional_reference": "shallow_reference",
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.7995371148674045,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          },
+          "thigh": {
+            "minimum_ratio": 0.8733611541807608,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": false
+      }
+    },
+    {
+      "participant_group": "nihar-13",
+      "previous_prediction": "standard_reference",
+      "provisional_reference": null,
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.4757955013879993,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          },
+          "thigh": {
+            "minimum_ratio": 0.46922914517861336,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": false
+      }
+    },
+    {
+      "participant_group": "nihar-15",
+      "previous_prediction": "standard_reference",
+      "provisional_reference": "shallow_reference",
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.2279773558478902,
+            "flagged_frames": 6,
+            "longest_contiguous_seconds": 0.16666666666666696,
+            "persistent_collapse": true
+          },
+          "thigh": {
+            "minimum_ratio": 0.15753186639961358,
+            "flagged_frames": 1,
+            "longest_contiguous_seconds": 0.0,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": true
+      }
+    },
+    {
+      "participant_group": "nihar-16",
+      "previous_prediction": "standard_reference",
+      "provisional_reference": "shallow_reference",
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.33794345834762163,
+            "flagged_frames": 1,
+            "longest_contiguous_seconds": 0.0,
+            "persistent_collapse": false
+          },
+          "thigh": {
+            "minimum_ratio": 0.2463512041778816,
+            "flagged_frames": 2,
+            "longest_contiguous_seconds": 0.03333555570371338,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": false
+      }
+    },
+    {
+      "participant_group": "nihar-18",
+      "previous_prediction": "standard_reference",
+      "provisional_reference": null,
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.3769095499141083,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          },
+          "thigh": {
+            "minimum_ratio": 0.6009930155277764,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": false
+      }
+    },
+    {
+      "participant_group": "nihar-02",
+      "previous_prediction": "uncertain",
+      "provisional_reference": "shallow_reference",
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.3893654540263751,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          },
+          "thigh": {
+            "minimum_ratio": 0.6879960295279653,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": false
+      }
+    },
+    {
+      "participant_group": "nihar-20",
+      "previous_prediction": "standard_reference",
+      "provisional_reference": null,
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.542459201386845,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          },
+          "thigh": {
+            "minimum_ratio": 0.6717829255285438,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": false
+      }
+    },
+    {
+      "participant_group": "nihar-04",
+      "previous_prediction": "standard_reference",
+      "provisional_reference": null,
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.3618713402332423,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          },
+          "thigh": {
+            "minimum_ratio": 0.7885622983665906,
+            "flagged_frames": 0,
+            "longest_contiguous_seconds": 0,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": false
+      }
+    },
+    {
+      "participant_group": "nihar-07",
+      "previous_prediction": "standard_reference",
+      "provisional_reference": null,
+      "diagnostic": {
+        "limbs": {
+          "torso": {
+            "minimum_ratio": 0.1674095859089587,
+            "flagged_frames": 21,
+            "longest_contiguous_seconds": 0.6333333333333329,
+            "persistent_collapse": true
+          },
+          "thigh": {
+            "minimum_ratio": 0.31318234835448516,
+            "flagged_frames": 5,
+            "longest_contiguous_seconds": 0.033333333333333215,
+            "persistent_collapse": false
+          }
+        },
+        "flagged": true
+      }
+    }
+  ],
+  "summary": {
+    "evaluable_sample": 11,
+    "flagged": [
+      "nihar-15",
+      "nihar-07"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "checks_passed": 44,
+  "extraction_outcomes": 181,
+  "paired_sequences": 173,
+  "paired_exclusions": 8,
+  "rejected_labels": {
+    "shallow": 8
+  },
+  "external_source_in_training": false,
+  "production_weights_changed": false,
+  "optional_comparison_weights_changed": false,
+  "scope": "Integrity and experiment checks, not new independent IPF accuracy"
+}

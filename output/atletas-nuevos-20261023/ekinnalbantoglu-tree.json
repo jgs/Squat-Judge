@@ -1,0 +1,127 @@
+{
+  "sha": "420d276c94d0504fa08bb5d1c72386e48fbcf36c",
+  "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/trees/420d276c94d0504fa08bb5d1c72386e48fbcf36c",
+  "tree": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9952fb963d14af396f5a562db9ff62c9367701cb",
+      "size": 1073,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/9952fb963d14af396f5a562db9ff62c9367701cb"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6d99362d647765579677336958440a6056283f2",
+      "size": 9808,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/c6d99362d647765579677336958440a6056283f2"
+    },
+    {
+      "path": "Squat_classifier_main.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "144c436c3a8ad501a820c86a3d135511deaf845c",
+      "size": 615,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/144c436c3a8ad501a820c86a3d135511deaf845c"
+    },
+    {
+      "path": "channel_polling.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bdb85f3d48ac7f225ff46f8cb2f79813e3d1d68",
+      "size": 20320,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/0bdb85f3d48ac7f225ff46f8cb2f79813e3d1d68"
+    },
+    {
+      "path": "clear_overlaps.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2ee9e17869589abd66174affaecf0fa6987c774",
+      "size": 7030,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/c2ee9e17869589abd66174affaecf0fa6987c774"
+    },
+    {
+      "path": "example-images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d47fdcc9c62c457fb252b014994ed0a1e7e291a2",
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/trees/d47fdcc9c62c457fb252b014994ed0a1e7e291a2"
+    },
+    {
+      "path": "example-images/bad-squat.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d28c689493732561210d9cbfd180702f397e36c",
+      "size": 54921,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/9d28c689493732561210d9cbfd180702f397e36c"
+    },
+    {
+      "path": "example-images/clear-overlaps.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83d71c1c16f6461eb1bcea6badc2ed0178c012f0",
+      "size": 164954,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/83d71c1c16f6461eb1bcea6badc2ed0178c012f0"
+    },
+    {
+      "path": "example-images/good-squat.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "201f60ab3675128b71dd40a9c7df288e97035e0a",
+      "size": 84982,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/201f60ab3675128b71dd40a9c7df288e97035e0a"
+    },
+    {
+      "path": "hipGrad.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e0a62c116e3a031531f75b2ae831d34b80069b5",
+      "size": 393,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/3e0a62c116e3a031531f75b2ae831d34b80069b5"
+    },
+    {
+      "path": "isClose.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d22b40f99443d23168f0d9b32dcebfc40a59fad7",
+      "size": 200,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/d22b40f99443d23168f0d9b32dcebfc40a59fad7"
+    },
+    {
+      "path": "kneeGrad.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a9a8c253cfe0a3cebd892d530a5bd08ea350414",
+      "size": 385,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/0a9a8c253cfe0a3cebd892d530a5bd08ea350414"
+    },
+    {
+      "path": "opticalFlow_main.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6dd7cb926c2cdce0a6fe0b6eced2e89cbc180889",
+      "size": 6624,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/6dd7cb926c2cdce0a6fe0b6eced2e89cbc180889"
+    },
+    {
+      "path": "process_and_draw.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9c22fcef040024d47cb5a6e72fc59e3621642af",
+      "size": 4863,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/d9c22fcef040024d47cb5a6e72fc59e3621642af"
+    },
+    {
+      "path": "process_circles.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8bc7ec7e75a87bb8de896741476b399ab4188ed",
+      "size": 4981,
+      "url": "https://api.github.com/repos/ekinnalbantoglu/Squat-Exercise-Classification-by-Depth/git/blobs/e8bc7ec7e75a87bb8de896741476b399ab4188ed"
+    }
+  ],
+  "truncated": false,
+  "repo": "ekinnalbantoglu/Squat-Exercise-Classification-by-Depth"
+}

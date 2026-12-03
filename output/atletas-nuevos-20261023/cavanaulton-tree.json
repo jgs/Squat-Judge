@@ -1,0 +1,48 @@
+{
+  "sha": "e1f94988ba38dc979c27cb04cfbaa0ee1e481ed9",
+  "url": "https://api.github.com/repos/cavanaulton/Squat-AI/git/trees/e1f94988ba38dc979c27cb04cfbaa0ee1e481ed9",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac0b0c85421ddea3b69015feb0e59bca864a07a8",
+      "size": 3413,
+      "url": "https://api.github.com/repos/cavanaulton/Squat-AI/git/blobs/ac0b0c85421ddea3b69015feb0e59bca864a07a8"
+    },
+    {
+      "path": "logo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71165ff85c699c855eb1fbf1a4c53c4d1c0d9f50",
+      "size": 1729025,
+      "url": "https://api.github.com/repos/cavanaulton/Squat-AI/git/blobs/71165ff85c699c855eb1fbf1a4c53c4d1c0d9f50"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c229fe964b642b3db4ccd39f5a7920bcc0908739",
+      "size": 46,
+      "url": "https://api.github.com/repos/cavanaulton/Squat-AI/git/blobs/c229fe964b642b3db4ccd39f5a7920bcc0908739"
+    },
+    {
+      "path": "squat_app.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3b42093ef31d2441a6f08b8309ea709d6f32a97",
+      "size": 11631,
+      "url": "https://api.github.com/repos/cavanaulton/Squat-AI/git/blobs/f3b42093ef31d2441a6f08b8309ea709d6f32a97"
+    },
+    {
+      "path": "squat_app_cpu_not_recommended.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab8dc4a3818b1817817d394e4071bcc35ea92e55",
+      "size": 8104,
+      "url": "https://api.github.com/repos/cavanaulton/Squat-AI/git/blobs/ab8dc4a3818b1817817d394e4071bcc35ea92e55"
+    }
+  ],
+  "truncated": false,
+  "repo": "cavanaulton/Squat-AI"
+}

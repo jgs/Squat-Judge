@@ -1,0 +1,3 @@
+# Medios y poses de terceros para revisión local; no incluir en entregas.
+*.jpg
+*-pose.npz

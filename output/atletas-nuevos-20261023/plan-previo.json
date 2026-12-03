@@ -1,0 +1,30 @@
+{
+  "scope": "External fixed-model development evaluation; no retraining or threshold changes.",
+  "models": {
+    "v4": {
+      "path": "data/models/depth-mediapipe-v4-normalized-20261023/classifier.npz",
+      "sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8"
+    },
+    "mixed_previous": {
+      "path": "data/models/depth-mixed-research-20261023/research-classifier.npz",
+      "sha256": "152427c1845c26c84e80b663b04bbe001fa97459fc8b5b1d4f013325751f9b2e"
+    },
+    "v6": {
+      "path": "data/models/depth-holistic-isotropic-v6-20261023/classifier.npz",
+      "sha256": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e"
+    }
+  },
+  "primary": "v4",
+  "source": "20 publisher participant IDs, not competitive lifters; side view only.",
+  "boundaries": "Publisher bottom times; standing windows end halfway between consecutive bottoms. Include all five published cycles per person; retain exclusions in denominator.",
+  "primary_visual_audit": "Third repetition of each participant, selected before model inference. Assistant visual assessment only, not independent expert/IPF labels. Borderline and obscured anatomy remain unscored.",
+  "detector": "Local Holistic 0.10.21, real dimensions, unchanged quality and motion gates.",
+  "no_training": true,
+  "no_default_change": true,
+  "exclusions": [
+    "OpenSim renders",
+    "Walking documentation clip",
+    "Exact or related prior content"
+  ],
+  "rejected_source": "Zenodo 18399031 markerless ZIP has CSV only, no original videos in inventory."
+}

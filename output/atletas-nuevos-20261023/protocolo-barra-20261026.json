@@ -1,0 +1,19 @@
+{
+  "schema": "barbell_external_evaluation_plan_v1",
+  "status": "prepared_not_recorded_not_labelled",
+  "target_new_athletes": 6,
+  "target_repetitions_per_athlete": 4,
+  "target_total": 24,
+  "planned_per_athlete": [
+    "two_clearly_sufficient",
+    "one_clearly_insufficient",
+    "one_near_boundary"
+  ],
+  "capture": "Stable side camera, full athlete and unoccluded hip/knee surfaces, natural complete standing-to-standing repetitions. Use a comfortable load and normal supervision; no maximal or forced attempts requested.",
+  "identity": "Assign participant/session IDs before creating clips. Keep all sessions of one person in the same split. Verify no training overlap; filenames or aliases alone do not prove independence.",
+  "annotation": "Two experienced reviewers independently label actual observed depth, not instructed condition. Record bottom frame, anatomical evidence, view, visibility and uncertainty. Resolve disagreement before scoring. Near-boundary clips may remain not_evaluable; do not force binary labels.",
+  "evaluation": "Freeze model hashes/thresholds before inference. Do not train or tune on these participants. Report per-person and per-class errors, false acceptances, abstentions and coverage on all 24 intended cases. If no clear positive or negative references survive, do not estimate that class performance.",
+  "consent_and_rights": "Use recordings with participant consent and permission for the stated evaluation use. No new recording or permission is claimed by this plan.",
+  "independent_review_validated": false,
+  "training_approved": false
+}

@@ -1,0 +1,31 @@
+sequenceDiagram
+  actor P as Persona
+  participant R as React
+  participant A as FastAPI
+  participant V as OpenCV / motor
+  participant H as Historial local
+  P->>R: Cargar vídeo y elegir textura
+  R->>A: POST videos
+  A->>V: Indexar y orientar vídeo
+  V-->>A: Marcas temporales y dimensiones
+  A-->>R: Token privado y metadatos
+  P->>R: Solicitar intervalo de seguimiento
+  R->>A: POST tracking
+  A->>V: Buscar plantilla local
+  V-->>A: Puntos sin validar y motivo de parada
+  A-->>R: Propuestas y latencia
+  alt Propuestas aprovechables
+    P->>R: Revisar e incorporar
+  else Textura perdida / ambigua
+    P->>R: Corregir o marcar manualmente
+  end
+  P->>R: Delimitar fases y confirmar escala y tiempo
+  Note over R: Comparación de ritmo y percepción en el navegador
+  R->>A: POST analysis
+  A->>V: Validar anotaciones y calcular
+  V-->>A: Resultado o error
+  A-->>R: Velocidades revisables y analysis_id
+  P->>R: Confirmar revisión y guardar serie
+  R->>A: POST sets con revisión del historial
+  A->>H: Guardar serie con evidencia
+  A-->>R: Serie guardada o conflicto

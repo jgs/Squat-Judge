@@ -61,11 +61,15 @@ def test_sequential_fallback_preserves_variable_timestamps(monkeypatch, seek):
             return True, np.full((2, 2, 3), self.position, dtype=np.uint8)
 
         def get(self, prop):
+            if prop in (cv2.CAP_PROP_ORIENTATION_META, cv2.CAP_PROP_ORIENTATION_AUTO):
+                return 0
             if prop == cv2.CAP_PROP_POS_FRAMES:
                 return self.position
             return (times[self.position-1] + (.01 if self.sought else 0))*1000
 
         def set(self, prop, index):
+            if prop == cv2.CAP_PROP_ORIENTATION_AUTO:
+                return True
             self.position = index
             self.sought = True
             return seek != 'unsupported'
@@ -109,6 +113,9 @@ def test_missing_temporal_calibration(monkeypatch):
 
         def get(self, key):
             return 0
+
+        def set(self, key, value):
+            return True
 
         def release(self):
             pass

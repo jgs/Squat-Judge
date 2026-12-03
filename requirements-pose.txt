@@ -1,0 +1,5 @@
+# Entorno opcional independiente. No instalar junto a TensorFlow 2.21.
+mediapipe==0.10.21
+protobuf==4.25.8
+numpy>=1.26,<2
+opencv-contrib-python==4.11.0.86

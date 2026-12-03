@@ -1,0 +1,111 @@
+{
+  "scope": "Two side-view barbell cycles from one conservatively grouped source; not two independent athletes. No expert depth labels, no accuracy claim. first-rep overlaps five-squats and is counted once here.",
+  "rows": [
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/first-rep.mp4",
+      "participant_group": "shong-same-or-related-recording-group",
+      "depth_reference": null,
+      "training_approved": false,
+      "results": {
+        "v4": {
+          "status": "Resultado experimental; revisión humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase «válida» del conjunto local",
+          "score_valid": 0.997358500957489,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 102,
+            "usable_frames": 100,
+            "missing_fraction": 0.019607843137254943,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.23789876699447632,
+            "scale_normalized": true,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.866242191093348,
+            "recovery_projection_change": 0.696473352274996,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              480,
+              854
+            ]
+          },
+          "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+          "athlete_disjoint": false,
+          "reason": "Sin validación por atleta ni revisión independiente de etiquetas; no certifica profundidad IPF."
+        },
+        "v6": {
+          "status": "Resultado experimental; revisión humana necesaria",
+          "competition_valid": null,
+          "experimental": true,
+          "label": "Compatible con la clase «válida» del conjunto local",
+          "score_valid": 0.9993681311607361,
+          "threshold": 0.6,
+          "quality": {
+            "frames": 102,
+            "usable_frames": 100,
+            "missing_fraction": 0.019607843137254943,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.18921226263046265,
+            "scale_normalized": true,
+            "aspect_corrected": true,
+            "image_width": 480,
+            "image_height": 854,
+            "representation_version": 6,
+            "temporal_motion_checked": true,
+            "bottom_phase_index": 11,
+            "descent_projection_change": 0.8841795764183689,
+            "recovery_projection_change": 0.8069195653475221,
+            "scope": "Heurística de intervalo y seguimiento; no medición de profundidad"
+          },
+          "extraction": {
+            "extractor_protocol_version": 2,
+            "opencv_version": "4.11.0",
+            "mediapipe_version": "0.10.21",
+            "orientation_applied": true,
+            "detector": "holistic",
+            "rotation_degrees": 0,
+            "upright_size": [
+              480,
+              854
+            ]
+          },
+          "model_sha256": "0ddbef5b599d72490e896fe01f51db60c51c2b29bc3c4d0e7560daa9b9ed088e",
+          "athlete_disjoint": false,
+          "reason": "Sin validación por atleta ni revisión independiente de etiquetas; no certifica profundidad IPF."
+        }
+      }
+    },
+    {
+      "file": "data/datasets/atletas-nuevos-20261023/shong/squatcheck-v2/samples/regression-one-squat.mp4",
+      "participant_group": "shong-same-or-related-recording-group",
+      "depth_reference": null,
+      "training_approved": false,
+      "results": {
+        "v4": {
+          "status": "No evaluable",
+          "competition_valid": null,
+          "experimental": true,
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        },
+        "v6": {
+          "status": "No evaluable",
+          "competition_valid": null,
+          "experimental": true,
+          "reason": "Ningún lado mantiene hombro, cadera y rodilla visibles con seguimiento suficiente."
+        }
+      }
+    }
+  ]
+}

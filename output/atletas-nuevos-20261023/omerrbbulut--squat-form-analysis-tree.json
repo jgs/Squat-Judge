@@ -1,0 +1,32 @@
+{
+  "sha": "945ddb299686ae3149a66f9140e98f0f4bab75be",
+  "url": "https://api.github.com/repos/omerrbbulut/squat-form-analysis/git/trees/945ddb299686ae3149a66f9140e98f0f4bab75be",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "887cb28db86b714cceeb8daa9322c289387694d7",
+      "size": 1036,
+      "url": "https://api.github.com/repos/omerrbbulut/squat-form-analysis/git/blobs/887cb28db86b714cceeb8daa9322c289387694d7"
+    },
+    {
+      "path": "demo.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a804f019048e70a6dd5e119d3056c8f972771cc",
+      "size": 20481356,
+      "url": "https://api.github.com/repos/omerrbbulut/squat-form-analysis/git/blobs/8a804f019048e70a6dd5e119d3056c8f972771cc"
+    },
+    {
+      "path": "squat_analysis_with_mediapipe_cleaned.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02bfcddf94554da4b9679735d83928387a75207b",
+      "size": 66433,
+      "url": "https://api.github.com/repos/omerrbbulut/squat-form-analysis/git/blobs/02bfcddf94554da4b9679735d83928387a75207b"
+    }
+  ],
+  "truncated": false,
+  "repo": "omerrbbulut/squat-form-analysis"
+}

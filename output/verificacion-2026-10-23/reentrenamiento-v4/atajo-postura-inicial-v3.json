@@ -1,0 +1,24 @@
+{
+  "validation": {
+    "n": 36,
+    "true_invalid": 15,
+    "false_accept": 3,
+    "false_reject": 5,
+    "true_valid": 13,
+    "accuracy": 0.7777777777777778,
+    "invalid_count": 18,
+    "valid_count": 18,
+    "threshold": 0.5
+  },
+  "test": {
+    "n": 36,
+    "true_invalid": 13,
+    "false_accept": 5,
+    "false_reject": 8,
+    "true_valid": 10,
+    "accuracy": 0.6388888888888888,
+    "invalid_count": 18,
+    "valid_count": 18,
+    "threshold": 0.5
+  }
+}

@@ -1,7 +1,15 @@
 import {useCallback, useEffect, useId, useRef, useState} from 'react';
-import {blankSeries, coordinates, dateLabel, decimal, number, parseNumber, request, resetAfterSet, scenarioRows, seriesPayload, today, velocities} from './utils.js';
+import Commands from './Commands.jsx';
+import DepthReview from './DepthReview.jsx';
+import Icon from './Icon.jsx';
+import TrackingAssist from './TrackingAssist.jsx';
+import TempoReview from './TempoReview.jsx';
+import InteractionPreferences, {readPreferences} from './InteractionPreferences.jsx';
+import ReviewGuide from './ReviewGuide.jsx';
+import {blankSeries, coordinates, dateLabel, decimal, exerciseOf, number, parseNumber, phaseLabels, request, resetAfterSet, scenarioRows, seriesPayload, sessionName, today, velocities} from './utils.js';
 
-const sections = ['Resumen', 'Sesión actual', 'Análisis de series', 'Gemelo digital', 'Simulación de escenarios', 'Historial y validación'];
+const sections = ['Resumen', 'Evaluar sentadilla', 'Sesión actual', 'Análisis de series', 'Gemelo digital', 'Simulación de escenarios', 'Historial y validación'];
+const sectionIcons = ['overview', 'video', 'session', 'analysis', 'model', 'scenario', 'history'];
 const sourceLabels = {manual: 'Usuario · sin medición', device: 'Medición de dispositivo', video: 'Medición de vídeo', synthetic: 'Simulada'};
 const sectionDescriptions = {'Resumen': 'Tu sesión, tus datos y el siguiente paso.', 'Sesión actual': 'Registra lo que has realizado y decide cómo continuar.', 'Análisis de series': 'Revisa el vídeo y comprueba cada medición.', 'Gemelo digital': 'Consulta qué ha aprendido el modelo y qué datos faltan.', 'Simulación de escenarios': 'Compara opciones antes de decidir la siguiente serie.', 'Historial y validación': 'Revisa decisiones, resultados y errores observados.'};
 
@@ -46,6 +54,14 @@ export default function App() {
   const [busy, setBusy] = useState(false);
   const [drafts, setDrafts] = useState({});
   const [work, setWork] = useState({});
+  const [preferences, setPreferences] = useState(readPreferences);
+  const navigate = next => {
+    setSection(next);
+    // Un aviso de éxito pertenece a la pantalla donde se produjo.
+    if (next !== section) setMessage('');
+    if (next !== section) document.getElementById('main-content')?.scrollIntoView?.({block: 'start', behavior: 'instant'});
+  };
+  useEffect(() => {document.title = `${section} · Atleta / Barra`;}, [section]);
   const activeKey = `${mode}:${sid}`;
   const contextRef = useRef(activeKey);
   contextRef.current = activeKey;
@@ -106,40 +122,64 @@ export default function App() {
     }
   }, 'Serie guardada. Revise la recomendación y registre su decisión.');
   const afterDecision = decision => patchDraft({load: decimal(decision.load), rest: String(decision.rest)});
+  const applyCommand = command => {
+    if (command.patch) {
+      if (!session) {setError('Cree y seleccione una sesión antes de preparar una serie.'); return false;}
+      patchDraft(command.patch);
+    }
+    if (command.review || command.tempo) {
+      if (!workspace.video) {setError('Carga un vídeo en Análisis de series antes de aplicar un comando de revisión.'); return false;}
+      if (command.review) {
+        const frame = command.review.frame;
+        if (!Number.isSafeInteger(frame) || frame < 0 || frame >= workspace.video.times.length) {setError('Ese fotograma no existe en el vídeo actual. Revisa su número.'); return false;}
+        const point = workspace.points.find(p => p.frame === frame);
+        patchWork({frame, cursor: point ? {x: point.x, y: point.y} : workspace.cursor, visible: point?.valid ?? true});
+      }
+      if (command.tempo) patchWork({tempo: {...workspace.tempo, ...command.tempo}});
+    }
+    setError(''); navigate(command.section);
+    return true;
+  };
+  const changePreferences = value => {
+    setPreferences(value);
+    try {localStorage.setItem('gemelo-interface', JSON.stringify(value));} catch {setMessage('Preferencias aplicadas en memoria. Este navegador no permite recordarlas.');}
+  };
 
-  return <div className="app-shell"><aside>
-    <div className="brand"><div><strong>Atleta / Barra</strong><small>Registro y análisis de sentadilla</small></div></div>
-    <Check label="Modo demostración · datos sintéticos" checked={mode === 'demo'} disabled={busy} onChange={on => switchContext(on ? 'demo' : 'real', '')}/>
-    <nav aria-label="Navegación principal">{sections.map(name => <button key={name} className={section === name ? 'active' : ''} aria-current={section === name ? 'page' : undefined} onClick={() => setSection(name)}>{name}</button>)}</nav>
-    {data && <Select label="Sesión seleccionada" value={sid} disabled={busy} onChange={value => switchContext(mode, value)}><option value="">Sin sesión</option>{data.sessions.map(s => <option key={s.id} value={s.id}>{dateLabel(s.date)} · {s.variant} · {s.context}</option>)}</Select>}
-    <p className="local-note">Datos en este equipo.<br/>Vídeos sin envío a terceros.</p>
-  </aside><main>
-    <header><div><p className="eyebrow">Cuaderno de entrenamiento</p><h1>{section}</h1><p className="section-description">{sectionDescriptions[section]}</p></div><span className="badge">{mode === 'demo' ? 'Demostración' : 'Registro real'}</span></header>
-    <p className="scope-note">La decisión final pertenece al atleta o entrenador. Prototipo experimental: no es una herramienta médica ni garantiza seguridad o prevención de lesiones.</p>
+  return <div className={`app-shell${preferences.largeText ? ' large-text' : ''}${preferences.highContrast ? ' high-contrast' : ''}`}><a className="skip-link" href="#main-content">Saltar al contenido principal</a><aside className="app-sidebar">
+    <div className="brand"><span className="brand-mark" aria-hidden="true">a/b</span><div><strong>Atleta / Barra</strong><small>Cuaderno de entrenamiento</small></div></div>
+    <nav aria-label="Navegación principal">{sections.map((name, index) => <div key={name} className="nav-item">{[0, 2, 4].includes(index) && <p className="nav-group">{index === 0 ? 'Inicio y evaluación' : index === 2 ? 'Entrenamiento' : 'Modelo y seguimiento'}</p>}<button className={section === name ? 'active' : ''} aria-current={section === name ? 'page' : undefined} onClick={() => navigate(name)}><Icon name={sectionIcons[index]}/><span>{name}</span></button></div>)}</nav>
+    <div className="sidebar-context">{data && <Select label="Sesión seleccionada" value={sid} disabled={busy} onChange={value => switchContext(mode, value)}><option value="">Sin sesión</option>{data.sessions.map(s => <option key={s.id} value={s.id}>{dateLabel(s.date)} · {sessionName(s)} · {s.context}</option>)}</Select>}
+    <Check label="Modo demostración · datos sintéticos" checked={mode === 'demo'} disabled={busy} onChange={on => switchContext(on ? 'demo' : 'real', '')}/></div>
+    <p className="local-note"><Icon name="shield" size={16}/><span>Procesamiento local<br/>Tus vídeos se quedan en este equipo</span></p>
+  </aside><main id="main-content" tabIndex="-1">
+    <header className="page-header"><div><p className="eyebrow">ENTRENAMIENTO / {section === 'Evaluar sentadilla' ? 'PROFUNDIDAD' : 'CUADERNO'}</p><h1>{section}</h1><p className="section-description">{section === 'Evaluar sentadilla' ? 'Una repetición. Una revisión clara de su profundidad.' : sectionDescriptions[section]}</p></div><span className={`badge ${mode === 'demo' ? 'demo-badge' : ''}`}><span className="status-dot" aria-hidden="true"/>{mode === 'demo' ? 'Demostración' : 'Registro real'}</span></header>
+    <div className="workspace-tools" role="group" aria-label="Herramientas de interacción"><InteractionPreferences value={preferences} change={changePreferences}/>
+    <Commands key={activeKey} context={activeKey} disabled={busy || !data} apply={applyCommand}/></div>
     {mode === 'demo' && <Notice kind="warning">DEMOSTRACIÓN · Todos los registros de este espacio son sintéticos y están excluidos de la calibración y validación reales.</Notice>}
     {error && <div role="alert" className="notice danger">{error}<button onClick={() => run(() => refresh())} disabled={busy}>Actualizar datos</button></div>}
     {message && <div role="status" className="notice success">{message}</div>}
     {busy && <div role="status" className="loading">Procesando en este equipo…</div>}
     {!data ? <Notice>Conectando con el servidor local…</Notice> : <fieldset className="content-fieldset" disabled={busy}>
+      {section === 'Evaluar sentadilla' && <DepthReview/>}
       {section === 'Resumen' && <><div className="metrics"><Metric label="Estado del bucle">{data.decisions.length ? 'Registrando decisiones y resultados' : data.sets.some(s => s.status === 'done') ? 'Solo monitorizando' : 'Sin calibrar'}</Metric><Metric label="Modelo de la sesión">{snapshot.model?.calibrated ? 'Calibrado · experimental' : 'Modelo sin calibrar'}</Metric><Metric label="Sesiones registradas">{number(data.sessions.length, 0)}</Metric></div>
-        <section className="session-intro"><h2>{data.athlete.name ? `Sesión de ${data.athlete.name}` : 'Prepara tu primera sesión'}</h2><p>{session ? `${dateLabel(session.date)} · ${session.variant} · ${session.context}` : 'Guarda tu perfil y crea una sesión para empezar.'}</p>
-          <div className="actions"><button className="primary" onClick={() => setSection('Sesión actual')}>Registrar una serie</button><button disabled={!session} onClick={() => setSection('Análisis de series')}>Revisar un vídeo</button></div></section>
+        <section className="session-intro"><h2>{data.athlete.name ? `Sesión de ${data.athlete.name}` : session ? 'Continúa tu sesión' : 'Prepara tu primera sesión'}</h2><p>{session ? `${dateLabel(session.date)} · ${sessionName(session)} · ${session.context}` : 'Guarda tu perfil y crea una sesión para empezar.'}</p>
+          <div className="actions"><button className="primary" onClick={() => navigate('Evaluar sentadilla')}>Evaluar una sentadilla</button><button onClick={() => navigate('Sesión actual')}>Registrar una serie</button><button disabled={!session} onClick={() => navigate('Análisis de series')}>Revisar un vídeo</button></div></section>
         <p className="workflow-explanation">Observa → asimila → predice → actúa: registra una serie, incorpora las mediciones válidas y compara opciones. Guarda tu decisión; la siguiente serie permitirá comprobar la predicción.</p>
         <div className="grid"><Profile key={`${mode}:${data.athlete.name}`} athlete={data.athlete} save={payload => run(() => mutate('profile', {...payload, weight: parseNumber(payload.weight, 'Masa corporal', {min: 1, max: 500})}, 'PUT'), 'Perfil guardado.')}/><Wizard wizard={snapshot.wizard}/></div>
         <Complementary run={run} weight={data.athlete.weight}/></>}
-      {section === 'Sesión actual' && <><h2>Sesiones y series</h2><NewSession variants={snapshot.variants} create={payload => run(async () => {const s = await mutate('sessions', payload); setSid(s.id);}, 'Sesión creada.')}/>
-        {session ? <><p className="context">{dateLabel(session.date)} · {session.variant} · {session.context}</p>{session.notes && <p>{session.notes}</p>}
+      {section === 'Sesión actual' && <><h2>Sesiones y series</h2><NewSession exercises={snapshot.exercises || {Sentadilla: snapshot.variants}} create={payload => run(async () => {const s = await mutate('sessions', payload); setSid(s.id);}, 'Sesión creada.')}/>
+        {session ? <><p className="context">{dateLabel(session.date)} · {sessionName(session)} · {session.context}</p>{session.notes && <p>{session.notes}</p>}
           <SeriesForm draft={draft} patch={patchDraft} workspace={workspace} records={data.sets.filter(r => r.session_id === sid)}
-            save={saveSeries} upload={uploadVideo} release={() => run(releaseVideo)} analyse={() => setSection('Análisis de series')}/>
+            save={saveSeries} upload={uploadVideo} release={() => run(releaseVideo)} analyse={() => navigate('Análisis de series')}/>
           <Recommendation snapshot={snapshot} sid={sid} run={run} mutate={mutate} onDecision={afterDecision}/>
           <SeriesTable records={data.sets.filter(r => r.session_id === sid)}/></> : <Notice>Cree una sesión para registrar series.</Notice>}</>}
-      {section === 'Análisis de series' && <><h2>Análisis de vídeo lateral</h2>{session ? <VideoAnalysis api={api} workspace={workspace} patch={patchWork} upload={uploadVideo} release={() => run(releaseVideo)} run={run}
-        back={() => setSection('Sesión actual')} confirm={() => {patchDraft({source: 'video', reps: String(workspace.analysis.result.velocities.length), quality: 'valid'}); setSection('Sesión actual'); setMessage('Medición revisada preparada. Complete los datos y guarde la serie.');}}/> : <Notice>Cree y seleccione una sesión primero.</Notice>}</>}
+      {section === 'Análisis de series' && <><h2>Análisis de vídeo lateral</h2>{session ? <VideoAnalysis api={api} workspace={workspace} patch={patchWork} upload={uploadVideo} release={() => run(releaseVideo)} run={run} guided={preferences.guided} exercise={exerciseOf(session)}
+        back={() => navigate('Sesión actual')} confirm={() => {patchDraft({source: 'video', reps: String(workspace.analysis.result.velocities.length), quality: 'valid'}); navigate('Sesión actual'); setMessage('Medición revisada preparada. Complete los datos y guarde la serie.');}}/> : <Notice>Cree y seleccione una sesión primero.</Notice>}</>}
       {section === 'Gemelo digital' && <Model snapshot={snapshot} session={session} run={run} mutate={mutate}/>}
       {section === 'Simulación de escenarios' && <><Scenarios scenarios={snapshot.scenarios}/><Recommendation snapshot={snapshot} sid={sid} run={run} mutate={mutate} onDecision={afterDecision}/></>}
       {section === 'Historial y validación' && <History key={mode} snapshot={snapshot} sid={sid} api={api} run={run} mutate={mutate} onImport={() => {setSid(''); setDrafts({}); setWork({});}}/>}
     </fieldset>}
-    <footer>Prototipo académico · cálculo local e interpretable · español de España</footer>
+    <footer><span>Atleta / Barra <span aria-hidden="true">·</span> Prototipo académico</span><details><summary>Alcance de la aplicación</summary><p>La decisión final pertenece al atleta o entrenador. Prototipo experimental: no es una herramienta médica ni garantiza seguridad o prevención de lesiones.</p><p>Cálculo local e interpretable · español de España.</p></details></footer>
   </main></div>;
 }
 
@@ -151,12 +191,15 @@ function Profile({athlete, save}) {
     <Field label="Masa corporal (kg)" value={profile.weight} onChange={weight => patch({weight})} inputMode="decimal" required/>
     <Notes label="Notas del perfil" value={profile.notes} onChange={notes => patch({notes})}/><button className="primary">Guardar perfil individual</button></form>;
 }
-function NewSession({variants, create}) {
-  const [draft, setDraft] = useState({date: today(), variant: variants[0], context: 'Habitual', notes: ''});
+function NewSession({exercises, create}) {
+  const names = Object.keys(exercises);
+  const [draft, setDraft] = useState({date: today(), exercise: names[0], variant: exercises[names[0]][0], context: 'Habitual', notes: ''});
   const patch = value => setDraft(old => ({...old, ...value}));
   return <details className="card"><summary>Crear sesión</summary><form onSubmit={e => {e.preventDefault(); create(draft);}}>
-    <div className="grid"><Field label="Fecha de la sesión" type="date" value={draft.date} onChange={date => patch({date})} required/>
-      <Select label="Variante de sentadilla" value={draft.variant} onChange={variant => patch({variant})}>{variants.map(v => <option key={v}>{v}</option>)}</Select></div>
+    <div className="grid three"><Field label="Fecha de la sesión" type="date" value={draft.date} onChange={date => patch({date})} required/>
+      <Select label="Ejercicio" value={draft.exercise} onChange={exercise => patch({exercise, variant: exercises[exercise][0]})}>{names.map(v => <option key={v}>{v}</option>)}</Select>
+      <Select label="Variante" value={draft.variant} onChange={variant => patch({variant})}>{exercises[draft.exercise].map(v => <option key={v}>{v}</option>)}</Select></div>
+    {draft.exercise !== 'Sentadilla' && <small>El registro, el modelo carga-velocidad y la medición de la barra funcionan con este ejercicio. La evaluación de profundidad y la webcam son solo para sentadilla.</small>}
     <Field label="Grupo de técnica y equipamiento comparable" value={draft.context} onChange={context => patch({context})} required help="Abra un nuevo grupo si cambia la técnica o el equipamiento."/>
     <Notes value={draft.notes} onChange={notes => patch({notes})}/><button className="primary">Crear sesión</button></form></details>;
 }
@@ -216,7 +259,8 @@ function DecisionForm({latest, recommendation, save}) {
     <Field label="Motivo de la decisión" value={note} onChange={setNote}/>{error && <div role="alert" className="notice danger">{error}</div>}<button className="primary">Registrar decisión</button></form>;
 }
 
-export function VideoAnalysis({api, workspace: w, patch, upload, release, run, back, confirm}) {
+export function VideoAnalysis({api, workspace: w, patch, upload, release, run, back, confirm, guided = true, exercise = 'Sentadilla'}) {
+  const phases = phaseLabels(exercise);
   const [interval, setInterval] = useState({start: '', bottom: '', end: ''});
   const [mediaError, setMediaError] = useState(false);
   const [loadedFrame, setLoadedFrame] = useState('');
@@ -249,7 +293,9 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
     const point = w.points.find(p => p.frame === frame);
     patch({frame, cursor: point ? {x: point.x, y: point.y} : position, visible: point?.valid ?? true});
   };
-  return <><p>Seguimiento manual asistido. Cámara fija, barra visible y referencia vertical medida en el mismo plano. No se infieren ángulos ni profundidad.</p><div className="actions"><button onClick={back}>Volver al registro de la serie</button>{video && <button onClick={release}>Cambiar vídeo y liberar la caché</button>}</div>
+  return <><p>Anotación manual y seguimiento visual asistido revisable. Cámara fija, barra visible y referencia vertical medida en el mismo plano. No se infieren ángulos ni profundidad.</p><div className="actions"><button onClick={back}>Volver al registro de la serie</button>{video && <button onClick={release}>Cambiar vídeo y liberar la caché</button>}</div>
+    {exercise !== 'Sentadilla' ? <Notice kind="warning"><strong>{exercise}: solo se mide la barra.</strong> {phases.concentricFirst ? 'La barra sube primero: marque el inicio de la subida, el bloqueo y un punto posterior. La velocidad se calcula del inicio al bloqueo.' : 'Marque el inicio de la bajada, el contacto con el pecho y el final de la subida. La velocidad se calcula del pecho al final.'} Medir la velocidad no juzga la validez del levantamiento (pausa, bloqueo o contacto con el banco); esa revisión sigue siendo humana.</Notice> : <Notice kind="warning"><strong>Validez de la sentadilla: revisión humana necesaria.</strong> El clasificador anterior está bloqueado por incompatibilidad de entradas. La versión experimental analiza el lado visible del cuerpo y sigue pendiente de validación con atletas independientes; todavía no emite juicios automáticos desde esta pantalla. Medir la velocidad de la barra no confirma profundidad ni validez en competición. Para revisar profundidad, el pliegue de cadera y la parte superior de la rodilla deben verse de lado.</Notice>}
+    {guided && <ReviewGuide workspace={w}/>}
     <details className="card"><summary>Cómo grabar con el móvil y preparar la referencia</summary>
       <ol><li>Apoye el móvil en un soporte estable, fuera del recorrido. No hace falta un trípode.</li>
         <li>Grabe de lado, perpendicular al extremo de la barra, con todo su recorrido visible y buena iluminación.</li>
@@ -258,10 +304,10 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
         <li>Revise la visibilidad de la barra durante toda la repetición. Si hay movimiento de cámara u oclusiones, marque el vídeo como inválido.</li></ol>
       <Notice>El diámetro máximo de un reglamento y una marca sin modelo exacto no confirman la medida del disco. Sin referencia confirmada puede revisar la trayectoria en píxeles, pero no registrar velocidades en m/s.</Notice>
     </details>
-    {!video ? <Upload label="Cargar vídeo lateral (máximo 100 MB)" accept=".mp4,.mov,.avi" onFile={upload}/> : <>
+    <div id="review-video" tabIndex="-1"/>{!video ? <Upload label="Cargar vídeo lateral (máximo 100 MB)" accept=".mp4,.mov,.avi" onFile={upload}/> : <>
       <Notice>{video.name} · {video.times.length} fotogramas · marcas temporales indexadas una vez. Caché privada de hasta 32 MiB. Los códecs sin búsqueda exacta pueden requerir lectura secuencial.</Notice>
       <details className="card"><summary>Reproducir vídeo original (opcional)</summary><video key={video.token} src={`${api}/videos/${video.token}/media`} controls preload="none" onError={() => setMediaError(true)}/>{mediaError && <Notice>El navegador no reproduce este códec. Puede revisar los fotogramas decodificados abajo; no se altera la temporización.</Notice>}</details>
-      <section className="card"><h3>Marcar barra y referencia</h3><label className="field"><span>Fotograma a revisar: {w.frame} · {number(video.times[w.frame], 3)} segundos</span><input type="range" min="0" max={video.times.length-1} value={w.frame} onChange={e => onFrame(Number(e.target.value))}/></label>
+      <section className="card" id="review-points" tabIndex="-1"><h3>Marcar barra y referencia</h3><label className="field"><span>Fotograma a revisar: {w.frame} · {number(video.times[w.frame], 3)} segundos</span><input type="range" min="0" max={video.times.length-1} value={w.frame} aria-valuetext={`Fotograma ${w.frame}, ${number(video.times[w.frame], 3)} segundos`} onChange={e => onFrame(Number(e.target.value))}/></label>
         <div className="actions"><button onClick={() => onFrame(Math.max(0, w.frame-1))}>Fotograma anterior</button><button onClick={() => onFrame(Math.min(video.times.length-1, w.frame+1))}>Fotograma siguiente</button></div>
         <Select label="Qué desea marcar con un clic" value={target} onChange={target => patch({target})}><option value="bar">Centro de la barra</option><option value="top">Referencia: extremo superior</option><option value="bottom">Referencia: extremo inferior</option></Select>
         <p>Haga clic sobre la imagen. Flechas: 1 píxel; Mayús + flechas: 10 píxeles. Intro guarda el punto de barra.</p>
@@ -270,10 +316,10 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
           onKeyDown={e => {if (!frameReady) return; if (e.key === 'Enter' && target === 'bar') {e.preventDefault(); savePoint();} const moves = {ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1]}; if (moves[e.key]) {e.preventDefault(); const [dx, dy] = moves[e.key], step = e.shiftKey ? 10 : 1; place({x: Math.max(0, Math.min(video.width-1, Number(cursor.x)+dx*step)), y: Math.max(0, Math.min(video.height-1, Number(cursor.y)+dy*step))});}}}>
           <img key={frameKey} src={`${api}/videos/${video.token}/frame/${w.frame}`} alt={`Fotograma ${w.frame} del vídeo lateral para revisar la barra`} draggable="false" onLoad={() => {setLoadedFrame(frameKey); setFailedFrame('');}} onError={() => {setFailedFrame(frameKey); setLoadedFrame('');}}/>
           <svg viewBox={`0 0 ${video.width} ${video.height}`} aria-hidden="true"><path d={`M ${cursor.x-12} ${cursor.y} H ${cursor.x+12} M ${cursor.x} ${cursor.y-12} V ${cursor.y+12}`} stroke="#ff4b4b" strokeWidth="2" vectorEffect="non-scaling-stroke"/></svg>
-        </div><small>Coordenadas originales: X {cursor.x}, Y {cursor.y} píxeles. Y aumenta hacia abajo.</small>
+        </div><small aria-live="polite">Coordenadas originales: X {cursor.x}, Y {cursor.y} píxeles. Y aumenta hacia abajo.</small>
         {target === 'bar' && <><div className="grid"><Field label="Centro de la barra X (píxeles)" value={position.x} onChange={x => patch({cursor: {...position, x}})} inputMode="numeric"/><Field label="Centro de la barra Y (píxeles)" value={position.y} onChange={y => patch({cursor: {...position, y}})} inputMode="numeric"/></div>
           <Check label="Punto visible y fiable" checked={w.visible} onChange={visible => patch({visible})}/><div className="actions"><button disabled={!frameReady} onClick={savePoint}>Guardar o corregir punto</button><button onClick={() => edit({points: w.points.filter(p => p.frame !== w.frame)})}>Eliminar punto de este fotograma</button></div></>}
-        <div className="grid three"><Field label="Extremo superior de referencia Y (píxeles)" value={w.calibration.y1} onChange={y1 => edit({calibration: {...w.calibration, y1}})}/>
+        <div className="grid three" id="review-calibration" tabIndex="-1"><Field label="Extremo superior de referencia Y (píxeles)" value={w.calibration.y1} onChange={y1 => edit({calibration: {...w.calibration, y1}})}/>
           <Field label="Extremo inferior de referencia Y (píxeles)" value={w.calibration.y2} onChange={y2 => edit({calibration: {...w.calibration, y2}})}/>
           <Field label="Longitud conocida (metros)" value={w.calibration.meters} onChange={meters => edit({calibration: {...w.calibration, meters}})} inputMode="decimal"/></div>
         <Select label="Procedencia de la longitud de referencia" value={reference.method} onChange={method => edit({reference: {...reference, method, description: ''}, spatial: false})}>
@@ -282,18 +328,20 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
         {reference.method === 'assumed' && <Notice kind="warning">Escala sin verificar. Puede marcar puntos y revisar fases; los cálculos en m/s y el registro como medición quedan bloqueados.</Notice>}
         <Check label="He confirmado la longitud; cámara fija y referencia en el mismo plano que la barra" checked={w.spatial} onChange={spatial => edit({spatial})}/>
         <Check label="El archivo conserva el tiempo original, sin cámara lenta ni aceleración" checked={reference.original_timing} onChange={original_timing => edit({reference: {...reference, original_timing}})}/></section>
-      <section className="card"><h3>Trayectoria y fases por repetición</h3><Trajectory points={w.points} times={video.times}/>
-        <Table headers={['Fotograma', 'Tiempo (segundos)', 'X (píxeles)', 'Y (píxeles)', 'Calidad']} rows={w.points.map(p => [p.frame, number(video.times[p.frame], 3), p.x, p.y, p.valid ? 'Visible y fiable' : 'Oclusión o seguimiento deficiente'])}/>
-        <p>Marque el inicio de bajada, fondo y final de subida de cada repetición. Los puntos intermedios permiten revisar la trayectoria y detectar oclusiones.</p>
-        <div className="grid three">{[['start', 'Inicio de bajada'], ['bottom', 'Fondo / inicio de subida'], ['end', 'Final de subida']].map(([key, label]) => <Select key={key} label={label} value={interval[key]} onChange={value => setInterval(old => ({...old, [key]: value}))}><option value="">Seleccione un punto</option>{w.points.map(p => <option key={p.frame} value={p.frame}>{p.frame} · {number(video.times[p.frame], 3)} s</option>)}</Select>)}</div>
-        <button onClick={() => run(async () => {if (Object.values(interval).some(v => v === '')) throw new Error('Seleccione inicio, fondo y final.'); edit({intervals: [...w.intervals, Object.fromEntries(Object.entries(interval).map(([k, v]) => [k, Number(v)]))]}); setInterval({start: '', bottom: '', end: ''});})}>Añadir intervalo de repetición</button>
-        <Table headers={['Repetición', 'Inicio', 'Fondo', 'Final', 'Corrección']} rows={w.intervals.map((i, n) => [n+1, i.start, i.bottom, i.end, <button key={n} onClick={() => {setInterval(Object.fromEntries(Object.entries(i).map(([k, v]) => [k, String(v)]))); edit({intervals: w.intervals.filter((_, index) => index !== n)});}}>Corregir o quitar</button>])}/>
-        <Check label="Vídeo inválido: movimiento de cámara, oclusión o seguimiento deficiente" checked={w.invalid} onChange={invalid => edit({invalid})}/><button className="primary" onClick={calculate}>Calcular y revisar resultados</button>
+      <TrackingAssist key={`tracking-${video.token}`} api={api} video={video} frame={w.frame} cursor={position} ready={frameReady && target === 'bar' && w.visible && !w.used}
+        points={w.points} merge={points => edit({points})} inspect={point => patch({frame: point.frame, cursor: {x: point.x, y: point.y}, target: 'bar', visible: true})}/>
+      <section className="card" id="review-phases" tabIndex="-1"><h3>Trayectoria y fases por repetición</h3><Trajectory points={w.points} times={video.times}/>
+        <details open={w.points.length <= 12}><summary>Puntos anotados ({w.points.length})</summary><Table headers={['Fotograma', 'Tiempo (segundos)', 'X (píxeles)', 'Y (píxeles)', 'Calidad']} rows={w.points.map(p => [p.frame, number(video.times[p.frame], 3), p.x, p.y, p.valid ? 'Visible y fiable' : 'Oclusión o seguimiento deficiente'])}/></details>
+        <p>Marque en cada repetición: {phases.start.toLowerCase()}, {phases.bottom.toLowerCase()} y {phases.end.toLowerCase()}. Los puntos intermedios permiten revisar la trayectoria y detectar oclusiones.</p>
+        <div className="grid three">{[['start', phases.start], ['bottom', phases.bottom], ['end', phases.end]].map(([key, label]) => <Select key={key} label={label} value={interval[key]} onChange={value => setInterval(old => ({...old, [key]: value}))}><option value="">Seleccione un punto</option>{w.points.map(p => <option key={p.frame} value={p.frame}>{p.frame} · {number(video.times[p.frame], 3)} s</option>)}</Select>)}</div>
+        <button onClick={() => run(async () => {if (Object.values(interval).some(v => v === '')) throw new Error(`Seleccione inicio, ${phases.turn.toLowerCase()} y final.`); edit({intervals: [...w.intervals, Object.fromEntries(Object.entries(interval).map(([k, v]) => [k, Number(v)]))]}); setInterval({start: '', bottom: '', end: ''});})}>Añadir intervalo de repetición</button>
+        <Table headers={['Repetición', 'Inicio', phases.turn, 'Final', 'Corrección']} rows={w.intervals.map((i, n) => [n+1, i.start, i.bottom, i.end, <button key={n} onClick={() => {setInterval(Object.fromEntries(Object.entries(i).map(([k, v]) => [k, String(v)]))); edit({intervals: w.intervals.filter((_, index) => index !== n)});}}>Corregir o quitar</button>])}/>
+        <Check label="Vídeo inválido: movimiento de cámara, oclusión o seguimiento deficiente" checked={w.invalid} onChange={invalid => edit({invalid})}/><button className="primary" id="review-results" onClick={calculate}>Calcular y revisar resultados</button>
         {!w.analysis && <Notice>Sin calibración espacial y temporal válida no se muestran resultados en m/s.</Notice>}
         {w.analysis && <><Table headers={['Repetición', 'Calidad', 'Velocidad media concéntrica (m/s)', 'Pérdida respecto a la más rápida (%)']} rows={w.analysis.result.rows.map(r => [r.repetition, r.valid ? 'Válida' : r.reason, r.valid ? number(r.velocity, 3) : 'Inválida', r.valid ? number(r.loss, 1) : 'Inválida'])}/>
           <p>Pérdida de la última repetición válida: {number(w.analysis.result.loss, 1)} %.</p><Check label="He revisado trayectoria, fases y todas las repeticiones" checked={w.reviewed} onChange={reviewed => patch({reviewed})}/>
           <button className="primary" disabled={!frameReady || !w.reviewed || !w.analysis.analysis_id || w.dirty} onClick={confirm}>Confirmar revisión y registrar serie</button></>}
-      </section></>}
+      </section><TempoReview key={`tempo-${video.token}`} points={w.points} intervals={w.intervals} video={video} originalTiming={reference.original_timing} invalid={w.invalid} settings={w.tempo || {}} onSettings={tempo => patch({tempo})} concentricFirst={phases.concentricFirst}/></>}
   </>;
 }
 function Trajectory({points, times}) {
@@ -313,9 +361,9 @@ function Model({snapshot, session, run, mutate}) {
   const [step, setStep] = useState(String(snapshot.data.rules.step));
   const model = snapshot.model;
   return <><h2>Modelo individual interpretable</h2><Wizard wizard={snapshot.wizard}/>{model ? <>
-    <section className="card"><h3>{model.calibrated ? 'Calibrado · experimental' : 'Modelo sin calibrar · datos insuficientes'}</h3><p>{session.variant} · {session.context} · {model.count} series válidas</p><small>Versión: {model.version}</small>
+    <section className="card"><h3>{model.calibrated ? 'Calibrado · experimental' : 'Modelo sin calibrar · datos insuficientes'}</h3><p>{sessionName(session)} · {session.context} · {model.count} series válidas</p><small>Versión: {model.version}</small>
       <p>Recta ajustada con velocidad media de cada serie, al menos seis series válidas y tres cargas distintas, con pendiente negativa. Solo interpola dentro del rango medido.</p>
-      <Notice kind="warning">No se mezclan variantes ni grupos incompatibles. Dolor, incidencias y datos inválidos se excluyen. Los requisitos de ajuste no equivalen a validación científica.</Notice>
+      <Notice kind="warning">No se mezclan ejercicios, variantes ni grupos incompatibles. Dolor, incidencias y datos inválidos se excluyen. Los requisitos de ajuste no equivalen a validación científica.</Notice>
       <Table headers={['Carga (kg)', 'Referencia de velocidad (m/s)', 'Series']} rows={model.references.map(r => [number(r.load, 1), number(r.velocity, 3), r.n])}/>
       {model.calibrated && <p>Velocidad estimada = {number(model.intercept, 4)} + ({number(model.slope, 4)}) × carga en kg</p>}
       {snapshot.recalibrate && <Notice kind="warning">Han transcurrido cuatro semanas desde las primeras mediciones comparables. Revise la calibración; abra un nuevo grupo tras cambios de técnica o equipamiento.</Notice>}
@@ -391,6 +439,12 @@ function ComparisonForm({records, save}) {
     <Check label="He emparejado las mismas repeticiones y fases, en el mismo orden" checked={draft.paired} onChange={set('paired')}/><Check label="La referencia procede de un dispositivo independiente; no de este vídeo ni del modelo" checked={draft.independent} onChange={set('independent')}/>
     {error && <div role="alert" className="notice danger">{error}</div>}<button className="primary">Guardar comparación de medición</button></form>;
 }
+// Epley solo estima a partir de varias repeticiones: con una, el 1RM es la propia carga.
+export function epley(load, reps) {
+  const kg = Number(String(load).trim().replace(',', '.')), n = Number(String(reps).trim());
+  if (!String(load).trim() || !String(reps).trim() || !Number.isFinite(kg) || kg <= 0 || !Number.isInteger(n) || n < 1 || n > 30) return null;
+  return n === 1 ? kg : kg*(1+n/30);
+}
 function Complementary({run, weight}) {
   const [image, setImage] = useState('');
   const [load, setLoad] = useState('100'), [reps, setReps] = useState('1'), [gender, setGender] = useState('men'), [country, setCountry] = useState('all-spain');
@@ -399,7 +453,7 @@ function Complementary({run, weight}) {
     <Upload label="Fotografía para visualizar postura localmente (opcional)" accept=".jpg,.jpeg,.png" onFile={file => run(async () => {const body = new FormData(); body.append('file', file); const response = await fetch('/api/posture', {method: 'POST', body}); if (!response.ok) throw new Error((await response.json()).detail); setImage(URL.createObjectURL(await response.blob()));})}/>
     {image && <img className="posture" src={image} alt="Puntos de postura estimados; revise oclusiones y perspectiva"/>}
     <h3>Referencia competitiva opcional</h3><div className="grid"><Field label="Carga para referencia competitiva (kg)" value={load} onChange={setLoad}/><Field label="Repeticiones para estimar 1RM" value={reps} onChange={setReps}/></div>
-    <p>1RM estimado por Epley: {Number.isFinite(Number(load.replace(',', '.'))) && Number.isFinite(Number(reps)) ? number(Number(load.replace(',', '.'))*(1+Number(reps)/30), 1) : 'Datos insuficientes'} kg. Esta estimación no interviene en las recomendaciones.</p>
+    <p>1RM estimado por Epley: {epley(load, reps) == null ? 'Datos insuficientes' : `${number(epley(load, reps), 1)} kg`}. Esta estimación no interviene en las recomendaciones.</p>
     <Select label="Categoría del ranking" value={gender} onChange={setGender}><option value="men">Hombres</option><option value="women">Mujeres</option></Select><Select label="Ámbito del ranking" value={country} onChange={setCountry}><option value="all-spain">España</option><option value="all-france">Francia</option><option value="all-usa">Estados Unidos</option><option value="all">Todos</option></Select>
     <a href={`https://www.openpowerlifting.org/rankings/${Math.trunc(weight)}/${country}/${gender}/by-squat`} target="_blank" rel="noreferrer">Consultar OpenPowerlifting (servicio externo)</a></details>;
 }

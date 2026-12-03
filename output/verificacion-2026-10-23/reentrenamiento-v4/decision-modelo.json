@@ -1,0 +1,47 @@
+{
+  "candidate": "v4 normalizada",
+  "default": "v3 conservada",
+  "promoted": false,
+  "reason": "Mejor regresión interna e invariancia a escala, pero una etiqueta inválida aceptada con alta puntuación y sin validación externa independiente",
+  "test": {
+    "n": 36,
+    "true_invalid": 17,
+    "false_accept": 1,
+    "false_reject": 0,
+    "true_valid": 18,
+    "accuracy": 0.9722222222222222,
+    "invalid_count": 18,
+    "valid_count": 18,
+    "threshold": 0.6
+  },
+  "validation": {
+    "n": 36,
+    "true_invalid": 18,
+    "false_accept": 0,
+    "false_reject": 0,
+    "true_valid": 18,
+    "accuracy": 1.0,
+    "invalid_count": 18,
+    "valid_count": 18,
+    "threshold": 0.6
+  },
+  "verification": {
+    "artifact_verified": true,
+    "max_score_difference": 2.9103830456733704e-11,
+    "test_metrics": {
+      "n": 36,
+      "true_invalid": 17,
+      "false_accept": 1,
+      "false_reject": 0,
+      "true_valid": 18,
+      "accuracy": 0.9722222222222222,
+      "invalid_count": 18,
+      "valid_count": 18,
+      "threshold": 0.6
+    },
+    "competition_valid": null
+  },
+  "source_training_count": 240,
+  "external_videos_used_for_supervised_training": 0,
+  "model_sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8"
+}

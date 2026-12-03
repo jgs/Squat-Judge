@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph N[Navegador local]
+    V[Vídeo o cámara opcional] --> R[React: sesión y vídeo actuales]
+    T[Texto o voz local opcional] --> P[Parser de gramática limitada]
+    P -->|Propuesta y revisión humana| R
+    R --> G[Guía y visor]
+    R --> F[Tiempos, objetivo y percepción]
+    L[LocalStorage: solo preferencias] --> R
+    F --> O[Texto y síntesis local opcional]
+  end
+  subgraph S[Servidor local]
+    A[FastAPI: validación, propiedad y revisión]
+    A --> CV[OpenCV: orientación, tiempos y textura]
+    A --> M[Motor del gemelo: medidas y decisiones]
+    CV --> TMP[Vídeos temporales con caducidad]
+    M --> H[Historial JSON real/demo]
+    A -->|Opcional| D[Clasificador local separado: sugerencia o abstención]
+  end
+  R -->|HTTP local| A
+  A -->|Resultados revisables o error| R

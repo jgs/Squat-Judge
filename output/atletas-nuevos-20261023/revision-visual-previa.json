@@ -1,0 +1,208 @@
+{
+  "created_utc": "2026-10-23T21:35:11.733433+00:00",
+  "protocol": "Provisional assistant visual review of original RGB before model predictions. Not human/expert independent labels, not IPF certification. No MediaPipe geometry used to assign labels.",
+  "selection": "Third published repetition of each of 20 participants; no selection by model outcome",
+  "labels": [
+    {
+      "participant_group": "nihar-01",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-01.jpg",
+        "cohort-bottoms-0.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-02",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-02.jpg",
+        "cohort-bottoms-0.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-03",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-03.jpg",
+        "cohort-bottoms-0.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-04",
+      "rep": 3,
+      "label": null,
+      "reason": "Near parallel or clothing/contour prevents conservative visual decision",
+      "evidence": [
+        "cohort-04.jpg",
+        "cohort-bottoms-0.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-05",
+      "rep": 3,
+      "label": null,
+      "reason": "Near parallel or clothing/contour prevents conservative visual decision",
+      "evidence": [
+        "cohort-05.jpg",
+        "cohort-bottoms-1.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-06",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-06.jpg",
+        "cohort-bottoms-1.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-07",
+      "rep": 3,
+      "label": null,
+      "reason": "Near parallel or clothing/contour prevents conservative visual decision",
+      "evidence": [
+        "cohort-07.jpg",
+        "cohort-bottoms-1.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-08",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-08.jpg",
+        "cohort-bottoms-1.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-09",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-09.jpg",
+        "cohort-bottoms-2.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-10",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-10.jpg",
+        "cohort-bottoms-2.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-11",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-11.jpg",
+        "cohort-bottoms-2.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-12",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-12.jpg",
+        "cohort-bottoms-2.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-13",
+      "rep": 3,
+      "label": null,
+      "reason": "Near parallel or clothing/contour prevents conservative visual decision",
+      "evidence": [
+        "cohort-13.jpg",
+        "cohort-bottoms-3.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-14",
+      "rep": 3,
+      "label": "standard_reference",
+      "reason": "Clearly deeper squat in sampled neighbourhood",
+      "evidence": [
+        "cohort-14.jpg",
+        "cohort-bottoms-3.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-15",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-15.jpg",
+        "cohort-bottoms-3.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-16",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-16.jpg",
+        "cohort-bottoms-3.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-17",
+      "rep": 3,
+      "label": null,
+      "reason": "Near parallel or clothing/contour prevents conservative visual decision",
+      "evidence": [
+        "cohort-17.jpg",
+        "cohort-bottoms-4.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-18",
+      "rep": 3,
+      "label": null,
+      "reason": "Near parallel or clothing/contour prevents conservative visual decision",
+      "evidence": [
+        "cohort-18.jpg",
+        "cohort-bottoms-4.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-19",
+      "rep": 3,
+      "label": "shallow_reference",
+      "reason": "Apparent thigh/hip remains above knee in sampled bottom neighbourhood",
+      "evidence": [
+        "cohort-19.jpg",
+        "cohort-bottoms-4.jpg"
+      ]
+    },
+    {
+      "participant_group": "nihar-20",
+      "rep": 3,
+      "label": null,
+      "reason": "Near parallel or clothing/contour prevents conservative visual decision",
+      "evidence": [
+        "cohort-20.jpg",
+        "cohort-bottoms-4.jpg"
+      ]
+    }
+  ],
+  "training_approved": false
+}

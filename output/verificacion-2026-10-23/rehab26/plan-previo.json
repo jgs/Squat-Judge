@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-23",
+  "source": "https://zenodo.org/records/23018128",
+  "labels": "correctness 1 without errors versus explicit ERR_SHALLOW_SQUAT; others excluded",
+  "person_split": {
+    "Honza": "train",
+    "Mima": "train",
+    "Petra": "train",
+    "Terka": "validation",
+    "Vasil": "test"
+  },
+  "views": "cam3 at orientation 0/10/20; cam1 at 70/80/90; one view per physical repetition",
+  "features": {
+    "version": 5,
+    "detector": "mediapipe_pose",
+    "landmarks": [
+      "visible_shoulder",
+      "visible_hip",
+      "visible_knee"
+    ],
+    "channels": [
+      "x",
+      "y"
+    ],
+    "coordinates": "image_normalized_then_isotropic_pixels",
+    "centering": "visible_hip_xy",
+    "window": 30,
+    "sampling": "whole_clip_uniform_relative_phase_linear",
+    "side_selection": "maximum_joint_quality_over_complete_clip_no_switching",
+    "quality": {
+      "min_visibility": 0.5,
+      "max_missing_fraction": 0.2,
+      "min_frames": 30,
+      "max_internal_gap_fraction": 0.1
+    },
+    "scale_normalization": "median_shoulder_hip_norm_of_resampled_sequence",
+    "minimum_torso_norm": 0.02,
+    "detector_version": "0.10.20",
+    "pose_model_complexity": 1,
+    "task": "rehab26_correct_vs_explicit_shallow",
+    "source_doi": "10.5281/zenodo.23018128"
+  },
+  "models": [
+    16,
+    32
+  ],
+  "epochs": 100,
+  "selection": "validation macro balanced accuracy with conservative threshold then cross entropy",
+  "threshold_policy": "max(0.6,next_float(max_shallow_validation_score))",
+  "test_policy": "test subject never used to choose weights, thresholds or preprocessing; once after candidate locked",
+  "meaning": "Academic physiotherapy shallow-squat labels; not IPF depth labels",
+  "baseline_policy": "v3/v4 external detector transfer benchmark after selection, without retuning",
+  "coordinate_verification": "Antes de entrenar: los 10 NPY contienen xy normalizados aunque el registro dice píxeles; rango inspeccionado y superposición confirmada en vídeo de una persona de entrenamiento. Se conservan como normalizados y se corrige aspecto con dimensiones reales."
+}

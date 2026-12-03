@@ -1,4 +1,4 @@
-"""Modelo interpretable y almacenamiento local del gemelo de sentadilla."""
+"""Modelo interpretable y almacenamiento local del gemelo atleta-barra (sentadilla, press banca y peso muerto)."""
 import copy
 import hashlib
 import json
@@ -11,6 +11,21 @@ from uuid import uuid4
 
 SCHEMA = 1
 VARIANTS = ['Barra alta', 'Barra baja', 'Frontal', 'Con pausa']
+# El ejercicio es opcional en el historial: las sesiones anteriores a esta ampliación son de sentadilla.
+DEFAULT_EXERCISE = 'Sentadilla'
+EXERCISES = {DEFAULT_EXERCISE: VARIANTS,
+             'Press banca': ['Agarre de competición', 'Agarre cerrado', 'Con pausa', 'Inclinado'],
+             'Peso muerto': ['Convencional', 'Sumo', 'Rumano']}
+# En el peso muerto la barra sube primero: la fase concéntrica va del inicio al punto de giro.
+CONCENTRIC_FIRST = {'Peso muerto'}
+
+
+def exercise_of(session):
+    return session.get('exercise', DEFAULT_EXERCISE)
+
+
+def concentric_first(session):
+    return exercise_of(session) in CONCENTRIC_FIRST
 
 
 def now():
@@ -42,8 +57,8 @@ def validate(data, mode):
             raise ValueError('Identificadores ausentes o duplicados.')
     session_ids = {s['id'] for s in data['sessions']}
     for session in data['sessions']:
-        if session.get('variant') not in VARIANTS:
-            raise ValueError('Variante desconocida.')
+        if exercise_of(session) not in EXERCISES or session.get('variant') not in EXERCISES[exercise_of(session)]:
+            raise ValueError('Ejercicio o variante desconocidos.')
         datetime.fromisoformat(session['date'])
         if not isinstance(session.get('context'), str) or not session['context'].strip() or not isinstance(session.get('notes'), str):
             raise ValueError('Sesión sin contexto comparable o notas.')
@@ -61,6 +76,9 @@ def validate(data, mode):
             raise ValueError('No se permite mezclar registros sintéticos y reales.')
         if any(not finite(v) or v <= 0 for v in record.get('velocities', [])):
             raise ValueError('Velocidades no válidas.')
+        # Una errata como «60» en lugar de «0,60» deformaría la recta carga-velocidad.
+        if any(v > 5 for v in record.get('velocities', [])):
+            raise ValueError('Velocidad fuera de un rango plausible: se admiten hasta 5 m/s por repetición. Revise la coma decimal.')
         if record.get('rpe') is not None and not 1 <= record['rpe'] <= 10:
             raise ValueError('RPE fuera de rango.')
         if record.get('rir') is not None and not 0 <= record['rir'] <= 10:
@@ -79,7 +97,10 @@ def validate(data, mode):
             if not isinstance(evidence, dict) or not evidence.get('video_hash') or not evidence.get('timing'):
                 raise ValueError('Medición de vídeo sin trazabilidad.')
             validate_reference(evidence.get('reference'))
-            recalculated = analyse(evidence['points'], evidence['intervals'], evidence['calibration'], True)
+            if evidence.get('movement', 'eccentric_first') not in ('eccentric_first', 'concentric_first'):
+                raise ValueError('Orden de fases desconocido en la medición de vídeo.')
+            recalculated = analyse(evidence['points'], evidence['intervals'], evidence['calibration'], True,
+                                   evidence.get('movement') == 'concentric_first')
             if recalculated['velocities'] != record['velocities'] or any(not r['valid'] for r in recalculated['rows']):
                 raise ValueError('Las velocidades no coinciden con la anotación de vídeo.')
     if not isinstance(data.get('athlete'), dict):
@@ -166,9 +187,9 @@ def loss(velocities):
 
 def fit(data, session):
     comparable = {s['id'] for s in data['sessions'] if
-                  (s['variant'], s['context']) == (session['variant'], session['context'])}
+                  (exercise_of(s), s['variant'], s['context']) == (exercise_of(session), session['variant'], session['context'])}
     rows = [r for r in data['sets'] if r['session_id'] in comparable and valid(r, data['mode'] == 'demo')]
-    model = dict(id=identifier(), created=now(), variant=session['variant'], context=session['context'],
+    model = dict(id=identifier(), created=now(), exercise=exercise_of(session), variant=session['variant'], context=session['context'],
                  training_ids=[r['id'] for r in rows], count=len(rows), calibrated=False,
                  source=data['mode'], slope=None, intercept=None, references=[])
     loads = sorted({r['load'] for r in rows})
@@ -275,7 +296,13 @@ def validate_reference(reference):
         raise ValueError('Confirme que el vídeo conserva el tiempo original, sin cámara lenta ni aceleración.')
 
 
-def analyse(points, intervals, calibration, temporal_valid):
+def analyse(points, intervals, calibration, temporal_valid, concentric_first=False):
+    """Velocidad media concéntrica por repetición.
+
+    Cada intervalo tiene inicio, punto de giro (clave histórica «bottom») y final. En sentadilla y press banca
+    la barra baja hasta el giro y la subida se mide del giro al final. Con concentric_first (peso muerto) la
+    barra sube del inicio al giro, que es el bloqueo, y la bajada posterior no interviene en la velocidad.
+    """
     if not temporal_valid or not calibration or not finite(calibration.get('meters')) or calibration['meters'] <= 0:
         raise ValueError('Sin calibración espacial y temporal válida: no hay resultados en m/s.')
     pixels = abs(calibration['y2']-calibration['y1'])
@@ -299,9 +326,14 @@ def analyse(points, intervals, calibration, temporal_valid):
         if any(not p.get('valid', True) for p in segment):
             rows.append({'repetition': len(rows)+1, 'valid': False, 'reason': 'Oclusión o seguimiento deficiente'})
             continue
-        if bottom['y'] <= start['y'] or bottom['y'] <= end['y']:
-            raise ValueError('La bajada debe aumentar Y y la subida disminuir Y.')
-        velocity = (bottom['y']-end['y']) * calibration['meters']/pixels / (end['time']-bottom['time'])
+        if concentric_first:
+            if bottom['y'] >= start['y'] or end['y'] < bottom['y']:
+                raise ValueError('La subida debe disminuir Y hasta el bloqueo y la barra no puede terminar por encima de él.')
+            velocity = (start['y']-bottom['y']) * calibration['meters']/pixels / (bottom['time']-start['time'])
+        else:
+            if bottom['y'] <= start['y'] or bottom['y'] <= end['y']:
+                raise ValueError('La bajada debe aumentar Y y la subida disminuir Y.')
+            velocity = (bottom['y']-end['y']) * calibration['meters']/pixels / (end['time']-bottom['time'])
         velocities.append(velocity)
         rows.append({'repetition': len(rows)+1, 'valid': True, 'velocity': velocity})
     if not velocities:
@@ -316,10 +348,15 @@ def analyse(points, intervals, calibration, temporal_valid):
 def demo():
     data = empty('demo')
     data['athlete']['name'] = 'Atleta de demostración'
-    session = dict(id=identifier(), date='2026-10-02', variant=VARIANTS[0], context='Demostración', notes='Datos sintéticos')
-    data['sessions'].append(session)
-    for load in (60, 70, 80, 60, 70, 80):
-        data['sets'].append(dict(id=identifier(), created=now(), session_id=session['id'], status='done',
-                                load=load, rest=180, reps=3, rpe=7, rir=3, pain=False, incident='',
-                                source='synthetic', quality='valid', velocities=[1-load*.006, .98-load*.006, .96-load*.006]))
+    # La sentadilla queda la última: es la sesión que abre la interfaz y la que recorre la demostración.
+    for exercise, variant, loads, top, slope in (('Press banca', 'Agarre de competición', (40, 50, 60), .95, .009),
+                                                  ('Peso muerto', 'Convencional', (80, 100, 120), 1.1, .005),
+                                                  (DEFAULT_EXERCISE, VARIANTS[0], (60, 70, 80), 1, .006)):
+        session = dict(id=identifier(), date='2026-10-02', exercise=exercise, variant=variant, context='Demostración', notes='Datos sintéticos')
+        data['sessions'].append(session)
+        for load in loads*2:
+            data['sets'].append(dict(id=identifier(), created=now(), session_id=session['id'], status='done',
+                                    load=load, rest=180, reps=3, rpe=7, rir=3, pain=False, incident='',
+                                    source='synthetic', quality='valid',
+                                    velocities=[top-load*slope, top-.02-load*slope, top-.04-load*slope]))
     return data

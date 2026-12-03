@@ -1,0 +1,23 @@
+{
+  "source": [
+    "https://zenodo.org/records/19550070",
+    "https://zenodo.org/records/23018128"
+  ],
+  "task": "standard_vs_explicit_shallow_not_ipf",
+  "partition": "train: p01-p04,p07-p20 excluding absent p14; val:p05,p21-p23; test:p06,p24-p29",
+  "features": "v4 normalized image xy, no source image aspect supplied",
+  "candidates": [
+    16,
+    32
+  ],
+  "seed": 20261023,
+  "max_epochs": 80,
+  "early_stopping": 10,
+  "selection": "macro source/class validation loss; zero validation shallow acceptances threshold; maximize worst-source standard recall then loss",
+  "test_policy": "first report after selecting weights and threshold, no retuning on test",
+  "production": "research only, do not replace v4 without independent barbell IPF labels",
+  "source_detector": "MediaPipe, version unspecified by publisher",
+  "balance_sources": true,
+  "evaluation_scope": "development/regression only: both test sets observed before this second design; no new blind accuracy claim",
+  "motivation": "single-source candidate rejected all 31 previously correct REHAB26 examples"
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-23",
+  "representation": {
+    "version": 4,
+    "detector": "mediapipe_holistic",
+    "landmarks": [
+      "visible_shoulder",
+      "visible_hip",
+      "visible_knee"
+    ],
+    "channels": [
+      "x",
+      "y"
+    ],
+    "coordinates": "image_normalized",
+    "centering": "visible_hip_xy",
+    "window": 30,
+    "sampling": "whole_clip_uniform_relative_phase_linear",
+    "side_selection": "maximum_joint_quality_over_complete_clip_no_switching",
+    "quality": {
+      "min_visibility": 0.5,
+      "max_missing_fraction": 0.2,
+      "min_frames": 30,
+      "max_internal_gap_fraction": 0.1
+    },
+    "scale_normalization": "median_shoulder_hip_norm_of_resampled_sequence",
+    "minimum_torso_norm": 0.02
+  },
+  "training_source": "240 secuencias locales; vídeos nuevos NO reciben pseudoetiquetas",
+  "cache_sha256": "46a4c04a1d013c8abaa6f7f1a3781f290351852554a3a16ad2e4859167debb80",
+  "architecture_candidates": [
+    16,
+    32
+  ],
+  "epochs": 100,
+  "selection": "máxima aceptación de válidas en validación bajo umbral conservador; desempate por pérdida de validación",
+  "threshold": "max(0.6,next_float(max_invalid_validation_score))",
+  "old_test_role": "regresión observada previamente; no prueba ciega nueva",
+  "external_role": "casos de desarrollo ya observados, sin etiquetas independientes",
+  "production_promotion": "no automática; comparar discriminación, cobertura y limitaciones"
+}

@@ -1,0 +1,84 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S05 · Especificación de casos de uso</title><style>*{box-sizing:border-box}body{font:17px/1.7 system-ui,sans-serif;max-width:1080px;margin:auto;padding:36px 28px;color:#24343e;background:#f5f5f2}main{background:white;border:1px solid #d4dbdc;border-radius:7px;padding:32px}h1{font-size:34px;line-height:1.25}h2{font-size:24px;border-top:1px solid #d4dbdc;margin-top:32px;padding-top:20px}h3{font-size:20px}a{color:#28536b}pre{background:#eef2f3;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:14px/1.6 ui-monospace,monospace}p code,td code,li code{background:#eef2f3;padding:2px 4px}table{width:100%;border-collapse:collapse;font-size:14px;display:block;overflow:auto}th,td{padding:12px;border:1px solid #d4dbdc;vertical-align:top;text-align:left}th{background:#edf1f2}footer{font-size:14px;margin-top:25px}@media(max-width:600px){body{padding:15px}main{padding:20px}h1{font-size:28px}}@media print{body{padding:0;background:white;max-width:none;font-size:11px}main{border:0;padding:0}h1{font-size:24px}h2{font-size:18px;break-after:avoid}p,li{orphans:3;widows:3}table{display:table;overflow:visible;font-size:10px}tr{break-inside:avoid}pre{break-inside:avoid}nav,footer{display:none}a{color:inherit}}</style></head><body><nav><a href="index.html">← Dossier de hitos</a></nav><main><h1>S05 · Especificación de casos de uso</h1>
+<p>Versión 1.0 · 22/10/2026. Alcance: comportamiento actual de Atleta / Barra. Actores: atleta y entrenador; cualquiera puede manejar la aplicación local para un solo atleta. El navegador y la API son componentes, no usuarios externos. El profesor es revisor del proyecto, no actor de la aplicación.</p>
+<h2>CU01 · Preparar perfil y sesión</h2>
+<p><strong>Objetivo:</strong> establecer el atleta, variante y contexto comparable antes de registrar series. <strong>Entrada:</strong> teclado, ratón o pantalla táctil. <strong>Salida:</strong> confirmación y sesión seleccionada. <strong>Precondición:</strong> servidor disponible y modo real o demo elegido.</p>
+<ol>
+<li>La persona guarda nombre o alias y masa corporal en Resumen.</li>
+<li>Abre Sesión actual e indica fecha, variante, contexto y notas.</li>
+<li>Solicita crear la sesión. La API valida y escribe con la revisión vigente del historial.</li>
+<li>La sesión aparece seleccionada y permite registrar una serie o cargar un vídeo.</li>
+</ol>
+<p><strong>Alternativas:</strong> masa o fecha no válidas → corregir el campo; falta de contexto → explicar qué falta; revisión obsoleta por otra pestaña → actualizar datos y revisar el borrador antes de reintentar. Cambiar de modo separa los datos reales y sintéticos. <strong>Postcondición:</strong> perfil/sesión persistidos únicamente en el modo elegido. <strong>Aceptación:</strong> al volver a consultar el historial aparece la sesión y se mantiene la variante/contexto.</p>
+<h2>CU02 · Preparar acciones con texto o voz</h2>
+<p><strong>Objetivo:</strong> reducir la entrada manual al preparar un borrador. <strong>Precondición:</strong> aplicación conectada; para modificar una serie, sesión seleccionada. <strong>Entrada:</strong> texto o reconocimiento local es-ES compatible. <strong>Salida:</strong> acción propuesta y borrador editable.</p>
+<ol>
+<li>Abre Comandos por voz o texto.</li>
+<li>Escribe «Prepara una serie de 60 kilos y 3 repeticiones» o activa voluntariamente la escucha local.</li>
+<li>El sistema interpreta una instrucción admitida y muestra la acción propuesta.</li>
+<li>La persona revisa y aplica la propuesta.</li>
+<li>Se abre la sección correspondiente; puede corregir el borrador y guardar con el botón habitual.</li>
+</ol>
+<p><strong>Alternativas:</strong> instrucción no reconocida → mostrar ejemplos; voz local ausente o permiso denegado → mantener texto; paquete descargable → ofrecer descarga solo bajo acción explícita; cancelar escucha → abortar; cambio de sesión → cancelar el reconocimiento anterior. <strong>Postcondición:</strong> no se guarda una serie ni se acepta una recomendación automáticamente. <strong>Aceptación:</strong> la carga y repeticiones cambian tras Aplicar, sin una escritura de serie en la API.</p>
+<p><strong>Ampliación de revisión contextual:</strong> con un vídeo cargado, «Ve al fotograma 30» desplaza el visor y «Pon el objetivo de subida en 1,5 segundos» / «He sentido la subida rápida» preparan la comparación con sus fases visuales. Se revisan y aplican con el mismo botón. Un fotograma inexistente o la ausencia de vídeo produce un aviso y conserva la instrucción para corregirla. No se generan marcas fiables, cálculos ni guardados por voz. El objetivo/percepción del vídeo se mantienen en el borrador al navegar.</p>
+<h2>CU03 · Capturar una repetición y consultar profundidad experimental (opcional)</h2>
+<p><strong>Objetivo:</strong> obtener una sugerencia revisable de profundidad o una abstención explicada. <strong>Precondición:</strong> entornos y modelo local compatibles para inferencia; no requiere sesión. <strong>Entrada:</strong> vídeo o cámara sin audio. <strong>Salida:</strong> resultado visual y voz española local opcional.</p>
+<ol>
+<li>Abre Evaluar sentadilla y carga un clip o abre la cámara.</li>
+<li>Graba una repetición completa, termina la grabación y revisa el clip lateral.</li>
+<li>Confirma atleta único, plano y visibilidad; selecciona un intervalo si hace falta.</li>
+<li>Solicita evaluar; la API ejecuta el adaptador local.</li>
+<li>El sistema muestra sugerencia de clase, incertidumbre o motivo de abstención; la persona puede grabar de nuevo.</li>
+</ol>
+<p><strong>Alternativas:</strong> permiso de cámara denegado → cargar archivo; clip demasiado grande o intervalo no apto → recortar/repetir; modelo ausente o contrato incompatible → abstención/error sin inventar clase; evaluación ya activa → esperar; voz ausente → leer texto. <strong>Postcondición:</strong> se libera cámara al terminar o salir; no se añade el clip al entrenamiento ni al historial de series. <strong>Aceptación:</strong> nunca se presenta el resultado experimental como certificación competitiva. Este caso no es necesario para la demo sintética S12.</p>
+<h2>CU04 · Revisar vídeo y proponer trayectoria</h2>
+<p><strong>Objetivo:</strong> obtener anotaciones de barra con menos trabajo manual. <strong>Precondición:</strong> sesión seleccionada y vídeo local apto para indexación. <strong>Entrada:</strong> archivo, clic, flechas o coordenadas. <strong>Salida:</strong> fotogramas, propuestas, parada y latencia de cálculo.</p>
+<ol>
+<li>Carga un vídeo en Análisis de series; el servidor indexa tiempos reales y conserva orientación.</li>
+<li>Espera la imagen y coloca la cruz en una textura contrastada de la barra.</li>
+<li>Indica un final dentro de los límites: 240 transiciones y 10 segundos como máximo.</li>
+<li>Solicita seguimiento; OpenCV devuelve puntos sin validar y motivo de parada.</li>
+<li>Recorre las propuestas en el visor y decide incorporarlas tras comprobarlas o descartarlas.</li>
+<li>Al incorporar, los puntos ya anotados prevalecen. Se invalida cualquier cálculo o revisión anterior del borrador.</li>
+</ol>
+<p><strong>Alternativas:</strong> falta de textura, borde, ambigüedad o salto excesivo → explicar el fallo y continuar con marcas manuales o desde otro punto; imagen no lista → bloquear marcas/seguimiento; clip caducado → recargar sin asumir validez; salir → cancelar petición del cliente; descartar → conservar anotaciones. El cálculo del servidor puede acabar después de cancelar el cliente. <strong>Postcondición:</strong> propuestas aisladas o anotaciones revisadas, sin escritura de series. <strong>Aceptación:</strong> una oclusión manual no se reemplaza por un punto automático fiable.</p>
+<h2>CU05 · Delimitar fases y registrar velocidad revisada</h2>
+<p><strong>Objetivo:</strong> transformar anotaciones revisadas en una medición con procedencia. <strong>Precondición:</strong> vídeo y puntos de barra; para m/s, referencia espacial y tiempo original confirmados. <strong>Entrada:</strong> selección de inicio, fondo/inicio de subida y final; longitud/procedencia de referencia. <strong>Salida:</strong> trayectoria, velocidad por repetición y calidad.</p>
+<ol>
+<li>Selecciona los tres extremos de cada repetición y añade el intervalo.</li>
+<li>Indica extremos de referencia, longitud y procedencia medida o ficha del modelo exacto.</li>
+<li>Confirma cámara fija, mismo plano y tiempo original.</li>
+<li>Solicita cálculo. La API valida orden, coherencia vertical, oclusiones y calibración.</li>
+<li>Revisa resultados y confirma la revisión de todas las repeticiones.</li>
+<li>Vuelve al formulario con la medición preparada; completa carga/esfuerzo/incidencias y pulsa Guardar serie.</li>
+</ol>
+<p><strong>Alternativas:</strong> escala supuesta → revisión en píxeles sin registro de m/s; intervalo incoherente, ausencia de puntos u oclusión → corregir; cambiar calibración o puntos → invalidar resultados previos; volver sin confirmar → conservar borrador sin medición preparada. <strong>Postcondición:</strong> serie guardada con evidencia y procedencia; el vídeo solo se conserva si se solicitó. Una medición consumida no se reutiliza en otra serie. <strong>Aceptación:</strong> sin referencia y revisión no se registra una velocidad de vídeo.</p>
+<h2>CU06 · Contrastar ritmo, objetivo y percepción</h2>
+<p><strong>Objetivo:</strong> dar una respuesta comprensible a la combinación de datos visuales y percepción declarada. <strong>Precondición:</strong> intervalos y puntos válidos, vídeo no marcado inválido y tiempo original confirmado. <strong>Entrada:</strong> objetivo de duración de subida y percepción respecto al objetivo. <strong>Salida:</strong> tiempos, coincidencia/discrepancia y síntesis local opcional.</p>
+<ol>
+<li>Consulta bajada hasta inicio de subida, subida y duración total.</li>
+<li>Elige su objetivo de subida y declara lenta, rápida o dentro del objetivo.</li>
+<li>El sistema compara la media de subida con un margen de ±20 % respecto al objetivo.</li>
+<li>Si las fuentes discrepan, lo explica y propone revisar los límites y el tiempo original.</li>
+<li>La persona puede ajustar extremos/objetivo o mantener su percepción; puede escuchar el texto con una voz local española.</li>
+</ol>
+<p><strong>Alternativas:</strong> falta percepción → invitar a añadirla, sin inventarla; objetivo no positivo → solicitar corrección; vídeo/intervalo inválido → bloquear comparación; voz no disponible → conservar resultado escrito. <strong>Postcondición:</strong> no se prescribe carga, se infiere fatiga ni se cambia una medición para hacerla coincidir con la percepción. Objetivo y percepción permanecen en el borrador del vídeo al cambiar de sección, pero no se guardan en disco y se borran al recargar o liberar el vídeo. <strong>Aceptación:</strong> con subida de 1,5 s, objetivo 1 s y percepción rápida aparece una discrepancia visible.</p>
+<h2>CU07 · Decidir y observar la siguiente serie</h2>
+<p><strong>Objetivo:</strong> cerrar el bucle observa → asimila → predice → actúa con decisión humana. <strong>Precondición:</strong> una serie realizada y la recomendación/modelo de su sesión. <strong>Entrada:</strong> aceptar, modificar o rechazar; carga y descanso decididos; siguiente serie. <strong>Salida:</strong> decisión, predicción previa y resultado observado.</p>
+<ol>
+<li>Consulta recomendación, motivos, versión del modelo y límites.</li>
+<li>Selecciona Aceptar, Modificar o Rechazar; registra carga, descanso y motivo.</li>
+<li>El sistema conserva la versión y predicción previas y prepara el siguiente borrador.</li>
+<li>Registra lo realmente realizado en la siguiente serie de esa misma sesión.</li>
+<li>Se enlaza el resultado a la decisión previa; el modelo se actualiza después.</li>
+</ol>
+<p><strong>Alternativas:</strong> dolor/incidencia o medición inválida → revisión humana sin ajuste automático; modelo cambiado → revisar antes de guardar; no registrar decisión antes de otra serie → no reconstruirla retrospectivamente; serie sin medida o con carga/descanso distintos → conservar resultado, sin usarlo como observación comparable de precisión. <strong>Postcondición:</strong> se mantiene separada la decisión de lo realmente aplicado. <strong>Aceptación:</strong> la serie futura no figura entre los datos de entrenamiento de su propia predicción.</p>
+<h2>CU08 · Consultar historial y exportar</h2>
+<p><strong>Objetivo:</strong> inspeccionar el ciclo y conservar un archivo local auditable. <strong>Precondición:</strong> modo seleccionado; puede no haber registros. <strong>Entrada:</strong> navegación y descarga local. <strong>Salida:</strong> series, decisiones, validación y JSON.</p>
+<ol>
+<li>Abre Historial y validación.</li>
+<li>Revisa decisiones, predicciones y resultados; distingue observaciones válidas de datos insuficientes.</li>
+<li>Exporta JSON del modo seleccionado.</li>
+<li>Comprueba que contiene la decisión y la siguiente serie vinculadas.</li>
+</ol>
+<p><strong>Alternativas:</strong> sin decisiones comparables → mostrar datos insuficientes; vídeo conservado ausente → informar y mantener evidencia; los vídeos no viajan dentro del JSON. La importación de un historial queda fuera del recorrido de demo y exige revisión/confirmación de sustitución según el flujo existente. <strong>Postcondición:</strong> exportación local sin cambiar el historial. <strong>Aceptación:</strong> los registros sintéticos permanecen identificados como tales y separados del modo real.</p>
+</main><footer>Fuente editable: <a href="02-casos-de-uso.md">02-casos-de-uso.md</a> · Versión documental del 22/10/2026</footer></body></html>

@@ -1,0 +1,967 @@
+{
+  "scope": "Comparación de desarrollo posterior al entrenamiento; no prueba externa ciega",
+  "models": {
+    "v3": {
+      "sha256": "fafa3cbb693a454fc3921b0830a18c8e2ec51a36654e7b13fccba018421582ff",
+      "threshold": 0.9699823260307313
+    },
+    "v4": {
+      "sha256": "2df9afe6494d9ec9bdf15e14e0e1452744c1d70c79d708e54d54fd453baef1c8",
+      "threshold": 0.6
+    }
+  },
+  "cases": [
+    {
+      "case": "mike-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.9834327101707458,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 115,
+            "usable_frames": 100,
+            "missing_fraction": 0.13043478260869568,
+            "visible_side": "right",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.9969447255134583,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 115,
+            "usable_frames": 100,
+            "missing_fraction": 0.13043478260869568,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17904075980186462,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.9834510087966919,
+            0.9834327101707458,
+            0.9715465903282166
+          ],
+          "v4": [
+            0.9969447255134583,
+            0.9969447255134583,
+            0.9969447255134583
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "rclow-pose-upright",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.9518095850944519,
+          "label": "No concluyente",
+          "quality": {
+            "frames": 69,
+            "usable_frames": 69,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.9993762373924255,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 69,
+            "usable_frames": 69,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.2042790949344635,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.917970597743988,
+            0.9518095850944519,
+            0.9960225820541382
+          ],
+          "v4": [
+            0.9993762373924255,
+            0.9993762373924255,
+            0.999376118183136
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "atg-oblicua1-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.4958975613117218,
+          "label": "No concluyente",
+          "quality": {
+            "frames": 121,
+            "usable_frames": 121,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.9993019104003906,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 121,
+            "usable_frames": 121,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16443896293640137,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.8049436807632446,
+            0.4958975613117218,
+            0.9735215306282043
+          ],
+          "v4": [
+            0.9993019104003906,
+            0.9993019104003906,
+            0.9993019104003906
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "atg-oblicua2-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.4173468053340912,
+          "label": "No concluyente",
+          "quality": {
+            "frames": 136,
+            "usable_frames": 136,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.9981821775436401,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 136,
+            "usable_frames": 136,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16377635300159454,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.9144573211669922,
+            0.4173468053340912,
+            0.03831258416175842
+          ],
+          "v4": [
+            0.9981821775436401,
+            0.9981821775436401,
+            0.9981821775436401
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "mentor-frontal-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.014043501578271389,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.0024180307518690825,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 41,
+            "usable_frames": 41,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.25170499086380005,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.005463840905576944,
+            0.014043501578271389,
+            0.0017311710398644209
+          ],
+          "v4": [
+            0.0024180260952562094,
+            0.0024180307518690825,
+            0.0024180307518690825
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "office-corr1-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.007233215495944023,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.000555871520191431,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.17432206869125366,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.005651668179780245,
+            0.007233215495944023,
+            0.0015484816394746304
+          ],
+          "v4": [
+            0.000555871520191431,
+            0.000555871520191431,
+            0.0005558720440603793
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "office-corr2-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.010031472891569138,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.0005155225517228246,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1588432341814041,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.007489468902349472,
+            0.010031472891569138,
+            0.002652180613949895
+          ],
+          "v4": [
+            0.0005155225517228246,
+            0.0005155225517228246,
+            0.0005155225517228246
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "office-corr3-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.015125123783946037,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 79,
+            "usable_frames": 79,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.0004832675913348794,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 79,
+            "usable_frames": 79,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.14268523454666138,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.010418987832963467,
+            0.015125123783946037,
+            0.004985017701983452
+          ],
+          "v4": [
+            0.0004832675913348794,
+            0.0004832675913348794,
+            0.0004832675913348794
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "office-high1-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.002038076985627413,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.0012926580384373665,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.15416240692138672,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.003184621687978506,
+            0.002038076985627413,
+            0.0005020564422011375
+          ],
+          "v4": [
+            0.0012926580384373665,
+            0.0012926580384373665,
+            0.0012926593190059066
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "office-high2-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.0017676951829344034,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.001107949297875166,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1436091959476471,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.002929122420027852,
+            0.0017676951829344034,
+            0.000453057000413537
+          ],
+          "v4": [
+            0.0011079488322138786,
+            0.001107949297875166,
+            0.001107949879951775
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "office-high3-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.0013719034614041448,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.0008735195151530206,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16164571046829224,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.0025882194750010967,
+            0.0013719034614041448,
+            0.00037139924825169146
+          ],
+          "v4": [
+            0.0008735191076993942,
+            0.0008735195151530206,
+            0.0008735191076993942
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "office-low1-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.4028017520904541,
+          "label": "No concluyente",
+          "quality": {
+            "frames": 80,
+            "usable_frames": 80,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.9979550838470459,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 80,
+            "usable_frames": 80,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.09467757493257523,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.08329874277114868,
+            0.4028017520904541,
+            0.42093220353126526
+          ],
+          "v4": [
+            0.9979550838470459,
+            0.9979550838470459,
+            0.9979550838470459
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "office-low2-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.07830677926540375,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.9966385364532471,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 82,
+            "usable_frames": 82,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.0833335816860199,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.03956584632396698,
+            0.07830677926540375,
+            0.07364368438720703
+          ],
+          "v4": [
+            0.9966385364532471,
+            0.9966385364532471,
+            0.9966385364532471
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "office-low3-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.36200493574142456,
+          "label": "Clase local inválida",
+          "quality": {
+            "frames": 81,
+            "usable_frames": 81,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.997235119342804,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 81,
+            "usable_frames": 81,
+            "missing_fraction": 0.0,
+            "visible_side": "left",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.0717022567987442,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.08141310513019562,
+            0.36200493574142456,
+            0.3344872295856476
+          ],
+          "v4": [
+            0.997235119342804,
+            0.997235119342804,
+            0.997235119342804
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "pradnya-oblicua1-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.9991764426231384,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 75,
+            "usable_frames": 75,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.6979954242706299,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 75,
+            "usable_frames": 75,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.273182213306427,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.9066466093063354,
+            0.9991764426231384,
+            0.9992489218711853
+          ],
+          "v4": [
+            0.6979961395263672,
+            0.6979954242706299,
+            0.6979992985725403
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "pradnya-oblicua2-pose",
+      "scope": "Desarrollo/regresión ya observado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.9989548921585083,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 72,
+            "usable_frames": 72,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.9057974219322205,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 72,
+            "usable_frames": 72,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.27002668380737305,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.9344245791435242,
+            0.9989548921585083,
+            0.9997907280921936
+          ],
+          "v4": [
+            0.90579754114151,
+            0.9057974219322205,
+            0.9057976007461548
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "rohan-rep1-pose",
+      "scope": "Perfil lateral revisado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.4146624207496643,
+          "label": "No concluyente",
+          "quality": {
+            "frames": 108,
+            "usable_frames": 108,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.9996103644371033,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 108,
+            "usable_frames": 108,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.16780444979667664,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.9387800693511963,
+            0.4146624207496643,
+            0.23614884912967682
+          ],
+          "v4": [
+            0.9996103644371033,
+            0.9996103644371033,
+            0.9996103644371033
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    },
+    {
+      "case": "rohan-rep2-pose",
+      "scope": "Perfil lateral revisado, sin etiqueta independiente",
+      "results": {
+        "v3": {
+          "score": 0.47566911578178406,
+          "label": "No concluyente",
+          "quality": {
+            "frames": 105,
+            "usable_frames": 105,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps"
+          }
+        },
+        "v4": {
+          "score": 0.9993588328361511,
+          "label": "Clase local válida",
+          "quality": {
+            "frames": 105,
+            "usable_frames": 105,
+            "missing_fraction": 0.0,
+            "visible_side": "right",
+            "time_source": "video_timestamps",
+            "torso_scale": 0.1717056930065155,
+            "scale_normalized": true
+          }
+        }
+      },
+      "coordinate_scale_probe": {
+        "factors": [
+          0.65,
+          1.0,
+          1.35
+        ],
+        "scores": {
+          "v3": [
+            0.9419771432876587,
+            0.47566911578178406,
+            0.5258368253707886
+          ],
+          "v4": [
+            0.9993588328361511,
+            0.9993588328361511,
+            0.9993588328361511
+          ]
+        },
+        "purpose": "Invariancia matemática a escala uniforme, no validación física"
+      }
+    }
+  ],
+  "shortcut_audit": {
+    "first_pose_only": {
+      "validation": {
+        "n": 36,
+        "true_invalid": 13,
+        "false_accept": 5,
+        "false_reject": 9,
+        "true_valid": 9,
+        "accuracy": 0.6111111111111112,
+        "invalid_count": 18,
+        "valid_count": 18,
+        "threshold": 0.5
+      },
+      "test": {
+        "n": 36,
+        "true_invalid": 14,
+        "false_accept": 4,
+        "false_reject": 10,
+        "true_valid": 8,
+        "accuracy": 0.6111111111111112,
+        "invalid_count": 18,
+        "valid_count": 18,
+        "threshold": 0.5
+      }
+    },
+    "frame_count_only": {
+      "validation": {
+        "n": 36,
+        "true_invalid": 13,
+        "false_accept": 5,
+        "false_reject": 9,
+        "true_valid": 9,
+        "accuracy": 0.6111111111111112,
+        "invalid_count": 18,
+        "valid_count": 18,
+        "threshold": 0.5
+      },
+      "test": {
+        "n": 36,
+        "true_invalid": 16,
+        "false_accept": 2,
+        "false_reject": 10,
+        "true_valid": 8,
+        "accuracy": 0.6666666666666666,
+        "invalid_count": 18,
+        "valid_count": 18,
+        "threshold": 0.5
+      }
+    }
+  },
+  "independent_external_labels": 0,
+  "external_accuracy": null
+}

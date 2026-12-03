@@ -1,0 +1,610 @@
+{
+  "sha": "ac6835a5759c7ae46d8861e29dd41deaa3dbb7c4",
+  "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/ac6835a5759c7ae46d8861e29dd41deaa3dbb7c4",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54045cf46b7207dc3029a65568e057d27960bd5f",
+      "size": 164,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/54045cf46b7207dc3029a65568e057d27960bd5f"
+    },
+    {
+      "path": ".idea",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9252c642899518d348cbb37da2bd30b217eb2219",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/9252c642899518d348cbb37da2bd30b217eb2219"
+    },
+    {
+      "path": ".idea/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b58b603fea78041071d125a30db58d79b3d49217",
+      "size": 98,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/b58b603fea78041071d125a30db58d79b3d49217"
+    },
+    {
+      "path": ".idea/BodyMTS_2021.iml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a05c6ed5f0c89c2998d9aee8978f53136f7649a",
+      "size": 443,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/8a05c6ed5f0c89c2998d9aee8978f53136f7649a"
+    },
+    {
+      "path": ".idea/discord.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "104c42f56e42bf0ce37e8366f51c2bb05e37c153",
+      "size": 539,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/104c42f56e42bf0ce37e8366f51c2bb05e37c153"
+    },
+    {
+      "path": ".idea/inspectionProfiles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "97824ec9b0149e48c91dce4fee530335b327c686",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/97824ec9b0149e48c91dce4fee530335b327c686"
+    },
+    {
+      "path": ".idea/inspectionProfiles/profiles_settings.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "105ce2da2d6447d11dfe32bfb846c3d5b199fc99",
+      "size": 174,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/105ce2da2d6447d11dfe32bfb846c3d5b199fc99"
+    },
+    {
+      "path": ".idea/modules.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91bde2670d35bc5fd7b82364f0cfff966ac5e1b7",
+      "size": 276,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/91bde2670d35bc5fd7b82364f0cfff966ac5e1b7"
+    },
+    {
+      "path": ".idea/vcs.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ce04a08f03ae5c92b025a55df496da446f8a89c",
+      "size": 242,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/3ce04a08f03ae5c92b025a55df496da446f8a89c"
+    },
+    {
+      "path": "1).any())",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "faf0d0e8f4f0b80ac49c655e40ec0849ef45a18e",
+      "size": 32,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/faf0d0e8f4f0b80ac49c655e40ec0849ef45a18e"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "030520930f79db714a1c13d33feadfe2ca25d872",
+      "size": 10860,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/030520930f79db714a1c13d33feadfe2ca25d872"
+    },
+    {
+      "path": "change_video_property",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cfc0fdda778dcbb601e494e775a7a49c06267914",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/cfc0fdda778dcbb601e494e775a7a49c06267914"
+    },
+    {
+      "path": "change_video_property/change_crf.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73365b7670e1b46838f0935e13c7d6183d1332d6",
+      "size": 986,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/73365b7670e1b46838f0935e13c7d6183d1332d6"
+    },
+    {
+      "path": "change_video_property/convert_264.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01a6b5c33c0c309f155fb091b1474bb0e4dc2679",
+      "size": 631,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/01a6b5c33c0c309f155fb091b1474bb0e4dc2679"
+    },
+    {
+      "path": "change_video_property/convert_gray.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eebb2743afcfcc30ebc79a0f1d65cfe0627ab5e7",
+      "size": 563,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/eebb2743afcfcc30ebc79a0f1d65cfe0627ab5e7"
+    },
+    {
+      "path": "change_video_property/convert_resolution.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f71f3044fd4f1d4406b5b07f38527c5c239601ec",
+      "size": 609,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/f71f3044fd4f1d4406b5b07f38527c5c239601ec"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d52a20f61bf1358866104a0f01da15492f9fdba5",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/d52a20f61bf1358866104a0f01da15492f9fdba5"
+    },
+    {
+      "path": "data/rtmpose",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1b580e4dba64ddee97b6425831d53b94aef2a230",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/1b580e4dba64ddee97b6425831d53b94aef2a230"
+    },
+    {
+      "path": "data/rtmpose/DS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2319c35ab798a00734fb1dc6675db0ee205a85b9",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/2319c35ab798a00734fb1dc6675db0ee205a85b9"
+    },
+    {
+      "path": "data/rtmpose/DS/.DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "752a74b87655c12d5b07ce2dac80a03eccfd836a",
+      "size": 6148,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/752a74b87655c12d5b07ce2dac80a03eccfd836a"
+    },
+    {
+      "path": "demo.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8d7e893983a950615ce2a4f4df2d57def093a73",
+      "size": 19110,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/b8d7e893983a950615ce2a4f4df2d57def093a73"
+    },
+    {
+      "path": "figs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3d45a2f335140aa19b556cd57cb73278a3a025c7",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/3d45a2f335140aa19b556cd57cb73278a3a025c7"
+    },
+    {
+      "path": "figs/Rocket",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a41e8fe5bb223eb7716464afba49d566c75db834",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/a41e8fe5bb223eb7716464afba49d566c75db834"
+    },
+    {
+      "path": "figs/Rocket/mediapipe",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2d84454ab35e622019ef42c1562ff764d577fd31",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/2d84454ab35e622019ef42c1562ff764d577fd31"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/BS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "909f58d2e0a6ef8449a0387de2b5dce822e83a0a",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/909f58d2e0a6ef8449a0387de2b5dce822e83a0a"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/BS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc6149555372b8793720a3b321ffd09fec93517c",
+      "size": 14927,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/bc6149555372b8793720a3b321ffd09fec93517c"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/DS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "77fb4107252fdee9f7b3ff39e833f1ee088b893b",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/77fb4107252fdee9f7b3ff39e833f1ee088b893b"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/DS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55a184f32aa1a6443193dce8093e49d5eea9cb50",
+      "size": 16892,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/55a184f32aa1a6443193dce8093e49d5eea9cb50"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/FS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "af9fa8863770e20d8e92a5e3321748d14c7060c3",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/af9fa8863770e20d8e92a5e3321748d14c7060c3"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/FS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f43d8735bcc8ad3825843224a6de69794a814d5",
+      "size": 15233,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/2f43d8735bcc8ad3825843224a6de69794a814d5"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/GS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b1ba88f959b430b54148faf0df42e326291c3aba",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/b1ba88f959b430b54148faf0df42e326291c3aba"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/GS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7621a21b8018a433c3494df6b73709ddf70af39",
+      "size": 16898,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/d7621a21b8018a433c3494df6b73709ddf70af39"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/SD",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d6e3b9c620aafc4cd327fc7bd3774d69ae5b997c",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/d6e3b9c620aafc4cd327fc7bd3774d69ae5b997c"
+    },
+    {
+      "path": "figs/Rocket/mediapipe/SD/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac717509ca9f3c8fcc1fe5763b9ccd913f64267e",
+      "size": 16126,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/ac717509ca9f3c8fcc1fe5763b9ccd913f64267e"
+    },
+    {
+      "path": "figs/Rocket/openpose",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f16cf66d910244f7c1967bd937272be3227c92fb",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/f16cf66d910244f7c1967bd937272be3227c92fb"
+    },
+    {
+      "path": "figs/Rocket/openpose/BS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0d3eb7fd13da88857b9b9d7af9c0162d0f6bb203",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/0d3eb7fd13da88857b9b9d7af9c0162d0f6bb203"
+    },
+    {
+      "path": "figs/Rocket/openpose/BS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5163833d6c19a2c87876abc3de92281001ca7faa",
+      "size": 15497,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/5163833d6c19a2c87876abc3de92281001ca7faa"
+    },
+    {
+      "path": "figs/Rocket/openpose/DS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "77fb4107252fdee9f7b3ff39e833f1ee088b893b",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/77fb4107252fdee9f7b3ff39e833f1ee088b893b"
+    },
+    {
+      "path": "figs/Rocket/openpose/DS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55a184f32aa1a6443193dce8093e49d5eea9cb50",
+      "size": 16892,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/55a184f32aa1a6443193dce8093e49d5eea9cb50"
+    },
+    {
+      "path": "figs/Rocket/openpose/FS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "69c66b0661240097763c6ba9ad3f2fd2ae2346e2",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/69c66b0661240097763c6ba9ad3f2fd2ae2346e2"
+    },
+    {
+      "path": "figs/Rocket/openpose/FS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d24b6109645ee2224bd35fb7a8bb7cb581873597",
+      "size": 14671,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/d24b6109645ee2224bd35fb7a8bb7cb581873597"
+    },
+    {
+      "path": "figs/Rocket/openpose/GS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "26caee7c139702dadb228b1b674ce56a7f99b17d",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/26caee7c139702dadb228b1b674ce56a7f99b17d"
+    },
+    {
+      "path": "figs/Rocket/openpose/GS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c201d2b70d599dc0ed3e6f6216a75cdab1d42de",
+      "size": 16968,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/0c201d2b70d599dc0ed3e6f6216a75cdab1d42de"
+    },
+    {
+      "path": "figs/Rocket/openpose/SD",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0e6537a260fcba0c0b86f1cc58e110b447b3fc7f",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/0e6537a260fcba0c0b86f1cc58e110b447b3fc7f"
+    },
+    {
+      "path": "figs/Rocket/openpose/SD/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "673b78b151fab904c4b8975d0c161da840d9dd8a",
+      "size": 17112,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/673b78b151fab904c4b8975d0c161da840d9dd8a"
+    },
+    {
+      "path": "figs/Rocket/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a20e58bb035ed3872b2e0266e2bf1c35b97d55b2",
+      "size": 15400,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/a20e58bb035ed3872b2e0266e2bf1c35b97d55b2"
+    },
+    {
+      "path": "figs/Rocket/rocket_metrics.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53b37542bd73fa54c438eafba5dfdf0e61688a27",
+      "size": 13528,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/53b37542bd73fa54c438eafba5dfdf0e61688a27"
+    },
+    {
+      "path": "figs/Rocket/rtmpose",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e5cee1f05dd2532aeb024e5389b46749482cdf3d",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/e5cee1f05dd2532aeb024e5389b46749482cdf3d"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/BS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3315807a6d269b4b9cf7b37343758646f44c9dab",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/3315807a6d269b4b9cf7b37343758646f44c9dab"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/BS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6746c6e7b3c8bd37b71f4c2afa86ef5ec9b0ec3e",
+      "size": 17523,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/6746c6e7b3c8bd37b71f4c2afa86ef5ec9b0ec3e"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/DS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e126c153e2453e9880a56680957ade3ff37b6aa1",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/e126c153e2453e9880a56680957ade3ff37b6aa1"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/DS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9f1a523c0a64468d598a664aec64cc9b0e50c60",
+      "size": 16683,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/b9f1a523c0a64468d598a664aec64cc9b0e50c60"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/FS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6350e45d951132ecf0401c4a8dd57c06bb9a46c0",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/6350e45d951132ecf0401c4a8dd57c06bb9a46c0"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/FS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c9ed33301f5c8fb8842e87fce3bdd751132a386",
+      "size": 16876,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/7c9ed33301f5c8fb8842e87fce3bdd751132a386"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/GS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b1ba88f959b430b54148faf0df42e326291c3aba",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/b1ba88f959b430b54148faf0df42e326291c3aba"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/GS/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7621a21b8018a433c3494df6b73709ddf70af39",
+      "size": 16898,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/d7621a21b8018a433c3494df6b73709ddf70af39"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/SD",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8802925faa7d5e09929e170fbfec0944f4ad44aa",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/8802925faa7d5e09929e170fbfec0944f4ad44aa"
+    },
+    {
+      "path": "figs/Rocket/rtmpose/SD/output_103007.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8dd13a8979076bd38c3b3335d0c618226ff34ec",
+      "size": 17834,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/d8dd13a8979076bd38c3b3335d0c618226ff34ec"
+    },
+    {
+      "path": "figs/cframework.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b053ef852aabcd3d41efb399d3c1d679c5da3f98",
+      "size": 19390,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/b053ef852aabcd3d41efb399d3c1d679c5da3f98"
+    },
+    {
+      "path": "figs/livexai_isd.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "664308f8f869b1c0490bb1c0d3a3c9c4ae1827ed",
+      "size": 124677,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/664308f8f869b1c0490bb1c0d3a3c9c4ae1827ed"
+    },
+    {
+      "path": "figs/overview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "376788b3b958d88f7b65967717b55b596761d734",
+      "size": 193437,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/376788b3b958d88f7b65967717b55b596761d734"
+    },
+    {
+      "path": "figs/videoto2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cf4b3ad3afea41dab668e5aec4657f93d788800",
+      "size": 973911,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/2cf4b3ad3afea41dab668e5aec4657f93d788800"
+    },
+    {
+      "path": "mmpose",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "759b39c13fea6ba094afc1fa932f51dc1b11cbf9"
+    },
+    {
+      "path": "plot_timeseries.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16ef3a759f6e4f807c9d1f7351b0126ffdbf316e",
+      "size": 1262,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/16ef3a759f6e4f807c9d1f7351b0126ffdbf316e"
+    },
+    {
+      "path": "predict_new_video.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2556d79185541ed90f00f099d1907a426ec05ffe",
+      "size": 2343,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/2556d79185541ed90f00f099d1907a426ec05ffe"
+    },
+    {
+      "path": "timeseries_example.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "147dba9da23ea911007411f8455be2cb8c20cce5",
+      "size": 141287,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/147dba9da23ea911007411f8455be2cb8c20cce5"
+    },
+    {
+      "path": "timeseries_normalized_example.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "384267359b0bc6bc787b452e419cb6e5d7964d20",
+      "size": 479539,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/384267359b0bc6bc787b452e419cb6e5d7964d20"
+    },
+    {
+      "path": "tsc",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bba809308d9c877f768a1842efecc6f617db8b4b",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/bba809308d9c877f768a1842efecc6f617db8b4b"
+    },
+    {
+      "path": "tsc/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tsc/rocket.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75372c586e6bc5d81b4b3271210b8c6b1cc93220",
+      "size": 15015,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/75372c586e6bc5d81b4b3271210b8c6b1cc93220"
+    },
+    {
+      "path": "tsc/rocket_config",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40a45703bb53a4ed4b2f9eba9f8cf2d54d66df0a",
+      "size": 153,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/40a45703bb53a4ed4b2f9eba9f8cf2d54d66df0a"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d0c5e3fdb0a6ad7cce06d859274696e78b653729",
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/trees/d0c5e3fdb0a6ad7cce06d859274696e78b653729"
+    },
+    {
+      "path": "utils/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "utils/analyze.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dae8e5956d02ec64b0ec2fb9f991a45bdc86728f",
+      "size": 1076,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/dae8e5956d02ec64b0ec2fb9f991a45bdc86728f"
+    },
+    {
+      "path": "utils/constants.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ab6cd44796206c024e6b45b653fc23d6e6ccbfd",
+      "size": 1896,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/4ab6cd44796206c024e6b45b653fc23d6e6ccbfd"
+    },
+    {
+      "path": "utils/math_funtions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98333b96377942f46a71f8c03bad0736a25cfbb4",
+      "size": 1815,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/98333b96377942f46a71f8c03bad0736a25cfbb4"
+    },
+    {
+      "path": "utils/program_stats.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb96cf93f3ebe126a6fbaa191be0d23196702d99",
+      "size": 291,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/fb96cf93f3ebe126a6fbaa191be0d23196702d99"
+    },
+    {
+      "path": "utils/sklearn_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9054e563342b06702673517663d27a79abe124ff",
+      "size": 2118,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/9054e563342b06702673517663d27a79abe124ff"
+    },
+    {
+      "path": "utils/util_functions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79b7ab13f02249167a143261c4164da2879ebc0d",
+      "size": 488,
+      "url": "https://api.github.com/repos/Privcy/mts-squats-deadlifts/git/blobs/79b7ab13f02249167a143261c4164da2879ebc0d"
+    }
+  ],
+  "truncated": false,
+  "repo": "Privcy/mts-squats-deadlifts"
+}

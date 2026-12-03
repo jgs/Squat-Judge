@@ -2,6 +2,14 @@ import streamlit as st
 import cv2
 from ultralytics import YOLO
 import numpy as np
+from pathlib import Path
+from pose_classifier import model_status, normalize_yolo
+
+classifier_status = model_status(Path(__file__).resolve().parents[1] / 'modelo_squat_biomecanico.h5')
+if not classifier_status['ready']:
+    st.error('Clasificador no evaluable: ' + classifier_status['reason'])
+    st.stop()
+
 from tensorflow.keras.models import load_model
 import ollama
 
@@ -180,9 +188,12 @@ with tab1:
                     hip_right = keypoints_raw_flat[12*3 : 12*3+3]
                     hip_center = (hip_left + hip_right) / 2
                     
-                    keypoints_normalized = keypoints_raw_flat.copy()
-                    for i in range(17):
-                        keypoints_normalized[i*3 : i*3+3] -= hip_center
+                    try:
+                        keypoints_normalized = normalize_yolo(athlete_keypoints, new_width, new_height)
+                    except ValueError:
+                        keypoint_sequence.clear()
+                        status_lights.warning('No evaluable: postura incompleta u ocluida.')
+                        continue
                     
                     keypoint_sequence.append(keypoints_normalized)
                 
@@ -197,7 +208,7 @@ with tab1:
                     if descent > 60 and state == "IDLE": 
                         state = "DESCENDING"
                         y_max_depth = -1.0 
-                        best_confidence = 0.0
+                        best_confidence = 1.0
                         keypoints_at_depth = None
                         status_lights.info("Analyzing descent...")
                     
@@ -213,14 +224,13 @@ with tab1:
                             sequence_array = np.pad(sequence_array, ((0, pad_length), (0, 0)), 'constant')
                         
                         prediction = model_lstm.predict(np.expand_dims(sequence_array, axis=0), verbose=0)[0]
-                        if prediction[0] > best_confidence: 
-                            best_confidence = prediction[0]
+                        best_confidence = min(best_confidence, float(prediction[1]))
                     
                     if descent < 35 and state == "DESCENDING":
                         rep_count += 1
                         frame_lock = 60
                         
-                        depth_achieved = best_confidence > 0.50
+                        depth_achieved = best_confidence >= 0.60
                         errors, solutions, torso_angle, is_safe = perform_full_diagnosis(keypoints_at_depth)
                         
                         last_confidence = best_confidence
@@ -234,14 +244,14 @@ with tab1:
                             last_verdict = "INVALID - Form Error"
                             status_lights.error(f"[FAIL] Form Deviation")
                         else:
-                            last_verdict = "VALID"
-                            status_lights.success(f"[PASS] Valid Rep")
+                            last_verdict = "REVISIÓN HUMANA — profundidad compatible (experimental)"
+                            status_lights.info('Profundidad compatible con la clase de entrenamiento; no confirma validez arbitral.')
                         
                         with diagnosis_area.container():
                             c1, c2, c3 = st.columns(3)
                             c1.metric("Depth", "PASS" if depth_achieved else "FAIL")
                             c2.metric("Torso", f"{round(torso_angle)} degrees")
-                            c3.metric("Safety", "SAFE" if is_safe else "RISK")
+                            c3.metric("Validez completa", "Revisión humana")
                             
                             st.markdown("---")
                             for error in errors: 

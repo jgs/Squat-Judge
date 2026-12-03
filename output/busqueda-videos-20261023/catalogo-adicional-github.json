@@ -1,0 +1,362 @@
+[
+  {
+    "file": "data/datasets/github-squat-stress-20261023/bright_to_dark_to_bright.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/bright_to_dark_to_bright.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 61640826,
+    "sha256": "05526cd1870928d46fc9c73ff2c54a560b1991f8e55372b83f03c8c7adc2734f",
+    "git_blob_sha1": "bff822b2ffd5079a39ee4f357845ed918d67502d",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 1210,
+    "duration": 40.333333333333336,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 605,
+        "decoded": true
+      },
+      {
+        "frame": 1209,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/heavy_occlusion.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/heavy_occlusion.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 55669195,
+    "sha256": "98a4f3093f030fb19efb1e178b27816b7a9c6dd1654b4057df2252807d892744",
+    "git_blob_sha1": "16bc0b4bd71f26f8009b88acf3c2951cedb805ed",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 1115,
+    "duration": 37.166666666666664,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 557,
+        "decoded": true
+      },
+      {
+        "frame": 1114,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/hero_clip.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/hero_clip.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 42427009,
+    "sha256": "bc0626f8f637b0ad9c87e15dc7169277c69a2774b16c8f47f6c6c7b2fe8bcfd7",
+    "git_blob_sha1": "0d5951ce25c1d39235e835f601f180ec652519fb",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 845,
+    "duration": 28.166666666666668,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 422,
+        "decoded": true
+      },
+      {
+        "frame": 844,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/low_light.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/low_light.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 25689110,
+    "sha256": "7f452598555a2593fa28f5aa5a5da65e231e694488659ad408c343946acd15b9",
+    "git_blob_sha1": "83edaea586987594231cb70846a8ae49c9acfa49",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 517,
+    "duration": 17.233333333333334,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 258,
+        "decoded": true
+      },
+      {
+        "frame": 516,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/occluded.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/occluded.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 39429628,
+    "sha256": "2417b02d4d0ac71d32dd75fe1187c7e700e40205f1275c200992a8ba686a77c3",
+    "git_blob_sha1": "d4eb4bce9a279c1e1eecce852de5bee99cdc4c1e",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 780,
+    "duration": 26.0,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 390,
+        "decoded": true
+      },
+      {
+        "frame": 779,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/shallow.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/shallow.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 36942012,
+    "sha256": "7c6dc2145539b5aff0a7bfa92eb87357005839cc35477caca8e1a5392d1bb682",
+    "git_blob_sha1": "26c94a6798f73f668f52082552b35d4f13aebc27",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 745,
+    "duration": 24.833333333333332,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 372,
+        "decoded": true
+      },
+      {
+        "frame": 744,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/valgus_in.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/valgus_in.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 32815819,
+    "sha256": "97afb73a4c3cdd7c849ddaa3e4963f9692e62d7b8b8706936b663a15f7600b13",
+    "git_blob_sha1": "bc27e378238a6f9e1d1d7dbda5abf1c1e67954df",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 645,
+    "duration": 21.5,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 322,
+        "decoded": true
+      },
+      {
+        "frame": 644,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/valgus_out.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/valgus_out.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 61816278,
+    "sha256": "bed498475b4f900fa756ccb9533bff0898a92e3450c07b0b538c654976b8b0ea",
+    "git_blob_sha1": "7d3a15ff3c1fcc70f77e4ae362f7ba4c4d38dbb3",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 1235,
+    "duration": 41.166666666666664,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 617,
+        "decoded": true
+      },
+      {
+        "frame": 1234,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/very_dark.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/very_dark.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 23672217,
+    "sha256": "802a85a85287354b7dc0aa830d33311ae63b1e59ea3a3d5c74c80a28ded5b686",
+    "git_blob_sha1": "9f9fd5144536b021f400541cab9bad589b84336e",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 474,
+    "duration": 15.8,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 237,
+        "decoded": true
+      },
+      {
+        "frame": 473,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  },
+  {
+    "file": "data/datasets/github-squat-stress-20261023/very_heavy_occlusion.mov",
+    "source": "https://raw.githubusercontent.com/mabdullah1010/real-time-squat-correction-cv/71ccd3494434204753e6e207a25a4503ae0a5d15/sample_squats/very_heavy_occlusion.mov",
+    "commit": "71ccd3494434204753e6e207a25a4503ae0a5d15",
+    "bytes": 26825483,
+    "sha256": "c08a70e5f81b64648d721e158dc7a96695464f620844243d53d17e71b31fc2b2",
+    "git_blob_sha1": "901a7b297354e29110e407a777de118c0c43556a",
+    "license": "Not specified by repository; excluded from training/redistribution",
+    "depth_reference": "author shallow boolean; anatomical/IPF validation pending",
+    "use": "private robustness inspection only; view and timestamps require review",
+    "source_family": "github_stress",
+    "view": "front_or_oblique_review",
+    "synthetic": false,
+    "subject_id": null,
+    "evaluation_group": "development",
+    "fps": 30.0,
+    "frames": 542,
+    "duration": 18.066666666666666,
+    "decode_samples": [
+      {
+        "frame": 0,
+        "decoded": true
+      },
+      {
+        "frame": 271,
+        "decoded": true
+      },
+      {
+        "frame": 541,
+        "decoded": true
+      }
+    ],
+    "training_depth_eligible": false,
+    "training_exclusion": "Frontal views, no declared media license, author labels not independently validated.",
+    "duplicate_of": null
+  }
+]

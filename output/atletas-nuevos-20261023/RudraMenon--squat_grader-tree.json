@@ -1,0 +1,331 @@
+{
+  "sha": "0080962761c973abedfbb262f21a00e1db0b252c",
+  "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/trees/0080962761c973abedfbb262f21a00e1db0b252c",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d830db68c4e5fb56809ac5a10f1c6be4f38a4503",
+      "size": 140,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/d830db68c4e5fb56809ac5a10f1c6be4f38a4503"
+    },
+    {
+      "path": "README.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a40d3d4e032b85c7137cc014da7b55aa071e5a2e",
+      "size": 6372,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/a40d3d4e032b85c7137cc014da7b55aa071e5a2e"
+    },
+    {
+      "path": "demo_script.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5d92c8b94437e0d2f382fb775fd336e81b2525f",
+      "size": 7776,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/b5d92c8b94437e0d2f382fb775fd336e81b2525f"
+    },
+    {
+      "path": "pose_estimation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5d21b90644d6fb632165a85c966c8e647e034768",
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/trees/5d21b90644d6fb632165a85c966c8e647e034768"
+    },
+    {
+      "path": "pose_estimation/example_usage.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bba3a1573ad74c9f60a226d5b225a99817d7f945",
+      "size": 3217,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/bba3a1573ad74c9f60a226d5b225a99817d7f945"
+    },
+    {
+      "path": "pose_estimation/pyproject.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da6303775f1e6c700490a3fbb45edff4d1a31f03",
+      "size": 594,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/da6303775f1e6c700490a3fbb45edff4d1a31f03"
+    },
+    {
+      "path": "pose_estimation/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "511ca7fbeadba2f6d0618a88b3eea07e0f8290d0",
+      "size": 70,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/511ca7fbeadba2f6d0618a88b3eea07e0f8290d0"
+    },
+    {
+      "path": "pose_estimation/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "65bb27f3d40a47a2596846fa1cfb1ec661f4d409",
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/trees/65bb27f3d40a47a2596846fa1cfb1ec661f4d409"
+    },
+    {
+      "path": "pose_estimation/src/app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b05b2df19ef8b96e94abd0079f6fe7b9d3180267",
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/trees/b05b2df19ef8b96e94abd0079f6fe7b9d3180267"
+    },
+    {
+      "path": "pose_estimation/src/app/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "pose_estimation/src/app/__main__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac2a4f99e0bdc81c1371467231faf65210e86fa4",
+      "size": 938,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/ac2a4f99e0bdc81c1371467231faf65210e86fa4"
+    },
+    {
+      "path": "pose_estimation/src/app/ai_feedback_widget.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8350b9576049ce04f9c27f1c3282cc73744bb8f5",
+      "size": 6129,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/8350b9576049ce04f9c27f1c3282cc73744bb8f5"
+    },
+    {
+      "path": "pose_estimation/src/app/angle_plot_widget.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f70af510ca4d87e832cdb22706b140d63ea1c3f",
+      "size": 10667,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/0f70af510ca4d87e832cdb22706b140d63ea1c3f"
+    },
+    {
+      "path": "pose_estimation/src/app/estimation_worker.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79b1099c2578b2a6639aab195d87a8e577a9ff65",
+      "size": 4184,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/79b1099c2578b2a6639aab195d87a8e577a9ff65"
+    },
+    {
+      "path": "pose_estimation/src/app/main_window.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00249055b2a79086c59669103ad2f538b4005b86",
+      "size": 17173,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/00249055b2a79086c59669103ad2f538b4005b86"
+    },
+    {
+      "path": "pose_estimation/src/app/style.qss",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5ddc90349f2e7ec6e9ef84753b06f0b397e762b",
+      "size": 1458,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/f5ddc90349f2e7ec6e9ef84753b06f0b397e762b"
+    },
+    {
+      "path": "pose_estimation/src/app/summary_widget.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b776261a5b6113178512c355f60bb87fa88db7ab",
+      "size": 4648,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/b776261a5b6113178512c355f60bb87fa88db7ab"
+    },
+    {
+      "path": "pose_estimation/src/app/video_widget.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b0aef3ea3596068d96cd99f96e55413cd52e7fd",
+      "size": 9172,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/4b0aef3ea3596068d96cd99f96e55413cd52e7fd"
+    },
+    {
+      "path": "pose_estimation/src/llm_feedback",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8a068a82d7239407751e3545d45230fcad72e6be",
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/trees/8a068a82d7239407751e3545d45230fcad72e6be"
+    },
+    {
+      "path": "pose_estimation/src/llm_feedback/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "554bd2c1b5b1b02d0be038690911d64f91eac2a4",
+      "size": 85,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/554bd2c1b5b1b02d0be038690911d64f91eac2a4"
+    },
+    {
+      "path": "pose_estimation/src/llm_feedback/example.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9aa22bd7b717816e5240c2957de12da6d02cac9",
+      "size": 3057,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/d9aa22bd7b717816e5240c2957de12da6d02cac9"
+    },
+    {
+      "path": "pose_estimation/src/llm_feedback/feedback.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fb0d9a8f075c7f52a662bf7854ac8f7387b9b1d",
+      "size": 647,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/4fb0d9a8f075c7f52a662bf7854ac8f7387b9b1d"
+    },
+    {
+      "path": "pose_estimation/src/llm_feedback/ollama_client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a75d5310c4e57b93701291d17364a87af5cdd1bb",
+      "size": 1418,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/a75d5310c4e57b93701291d17364a87af5cdd1bb"
+    },
+    {
+      "path": "pose_estimation/src/llm_feedback/prompt_builder.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "039be3c54382a9029c2a4d4578737a9b21377e0f",
+      "size": 1757,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/039be3c54382a9029c2a4d4578737a9b21377e0f"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4a506bf133b22928c2e90a78522f73bce3f518c9",
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/trees/4a506bf133b22928c2e90a78522f73bce3f518c9"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/angles.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05c7da4b9d481bca77c37c014527ca39d072754a",
+      "size": 5211,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/05c7da4b9d481bca77c37c014527ca39d072754a"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/annotate_video.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cd6138b16f8c87cf8884be353a2b0171d7638a3",
+      "size": 10133,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/2cd6138b16f8c87cf8884be353a2b0171d7638a3"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/base_estimator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c92dee1dee0b7fd789df79b0c62ddd71a697e2ba",
+      "size": 3694,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/c92dee1dee0b7fd789df79b0c62ddd71a697e2ba"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/mediapipe_estimator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e2754aaecb9d9a6efc3951df225369a19ce7197",
+      "size": 3088,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/9e2754aaecb9d9a6efc3951df225369a19ce7197"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/metrics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f77992b9aa42496721d128427ff8cf803354ff12",
+      "size": 6315,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/f77992b9aa42496721d128427ff8cf803354ff12"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/openpose_estimator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02aa0a1d5ccba5c614e460c65d1fec87168373bd",
+      "size": 9661,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/02aa0a1d5ccba5c614e460c65d1fec87168373bd"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/pose_estimator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "570bc5e4224bb31f8ace7de335ff93d9f9c85165",
+      "size": 6349,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/570bc5e4224bb31f8ace7de335ff93d9f9c85165"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/segmentation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "375e386d6298e5cb30ef58dc67db51d05db6a18a",
+      "size": 19650,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/375e386d6298e5cb30ef58dc67db51d05db6a18a"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/squat_summary_thresholds.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5e2d298b65e40b9516007e68cf9a8d2208e6ee9",
+      "size": 3115,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/b5e2d298b65e40b9516007e68cf9a8d2208e6ee9"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/summary_metrics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8c0f15da814035b776450bd021926048d66f18f",
+      "size": 9370,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/c8c0f15da814035b776450bd021926048d66f18f"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/types.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d31b2bb837d56c3bd2e7341266f28b804728e022",
+      "size": 11379,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/d31b2bb837d56c3bd2e7341266f28b804728e022"
+    },
+    {
+      "path": "pose_estimation/src/pose_estimation/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b648aa0b428d231d6269ccd20eb194dd8606d83e",
+      "size": 1334,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/b648aa0b428d231d6269ccd20eb194dd8606d83e"
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b13e0f4ad4dc0dbbe9be9f3daa2a09f0fa6c965",
+      "size": 532,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/4b13e0f4ad4dc0dbbe9be9f3daa2a09f0fa6c965"
+    },
+    {
+      "path": "setup_environment.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "997daba1757cbb804f1242af7ef11847a0490fd3",
+      "size": 1321,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/997daba1757cbb804f1242af7ef11847a0490fd3"
+    },
+    {
+      "path": "setup_openpose.ps1",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c03238f84a9f3fb36807456bc010756195f575c5",
+      "size": 3006,
+      "url": "https://api.github.com/repos/RudraMenon/squat_grader/git/blobs/c03238f84a9f3fb36807456bc010756195f575c5"
+    }
+  ],
+  "truncated": false,
+  "repo": "RudraMenon/squat_grader"
+}

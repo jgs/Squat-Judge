@@ -1,0 +1,150 @@
+{
+  "sha": "e16f1daaf7897cd581f0c399da58200db6b990fe",
+  "url": "https://api.github.com/repos/XJie97/squatvision/git/trees/e16f1daaf7897cd581f0c399da58200db6b990fe",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4056041b90f86dfe894810ce35c0587771eecdc5",
+      "size": 252,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/4056041b90f86dfe894810ce35c0587771eecdc5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa9f1b5f01838cebbdb0f1e4f7d0282f48ac4954",
+      "size": 1399,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/fa9f1b5f01838cebbdb0f1e4f7d0282f48ac4954"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1a0ff3054567c368115b1d4fa3f3ff21756ba17",
+      "size": 1081,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/b1a0ff3054567c368115b1d4fa3f3ff21756ba17"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "115fecc2b7148742a308bb3348a26cc91503ad9d",
+      "size": 15299,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/115fecc2b7148742a308bb3348a26cc91503ad9d"
+    },
+    {
+      "path": "app.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d38af91cb66101bf5a218f1459887f95569d8231",
+      "size": 13932,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/d38af91cb66101bf5a218f1459887f95569d8231"
+    },
+    {
+      "path": "calibrate_depth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca73999d2deb580b46b6b00fd53a533f5bc40d3a",
+      "size": 7108,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/ca73999d2deb580b46b6b00fd53a533f5bc40d3a"
+    },
+    {
+      "path": "download_model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b11edbd47fd7a128e5963827b1cdece3cac8d97",
+      "size": 991,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/4b11edbd47fd7a128e5963827b1cdece3cac8d97"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67da6d86564b71915f4be0fe3624383e2717677b",
+      "size": 125,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/67da6d86564b71915f4be0fe3624383e2717677b"
+    },
+    {
+      "path": "squatvision",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f6bbb8ffd36caecb8a232779407787f7c592777f",
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/trees/f6bbb8ffd36caecb8a232779407787f7c592777f"
+    },
+    {
+      "path": "squatvision/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28d5a7cce62e57929b783a991971915127e69bec",
+      "size": 69,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/28d5a7cce62e57929b783a991971915127e69bec"
+    },
+    {
+      "path": "squatvision/analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65208182763adb27619c38a901caf16ff5df93f2",
+      "size": 14901,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/65208182763adb27619c38a901caf16ff5df93f2"
+    },
+    {
+      "path": "squatvision/depth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3ae0463bc2fd15c59b05d2877d65b671837115a",
+      "size": 6575,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/e3ae0463bc2fd15c59b05d2877d65b671837115a"
+    },
+    {
+      "path": "squatvision/geometry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c5196d24c9c517d884ceba6cf52cf7e18cadd4f",
+      "size": 1918,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/9c5196d24c9c517d884ceba6cf52cf7e18cadd4f"
+    },
+    {
+      "path": "squatvision/render.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11a63490562235ad31df5debbd21066bcc9b1ba9",
+      "size": 8491,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/11a63490562235ad31df5debbd21066bcc9b1ba9"
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "159ae7e94ddad919cbd7e300b4465e916d19807a",
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/trees/159ae7e94ddad919cbd7e300b4465e916d19807a"
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6c5f0b2400da6220c2cb7733e648b009cd86895",
+      "size": 6272,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/f6c5f0b2400da6220c2cb7733e648b009cd86895"
+    },
+    {
+      "path": "tests/test_app.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b903afccbc683eeb91df2597a6a6149477fb61a",
+      "size": 5378,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/0b903afccbc683eeb91df2597a6a6149477fb61a"
+    },
+    {
+      "path": "tests/test_depth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1d981496ba29e5d19a482d8bc93d11ad2b59113",
+      "size": 3888,
+      "url": "https://api.github.com/repos/XJie97/squatvision/git/blobs/c1d981496ba29e5d19a482d8bc93d11ad2b59113"
+    }
+  ],
+  "truncated": false,
+  "repo": "XJie97/squatvision"
+}

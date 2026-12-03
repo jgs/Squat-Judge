@@ -1,0 +1,64 @@
+{
+  "sha": "6c6f632ef2d4da332a383bf9a3020e840df4e1e1",
+  "url": "https://api.github.com/repos/Lillebaek/SquatDepthDetection/git/trees/6c6f632ef2d4da332a383bf9a3020e840df4e1e1",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be05dc0efeaa0783322d9d9f727713b060678b73",
+      "size": 6270,
+      "url": "https://api.github.com/repos/Lillebaek/SquatDepthDetection/git/blobs/be05dc0efeaa0783322d9d9f727713b060678b73"
+    },
+    {
+      "path": "EvaluatePictures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "833689d537799d0e921e7fbde5808569e4f595c3",
+      "size": 1269,
+      "url": "https://api.github.com/repos/Lillebaek/SquatDepthDetection/git/blobs/833689d537799d0e921e7fbde5808569e4f595c3"
+    },
+    {
+      "path": "LabelDataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1173a4c500ccb8df79a2a08db8d993a667eea3a5",
+      "size": 1275,
+      "url": "https://api.github.com/repos/Lillebaek/SquatDepthDetection/git/blobs/1173a4c500ccb8df79a2a08db8d993a667eea3a5"
+    },
+    {
+      "path": "PostProcessPictures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bd835cd165579d0af07dfda02347ac0089315b5",
+      "size": 823,
+      "url": "https://api.github.com/repos/Lillebaek/SquatDepthDetection/git/blobs/3bd835cd165579d0af07dfda02347ac0089315b5"
+    },
+    {
+      "path": "PreProcessPictures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cd3a7cff53e7738b7d19a420e27360a4d4bf730",
+      "size": 2203,
+      "url": "https://api.github.com/repos/Lillebaek/SquatDepthDetection/git/blobs/7cd3a7cff53e7738b7d19a420e27360a4d4bf730"
+    },
+    {
+      "path": "TestOnVideo.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f870eef6bec5d94bc6135fe0ec752d5dcb74ca93",
+      "size": 5854,
+      "url": "https://api.github.com/repos/Lillebaek/SquatDepthDetection/git/blobs/f870eef6bec5d94bc6135fe0ec752d5dcb74ca93"
+    },
+    {
+      "path": "Train.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32f393f0ee4d27690e1be9f2a04f1dd11eacd621",
+      "size": 3435,
+      "url": "https://api.github.com/repos/Lillebaek/SquatDepthDetection/git/blobs/32f393f0ee4d27690e1be9f2a04f1dd11eacd621"
+    }
+  ],
+  "truncated": false,
+  "repo": "Lillebaek/SquatDepthDetection"
+}

@@ -1,0 +1,19 @@
+{
+  "frozen_before_training": "2026-11-08",
+  "task": "REHAB26 standard versus explicitly shallow at observed bottom, not IPF certification",
+  "train_people": ["Honza", "Mima", "Petra"],
+  "validation_people": ["Terka"],
+  "test_people": ["Vasil"],
+  "pedro": "external diagnostic only; already seen development sources, never train or select thresholds on these labels",
+  "detector": "YOLOv8n Pose, local frozen weights, JPEG75 maximum side640 at10Hz",
+  "features": "median five actual bottom frames, pixel geometry shoulder hip knee, side chosen by visibility without labels",
+  "training": "balanced logistic regression with standardization fit on training only",
+  "C_grid": [0.01, 0.1, 1, 10],
+  "lower_grid": [0.2, 0.3, 0.4],
+  "upper_grid": [0.6, 0.7, 0.8, 0.9],
+  "validation_min_binary_coverage": 0.75,
+  "validation_min_binary_coverage_each_class": 0.5,
+  "selection": "eligible validation candidates minimize false acceptance rate, then maximize balanced(correct minus 0.5*false_rejection minus 0.2*abstention), then coverage, then smaller C",
+  "activation": "do not replace production automatically; evaluate coverage, false acceptances and false rejections against actual baseline on identical test intervals; no independent IPF claim",
+  "counter": "full source sequences separately from cropped repetition depth labels; manual observed count reported as one reviewer, no invented labels"
+}

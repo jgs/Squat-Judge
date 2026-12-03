@@ -1,0 +1,2034 @@
+{
+  "sha": "f6870b4c9d0098bcf1c62e84cf96a974f7ad17ef",
+  "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/f6870b4c9d0098bcf1c62e84cf96a974f7ad17ef",
+  "tree": [
+    {
+      "path": "P01",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a39b8229d2fe364c771924bbcd8299628188dcd1",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/a39b8229d2fe364c771924bbcd8299628188dcd1"
+    },
+    {
+      "path": "P01/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1944cbb1b8e5061f849fcf7e776a9d1305c37a27",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/1944cbb1b8e5061f849fcf7e776a9d1305c37a27"
+    },
+    {
+      "path": "P01/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b0a76b1cd77d1576db192d7ba1b80f8e733ae149",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/b0a76b1cd77d1576db192d7ba1b80f8e733ae149"
+    },
+    {
+      "path": "P01/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2411fe79b69d0eff3c2dd5ce448e114a4c8c2da5",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/2411fe79b69d0eff3c2dd5ce448e114a4c8c2da5"
+    },
+    {
+      "path": "P01/01_general/full/bpm/Polar_Sense_B50BF92D_20230801_003441_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "755e3fcbaadaaacd610899259f2b4738fabc3c33",
+      "size": 3214,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/755e3fcbaadaaacd610899259f2b4738fabc3c33"
+    },
+    {
+      "path": "P01/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e64f169c8379cc93f4417d179e3d53be47c7ad40",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/e64f169c8379cc93f4417d179e3d53be47c7ad40"
+    },
+    {
+      "path": "P01/01_general/full/emg/left_1 230731-1036.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a2a7c6f929b7cc5eb7e7514d502ab0e4452350d",
+      "size": 31010,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/2a2a7c6f929b7cc5eb7e7514d502ab0e4452350d"
+    },
+    {
+      "path": "P01/01_general/full/emg/right_2 230731-1036.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "128b7328b52e303bf73f7d53cdbbe2962ebd40d3",
+      "size": 30911,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/128b7328b52e303bf73f7d53cdbbe2962ebd40d3"
+    },
+    {
+      "path": "P01/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a79005616e94a5707b596c37f9bf6a6d66353905",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/a79005616e94a5707b596c37f9bf6a6d66353905"
+    },
+    {
+      "path": "P01/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bcfecc6cdc4918542fe88d87c78df85867c5255e",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/bcfecc6cdc4918542fe88d87c78df85867c5255e"
+    },
+    {
+      "path": "P01/01_general/half/bpm/Polar_Sense_B50BF92D_20230801_002103_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d3adc133f39b3f77945eacd6fe4efda93ae3be5",
+      "size": 8887,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/3d3adc133f39b3f77945eacd6fe4efda93ae3be5"
+    },
+    {
+      "path": "P01/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ead92df0254211f20d152208fbd1865a415270ed",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/ead92df0254211f20d152208fbd1865a415270ed"
+    },
+    {
+      "path": "P01/01_general/half/emg/left_1 230731-1029.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "208e3f1c2425e5c227487869780503654ed4931f",
+      "size": 27512,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/208e3f1c2425e5c227487869780503654ed4931f"
+    },
+    {
+      "path": "P01/01_general/half/emg/right_2 230731-1029.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec0effd95468868f7dcf5685a1a207cdf0842c96",
+      "size": 27417,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/ec0effd95468868f7dcf5685a1a207cdf0842c96"
+    },
+    {
+      "path": "P01/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f90183b5bd1b0fc84abcc9d88095b5800aac625b",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/f90183b5bd1b0fc84abcc9d88095b5800aac625b"
+    },
+    {
+      "path": "P01/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "be716543596aa1a53ece625071d7562e82e79b59",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/be716543596aa1a53ece625071d7562e82e79b59"
+    },
+    {
+      "path": "P01/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "59d4484854e0405b81dda9d6cf7f2f1318d664b7",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/59d4484854e0405b81dda9d6cf7f2f1318d664b7"
+    },
+    {
+      "path": "P01/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230801_005425_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ca7bbabd8056861f7b826eb686afc5a4c0b1f96",
+      "size": 3132,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/9ca7bbabd8056861f7b826eb686afc5a4c0b1f96"
+    },
+    {
+      "path": "P01/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "46c5a53b57da5e844769f6201cde576a4b9a216c",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/46c5a53b57da5e844769f6201cde576a4b9a216c"
+    },
+    {
+      "path": "P01/02_bsp/full/emg/left_1 230731-1056.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47fb02ca96fb523c579763cc5807119f6f4e4200",
+      "size": 30932,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/47fb02ca96fb523c579763cc5807119f6f4e4200"
+    },
+    {
+      "path": "P01/02_bsp/full/emg/right_2 230731-1056.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac21d98bd324048410d1b98d759e11173514272e",
+      "size": 30875,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/ac21d98bd324048410d1b98d759e11173514272e"
+    },
+    {
+      "path": "P01/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8dd4a869b8d4bb607bff9d95f7b107cefbea6590",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/8dd4a869b8d4bb607bff9d95f7b107cefbea6590"
+    },
+    {
+      "path": "P01/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d74988a1c8a10fa4c38d08a545f26c81e138c0d6",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/d74988a1c8a10fa4c38d08a545f26c81e138c0d6"
+    },
+    {
+      "path": "P01/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230801_004616_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2013c7123d0503efeb947c7eda9130fafb5493e9",
+      "size": 3567,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/2013c7123d0503efeb947c7eda9130fafb5493e9"
+    },
+    {
+      "path": "P01/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "24c901c27177b1920006854c85a6585535300b2f",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/24c901c27177b1920006854c85a6585535300b2f"
+    },
+    {
+      "path": "P01/02_bsp/half/emg/left_1 230731-1048.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f5ea6d8c260cc3442b8b65a3c6eea7683fa34f3",
+      "size": 33567,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/1f5ea6d8c260cc3442b8b65a3c6eea7683fa34f3"
+    },
+    {
+      "path": "P01/02_bsp/half/emg/right_2 230731-1048.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fa09a0c469b48c18bbf5688f36f6ba0e8771786",
+      "size": 33466,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/8fa09a0c469b48c18bbf5688f36f6ba0e8771786"
+    },
+    {
+      "path": "P02",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e376024492729d353707572f783d6be5b172b55f",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/e376024492729d353707572f783d6be5b172b55f"
+    },
+    {
+      "path": "P02/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ec0d3f439e36a73855762a07555549b02b2e72ec",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/ec0d3f439e36a73855762a07555549b02b2e72ec"
+    },
+    {
+      "path": "P02/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "257d4d3dc0270b52d5e3d50b2256e4c90194e737",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/257d4d3dc0270b52d5e3d50b2256e4c90194e737"
+    },
+    {
+      "path": "P02/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0066073b235b3cb28b2211d56471fbf62fb3aaf1",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/0066073b235b3cb28b2211d56471fbf62fb3aaf1"
+    },
+    {
+      "path": "P02/01_general/full/bpm/Polar_Sense_B50BF92D_20230427_104015_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5360b6af7c66010417671caad03c35df71bbde11",
+      "size": 2437,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/5360b6af7c66010417671caad03c35df71bbde11"
+    },
+    {
+      "path": "P02/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c3301cb5230f3d89add158b451371ec86128ab35",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/c3301cb5230f3d89add158b451371ec86128ab35"
+    },
+    {
+      "path": "P02/01_general/full/emg/left_1 230426-2041.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c8740012b754e2a1418f48573f4ca8fd0bd9638",
+      "size": 24325,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/1c8740012b754e2a1418f48573f4ca8fd0bd9638"
+    },
+    {
+      "path": "P02/01_general/full/emg/right_2 230426-2041.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a553d2aad994a3bea86d4c35acc1d8742f9dccf",
+      "size": 24638,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/2a553d2aad994a3bea86d4c35acc1d8742f9dccf"
+    },
+    {
+      "path": "P02/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cd962f89540f95c6fa4560877ba494eca3d7c994",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/cd962f89540f95c6fa4560877ba494eca3d7c994"
+    },
+    {
+      "path": "P02/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "42e1fa020c7a9295033e2e16ec113152325240eb",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/42e1fa020c7a9295033e2e16ec113152325240eb"
+    },
+    {
+      "path": "P02/01_general/half/bpm/Polar_Sense_B50BF92D_20230427_103356_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0c769c3e6dc610199894fbb3b434275657b1133",
+      "size": 2353,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/d0c769c3e6dc610199894fbb3b434275657b1133"
+    },
+    {
+      "path": "P02/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "720203d6db96a34e9900e2d8f260b318e19e7d94",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/720203d6db96a34e9900e2d8f260b318e19e7d94"
+    },
+    {
+      "path": "P02/01_general/half/emg/left_1 230426-2035.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cea25f1934c2d2af5b2794aba3f465fa34a37df",
+      "size": 24308,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/4cea25f1934c2d2af5b2794aba3f465fa34a37df"
+    },
+    {
+      "path": "P02/01_general/half/emg/right_2 230426-2035.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd9d1588f625fe0e5f6804b8731b95297c207b9b",
+      "size": 24438,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/fd9d1588f625fe0e5f6804b8731b95297c207b9b"
+    },
+    {
+      "path": "P02/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cff045c19ab40a15942defee99512b9932fd7dbc",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/cff045c19ab40a15942defee99512b9932fd7dbc"
+    },
+    {
+      "path": "P02/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "626214af079b38db1d748606b5c19acfd2788247",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/626214af079b38db1d748606b5c19acfd2788247"
+    },
+    {
+      "path": "P02/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8167bfb8cec9b3285c6f97f05cb4cb67220e0225",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/8167bfb8cec9b3285c6f97f05cb4cb67220e0225"
+    },
+    {
+      "path": "P02/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230427_105539_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d226d276cf3efaaf5a1aaf2a637c7048956d45db",
+      "size": 2711,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/d226d276cf3efaaf5a1aaf2a637c7048956d45db"
+    },
+    {
+      "path": "P02/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d0641a2e8b6508a5f1018d007b754520bcf89241",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/d0641a2e8b6508a5f1018d007b754520bcf89241"
+    },
+    {
+      "path": "P02/02_bsp/full/emg/left_1 230426-2057.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f673d4ce76d7d10b14a1a1e8a51b09a2c3c2e1cb",
+      "size": 27786,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/f673d4ce76d7d10b14a1a1e8a51b09a2c3c2e1cb"
+    },
+    {
+      "path": "P02/02_bsp/full/emg/right_2 230426-2057.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32263e86a0853b93f506d6ea6ca305aa1f487458",
+      "size": 27701,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/32263e86a0853b93f506d6ea6ca305aa1f487458"
+    },
+    {
+      "path": "P02/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0ac9c65d7081a23f899c4a72146a4aed625c5c7a",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/0ac9c65d7081a23f899c4a72146a4aed625c5c7a"
+    },
+    {
+      "path": "P02/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "45c2d5f0446f2fee4da826b4a071b880edd70801",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/45c2d5f0446f2fee4da826b4a071b880edd70801"
+    },
+    {
+      "path": "P02/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230427_104948_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92aa7a111f1c9b63fdc1d9c10f1198989ede1038",
+      "size": 2353,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/92aa7a111f1c9b63fdc1d9c10f1198989ede1038"
+    },
+    {
+      "path": "P02/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7db05979dac87083a9e312ca8ef7e0205698ad65",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/7db05979dac87083a9e312ca8ef7e0205698ad65"
+    },
+    {
+      "path": "P02/02_bsp/half/emg/left_1 230426-2051.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70cae7f23de3f05630314a3d8a05242f682b03b6",
+      "size": 24451,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/70cae7f23de3f05630314a3d8a05242f682b03b6"
+    },
+    {
+      "path": "P02/02_bsp/half/emg/right_2 230426-2051.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ff39d4a1fb9d468717a29e56c416767cc2fd386",
+      "size": 24278,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/1ff39d4a1fb9d468717a29e56c416767cc2fd386"
+    },
+    {
+      "path": "P03",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1bcaec0ff8a252758206f3f6d35af2c1da7c1f3c",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/1bcaec0ff8a252758206f3f6d35af2c1da7c1f3c"
+    },
+    {
+      "path": "P03/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "69418f6a3e8106f3a2452e70ee5eac1b02144199",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/69418f6a3e8106f3a2452e70ee5eac1b02144199"
+    },
+    {
+      "path": "P03/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "807fd71c524dc7ff142cc62bb449aeda5b93e358",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/807fd71c524dc7ff142cc62bb449aeda5b93e358"
+    },
+    {
+      "path": "P03/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5c4a1024181d4e8bb7f1bd527b77aa814f537a25",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/5c4a1024181d4e8bb7f1bd527b77aa814f537a25"
+    },
+    {
+      "path": "P03/01_general/full/bpm/Polar_Sense_B50BF92D_20230427_190250_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b299e968db57389d6832f86e6856997e9f2cf352",
+      "size": 2348,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/b299e968db57389d6832f86e6856997e9f2cf352"
+    },
+    {
+      "path": "P03/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c09a0c87e9f76e9a9572faf16019797a8fd85123",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/c09a0c87e9f76e9a9572faf16019797a8fd85123"
+    },
+    {
+      "path": "P03/01_general/full/emg/left_1 230427-0504.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a0da730edb5d7664d0a1f3ac0d59d5bc4220f0e",
+      "size": 23130,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/4a0da730edb5d7664d0a1f3ac0d59d5bc4220f0e"
+    },
+    {
+      "path": "P03/01_general/full/emg/right_2 230427-0504.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fd5fb889177102514836e5fc96fd0121e96d118",
+      "size": 23169,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/4fd5fb889177102514836e5fc96fd0121e96d118"
+    },
+    {
+      "path": "P03/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "52683fe3e5087826cfc3f32b9213c0891dba0b01",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/52683fe3e5087826cfc3f32b9213c0891dba0b01"
+    },
+    {
+      "path": "P03/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1413fe9871f7cea492d6bd257db9774c896286b9",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/1413fe9871f7cea492d6bd257db9774c896286b9"
+    },
+    {
+      "path": "P03/01_general/half/bpm/Polar_Sense_B50BF92D_20230427_185559_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afb2b505dc6ed7c672b8004263671fb1457c311f",
+      "size": 2426,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/afb2b505dc6ed7c672b8004263671fb1457c311f"
+    },
+    {
+      "path": "P03/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f92d91ec395ae3a8158a2e9b5e743a57525319e2",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/f92d91ec395ae3a8158a2e9b5e743a57525319e2"
+    },
+    {
+      "path": "P03/01_general/half/emg/left_1 230427-0457.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0487ac2b561858c7d3db1b336089a0250d8af035",
+      "size": 23297,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/0487ac2b561858c7d3db1b336089a0250d8af035"
+    },
+    {
+      "path": "P03/01_general/half/emg/right_2 230427-0457.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76d15deef4605f1d0774356f7786a88594022a7f",
+      "size": 23495,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/76d15deef4605f1d0774356f7786a88594022a7f"
+    },
+    {
+      "path": "P03/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c206fcf27e331c6652b8a1df7be778058c3ed991",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/c206fcf27e331c6652b8a1df7be778058c3ed991"
+    },
+    {
+      "path": "P03/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6c3919c7c30cbb186e16cc4deee3937425d4742d",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/6c3919c7c30cbb186e16cc4deee3937425d4742d"
+    },
+    {
+      "path": "P03/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0922d270ec9b293e503a714946df81a5b5b05dc5",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/0922d270ec9b293e503a714946df81a5b5b05dc5"
+    },
+    {
+      "path": "P03/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230427_193128_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8009a9e26492864878be8b99073859fd0e7a6ccc",
+      "size": 4292,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/8009a9e26492864878be8b99073859fd0e7a6ccc"
+    },
+    {
+      "path": "P03/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "69d7c8db750573ef3fa0dc639f8cad5df7b19201",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/69d7c8db750573ef3fa0dc639f8cad5df7b19201"
+    },
+    {
+      "path": "P03/02_bsp/full/emg/left_1 230427-0533.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "054fdbf4318d3cac0b0513ce73e977d0700ad761",
+      "size": 41172,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/054fdbf4318d3cac0b0513ce73e977d0700ad761"
+    },
+    {
+      "path": "P03/02_bsp/full/emg/right_2 230427-0533.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb12debdcde83742dad867c1300975a14f0e7929",
+      "size": 41250,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/cb12debdcde83742dad867c1300975a14f0e7929"
+    },
+    {
+      "path": "P03/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc2083155ad4b24a21fb2520b9849d0ba27f35ea",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/bc2083155ad4b24a21fb2520b9849d0ba27f35ea"
+    },
+    {
+      "path": "P03/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dea6f07745355d57e3111726d63e83025e50e76e",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/dea6f07745355d57e3111726d63e83025e50e76e"
+    },
+    {
+      "path": "P03/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230427_191653_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63e524c1de747fe5c7c7647aef2e969501030c03",
+      "size": 3567,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/63e524c1de747fe5c7c7647aef2e969501030c03"
+    },
+    {
+      "path": "P03/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7fe240c76311779107d2d1f29e45fcf9ab2eebd2",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/7fe240c76311779107d2d1f29e45fcf9ab2eebd2"
+    },
+    {
+      "path": "P03/02_bsp/half/emg/left_1 230427-0518.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb11e4b335faffa80add6b9b1d1093f72ce934d8",
+      "size": 33090,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/eb11e4b335faffa80add6b9b1d1093f72ce934d8"
+    },
+    {
+      "path": "P03/02_bsp/half/emg/right_2 230427-0518.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc50382c3b7ab199af907d9d1ca6263d3993e7fd",
+      "size": 33132,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/cc50382c3b7ab199af907d9d1ca6263d3993e7fd"
+    },
+    {
+      "path": "P04",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f8e8e9c0b341c1f7dbf202f1404ea8eeb209ecee",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/f8e8e9c0b341c1f7dbf202f1404ea8eeb209ecee"
+    },
+    {
+      "path": "P04/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3942ba433da1c9dca57f9be9cf9e42ed45a7952c",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/3942ba433da1c9dca57f9be9cf9e42ed45a7952c"
+    },
+    {
+      "path": "P04/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "92fa17ccf627ce52f7d62a3a0b063d73ed5a3130",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/92fa17ccf627ce52f7d62a3a0b063d73ed5a3130"
+    },
+    {
+      "path": "P04/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a39b4e26dccff4ad185833cd17343c3b78e87f65",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/a39b4e26dccff4ad185833cd17343c3b78e87f65"
+    },
+    {
+      "path": "P04/01_general/full/bpm/Polar_Sense_B50BF92D_20230428_131440_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7f582a664297a9d3eaf3cbde8fc76c8fed25cc3",
+      "size": 3828,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/c7f582a664297a9d3eaf3cbde8fc76c8fed25cc3"
+    },
+    {
+      "path": "P04/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "37755c2985b3428f8377b0ace235b13aa731e088",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/37755c2985b3428f8377b0ace235b13aa731e088"
+    },
+    {
+      "path": "P04/01_general/full/emg/left_1 230427-2316.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db981649509c39c0c345e55806da16ef8072cec7",
+      "size": 36690,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/db981649509c39c0c345e55806da16ef8072cec7"
+    },
+    {
+      "path": "P04/01_general/full/emg/right_2 230427-2316.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88ae246398b962354909aa91e25093e825a00212",
+      "size": 36485,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/88ae246398b962354909aa91e25093e825a00212"
+    },
+    {
+      "path": "P04/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "33930a7f0c75c23d6992433d59ae397af9870d8d",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/33930a7f0c75c23d6992433d59ae397af9870d8d"
+    },
+    {
+      "path": "P04/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "86382dea3d6aa6baeb577a70d1380fa9234b191e",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/86382dea3d6aa6baeb577a70d1380fa9234b191e"
+    },
+    {
+      "path": "P04/01_general/half/bpm/Polar_Sense_B50BF92D_20230428_130621_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06bc10583b55497362108c7efa2d9243298c8a48",
+      "size": 4060,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/06bc10583b55497362108c7efa2d9243298c8a48"
+    },
+    {
+      "path": "P04/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7cb653064e5a730c0f862c97d52ac5bfccd3c6a3",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/7cb653064e5a730c0f862c97d52ac5bfccd3c6a3"
+    },
+    {
+      "path": "P04/01_general/half/emg/left_1 230427-2308.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "395869411cf7760862cefa22c41591b38d874d71",
+      "size": 38892,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/395869411cf7760862cefa22c41591b38d874d71"
+    },
+    {
+      "path": "P04/01_general/half/emg/right_2 230427-2308.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed41ebaeff5de9e69e63170d14581829108b5192",
+      "size": 38537,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/ed41ebaeff5de9e69e63170d14581829108b5192"
+    },
+    {
+      "path": "P04/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7320c0eacc86ebd83e453ca47961c8c3c2f950b2",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/7320c0eacc86ebd83e453ca47961c8c3c2f950b2"
+    },
+    {
+      "path": "P04/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fccf9b48891af512e06458109d7e2863701df941",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/fccf9b48891af512e06458109d7e2863701df941"
+    },
+    {
+      "path": "P04/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "61b0a20c62af43ef70f0aedd75e2246a147066ef",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/61b0a20c62af43ef70f0aedd75e2246a147066ef"
+    },
+    {
+      "path": "P04/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230428_133345_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cda73b6a74b21624ffc843c34cff441f82025830",
+      "size": 3480,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/cda73b6a74b21624ffc843c34cff441f82025830"
+    },
+    {
+      "path": "P04/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "15f550f8bbdc2906d7b8a935f2de285682b3a68b",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/15f550f8bbdc2906d7b8a935f2de285682b3a68b"
+    },
+    {
+      "path": "P04/02_bsp/full/emg/left_1 230427-2335.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0e32b33776dd050a0e2fbdfcc71a3be9084b391",
+      "size": 34427,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/b0e32b33776dd050a0e2fbdfcc71a3be9084b391"
+    },
+    {
+      "path": "P04/02_bsp/full/emg/right_2 230427-2335.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54a6a3e16a2853637736c0d74323996cfae8e178",
+      "size": 34346,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/54a6a3e16a2853637736c0d74323996cfae8e178"
+    },
+    {
+      "path": "P04/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3e3f3699d99945fdd3b0f8cbab73b92ceb73d9d5",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/3e3f3699d99945fdd3b0f8cbab73b92ceb73d9d5"
+    },
+    {
+      "path": "P04/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b5a0911ce81cd5a2bce6e5b3c65a755d682a8767",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/b5a0911ce81cd5a2bce6e5b3c65a755d682a8767"
+    },
+    {
+      "path": "P04/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230428_132538_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50c65c3dcbb78c80112371ed0c3cdb058fec1820",
+      "size": 3509,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/50c65c3dcbb78c80112371ed0c3cdb058fec1820"
+    },
+    {
+      "path": "P04/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "00635d08056605fe10de6a7a53a9a8ed1612db3d",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/00635d08056605fe10de6a7a53a9a8ed1612db3d"
+    },
+    {
+      "path": "P04/02_bsp/half/emg/left_1 230427-2327.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "146ed24c952b0eabcd08150a09370d7502ddf045",
+      "size": 34799,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/146ed24c952b0eabcd08150a09370d7502ddf045"
+    },
+    {
+      "path": "P04/02_bsp/half/emg/right_2 230427-2327.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4353ab7189cdd24d495a043506aa8ebc66bdfb8",
+      "size": 34740,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/a4353ab7189cdd24d495a043506aa8ebc66bdfb8"
+    },
+    {
+      "path": "P05",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5602781d2dc7e262904d134092b3d0d20f66d96a",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/5602781d2dc7e262904d134092b3d0d20f66d96a"
+    },
+    {
+      "path": "P05/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "479b2ca3c03504a60231f27fe153cac274ee3af6",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/479b2ca3c03504a60231f27fe153cac274ee3af6"
+    },
+    {
+      "path": "P05/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "046b18f12e60ee070cc985b493a5f3029058e8ff",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/046b18f12e60ee070cc985b493a5f3029058e8ff"
+    },
+    {
+      "path": "P05/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "efbfb87b267ba451d05fa7e3a6ef71f2fa1383a9",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/efbfb87b267ba451d05fa7e3a6ef71f2fa1383a9"
+    },
+    {
+      "path": "P05/01_general/full/bpm/Polar_Sense_B50BF92D_20230428_140832_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b2d60280a37befb9db985048310fd8e079cb7d1",
+      "size": 2900,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/3b2d60280a37befb9db985048310fd8e079cb7d1"
+    },
+    {
+      "path": "P05/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fad3c4dd510859009cf9bed3967bf6fe2f423d53",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/fad3c4dd510859009cf9bed3967bf6fe2f423d53"
+    },
+    {
+      "path": "P05/01_general/full/emg/left_1 230428-0010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e65e2b461c1b264cd76532f3cdf6ef2a52d869e7",
+      "size": 28091,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/e65e2b461c1b264cd76532f3cdf6ef2a52d869e7"
+    },
+    {
+      "path": "P05/01_general/full/emg/right_2 230428-0010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d03a7bb541f303094ab803bf723a915426036c2",
+      "size": 28059,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/9d03a7bb541f303094ab803bf723a915426036c2"
+    },
+    {
+      "path": "P05/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9af08dfafdcb2fa19b214269da74ae47ad6dc7b3",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/9af08dfafdcb2fa19b214269da74ae47ad6dc7b3"
+    },
+    {
+      "path": "P05/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "58089c581af043e5580144db0037a94f9a446b87",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/58089c581af043e5580144db0037a94f9a446b87"
+    },
+    {
+      "path": "P05/01_general/half/bpm/Polar_Sense_B50BF92D_20230428_140140_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e215ad627010ba82697d537e92fe2aaa90d5d36e",
+      "size": 2639,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/e215ad627010ba82697d537e92fe2aaa90d5d36e"
+    },
+    {
+      "path": "P05/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e035e0bbdc22c383553fdea92142302a4eb511ee",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/e035e0bbdc22c383553fdea92142302a4eb511ee"
+    },
+    {
+      "path": "P05/01_general/half/emg/left_1 230428-0003.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2176cf2dd49c565f8b6c3781d5bb6722da76ba47",
+      "size": 25562,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/2176cf2dd49c565f8b6c3781d5bb6722da76ba47"
+    },
+    {
+      "path": "P05/01_general/half/emg/right_2 230428-0003.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ece6b8689a93e03c307e4e5ea49ad0ce1c2b9935",
+      "size": 25476,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/ece6b8689a93e03c307e4e5ea49ad0ce1c2b9935"
+    },
+    {
+      "path": "P05/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "25551a6beaf5b2ca7c4eb9cf7691c796cb250e00",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/25551a6beaf5b2ca7c4eb9cf7691c796cb250e00"
+    },
+    {
+      "path": "P05/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6743f64d2a4f02cac6982af25bd27416d0927769",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/6743f64d2a4f02cac6982af25bd27416d0927769"
+    },
+    {
+      "path": "P05/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d515485f91bc14c6d64905d1a0f0319b97333290",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/d515485f91bc14c6d64905d1a0f0319b97333290"
+    },
+    {
+      "path": "P05/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230428_142600_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75ce60fbc518a20a47fbca0f08dcaab39c73e1dc",
+      "size": 3567,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/75ce60fbc518a20a47fbca0f08dcaab39c73e1dc"
+    },
+    {
+      "path": "P05/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "839c5f176e27b4165c6db6125cf185cffd9bb074",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/839c5f176e27b4165c6db6125cf185cffd9bb074"
+    },
+    {
+      "path": "P05/02_bsp/full/emg/left_1 230428-0028.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "150b0fa6921ade112a96ace4ce5dbb4143361361",
+      "size": 34117,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/150b0fa6921ade112a96ace4ce5dbb4143361361"
+    },
+    {
+      "path": "P05/02_bsp/full/emg/right_2 230428-0028.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5151f32b190fca225e8cfb1f80336356bcb50ecb",
+      "size": 34116,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/5151f32b190fca225e8cfb1f80336356bcb50ecb"
+    },
+    {
+      "path": "P05/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e19e193c43072a973b27e453a63d903907d6942",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/7e19e193c43072a973b27e453a63d903907d6942"
+    },
+    {
+      "path": "P05/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ed9826f782f358e0d895868f2544dacbf0e33994",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/ed9826f782f358e0d895868f2544dacbf0e33994"
+    },
+    {
+      "path": "P05/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230428_141841_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5fcbde2006508075e3901912b6edbc9531e3aed",
+      "size": 2639,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/c5fcbde2006508075e3901912b6edbc9531e3aed"
+    },
+    {
+      "path": "P05/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "643a6b33546e67c47fccf8422c274f1b7db4b2a2",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/643a6b33546e67c47fccf8422c274f1b7db4b2a2"
+    },
+    {
+      "path": "P05/02_bsp/half/emg/left_1 230428-0020.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4f6149b354abcf8e21d64579a1a6df981fb609e",
+      "size": 25486,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/d4f6149b354abcf8e21d64579a1a6df981fb609e"
+    },
+    {
+      "path": "P05/02_bsp/half/emg/right_2 230428-0020.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb2af039b0db015d75f2a2fd6f823df68fe2b5c5",
+      "size": 25523,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/cb2af039b0db015d75f2a2fd6f823df68fe2b5c5"
+    },
+    {
+      "path": "P06",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bee28c08a946846cf26e58fa63ea4304faec46f8",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/bee28c08a946846cf26e58fa63ea4304faec46f8"
+    },
+    {
+      "path": "P06/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2b0af9c5e38b6d1b097b73868e6825fbbb18dc9b",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/2b0af9c5e38b6d1b097b73868e6825fbbb18dc9b"
+    },
+    {
+      "path": "P06/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "47f87eaf1affff68ad5a641c91e911a2d9b9ad2e",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/47f87eaf1affff68ad5a641c91e911a2d9b9ad2e"
+    },
+    {
+      "path": "P06/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c0ceae5ad019ca48247f8508d61565ce50182607",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/c0ceae5ad019ca48247f8508d61565ce50182607"
+    },
+    {
+      "path": "P06/01_general/full/bpm/Polar_Sense_B50BF92D_20230428_144814_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a28cdacee447b0c91d44e41821ef3b89674aee2",
+      "size": 2521,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/9a28cdacee447b0c91d44e41821ef3b89674aee2"
+    },
+    {
+      "path": "P06/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "91d92c484451ef7653f03f4ab4029b1f4b07aec7",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/91d92c484451ef7653f03f4ab4029b1f4b07aec7"
+    },
+    {
+      "path": "P06/01_general/full/emg/left_1 230428-0049.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bc8c26093a882acc57ec65d3257a15950007e10",
+      "size": 25099,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/5bc8c26093a882acc57ec65d3257a15950007e10"
+    },
+    {
+      "path": "P06/01_general/full/emg/right_2 230428-0049.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18ce31d0b718d95034feec53128f755dde1f006a",
+      "size": 25183,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/18ce31d0b718d95034feec53128f755dde1f006a"
+    },
+    {
+      "path": "P06/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8129622387ab3d4b07e2b42fa36ebe2bba5a50a4",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/8129622387ab3d4b07e2b42fa36ebe2bba5a50a4"
+    },
+    {
+      "path": "P06/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9f4ef2d84cebcb2bfabcb5f6a657dc7bc6b749da",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/9f4ef2d84cebcb2bfabcb5f6a657dc7bc6b749da"
+    },
+    {
+      "path": "P06/01_general/half/bpm/Polar_Sense_B50BF92D_20230428_144154_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bef522706191112cb9b59be860743975ba7805ab",
+      "size": 2857,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/bef522706191112cb9b59be860743975ba7805ab"
+    },
+    {
+      "path": "P06/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4336383d008a383ccefcc936d2b31c64c4704b7b",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/4336383d008a383ccefcc936d2b31c64c4704b7b"
+    },
+    {
+      "path": "P06/01_general/half/emg/left_1 230428-0043.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ba4ae3ccb810e6953b0a7e5a45e3aa642e42d1b",
+      "size": 28160,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/0ba4ae3ccb810e6953b0a7e5a45e3aa642e42d1b"
+    },
+    {
+      "path": "P06/01_general/half/emg/right_2 230428-0043.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab9b83c3bd3e993fe160b9aa742778af303c64d3",
+      "size": 28204,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/ab9b83c3bd3e993fe160b9aa742778af303c64d3"
+    },
+    {
+      "path": "P06/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "153e582cbcd9bc94f14829268bf63f8679e97080",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/153e582cbcd9bc94f14829268bf63f8679e97080"
+    },
+    {
+      "path": "P06/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d6f75cb8139b848ae6467bdf690b4f44f9fe4db8",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/d6f75cb8139b848ae6467bdf690b4f44f9fe4db8"
+    },
+    {
+      "path": "P06/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "53da5d1f99eefd40526b9950183a0ef252301e67",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/53da5d1f99eefd40526b9950183a0ef252301e67"
+    },
+    {
+      "path": "P06/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230428_150318_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd2f9cc932c8c553a4e4511715dd7b2b6e0025bb",
+      "size": 3023,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/bd2f9cc932c8c553a4e4511715dd7b2b6e0025bb"
+    },
+    {
+      "path": "P06/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2b32e382db6a37999e5c6f6d65e4a8a68ca96eb6",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/2b32e382db6a37999e5c6f6d65e4a8a68ca96eb6"
+    },
+    {
+      "path": "P06/02_bsp/full/emg/left_1 230428-0105.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bad18fc4c397aac831d06f5ca000746b59cff4c4",
+      "size": 29297,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/bad18fc4c397aac831d06f5ca000746b59cff4c4"
+    },
+    {
+      "path": "P06/02_bsp/full/emg/right_2 230428-0105.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7fd1d95b295a690d6e2a1b58b7decdd471c1371",
+      "size": 29637,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/c7fd1d95b295a690d6e2a1b58b7decdd471c1371"
+    },
+    {
+      "path": "P06/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bf2fcbae0d0ff53c748953e56d02b2685a43f8c1",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/bf2fcbae0d0ff53c748953e56d02b2685a43f8c1"
+    },
+    {
+      "path": "P06/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1ed49702b765f506bc6fabc73c7f2b728f383d52",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/1ed49702b765f506bc6fabc73c7f2b728f383d52"
+    },
+    {
+      "path": "P06/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230428_145531_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cc9a1048c43f2f95c6b29aa0b9e7329ea34b72d",
+      "size": 2991,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/8cc9a1048c43f2f95c6b29aa0b9e7329ea34b72d"
+    },
+    {
+      "path": "P06/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6fc7bab5ea0fae5058f673462c8a400ba256c217",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/6fc7bab5ea0fae5058f673462c8a400ba256c217"
+    },
+    {
+      "path": "P06/02_bsp/half/emg/left_1 230428-0057.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "693e388796cf134acc61506f5c01261dc053eaa0",
+      "size": 28984,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/693e388796cf134acc61506f5c01261dc053eaa0"
+    },
+    {
+      "path": "P06/02_bsp/half/emg/right_2 230428-0057.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "433ccc85288e07516dc94db9eaeafd51a43db6e9",
+      "size": 29255,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/433ccc85288e07516dc94db9eaeafd51a43db6e9"
+    },
+    {
+      "path": "P07",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "add71229980109064d9225cf9c7e436550065952",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/add71229980109064d9225cf9c7e436550065952"
+    },
+    {
+      "path": "P07/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2b90b004d27ef012d8b269d665e50cc2dfc44c26",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/2b90b004d27ef012d8b269d665e50cc2dfc44c26"
+    },
+    {
+      "path": "P07/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c4fc4982c8c507f87deceaaeb2dd01946a2099c8",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/c4fc4982c8c507f87deceaaeb2dd01946a2099c8"
+    },
+    {
+      "path": "P07/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "04a53f0ad69fc733cfc70ca432882b117ff50d14",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/04a53f0ad69fc733cfc70ca432882b117ff50d14"
+    },
+    {
+      "path": "P07/01_general/full/bpm/Polar_Sense_B50BF92D_20230503_172441_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b15396d24b413155b3468b65d2ceb9c7383859e4",
+      "size": 3389,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/b15396d24b413155b3468b65d2ceb9c7383859e4"
+    },
+    {
+      "path": "P07/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b9b5545332b1cab8de22ef897d53d3a55f6c3ca3",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/b9b5545332b1cab8de22ef897d53d3a55f6c3ca3"
+    },
+    {
+      "path": "P07/01_general/full/emg/left_1 230503-0326.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33d943d8ad7cce0ddf6c40006c1687112a154358",
+      "size": 32160,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/33d943d8ad7cce0ddf6c40006c1687112a154358"
+    },
+    {
+      "path": "P07/01_general/full/emg/right_2 230503-0326.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67547854ff0fbe01b1404b66698f66365f301ffc",
+      "size": 32101,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/67547854ff0fbe01b1404b66698f66365f301ffc"
+    },
+    {
+      "path": "P07/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4b3a547332dfeee2796d9020940213ecf12f6f30",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/4b3a547332dfeee2796d9020940213ecf12f6f30"
+    },
+    {
+      "path": "P07/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bac7d8850b81f25dd7e87f56439208e561f4d13d",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/bac7d8850b81f25dd7e87f56439208e561f4d13d"
+    },
+    {
+      "path": "P07/01_general/half/bpm/Polar_Sense_B50BF92D_20230503_171832_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c932dc79f218552d87214b50dea80098e447456",
+      "size": 3380,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/2c932dc79f218552d87214b50dea80098e447456"
+    },
+    {
+      "path": "P07/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "77ca66ad48ee791334742365e4bdba948ee4deaf",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/77ca66ad48ee791334742365e4bdba948ee4deaf"
+    },
+    {
+      "path": "P07/01_general/half/emg/left_1 230503-0320.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "681ece8d7c5b26fb45e5e833da7fc4590b2d8071",
+      "size": 31796,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/681ece8d7c5b26fb45e5e833da7fc4590b2d8071"
+    },
+    {
+      "path": "P07/01_general/half/emg/right_2 230503-0320.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5314f285639e1287371575d252f4d1f781ea3fde",
+      "size": 31784,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/5314f285639e1287371575d252f4d1f781ea3fde"
+    },
+    {
+      "path": "P07/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0c02fa7b6746d4bac6b9d2ad2735a84cf1d9b1b8",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/0c02fa7b6746d4bac6b9d2ad2735a84cf1d9b1b8"
+    },
+    {
+      "path": "P07/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "87bdc30605c1b312906e967e73db10ee3dee91e9",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/87bdc30605c1b312906e967e73db10ee3dee91e9"
+    },
+    {
+      "path": "P07/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a4c8e7c35a1810c222c98f50ebca0f910d5f894d",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/a4c8e7c35a1810c222c98f50ebca0f910d5f894d"
+    },
+    {
+      "path": "P07/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230503_174052_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9e48bab07715475bb50375afa4d0d813fd4339d",
+      "size": 3045,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/c9e48bab07715475bb50375afa4d0d813fd4339d"
+    },
+    {
+      "path": "P07/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ba66867b76601228101d17f7b300a440d572a56b",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/ba66867b76601228101d17f7b300a440d572a56b"
+    },
+    {
+      "path": "P07/02_bsp/full/emg/left_1 230503-0342.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d40b496a601e4f1b92028aff73139c68d781caf",
+      "size": 29130,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/6d40b496a601e4f1b92028aff73139c68d781caf"
+    },
+    {
+      "path": "P07/02_bsp/full/emg/right_2 230503-0342.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3668f58a287293e4f8f83cae958b4d8434c88ef",
+      "size": 29121,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/a3668f58a287293e4f8f83cae958b4d8434c88ef"
+    },
+    {
+      "path": "P07/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1682e605575f20714e591b00f636e86c1fe3f3f7",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/1682e605575f20714e591b00f636e86c1fe3f3f7"
+    },
+    {
+      "path": "P07/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "304319ddbfc27e3fcb95aa9d6c96009d34946678",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/304319ddbfc27e3fcb95aa9d6c96009d34946678"
+    },
+    {
+      "path": "P07/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230503_173549_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e18fecbc1ed88880e7636c98ae2b0826417715b",
+      "size": 2842,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/0e18fecbc1ed88880e7636c98ae2b0826417715b"
+    },
+    {
+      "path": "P07/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "143b7720eed35b1b656016a2c37d171050e1336b",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/143b7720eed35b1b656016a2c37d171050e1336b"
+    },
+    {
+      "path": "P07/02_bsp/half/emg/left_1 230503-0337.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "539135791f7a6db67736bb420d4a3951484cb16f",
+      "size": 27470,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/539135791f7a6db67736bb420d4a3951484cb16f"
+    },
+    {
+      "path": "P07/02_bsp/half/emg/right_2 230503-0337.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3831570c82209f04f87926e6cfb85142121dd7c",
+      "size": 27124,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/f3831570c82209f04f87926e6cfb85142121dd7c"
+    },
+    {
+      "path": "P08",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ebd11d2fed510ef2b7d351cb6bede753af82c202",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/ebd11d2fed510ef2b7d351cb6bede753af82c202"
+    },
+    {
+      "path": "P08/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "827444097cd9cd8862a92d5a6cc8d49ddc352f21",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/827444097cd9cd8862a92d5a6cc8d49ddc352f21"
+    },
+    {
+      "path": "P08/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cbb2672c457da7b8880d000e09d47ed42653fb9a",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/cbb2672c457da7b8880d000e09d47ed42653fb9a"
+    },
+    {
+      "path": "P08/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dc0bdfa13adb26b7a2a69244296f61c948f12e0d",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/dc0bdfa13adb26b7a2a69244296f61c948f12e0d"
+    },
+    {
+      "path": "P08/01_general/full/bpm/Polar_Sense_B50BF92D_20230516_125724_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b52b5f957a43ac6194d2274fc77846475f76e5b7",
+      "size": 3155,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/b52b5f957a43ac6194d2274fc77846475f76e5b7"
+    },
+    {
+      "path": "P08/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "905405a8e07c20990daa67b3ce5d44091ca74397",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/905405a8e07c20990daa67b3ce5d44091ca74397"
+    },
+    {
+      "path": "P08/01_general/full/emg/left_1 230515-2259.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55a9d01cee0d73568efd0798ac3cd0d3f5727339",
+      "size": 29941,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/55a9d01cee0d73568efd0798ac3cd0d3f5727339"
+    },
+    {
+      "path": "P08/01_general/full/emg/right_2 230515-2259.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d209449f5f09bb1967d8667d8d6f321c3383b9ec",
+      "size": 29822,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/d209449f5f09bb1967d8667d8d6f321c3383b9ec"
+    },
+    {
+      "path": "P08/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2b8de1bf31bc686032a9e787a5b66ef788162885",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/2b8de1bf31bc686032a9e787a5b66ef788162885"
+    },
+    {
+      "path": "P08/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b6a70456575c48ea5fc24ba7de50efa40c1ddaa0",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/b6a70456575c48ea5fc24ba7de50efa40c1ddaa0"
+    },
+    {
+      "path": "P08/01_general/half/bpm/Polar_Sense_B50BF92D_20230516_124806_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b52b5f957a43ac6194d2274fc77846475f76e5b7",
+      "size": 3155,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/b52b5f957a43ac6194d2274fc77846475f76e5b7"
+    },
+    {
+      "path": "P08/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ed91a5566d198866101e6445f95296ee8bafb767",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/ed91a5566d198866101e6445f95296ee8bafb767"
+    },
+    {
+      "path": "P08/01_general/half/emg/left_1 230515-2250.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d70e13494b523b9d8dc62b455131c386c3c2fa0f",
+      "size": 33362,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/d70e13494b523b9d8dc62b455131c386c3c2fa0f"
+    },
+    {
+      "path": "P08/01_general/half/emg/right_2 230515-2250.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9804782cd97ca1ebba7c82ebb7798b8cea7c265",
+      "size": 33200,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/a9804782cd97ca1ebba7c82ebb7798b8cea7c265"
+    },
+    {
+      "path": "P08/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "32deb2c3dbc6ab6ef8cfb0fa088b4556d4728ff6",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/32deb2c3dbc6ab6ef8cfb0fa088b4556d4728ff6"
+    },
+    {
+      "path": "P08/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cd3e43e2d7a2ad42bb8e4334fbabf45da170d2d5",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/cd3e43e2d7a2ad42bb8e4334fbabf45da170d2d5"
+    },
+    {
+      "path": "P08/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fdd7baf46ebecb5eb56ffb427d1d034749573e5d",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/fdd7baf46ebecb5eb56ffb427d1d034749573e5d"
+    },
+    {
+      "path": "P08/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230516_131819_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5868a38ae0b778d75a5c1e8431b171e734ef48c",
+      "size": 3161,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/b5868a38ae0b778d75a5c1e8431b171e734ef48c"
+    },
+    {
+      "path": "P08/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "35ae1ca23f96dd0f1d2ccc2bca39ca1e74f599a0",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/35ae1ca23f96dd0f1d2ccc2bca39ca1e74f599a0"
+    },
+    {
+      "path": "P08/02_bsp/full/emg/left_1 230515-2320.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6bd720d1266a2e0fe1ba0c5ada63f543f5a907d",
+      "size": 30859,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/c6bd720d1266a2e0fe1ba0c5ada63f543f5a907d"
+    },
+    {
+      "path": "P08/02_bsp/full/emg/right_2 230515-2320.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daa2efd7d5018714525b5c72e22039784fbf0ef9",
+      "size": 30960,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/daa2efd7d5018714525b5c72e22039784fbf0ef9"
+    },
+    {
+      "path": "P08/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "60b959c4c6b103728404ca4bca794adcc3c37a25",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/60b959c4c6b103728404ca4bca794adcc3c37a25"
+    },
+    {
+      "path": "P08/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2aaf2b782ad5b0f9a5453f716d4e722129e8ad53",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/2aaf2b782ad5b0f9a5453f716d4e722129e8ad53"
+    },
+    {
+      "path": "P08/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230516_130819_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "370363db2c313f89a6d87cdb4b1e2a2ae881e785",
+      "size": 3016,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/370363db2c313f89a6d87cdb4b1e2a2ae881e785"
+    },
+    {
+      "path": "P08/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "44af529efb78cb1981b901d47a06c5048745e585",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/44af529efb78cb1981b901d47a06c5048745e585"
+    },
+    {
+      "path": "P08/02_bsp/half/emg/left_1 230515-2310.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6880d431c8fd42ffc500f1aec3ff6617096b5ef5",
+      "size": 29489,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/6880d431c8fd42ffc500f1aec3ff6617096b5ef5"
+    },
+    {
+      "path": "P08/02_bsp/half/emg/right_2 230515-2310.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0677d451bd351fa0d069f0e7d46f6f351f98ba82",
+      "size": 29458,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/0677d451bd351fa0d069f0e7d46f6f351f98ba82"
+    },
+    {
+      "path": "P09",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "478037b0d651f4a73d471b59f804cc40360d7327",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/478037b0d651f4a73d471b59f804cc40360d7327"
+    },
+    {
+      "path": "P09/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f5da0899c01cac74582cc9d2f3b5f5b563b28b26",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/f5da0899c01cac74582cc9d2f3b5f5b563b28b26"
+    },
+    {
+      "path": "P09/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a0ae1543a349c741505f9aa782e978436d2589a6",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/a0ae1543a349c741505f9aa782e978436d2589a6"
+    },
+    {
+      "path": "P09/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "135ec7014bf3df91dff422a3b6f17c5d0d16859c",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/135ec7014bf3df91dff422a3b6f17c5d0d16859c"
+    },
+    {
+      "path": "P09/01_general/full/bpm/Polar_Sense_B50BF92D_20230516_133901_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5221d0d462186ba87396857fdfb94b2c208b4ea7",
+      "size": 3074,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/5221d0d462186ba87396857fdfb94b2c208b4ea7"
+    },
+    {
+      "path": "P09/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b1674a58e1c19ab055351e79dd4945c3b09cc776",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/b1674a58e1c19ab055351e79dd4945c3b09cc776"
+    },
+    {
+      "path": "P09/01_general/full/emg/left_1 230515-2340.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd61491a7d77a02b0583cab718e1a906327d7671",
+      "size": 28838,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/bd61491a7d77a02b0583cab718e1a906327d7671"
+    },
+    {
+      "path": "P09/01_general/full/emg/right_2 230515-2340.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c450ae8b10002a8198cc0b5275692247693b72e",
+      "size": 28932,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/5c450ae8b10002a8198cc0b5275692247693b72e"
+    },
+    {
+      "path": "P09/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8dc5e7eb95a8158dd690803eac6de18acc4fd5f",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/e8dc5e7eb95a8158dd690803eac6de18acc4fd5f"
+    },
+    {
+      "path": "P09/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "06b0e5528c86fc283740e76eb11b29f9614fbfb0",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/06b0e5528c86fc283740e76eb11b29f9614fbfb0"
+    },
+    {
+      "path": "P09/01_general/half/bpm/Polar_Sense_B50BF92D_20230516_133402_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c020c340db5d2e81c008416e030eb29597fc4284",
+      "size": 2755,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/c020c340db5d2e81c008416e030eb29597fc4284"
+    },
+    {
+      "path": "P09/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fbd7d2bb671eaff31ad1f8938ad53601b4d701bf",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/fbd7d2bb671eaff31ad1f8938ad53601b4d701bf"
+    },
+    {
+      "path": "P09/01_general/half/emg/left_1 230515-2335.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "516107454d7cbdae3c36c2750bd955271d8911a0",
+      "size": 26673,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/516107454d7cbdae3c36c2750bd955271d8911a0"
+    },
+    {
+      "path": "P09/01_general/half/emg/right_2 230515-2335.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1975abb9ed2c35f3b8c66f1a7ec3e552e4dcc737",
+      "size": 27183,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/1975abb9ed2c35f3b8c66f1a7ec3e552e4dcc737"
+    },
+    {
+      "path": "P09/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d0b70d7bd4e24e4a795c290c2f30f5461fe5e2bd",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/d0b70d7bd4e24e4a795c290c2f30f5461fe5e2bd"
+    },
+    {
+      "path": "P09/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e36e3bc711f49d2325092be0334c715aab33228d",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/e36e3bc711f49d2325092be0334c715aab33228d"
+    },
+    {
+      "path": "P09/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e7a63a2f602b37a0e463c71a53e3a5f17e7be837",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/e7a63a2f602b37a0e463c71a53e3a5f17e7be837"
+    },
+    {
+      "path": "P09/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230516_135537_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a127b4f8eca913e5d056fcdeed87a082b540d8c",
+      "size": 4582,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/2a127b4f8eca913e5d056fcdeed87a082b540d8c"
+    },
+    {
+      "path": "P09/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "99f5f64ca0dac49103a6801779f0e4f2a1120470",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/99f5f64ca0dac49103a6801779f0e4f2a1120470"
+    },
+    {
+      "path": "P09/02_bsp/full/emg/left_1 230515-2357.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb214e981d5701cef32e6a72b299e634e4f5350b",
+      "size": 33325,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/cb214e981d5701cef32e6a72b299e634e4f5350b"
+    },
+    {
+      "path": "P09/02_bsp/full/emg/right_2 230515-2357.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c0ce94f56918dfcc8b12c193e6ff57eb2d04ec4",
+      "size": 33347,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/4c0ce94f56918dfcc8b12c193e6ff57eb2d04ec4"
+    },
+    {
+      "path": "P09/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9367e918d7a5cd4b1ce504fc1b874afdc9b86464",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/9367e918d7a5cd4b1ce504fc1b874afdc9b86464"
+    },
+    {
+      "path": "P09/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "41a5af1aa1a0b78f59ff0483180fcf74d7b0e7fc",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/41a5af1aa1a0b78f59ff0483180fcf74d7b0e7fc"
+    },
+    {
+      "path": "P09/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230516_135026_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fffee6c383a62f03d5d990625a7fdadcbbcc8db",
+      "size": 3248,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/7fffee6c383a62f03d5d990625a7fdadcbbcc8db"
+    },
+    {
+      "path": "P09/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5cd76ed1e19a6ac5c6b4c39ae31b98495dc51e65",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/5cd76ed1e19a6ac5c6b4c39ae31b98495dc51e65"
+    },
+    {
+      "path": "P09/02_bsp/half/emg/left_1 230515-2352.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "945c121d006ce2a146f2bbb4b26455eb06e8d86b",
+      "size": 32031,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/945c121d006ce2a146f2bbb4b26455eb06e8d86b"
+    },
+    {
+      "path": "P09/02_bsp/half/emg/right_2 230515-2352.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29fba0a6aa1fcc21fc2582b8caa80b5a3eb10a2b",
+      "size": 31977,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/29fba0a6aa1fcc21fc2582b8caa80b5a3eb10a2b"
+    },
+    {
+      "path": "P10",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5026a547abaa0ba1399414f439d33493765b9b59",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/5026a547abaa0ba1399414f439d33493765b9b59"
+    },
+    {
+      "path": "P10/01_general",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b0ba06ec0c4a607289443fedb9d6f1c29d24f7fd",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/b0ba06ec0c4a607289443fedb9d6f1c29d24f7fd"
+    },
+    {
+      "path": "P10/01_general/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "16471800771375f1fddf8d7be769bf59cd817982",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/16471800771375f1fddf8d7be769bf59cd817982"
+    },
+    {
+      "path": "P10/01_general/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9b490ded59a7b7eedbf7df70afd49e60d9d5cf68",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/9b490ded59a7b7eedbf7df70afd49e60d9d5cf68"
+    },
+    {
+      "path": "P10/01_general/full/bpm/Polar_Sense_B50BF92D_20230516_141327_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "838498172193a3339e7f365b5fd2801242ede1a3",
+      "size": 3074,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/838498172193a3339e7f365b5fd2801242ede1a3"
+    },
+    {
+      "path": "P10/01_general/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "82dcb2879e7cd65fb610cb9d045a8c69ea454f2e",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/82dcb2879e7cd65fb610cb9d045a8c69ea454f2e"
+    },
+    {
+      "path": "P10/01_general/full/emg/left_1 230516-0015.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "279fc59378db842b44767353b1bc3c454e082099",
+      "size": 28889,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/279fc59378db842b44767353b1bc3c454e082099"
+    },
+    {
+      "path": "P10/01_general/full/emg/right_2 230516-0015.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b68613b232e3917049fd24232c357342c378c85",
+      "size": 29070,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/8b68613b232e3917049fd24232c357342c378c85"
+    },
+    {
+      "path": "P10/01_general/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "348b2fd2494e33c5467ba8385e3668378001ad35",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/348b2fd2494e33c5467ba8385e3668378001ad35"
+    },
+    {
+      "path": "P10/01_general/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "704a015ea972d86fe47e4868a3c1eceb4488921a",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/704a015ea972d86fe47e4868a3c1eceb4488921a"
+    },
+    {
+      "path": "P10/01_general/half/bpm/Polar_Sense_B50BF92D_20230516_140852_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e26a657bc5846ee099f425983e89b241a91fc4a2",
+      "size": 2639,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/e26a657bc5846ee099f425983e89b241a91fc4a2"
+    },
+    {
+      "path": "P10/01_general/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7c55aaf67c588261690952d4d3c816277ea1cbd1",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/7c55aaf67c588261690952d4d3c816277ea1cbd1"
+    },
+    {
+      "path": "P10/01_general/half/emg/left_1 230516-0010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ff44204ef618822e416f4801710b2d532fb3e02",
+      "size": 24665,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/5ff44204ef618822e416f4801710b2d532fb3e02"
+    },
+    {
+      "path": "P10/01_general/half/emg/right_2 230516-0010.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8b0e1a02d1f94a25f81c9fbdd94d3a169ef6853",
+      "size": 24776,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/a8b0e1a02d1f94a25f81c9fbdd94d3a169ef6853"
+    },
+    {
+      "path": "P10/02_bsp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eb7089733e00f9d588ef859cb777b194adfb38cd",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/eb7089733e00f9d588ef859cb777b194adfb38cd"
+    },
+    {
+      "path": "P10/02_bsp/full",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "54a1f7ad326580bd5e81c39a76723c59e2e26a7d",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/54a1f7ad326580bd5e81c39a76723c59e2e26a7d"
+    },
+    {
+      "path": "P10/02_bsp/full/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e4254aeac22027b91baa68b89b543638894ed40b",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/e4254aeac22027b91baa68b89b543638894ed40b"
+    },
+    {
+      "path": "P10/02_bsp/full/bpm/Polar_Sense_B50BF92D_20230516_142616_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8d4687b17477af42d00a6d0b5b54b901121ee2a",
+      "size": 4031,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/b8d4687b17477af42d00a6d0b5b54b901121ee2a"
+    },
+    {
+      "path": "P10/02_bsp/full/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fe4557e65d6cf0f711b4e961770d485956246938",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/fe4557e65d6cf0f711b4e961770d485956246938"
+    },
+    {
+      "path": "P10/02_bsp/full/emg/left_1 230516-0028.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "322fdff60ef962cc29855a2e5dfc175ec79defe1",
+      "size": 38370,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/322fdff60ef962cc29855a2e5dfc175ec79defe1"
+    },
+    {
+      "path": "P10/02_bsp/full/emg/right_2 230516-0028.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbc8abc0fc94d322cb1f68a3a4cec4e44dc2a3de",
+      "size": 38697,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/bbc8abc0fc94d322cb1f68a3a4cec4e44dc2a3de"
+    },
+    {
+      "path": "P10/02_bsp/half",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f51b2034b4b54c888e02ec7c42fbefc628efee27",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/f51b2034b4b54c888e02ec7c42fbefc628efee27"
+    },
+    {
+      "path": "P10/02_bsp/half/bpm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a42d4a4d3584cca81d71a47fc4dda68cf539492a",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/a42d4a4d3584cca81d71a47fc4dda68cf539492a"
+    },
+    {
+      "path": "P10/02_bsp/half/bpm/Polar_Sense_B50BF92D_20230516_142127_HR.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41d73956f7f977c9ec8e68796558523ba4ecdb9c",
+      "size": 4089,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/41d73956f7f977c9ec8e68796558523ba4ecdb9c"
+    },
+    {
+      "path": "P10/02_bsp/half/emg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3f26918212fc746ee04760bf1662c564d5befa32",
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/trees/3f26918212fc746ee04760bf1662c564d5befa32"
+    },
+    {
+      "path": "P10/02_bsp/half/emg/2 230516-0023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3565909b14763d73887ea702b388080d913d433b",
+      "size": 37983,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/3565909b14763d73887ea702b388080d913d433b"
+    },
+    {
+      "path": "P10/02_bsp/half/emg/left_1 230516-0023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca13c0705088503adeed5f57f2dc276d96293237",
+      "size": 38433,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/ca13c0705088503adeed5f57f2dc276d96293237"
+    },
+    {
+      "path": "Scientific_Reports_squat_colab_v7.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8597620dae8ba839f0bfd8e600046c3a2ce0e5f",
+      "size": 1107907,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/d8597620dae8ba839f0bfd8e600046c3a2ce0e5f"
+    },
+    {
+      "path": "code",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/jintakchoi/squat_dataset/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    }
+  ],
+  "truncated": false,
+  "repo": "jintakchoi/squat_dataset"
+}

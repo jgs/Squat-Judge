@@ -1,0 +1,176 @@
+{
+  "scope": "Event localization and uncalibrated joint-centre diagnostic, not a classifier or IPF truth.",
+  "rows": [
+    {
+      "case_id": "Caso 08",
+      "reviewer_label": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 1.3683333333333334,
+        "extracted_pose_index": 36,
+        "support_frames": 5,
+        "support_start_seconds": 1.3016666666666667,
+        "support_end_seconds": 1.435,
+        "visible_side": "right",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": 0.060027259333245424,
+        "observed_joint_relation": "near_level",
+        "interior_tracking_missing_frames": 7,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 11",
+      "reviewer_label": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 1.7666666666666668,
+        "extracted_pose_index": 53,
+        "support_frames": 5,
+        "support_start_seconds": 1.7000000000000002,
+        "support_end_seconds": 1.8333333333333335,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": 0.12224803238706933,
+        "observed_joint_relation": "hip_below_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 09",
+      "reviewer_label": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 2.5833333333333335,
+        "extracted_pose_index": 155,
+        "support_frames": 5,
+        "support_start_seconds": 2.55,
+        "support_end_seconds": 2.6166666666666667,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": 0.3710257295865425,
+        "observed_joint_relation": "hip_below_knee",
+        "interior_tracking_missing_frames": 0,
+        "fully_observed_interior": true,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 01",
+      "reviewer_label": "insufficient",
+      "bottom": {
+        "timestamp_seconds": 6.633333333333333,
+        "extracted_pose_index": 35,
+        "support_frames": 5,
+        "support_start_seconds": 6.566666666666666,
+        "support_end_seconds": 6.7,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.01589729551184672,
+        "observed_joint_relation": "near_level",
+        "interior_tracking_missing_frames": 5,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 05",
+      "reviewer_label": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 7.259316122357024,
+        "extracted_pose_index": 84,
+        "support_frames": 5,
+        "support_start_seconds": 7.225939956277222,
+        "support_end_seconds": 7.292692288436827,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.4836320877451507,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 9,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 03",
+      "reviewer_label": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 7.866666666666666,
+        "extracted_pose_index": 39,
+        "support_frames": 5,
+        "support_start_seconds": 7.8,
+        "support_end_seconds": 7.933333333333334,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": 0.047858328025612344,
+        "observed_joint_relation": "near_level",
+        "interior_tracking_missing_frames": 3,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 10",
+      "reviewer_label": "insufficient",
+      "bottom": {
+        "timestamp_seconds": 6.867124474964998,
+        "extracted_pose_index": 48,
+        "support_frames": 5,
+        "support_start_seconds": 6.80045336355757,
+        "support_end_seconds": 6.933795586372424,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.15177395574219096,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 12,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 06",
+      "reviewer_label": "sufficient",
+      "bottom": {
+        "timestamp_seconds": 9.433962264150944,
+        "extracted_pose_index": 46,
+        "support_frames": 5,
+        "support_start_seconds": 9.367291152743515,
+        "support_end_seconds": 9.50063337555837,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": 0.5554988634406868,
+        "observed_joint_relation": "hip_below_knee",
+        "interior_tracking_missing_frames": 18,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    },
+    {
+      "case_id": "Caso 04",
+      "reviewer_label": "insufficient",
+      "bottom": {
+        "timestamp_seconds": 7.033333333333333,
+        "extracted_pose_index": 34,
+        "support_frames": 5,
+        "support_start_seconds": 6.966666666666667,
+        "support_end_seconds": 7.1,
+        "visible_side": "left",
+        "selection": "maximum_median_observed_hip_y_in_upright_pixels",
+        "joint_center_gap_thigh_ratio": -0.15028188715919766,
+        "observed_joint_relation": "hip_above_knee",
+        "interior_tracking_missing_frames": 1,
+        "fully_observed_interior": false,
+        "competition_valid": null,
+        "scope": "Observed bottom and estimated joint centres only; does not measure IPF anatomical surfaces or classify depth."
+      }
+    }
+  ]
+}

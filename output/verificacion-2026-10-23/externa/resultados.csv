@@ -1,0 +1,17 @@
+﻿case,file,start,end,scope,label,score,usable_frames,independent_depth_label,seconds
+rohan-rep1,rohan-squat.mp4,8.5,12.1,Perfil lateral; flujo protegido,No concluyente,0.4146624207496643,108,,23.551500000001397
+rohan-rep2,rohan-squat.mp4,15.0,18.5,Perfil lateral; flujo protegido,No concluyente,0.47566911578178406,105,,25.276066299993545
+office-corr1,OfficeSquat/Squat/paper_squat_tn_corr1.avi,0,3.4,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local inválida,0.007233215495944023,82,,6.63877079996746
+office-corr2,OfficeSquat/Squat/paper_squat_tn_corr2.avi,0,3.4,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local inválida,0.010031472891569138,82,,6.40303440002026
+office-corr3,OfficeSquat/Squat/paper_squat_tn_corr3.avi,0,3.4,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local inválida,0.015125123783946037,79,,5.802947899966966
+office-high1,OfficeSquat/Squat/paper_squat_tn_high1.avi,0,3.4,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local inválida,0.002038076985627413,82,,6.40769049996743
+office-high2,OfficeSquat/Squat/paper_squat_tn_high2.avi,0,3.4,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local inválida,0.0017676951829344034,82,,6.097758400021121
+office-high3,OfficeSquat/Squat/paper_squat_tn_high3.avi,0,3.4,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local inválida,0.0013719034614041448,82,,5.970032999990508
+office-low1,OfficeSquat/Squat/paper_squat_tn_low1.avi,0,3.4,Estrés fuera de condiciones; no resultado del flujo protegido,No concluyente,0.4028017520904541,80,,5.943317900004331
+office-low2,OfficeSquat/Squat/paper_squat_tn_low2.avi,0,3.4,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local inválida,0.07830677926540375,82,,6.205571200000122
+office-low3,OfficeSquat/Squat/paper_squat_tn_low3.avi,0,3.4,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local inválida,0.36200493574142456,81,,5.998223399976268
+pradnya-oblicua1,pradnya.mp4,3.4,5.9,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local válida,0.9991764426231384,75,,6.65584940003464
+pradnya-oblicua2,pradnya.mp4,6.8,9.2,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local válida,0.9989548921585083,72,,7.0518084000214
+atg-oblicua1,ATG_IMG_0441.mov,2.5,6.5,Estrés fuera de condiciones; no resultado del flujo protegido,No concluyente,0.4958975613117218,121,,11.018095800012816
+atg-oblicua2,ATG_IMG_0441.mov,7,11.5,Estrés fuera de condiciones; no resultado del flujo protegido,No concluyente,0.4173468053340912,136,,13.663113399990834
+mentor-frontal,squat_no_errors10.mp4,0,2,Estrés fuera de condiciones; no resultado del flujo protegido,Clase local inválida,0.014043501578271389,41,,4.985640999977477
