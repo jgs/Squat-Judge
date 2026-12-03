@@ -154,3 +154,18 @@ def test_press_banca_se_abstiene_visto_desde_los_pies_y_avisa_en_oblicuo():
     assert view(95)['reason_code'] == 'frontal_view'
     assert view(65)['reading'] == 'hips_lift' and 'oblicuo' in view(65)['view_note']
     assert 'view_note' not in view(20)
+
+
+def test_peso_muerto_se_abstiene_si_la_persona_se_ve_demasiado_pequena():
+    raw, times, _ = standing_lift(*lift_parts())
+    small = raw.reshape(len(raw), 33, 4).copy()
+    small[:, :, :2] *= .2
+    assert rules.deadlift_lockout(small.reshape(len(raw), 132), times, [1000, 1000])['reason_code'] == 'too_small'
+
+
+def test_peso_muerto_ignora_el_gesto_de_colocarse_antes_del_despegue():
+    hip_y, knee, hip = lift_parts()
+    wiggle = np.concatenate([np.linspace(300, 340, 10), np.linspace(340, 305, 10)])
+    hip_y = np.concatenate([wiggle, hip_y]); knee = np.concatenate([np.full(20, 140.), knee]); hip = np.concatenate([np.full(20, 100.), hip])
+    result = rules.deadlift_lockout(*standing_lift(hip_y, knee, hip))
+    assert result['reading'] == 'locked' and result['top_time'] > 3

@@ -111,14 +111,16 @@ def deadlift_lockout(raw, times, size):
     shoulder, hip, knee, ankle = (xy[:, i] for i in range(4))
     torso = float(np.median(np.hypot(*(shoulder-hip)[good].T)))
     hip_y = _smooth(np.where(good, hip[:, 1], np.nan))
+    if 1 <= torso < MIN_TORSO:
+        return _abstain('La persona se ve demasiado pequeña para medir los ángulos de rodilla y cadera. Acerca la cámara o usa más resolución.', 'too_small')
     if not np.isfinite(hip_y).any() or torso < 1:
         return _abstain('No se sigue la cadera durante el levantamiento.', 'unstable_tracking')
     # Solo cuenta lo que ocurre después de agacharse a por la barra: estar de pie antes no es un bloqueo.
     order = np.arange(len(raw))
     low = hip_y >= np.nanmin(hip_y) + .15*torso
     filled = np.where(np.isfinite(hip_y), hip_y, np.inf)
-    after, begin = np.zeros(len(raw), bool), 0
-    while not after.any():
+    begin, rises = 0, []
+    while True:
         bent = np.flatnonzero(low & (order >= begin))
         if not len(bent):
             break
@@ -132,8 +134,11 @@ def deadlift_lockout(raw, times, size):
         lowering = np.flatnonzero(rising & np.isfinite(hip_y) & (hip_y >= reached + .08*torso))
         if len(lowering):
             rising &= order < lowering[0]
-        if np.isfinite(hip_y[rising]).any() and (hip_y[bottom]-np.nanmin(hip_y[rising])) / torso >= .15:
-            after = rising
+        if np.isfinite(hip_y[rising]).any():
+            rises.append(((hip_y[bottom]-np.nanmin(hip_y[rising])) / torso, rising, lowering))
+    # La primera subida grande: un gesto corto al colocarse antes del despegue no es el levantamiento.
+    largest = max((rise[0] for rise in rises), default=0)
+    _, after, lowering = next((rise for rise in rises if rise[0] >= max(.15, .7*largest)), (0, np.zeros(len(raw), bool), []))
     if not after.any():
         return _abstain('No se aprecia una subida completa desde el suelo. Delimita la repetición desde antes del despegue hasta después del bloqueo.', 'incomplete_motion')
     knee_angle, hip_angle = (_smooth(np.where(good, a, np.nan)) for a in (_angle(hip, knee, ankle), _angle(shoulder, hip, knee)))
