@@ -56,6 +56,21 @@ describe('Evaluación directa de profundidad', () => {
     expect(await screen.findByRole('heading', {name: /Lecturas contradictorias/})).toBeTruthy();
     expect(screen.queryByRole('heading', {name: 'Profundidad suficiente según el modelo'})).toBeNull();
   });
+  it('no presenta como favorable una lectura suficiente con la cadera por encima de la rodilla', async () => {
+    const respond = relation => vi.stubGlobal('fetch', vi.fn(async () => ({ok: true, json: async () => ({label: 'Compatible con la clase «válida» del conjunto local',
+      cross_check: {agreement: 'agree', secondary: 'valid', secondary_basis: 'bottom_features', joint_relation: relation}})})));
+    respond('hip_above_knee');
+    const user = userEvent.setup(); const {container} = render(<DepthReview/>);
+    await user.upload(screen.getByLabelText('Vídeo para evaluar profundidad'), new File(['clip'], 'rep.mp4', {type: 'video/mp4'}));
+    await user.click(screen.getByRole('checkbox'));
+    await user.click(screen.getByRole('button', {name: 'Evaluar repetición'}));
+    expect(await screen.findByText(/Tómalo como dudoso/)).toBeTruthy();
+    expect(container.querySelector('.depth-result').className).toContain('result-review');
+    respond('hip_below_knee');
+    await user.click(screen.getByRole('button', {name: 'Evaluar repetición'}));
+    await waitFor(() => expect(container.querySelector('.depth-result.result-positive')).toBeTruthy());
+    expect(screen.queryByText(/Tómalo como dudoso/)).toBeNull();
+  });
   it('compara solo bajo petición y conserva una discrepancia entre los modelos', async () => {
     const primary = {label: 'Compatible con la clase «válida» del conjunto local', quality: {scale_normalized: true}};
     const fetch = vi.fn(async (_url, options) => ({ok: true, json: async () => options.body.get('compare_candidate') === 'true'
