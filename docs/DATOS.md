@@ -126,3 +126,17 @@ Comprobación de funcionamiento, no validación. Se descargaron de forma tempora
 | Entradas que no son sentadilla | 2 | El peso muerto ya se rechazaba por movimiento incompleto. El press banca recibía una etiqueta: se añadió la abstención `not_upright` |
 
 Cambios derivados: abstención cuando la persona no llega a estar de pie (el percentil 90 de la verticalidad del tronco fue ≥ 0,97 en nueve clips de pie y ≤ 0,19 en tres de press banca; corte en 0,6) y mensaje de modelo sin calibrar que nombra el requisito que falta. Límites observados que siguen abiertos: una pantalla partida con dos personas no se detecta y depende de la confirmación «un atleta» de quien revisa; en planos oblicuos cercanos al corte los dos modelos de profundidad pueden discrepar. A 720p el seguimiento agotaba el límite de 8 s por tramo hacia los 100–140 fotogramas porque el lector buscaba cada fotograma por separado; ahora los fotogramas consecutivos se leen seguidos, con la misma comprobación de marca temporal, y 200 fotogramas tardan menos de 1 s en los mismos clips (fotogramas idénticos a los de la búsqueda en 18 vídeos comprobados).
+
+### Repetición en una instalación limpia · 03/12/2026
+
+Se repitió la comprobación en un equipo Linux recién instalado siguiendo solo el README, con los entornos opcionales de Python 3.12. Se descargaron de forma temporal seis clips del repositorio público [03y, powerlifting](https://github.com/03y/pose-estimation-for-powerlifting) (tres de sentadilla, dos de peso muerto y uno de press banca), que no se añaden al repositorio ni al paquete de entrega.
+
+| Qué se probó | Clips | Resultado |
+| --- | --- | --- |
+| Profundidad de sentadilla, por recorrido y por punto más bajo | 3 | Las seis evaluaciones se abstienen por plano oblicuo. Revisado un fotograma de `squat2_side.mp4`: la cámara está a unos 45°, así que la abstención es correcta |
+| Bloqueo del peso muerto | 2 | Abstención por plano frontal u oblicuo |
+| Cadera en press banca | 1 | Abstención por plano tomado desde los pies o la cabeza del banco |
+| Seguimiento de barra por la API en `squat2_side.mp4` | 1 | Sigue la bajada y la subida durante 92–111 fotogramas y se detiene con «Textura perdida o ambigua» cuando deja de reconocer el detalle |
+
+Confirma que la instalación descrita funciona de principio a fin y que el sistema prefiere abstenerse en planos no laterales. No añade ninguna lectura de profundidad: sigue sin haber una sentadilla real con barra con lectura fiable.
+
