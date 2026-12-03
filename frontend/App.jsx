@@ -190,16 +190,34 @@ export default function App() {
       {section === 'Evaluar sentadilla' && <DepthReview/>}
       {section === 'Resumen' && <><div className="metrics"><Metric label="Estado del bucle">{data.decisions.length ? 'Registrando decisiones y resultados' : data.sets.some(s => s.status === 'done') ? 'Solo monitorizando' : 'Sin calibrar'}</Metric><Metric label="Modelo de la sesión">{snapshot.model?.calibrated ? 'Calibrado · experimental' : 'Modelo sin calibrar'}</Metric><Metric label="Sesiones registradas">{number(data.sessions.length, 0)}</Metric></div>
         <section className="session-intro"><h2>{data.athlete.name ? `Sesión de ${data.athlete.name}` : session ? 'Continúa tu sesión' : 'Prepara tu primera sesión'}</h2><p>{session ? `${dateLabel(session.date)} · ${sessionName(session)} · ${session.context}` : 'Guarda tu perfil y crea una sesión para empezar.'}</p>
-          <div className="actions"><button className="primary" onClick={() => navigate('Evaluar sentadilla')}>Evaluar una sentadilla</button><button onClick={() => navigate('Sesión actual')}>Registrar una serie</button><button disabled={!session} onClick={() => navigate('Análisis de series')}>Revisar un vídeo</button></div></section>
+          <div className="actions"><button className="primary" onClick={() => navigate('Evaluar sentadilla')}>Evaluar una sentadilla</button><button onClick={() => navigate('Sesión actual')}>Registrar una serie</button><button disabled={!session} aria-describedby={session ? undefined : 'video-needs-session'} onClick={() => navigate('Análisis de series')}>Revisar un vídeo</button></div>
+          {!session && <small id="video-needs-session">Para revisar un vídeo necesitas antes una sesión: créala en «Sesión actual».</small>}</section>
+        {mode === 'real' && !data.sessions.length && <section className="card first-steps" aria-label="Primeros pasos"><h2>Primeros pasos</h2>
+          <ol><li>Escribe tu nombre o un alias un poco más abajo y guarda el perfil.</li>
+            <li>Entra en «Sesión actual», crea la sesión de hoy y apunta tu primera serie: cuánto peso, cuántas repeticiones y cómo te ha ido.</li>
+            <li>Si has grabado la serie de lado con el móvil, cárgala en «Análisis de series» para medir la velocidad de la barra.</li>
+            <li>Cuando tengas seis series medidas con tres pesos distintos, «Gemelo digital» empezará a proponerte la carga de la siguiente serie. La decisión es siempre tuya.</li></ol>
+          <p>¿Prefieres mirar antes de apuntar nada? Abre un cuaderno de ejemplo con datos inventados, separado del tuyo. Para volver, desmarca «Modo demostración» en el menú.</p>
+          <div className="actions"><button onClick={() => switchContext('demo', '')}>Probar con datos de ejemplo</button></div></section>}
         <p className="workflow-explanation">Observa → asimila → predice → actúa: registra una serie, incorpora las mediciones válidas y compara opciones. Guarda tu decisión; la siguiente serie permitirá comprobar la predicción.</p>
         <div className="grid"><Profile key={`${mode}:${data.athlete.name}`} athlete={data.athlete} save={payload => run(() => mutate('profile', {...payload, weight: parseNumber(payload.weight, 'Masa corporal', {min: 1, max: 500})}, 'PUT'), 'Perfil guardado.')}/><Wizard wizard={snapshot.wizard}/></div>
+        <details className="card glossary"><summary>Qué significa cada término</summary><dl>
+          <dt>Sesión</dt><dd>Un día de entrenamiento de un ejercicio. Dentro de ella apuntas las series.</dd>
+          <dt>Serie</dt><dd>Un bloque de repeticiones seguidas con el mismo peso.</dd>
+          <dt>Grupo comparable</dt><dd>Sesiones hechas con la misma técnica y el mismo material. Solo se comparan entre sí; si cambias de calzado, de barra o de técnica, abre un grupo nuevo.</dd>
+          <dt>RPE</dt><dd>Lo dura que te ha parecido la serie, del 1 al 10. Un 10 es no poder hacer ni una repetición más.</dd>
+          <dt>RIR</dt><dd>Repeticiones que crees que te quedaban en reserva al terminar la serie.</dd>
+          <dt>Velocidad media</dt><dd>Lo rápido que sube la barra en cada repetición, en metros por segundo. Con el mismo peso, una subida más lenta suele indicar más fatiga.</dd>
+          <dt>Pérdida de velocidad</dt><dd>Cuánto más lenta es la última repetición respecto a la más rápida de la serie.</dd>
+          <dt>Modelo calibrado</dt><dd>Con seis series medidas y tres pesos distintos, la aplicación traza tu relación entre peso y velocidad y la usa para proponer la siguiente carga.</dd>
+          <dt>Experimental</dt><dd>Una estimación que puede fallar. Sirve para revisar tu vídeo con más criterio, no para dar un levantamiento por válido.</dd></dl></details>
         <Complementary run={run} weight={data.athlete.weight}/></>}
-      {section === 'Sesión actual' && <><h2>Sesiones y series</h2><NewSession exercises={snapshot.exercises || {Sentadilla: snapshot.variants}} create={payload => run(async () => {const s = await mutate('sessions', payload); setSid(s.id);}, 'Sesión creada.')}/>
+      {section === 'Sesión actual' && <><h2>Sesiones y series</h2><NewSession startOpen={!data.sessions.length} exercises={snapshot.exercises || {Sentadilla: snapshot.variants}} create={payload => run(async () => {const s = await mutate('sessions', payload); setSid(s.id);}, 'Sesión creada.')}/>
         {session ? <><p className="context">{dateLabel(session.date)} · {sessionName(session)} · {session.context}</p>{session.notes && <p>{session.notes}</p>}
           <SeriesForm draft={draft} patch={patchDraft} workspace={workspace} saved={savedSet?.key === activeKey ? savedSet : null} records={data.sets.filter(r => r.session_id === sid)}
             save={saveSeries} upload={uploadVideo} release={() => run(releaseVideo)} analyse={() => navigate('Análisis de series')}/>
           <Recommendation snapshot={snapshot} sid={sid} run={run} mutate={mutate} onDecision={afterDecision}/>
-          <SeriesTable records={data.sets.filter(r => r.session_id === sid)}/></> : <Notice>Cree una sesión para registrar series.</Notice>}</>}
+          <SeriesTable records={data.sets.filter(r => r.session_id === sid)}/></> : <Notice>Cree una sesión para registrar series.{!data.sessions.length && ' Rellene el formulario de arriba: fecha, ejercicio y variante. El grupo «Habitual» sirve para empezar.'}</Notice>}</>}
       {section === 'Análisis de series' && <><h2>Análisis de vídeo lateral</h2>{session ? <VideoAnalysis api={api} workspace={workspace} patch={patchWork} upload={uploadVideo} release={() => run(releaseVideo)} run={run} guided={preferences.guided} exercise={exerciseOf(session)}
         back={() => navigate('Sesión actual')} confirm={() => {patchDraft({source: 'video', reps: String(workspace.analysis.result.velocities.length), quality: 'valid'}); navigate('Sesión actual'); setMessage('Medición revisada preparada. Complete los datos y guarde la serie.');}}/> : <Notice>Cree y seleccione una sesión primero.</Notice>}</>}
       {section === 'Gemelo digital' && <Model snapshot={snapshot} session={session} run={run} mutate={mutate}/>}
@@ -218,11 +236,11 @@ function Profile({athlete, save}) {
     <Field label="Masa corporal (kg)" value={profile.weight} onChange={weight => patch({weight})} inputMode="decimal" required/>
     <Notes label="Notas del perfil" value={profile.notes} onChange={notes => patch({notes})}/><button className="primary">Guardar perfil individual</button></form>;
 }
-function NewSession({exercises, create}) {
+function NewSession({exercises, create, startOpen = false}) {
   const names = Object.keys(exercises);
   const [draft, setDraft] = useState({date: today(), exercise: names[0], variant: exercises[names[0]][0], context: 'Habitual', notes: ''});
   const patch = value => setDraft(old => ({...old, ...value}));
-  return <details className="card"><summary>Crear sesión</summary><form onSubmit={e => {e.preventDefault(); create(draft);}}>
+  return <details className="card" open={startOpen}><summary>Crear sesión</summary><form onSubmit={e => {e.preventDefault(); create(draft);}}>
     <div className="grid three"><Field label="Fecha de la sesión" type="date" value={draft.date} onChange={date => patch({date})} required/>
       <Select label="Ejercicio" value={draft.exercise} onChange={exercise => patch({exercise, variant: exercises[exercise][0]})}>{names.map(v => <option key={v}>{v}</option>)}</Select>
       <Select label="Variante" value={draft.variant} onChange={variant => patch({variant})}>{exercises[draft.exercise].map(v => <option key={v}>{v}</option>)}</Select></div>

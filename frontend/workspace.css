@@ -73,3 +73,6 @@ input[type=date]:focus{outline:3px solid #448dba;outline-offset:3px}
 .ipf-check.ipf-warn{border-left-color:#b26a00}
 .ipf-rep h4{margin:.5rem 0 .25rem}
 .ipf-bar-checks-list{list-style:none;padding:0;margin:.25rem 0 .75rem;display:grid;gap:.4rem}
+.first-steps ol{margin:.6rem 0 1rem;padding-left:1.3rem;line-height:1.6}.first-steps li{margin:.35rem 0}.first-steps p{font-size:.88rem}
+.glossary dl{margin:1rem 0 0;display:grid;grid-template-columns:minmax(9rem,max-content) 1fr;gap:.55rem 1.2rem;font-size:.88rem;line-height:1.5}.glossary dt{font-weight:600}.glossary dd{margin:0}
+@media(max-width:760px){.glossary dl{grid-template-columns:1fr;gap:.15rem}.glossary dd{margin-bottom:.6rem}}

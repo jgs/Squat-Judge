@@ -15,6 +15,8 @@ npm run build
 python app.py
 ```
 
+En Linux o macOS cambian solo las dos primeras líneas (`python3 -m venv .venv` y `source .venv/bin/activate`); el [README](../README.md#inicio-rápido) recoge ambos casos, lo que debe verse al arrancar y los problemas típicos. Si el puerto 8000 está ocupado, `python app.py --port 8010`.
+
 Abra `http://127.0.0.1:8000`. FastAPI sirve la interfaz compilada y la API en un solo servidor. Reinicie Python después de la primera compilación o al cambiar el servidor. Las instalaciones iniciales descargan dependencias de los registros habituales; la ejecución del gemelo funciona localmente, sin servicios de pago ni una API de IA. No necesita Streamlit, YOLO, TensorFlow, Ollama o micrófono. La herramienta opcional de postura necesita `ultralytics` y el archivo local `yolov8n-pose.pt`; el servidor no descarga modelos automáticamente.
 
 **Órdenes del juez (opcional).** En «Evaluar sentadilla → Press banca y peso muerto», la aplicación puede buscar en el audio las órdenes «Start», «Press», «Rack» y «Down». Necesita un entorno aparte, para no mezclar dependencias, y descargar una vez el modelo de voz (unos 500 MB):

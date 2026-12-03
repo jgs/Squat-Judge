@@ -4,6 +4,16 @@ Aplicación local en castellano para registrar entrenamiento, revisar vídeos, m
 
 El registro, el modelo carga–velocidad y la medición de la barra admiten **sentadilla, press banca y peso muerto**, cada uno con sus variantes y su propio modelo. En peso muerto la barra sube primero y la velocidad se mide del inicio al bloqueo. La evaluación de profundidad y la webcam son específicas de sentadilla.
 
+## Qué puedes hacer con ella
+
+- **Apuntar tus entrenamientos** de sentadilla, press banca y peso muerto: peso, repeticiones, descanso y cómo te ha ido cada serie.
+- **Medir la velocidad de la barra** con un vídeo grabado de lado con el móvil. Tú marcas un punto de la barra, la aplicación propone el recorrido y tú lo revisas.
+- **Recibir una propuesta para la siguiente serie** (mantener, subir o bajar el peso) con sus motivos a la vista. La decisión es siempre tuya y queda apuntada.
+- **Revisar la profundidad de una sentadilla** o la postura en press banca y peso muerto con una lectura experimental, que puede fallar y nunca da un levantamiento por válido.
+- **Hablarle o escribirle**: «prepara una serie de 100 kilos y 5 repeticiones».
+
+Todo se queda en tu ordenador: no hay cuentas y los vídeos no se suben a ningún sitio. Si solo quieres mirar, la aplicación trae un cuaderno de ejemplo con datos inventados (botón «Probar con datos de ejemplo» en la primera pantalla).
+
 ## Inicio rápido
 
 Solo hacen falta **Python 3.11 o superior**, **Node.js 22.12 o superior** (con npm) y un navegador actual. Comprobado en Windows con Python 3.11 y Node.js 24, y en Linux con Python 3.13 y Node.js 22. La primera instalación descarga dependencias de PyPI y npm; después todo funciona en el propio equipo, sin cuentas ni servicios externos.
@@ -38,7 +48,8 @@ Después abra [http://127.0.0.1:8000](http://127.0.0.1:8000) en el navegador y d
 
 - La terminal muestra `Abra http://127.0.0.1:8000 en el navegador` y, a continuación, `Uvicorn running on http://127.0.0.1:8000`.
 - El navegador muestra la aplicación **Atleta / Barra**, con el menú a la izquierda (Resumen, Evaluar sentadilla, Sesión actual, Análisis de series, Gemelo digital, Simulación de escenarios e Historial y validación) y la pantalla **Resumen** abierta.
-- Para probarla sin datos propios, marque **«Modo demostración · datos sintéticos»** bajo el menú: aparece un aviso amarillo de demostración y tres sesiones sintéticas (press banca, peso muerto y sentadilla) con seis series cada una. En **Gemelo digital** se ve el modelo carga-velocidad calibrado y en **Sesión actual** la recomendación para la siguiente serie.
+- La primera vez, **Resumen** muestra una tarjeta de **Primeros pasos** y, más abajo, **Qué significa cada término** (sesión, serie, RPE, RIR…).
+- Para probarla sin datos propios, pulse **«Probar con datos de ejemplo»** en esa tarjeta o marque **«Modo demostración · datos sintéticos»** bajo el menú: aparece un aviso amarillo de demostración y tres sesiones sintéticas (press banca, peso muerto y sentadilla) con seis series cada una. En **Gemelo digital** se ve el modelo carga-velocidad calibrado y en **Sesión actual** la recomendación para la siguiente serie.
 
 ### Demostración guiada
 
@@ -151,4 +162,4 @@ Resultado esperado: todas las pruebas de `pytest` y de `npm test` aprobadas, `Al
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **318 pruebas Python y 109 de interfaz aprobadas**. Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.
+Últimas baterías verificadas: **322 pruebas Python y 115 de interfaz aprobadas** (321 Python si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.

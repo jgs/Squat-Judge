@@ -165,6 +165,24 @@ describe('Navegación React y borradores', () => {
     await user.click(screen.getByRole('button', {name: 'Guardar o corregir punto'}));
     await waitFor(() => expect(closing()).toBe(true));
   });
+  it('orienta a quien llega por primera vez y deja probar con datos de ejemplo', async () => {
+    const empty = fixture(); empty.data.sessions = []; empty.data.athlete.name = '';
+    const fetch = vi.fn(async url => ({ok: true, json: async () => String(url).includes('/api/demo/') ? {...fixture(), data: {...fixture().data, mode: 'demo'}} : empty}));
+    vi.stubGlobal('fetch', fetch);
+    const user = userEvent.setup();
+    render(<App/>);
+    const steps = await screen.findByRole('region', {name: 'Primeros pasos'});
+    expect(steps.textContent).toContain('crea la sesión de hoy');
+    expect(screen.getByText(/Para revisar un vídeo necesitas antes una sesión/)).toBeTruthy();
+    await user.click(screen.getByText('Qué significa cada término'));
+    expect(screen.getByText(/Repeticiones que crees que te quedaban en reserva/)).toBeTruthy();
+    await user.click(screen.getByRole('button', {name: /Sesión actual/}));
+    expect(screen.getByRole('button', {name: 'Crear sesión'}).closest('details').open).toBe(true);
+    await user.click(screen.getByRole('button', {name: 'Resumen', exact: true}));
+    await user.click(screen.getByRole('button', {name: 'Probar con datos de ejemplo'}));
+    await waitFor(() => expect(screen.getByLabelText('Modo demostración · datos sintéticos').checked).toBe(true));
+    expect(screen.queryByRole('region', {name: 'Primeros pasos'})).toBeNull();
+  });
   it('muestra errores del servidor y conserva el borrador tras un guardado fallido', async () => {
     vi.stubGlobal('fetch', vi.fn(async (_url, options) => options.method === 'POST' ? {ok: false, json: async () => ({detail: 'El historial ha cambiado.'})} : {ok: true, json: async () => fixture()}));
     const user = userEvent.setup();
