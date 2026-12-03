@@ -46,6 +46,16 @@ describe('Evaluación directa de profundidad', () => {
     expect(screen.getByText(/La clasificación actual sigue usando el recorrido completo/)).toBeTruthy();
     pause.mockRestore();
   });
+  it('no titula como suficiente un resultado que la segunda lectura contradice', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => ({ok: true, json: async () => ({label: 'Compatible con la clase «válida» del conjunto local',
+      cross_check: {agreement: 'disagree', secondary: 'invalid', secondary_basis: 'bottom_features'}})})));
+    const user = userEvent.setup(); render(<DepthReview/>);
+    await user.upload(screen.getByLabelText('Vídeo para evaluar profundidad'), new File(['clip'], 'rep.mp4', {type: 'video/mp4'}));
+    await user.click(screen.getByRole('checkbox'));
+    await user.click(screen.getByRole('button', {name: 'Evaluar repetición'}));
+    expect(await screen.findByRole('heading', {name: /Lecturas contradictorias/})).toBeTruthy();
+    expect(screen.queryByRole('heading', {name: 'Profundidad suficiente según el modelo'})).toBeNull();
+  });
   it('compara solo bajo petición y conserva una discrepancia entre los modelos', async () => {
     const primary = {label: 'Compatible con la clase «válida» del conjunto local', quality: {scale_normalized: true}};
     const fetch = vi.fn(async (_url, options) => ({ok: true, json: async () => options.body.get('compare_candidate') === 'true'

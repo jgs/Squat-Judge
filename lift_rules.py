@@ -45,7 +45,12 @@ def _angle(a, b, c):
 def _smooth(values, width=5):
     pad = width//2
     padded = np.pad(values, pad, mode='edge')
-    return np.asarray([np.median(padded[i:i+width]) for i in range(len(values))])
+    out = np.full(len(values), np.nan)
+    for i in range(len(values)):
+        window = padded[i:i+width]
+        if np.isfinite(window).sum() > width//2:
+            out[i] = np.nanmedian(window)
+    return out
 
 
 def deadlift_lockout(raw, times, size):
@@ -59,12 +64,16 @@ def deadlift_lockout(raw, times, size):
     hip_y = _smooth(np.where(good, hip[:, 1], np.nan))
     if not np.isfinite(hip_y).any() or torso < 1:
         return _abstain('No se sigue la cadera durante el levantamiento.', 'unstable_tracking')
-    travel = (np.nanmax(hip_y)-np.nanmin(hip_y)) / torso
-    if travel < .15:
+    # Solo cuenta lo que ocurre después de agacharse a por la barra: estar de pie antes no es un bloqueo.
+    bent = np.flatnonzero(hip_y >= np.nanmin(hip_y) + .15*torso)
+    after = np.arange(len(raw)) > (bent[0] if len(bent) else len(raw))
+    if not len(bent) or not np.isfinite(hip_y[after]).any() or (hip_y[bent[0]]-np.nanmin(hip_y[after])) / torso < .15:
         return _abstain('No se aprecia una subida completa desde el suelo. Delimita la repetición desde antes del despegue hasta después del bloqueo.', 'incomplete_motion')
-    knee_angle, hip_angle = _smooth(_angle(hip, knee, ankle)), _smooth(_angle(shoulder, hip, knee))
-    top = np.nanmin(hip_y)
-    high = good & (hip_y <= top + .04*torso)
+    knee_angle, hip_angle = (_smooth(np.where(good, a, np.nan)) for a in (_angle(hip, knee, ankle), _angle(shoulder, hip, knee)))
+    top = np.nanmin(hip_y[after])
+    high = good & after & np.isfinite(knee_angle) & np.isfinite(hip_angle) & (hip_y <= top + .04*torso)
+    if not high.any():
+        return _abstain('No se sigue la postura en el punto más alto del levantamiento.', 'unstable_tracking')
     index = np.flatnonzero(high)
     # Mejor postura mantenida en lo alto: se toma el percentil 80 para no depender de un solo fotograma.
     knee_top, hip_top = (float(np.percentile(a[high], 80)) for a in (knee_angle, hip_angle))
@@ -106,6 +115,8 @@ def bench_hips(raw, times, size):
     # Altura de la cadera sobre el hombro: cancela el movimiento de cámara. Positivo = la cadera sube.
     height = _smooth(np.where(good, shoulder[:, 1]-hip[:, 1], np.nan)) / torso
     valid = np.flatnonzero(np.isfinite(height))
+    if len(valid) < 10:
+        return _abstain('La postura se pierde demasiadas veces para valorar la cadera.', 'unstable_tracking')
     # Referencia: la postura apoyada que domina el clip. Elevación: nivel sostenido, no un fotograma suelto.
     rise = height - float(np.percentile(height[valid], 20))
     lift = float(np.percentile(rise[valid], 95))
@@ -113,8 +124,8 @@ def bench_hips(raw, times, size):
     reading = 'hips_lift' if lift >= HIP_LIFTS else 'hips_stay' if lift <= HIP_STAYS else 'uncertain'
     label = {'hips_lift': 'La cadera se eleva', 'hips_stay': 'Sin elevación apreciable de la cadera', 'uncertain': 'No concluyente'}[reading]
     percent = round(lift*100)
-    detail = {'hips_lift': f'La cadera sube alrededor de un {percent} % de la longitud del tronco respecto al inicio. Revisa si los glúteos se separan del banco.',
-              'hips_stay': f'La cadera se mantiene a la altura del inicio (variación máxima de un {max(percent, 0)} % de la longitud del tronco).',
+    detail = {'hips_lift': f'La cadera sube alrededor de un {percent} % de la longitud del tronco respecto a su postura apoyada en el clip. Revisa si los glúteos se separan del banco.',
+              'hips_stay': f'La cadera no cambia de altura durante el clip (variación de un {max(percent, 0)} % de la longitud del tronco). Si ya estaba despegada desde el principio, esta medida no lo detecta.',
               'uncertain': f'La cadera sube alrededor de un {percent} % de la longitud del tronco, cerca del corte. Revisa el vídeo en ese instante.'}[reading]
     return dict(status='Evaluado', exercise='Press banca', reading=reading, label=label, detail=detail,
                 hip_rise=round(lift, 3), peak_time=float(times[peak]), thresholds=dict(stays=HIP_STAYS, lifts=HIP_LIFTS),
@@ -125,6 +136,8 @@ def bench_hips(raw, times, size):
 def evaluate(raw, times, size, exercise, upright, frontal):
     if not isinstance(size, (list, tuple)) or len(size) != 2 or raw.ndim != 2 or raw.shape[1] != 132 or len(raw) != len(times):
         return _abstain('No hay postura suficiente para valorar este clip.', 'unstable_tracking')
+    if int((raw.reshape(len(raw), 33, 4)[:, :, 3].max(1) > 0).sum()) < 5:
+        return _abstain('No se detecta a la persona en el vídeo. Revisa el encuadre y la iluminación.', 'unstable_tracking')
     if exercise == 'Peso muerto':
         if not upright:
             return _abstain('La persona no llega a estar de pie en este tramo, así que no parece un peso muerto.', 'not_upright')

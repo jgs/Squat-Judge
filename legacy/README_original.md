@@ -1,3 +1,5 @@
+> Nota del 3/12/2026: este es el README del prototipo original, conservado como precedente. `demo_live.py`, `ga_optimizer.py`, `knowledge_base.py`, `cv_geometry.py` y `voice_trigger.py` ya no forman parte del proyecto; siguen en el historial de Git.
+
 # Final Project: AI-Powered Biomechanical Squat Analysis
 
 ## Description

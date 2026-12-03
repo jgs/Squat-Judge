@@ -79,3 +79,21 @@ def test_api_valida_ejercicio_y_confirmacion(tmp_path, monkeypatch):
         response = client.post('/api/lift/evaluate', data={'exercise': 'Press banca'}, files=files)
         assert response.status_code == 422 and 'Confirme' in response.json()['detail']
         assert client.post('/api/lift/evaluate', data={'exercise': 'Press banca', 'confirmed': 'true'}, files=files).status_code == 422
+
+
+def test_estar_de_pie_antes_del_levantamiento_no_cuenta_como_bloqueo():
+    lift, _ = deadlift(top_knee_bend=45)
+    standing, _ = deadlift()
+    raw = np.concatenate([np.repeat(standing[-1:], 20, axis=0), lift])
+    result = rules.evaluate(raw, np.arange(len(raw))/20, SIZE, 'Peso muerto', upright=True, frontal=False)
+    assert result['reading'] == 'not_locked'
+
+
+def test_huecos_de_seguimiento_y_ausencia_de_persona_dan_abstencion_sin_fallar():
+    raw, _ = bench(frames=50)
+    gaps = raw.reshape(-1, 33, 4).copy()
+    gaps[2::5] = 0
+    result = rules.evaluate(gaps.reshape(-1, 132), np.arange(50)/20, SIZE, 'Press banca', upright=False, frontal=False)
+    assert result['status'] in ('Evaluado', 'No evaluable') and result['competition_valid'] is None
+    empty = rules.evaluate(np.zeros((40, 132)), np.arange(40)/20, SIZE, 'Press banca', upright=True, frontal=False)
+    assert empty['reason_code'] == 'unstable_tracking' and 'No se detecta' in empty['reason']
