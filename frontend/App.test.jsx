@@ -103,6 +103,23 @@ describe('Navegación React y borradores', () => {
     await user.click(screen.getByRole('button', {name: /Sesión actual/}));
     expect(screen.getByLabelText('Carga aplicada (kg)').value).toBe('72,5');
   });
+  it('marca la serie como guardada y deja claro que el formulario es un borrador nuevo', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (_url, options) => ({ok: true, json: async () => options?.method === 'POST' ? {id: 'nueva', session_id: 's', load: 80, reps: 3, rest: 180, status: 'done', velocities: []} : fixture()})));
+    const user = userEvent.setup();
+    render(<App/>);
+    await screen.findByText('Perfil individual');
+    await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s'));
+    await user.click(screen.getByRole('button', {name: /Sesión actual/}));
+    expect(screen.queryByRole('group', {name: 'Estado de la serie'})).toBeNull();
+    const load = screen.getByLabelText('Carga aplicada (kg)');
+    await user.clear(load); await user.type(load, '80');
+    await user.click(screen.getByRole('button', {name: 'Guardar serie'}));
+    const state = await screen.findByRole('group', {name: 'Estado de la serie'});
+    expect(state.querySelector('[aria-current=step]').textContent).toContain('Guardada');
+    expect(state.textContent).toContain('80,0 kg × 3 queda registrada, sin medición de velocidad');
+    await user.type(screen.getByLabelText('Carga aplicada (kg)'), '5');
+    expect(screen.queryByRole('group', {name: 'Estado de la serie'})).toBeNull();
+  });
   it('muestra errores del servidor y conserva el borrador tras un guardado fallido', async () => {
     vi.stubGlobal('fetch', vi.fn(async (_url, options) => options.method === 'POST' ? {ok: false, json: async () => ({detail: 'El historial ha cambiado.'})} : {ok: true, json: async () => fixture()}));
     const user = userEvent.setup();

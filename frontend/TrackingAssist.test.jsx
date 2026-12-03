@@ -18,10 +18,14 @@ describe('Seguimiento revisable y ritmo multimodal', () => {
     await user.click(screen.getByRole('button', {name: 'Proponer seguimiento visual'}));
     await screen.findByRole('button', {name: 'Incorporar puntos revisados'});
     expect(merge).not.toHaveBeenCalled();
+    const state = screen.getByRole('group', {name: 'Estado del seguimiento'});
+    expect(state.querySelector('[aria-current=step]').textContent).toContain('Propuesta');
+    expect(state.textContent).toContain('No forman parte de la medición');
     expect(screen.getByRole('button', {name: 'Incorporar puntos revisados'}).disabled).toBe(true);
     await user.selectOptions(screen.getByLabelText('Revisar punto propuesto'), '1');
     expect(inspect).toHaveBeenCalledWith(response.points[1]);
     await user.click(screen.getByRole('checkbox'));
+    expect(state.querySelector('[aria-current=step]').textContent).toContain('Revisada');
     await user.click(screen.getByRole('button', {name: 'Incorporar puntos revisados'}));
     expect(merge).toHaveBeenCalledWith([points[0], {frame: 1, x: 51, y: 42, valid: true}, points[1]]);
     expect(JSON.parse(fetch.mock.calls[0][1].body)).toEqual({start: 0, end: 2, x: 50, y: 40});

@@ -1,4 +1,5 @@
 import {useEffect, useRef, useState} from 'react';
+import {ReviewState} from './ReviewState.jsx';
 import {number, parseNumber, request} from './utils.js';
 
 export default function TrackingAssist({api, video, frame, cursor, ready, points, merge, inspect}) {
@@ -40,6 +41,7 @@ export default function TrackingAssist({api, video, frame, cursor, ready, points
     <button type="button" disabled={!ready || busy || frame >= video.times.length-1} onClick={track}>{busy ? 'Buscando la textura…' : 'Proponer seguimiento visual'}</button>
     {error && <p role="alert" className="notice danger">{error}</p>}
     {result && <><p role="status">{result.reason} {result.points.length} puntos propuestos en {number(result.elapsed_ms, 0)} ms.{result.stopped_frame != null && ` Detenido antes del fotograma ${result.stopped_frame}.`}</p>
+      <ReviewState current={reviewed ? 1 : 0} label="Estado del seguimiento" note={reviewed ? 'Falta incorporarlos: pulsa «Incorporar puntos revisados». Después tendrás que calcular y guardar la serie.' : `${result.points.length} puntos propuestos. No forman parte de la medición hasta que los compruebes y los incorpores.`}/>
       <p>La correlación expresa similitud de textura, no probabilidad de estar siguiendo la barra. Puedes revisar cada propuesta en el visor antes de incorporarla.</p>
       <label className="field"><span>Revisar punto propuesto</span><select aria-label="Revisar punto propuesto" defaultValue="" onChange={e => {if (e.target.value !== '') inspect(result.points[Number(e.target.value)]);}}>
         <option value="">Seleccione un fotograma</option>{result.points.map((p, index) => <option key={p.frame} value={index}>{p.frame} · {number(video.times[p.frame], 3)} s · X {number(p.x, 1)}, Y {number(p.y, 1)}</option>)}

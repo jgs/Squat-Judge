@@ -1,4 +1,6 @@
 import {useCallback, useEffect, useId, useRef, useState} from 'react';
+import {ReviewState} from './ReviewState.jsx';
+import {setLabel} from './dialogue.js';
 import Commands from './Commands.jsx';
 import DepthReview from './DepthReview.jsx';
 import Icon from './Icon.jsx';
@@ -54,6 +56,7 @@ export default function App() {
   const [busy, setBusy] = useState(false);
   const [drafts, setDrafts] = useState({});
   const [work, setWork] = useState({});
+  const [savedSet, setSavedSet] = useState(null);
   const [preferences, setPreferences] = useState(readPreferences);
   const navigate = next => {
     setSection(next);
@@ -70,7 +73,7 @@ export default function App() {
   const session = data?.sessions.find(s => s.id === sid);
   const draft = drafts[activeKey] || blankSeries();
   const workspace = work[activeKey] || {};
-  const patchDraft = patch => setDrafts(old => ({...old, [activeKey]: {...(old[activeKey] || blankSeries()), ...patch}}));
+  const patchDraft = patch => {setSavedSet(null); setDrafts(old => ({...old, [activeKey]: {...(old[activeKey] || blankSeries()), ...patch}}));};
   const patchWork = patch => setWork(old => ({...old, [activeKey]: {...old[activeKey], ...patch}}));
   const refresh = useCallback(async (sessionId = sid) => {
     const result = await request(`/api/${mode}/state${sessionId ? `?session_id=${encodeURIComponent(sessionId)}` : ''}`);
@@ -120,6 +123,7 @@ export default function App() {
     if (saved.status === 'done' && workspace.video) {
       await releaseVideo();
     }
+    setSavedSet({key: activeKey, ...saved});
   }, 'Serie guardada. Revise la recomendación y registre su decisión.');
   const afterDecision = decision => patchDraft({load: decimal(decision.load), rest: String(decision.rest)});
   const applyCommand = command => {
@@ -170,7 +174,7 @@ export default function App() {
         <Complementary run={run} weight={data.athlete.weight}/></>}
       {section === 'Sesión actual' && <><h2>Sesiones y series</h2><NewSession exercises={snapshot.exercises || {Sentadilla: snapshot.variants}} create={payload => run(async () => {const s = await mutate('sessions', payload); setSid(s.id);}, 'Sesión creada.')}/>
         {session ? <><p className="context">{dateLabel(session.date)} · {sessionName(session)} · {session.context}</p>{session.notes && <p>{session.notes}</p>}
-          <SeriesForm draft={draft} patch={patchDraft} workspace={workspace} records={data.sets.filter(r => r.session_id === sid)}
+          <SeriesForm draft={draft} patch={patchDraft} workspace={workspace} saved={savedSet?.key === activeKey ? savedSet : null} records={data.sets.filter(r => r.session_id === sid)}
             save={saveSeries} upload={uploadVideo} release={() => run(releaseVideo)} analyse={() => navigate('Análisis de series')}/>
           <Recommendation snapshot={snapshot} sid={sid} run={run} mutate={mutate} onDecision={afterDecision}/>
           <SeriesTable records={data.sets.filter(r => r.session_id === sid)}/></> : <Notice>Cree una sesión para registrar series.</Notice>}</>}
@@ -204,14 +208,15 @@ function NewSession({exercises, create}) {
     <Field label="Grupo de técnica y equipamiento comparable" value={draft.context} onChange={context => patch({context})} required help="Abra un nuevo grupo si cambia la técnica o el equipamiento."/>
     <Notes value={draft.notes} onChange={notes => patch({notes})}/><button className="primary">Crear sesión</button></form></details>;
 }
-export function SeriesForm({draft, patch, workspace, records, save, upload, release, analyse}) {
+export function SeriesForm({draft, patch, workspace, records, save, upload, release, analyse, saved}) {
   const plans = records.filter(r => r.status === 'planned' && !r.completed_by);
   const set = name => value => patch({[name]: value});
   return <section className="card"><h2>Registro de la serie</h2><p>RPE: percepción del esfuerzo de 1 a 10. RIR: repeticiones en reserva declaradas. Ambos son opcionales.</p>
     <Select label="Realizar una serie planificada (opcional)" value={draft.plan_id} onChange={id => {const p = plans.find(r => r.id === id); patch({plan_id: id, ...(p ? {load: decimal(p.load), reps: String(p.reps), rest: String(p.rest), status: 'done'} : {})});}}>
       <option value="">Nueva serie</option>{plans.map(p => <option key={p.id} value={p.id}>{number(p.load, 1)} kg × {p.reps}</option>)}</Select>
     {workspace.video ? <Notice><strong>{workspace.video.name}</strong> · disponible para analizar o conservar al guardar. <button onClick={release}>Cambiar vídeo y liberar la caché</button></Notice> : <Upload label="Vídeo lateral opcional de esta serie" accept="video/mp4,video/quicktime,video/x-msvideo,.mp4,.mov,.avi" onFile={upload}/>}
-    {workspace.analysis?.analysis_id && !workspace.dirty && <Notice kind="success">Vídeo revisado: {workspace.analysis.result.velocities.length} repeticiones preparadas. Complete la carga, el descanso y el esfuerzo.</Notice>}
+    {workspace.analysis?.analysis_id && !workspace.dirty && draft.source === 'video' ? <ReviewState current={1} note={`Vídeo revisado: ${workspace.analysis.result.velocities.length} ${workspace.analysis.result.velocities.length === 1 ? 'repetición preparada' : 'repeticiones preparadas'}. Completa la carga, el descanso y el esfuerzo y pulsa «Guardar serie» para que pase al historial.`}/>
+      : saved ? <ReviewState current={2} label="Estado de la serie" note={`${number(saved.load, 1)} kg × ${saved.reps} ${saved.status === 'planned' ? 'queda planificada' : 'queda registrada'}${saved.velocities?.length ? ' con su medición de vídeo' : ', sin medición de velocidad'}. El formulario de abajo ya es un borrador nuevo.`}/> : null}
     <form onSubmit={e => {e.preventDefault(); save();}}>
       <Select label="Estado de la serie" value={draft.status} onChange={set('status')}><option value="done">Realizada</option><option value="planned">Planificada</option></Select>
       <div className="grid three"><Field label="Carga aplicada (kg)" value={draft.load} onChange={set('load')} inputMode="decimal" required/>
@@ -240,7 +245,7 @@ function Recommendation({snapshot, sid, run, mutate, onDecision}) {
   const latest = records.at(-1);
   if (!latest || !snapshot.recommendation) return <Notice>Registre una serie realizada para evaluar la siguiente decisión.</Notice>;
   const existing = snapshot.data.decisions.find(d => d.after_set === latest.id);
-  return <section className="card recommendation"><h2>Recomendación para la siguiente serie</h2><h3>{snapshot.recommendation.action}</h3>
+  return <section className="card recommendation"><h2>Recomendación para la siguiente serie</h2><p className="context">Se refiere a tu última serie realizada: {setLabel(latest)}.</p><h3>{snapshot.recommendation.action}</h3>
     {snapshot.recommendation.load != null && <p>Carga propuesta: <strong>{number(snapshot.recommendation.load, 1)} kg</strong> · descanso propuesto: <strong>{snapshot.recommendation.rest} segundos</strong></p>}
     <ul>{snapshot.recommendation.reasons.map(r => <li key={r}>{r}</li>)}</ul>{snapshot.recommendation.limitations.map(l => <small key={l}>{l}</small>)}
     {existing ? <Notice kind="success">Decisión registrada: {existing.action} · {number(existing.load, 1)} kg · {existing.rest} segundos. {existing.outcome_id ? 'Resultado enlazado.' : 'Pendiente de la siguiente serie.'}</Notice>
@@ -340,7 +345,8 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
         <Check label="Vídeo inválido: movimiento de cámara, oclusión o seguimiento deficiente" checked={w.invalid} onChange={invalid => edit({invalid})}/><button className="primary" id="review-results" onClick={calculate}>Calcular y revisar resultados</button>
         {!w.analysis && <Notice>Sin calibración espacial y temporal válida no se muestran resultados en m/s.</Notice>}
         {w.analysis && <><Table headers={['Repetición', 'Calidad', 'Velocidad media concéntrica (m/s)', 'Pérdida respecto a la más rápida (%)']} rows={w.analysis.result.rows.map(r => [r.repetition, r.valid ? 'Válida' : r.reason, r.valid ? number(r.velocity, 3) : 'Inválida', r.valid ? number(r.loss, 1) : 'Inválida'])}/>
-          <p>Pérdida de la última repetición válida: {number(w.analysis.result.loss, 1)} %.</p><Check label="He revisado trayectoria, fases y todas las repeticiones" checked={w.reviewed} onChange={reviewed => patch({reviewed})}/>
+          <p>Pérdida de la última repetición válida: {number(w.analysis.result.loss, 1)} %.</p><ReviewState current={w.reviewed && !w.dirty ? 1 : 0} note={w.dirty ? 'Has cambiado puntos o fases después de calcular. Vuelve a calcular antes de revisar.' : w.reviewed ? 'Falta guardarla: pulsa «Confirmar revisión y registrar serie» y después «Guardar serie» en la sesión.' : 'Estas velocidades son un cálculo a partir de tus marcas. Compruébalas y marca la casilla de revisión para poder continuar.'}/>
+          <Check label="He revisado trayectoria, fases y todas las repeticiones" checked={w.reviewed} onChange={reviewed => patch({reviewed})}/>
           <button className="primary" disabled={!frameReady || !w.reviewed || !w.analysis.analysis_id || w.dirty} onClick={confirm}>Confirmar revisión y registrar serie</button></>}
       </section><TempoReview key={`tempo-${video.token}`} points={w.points} intervals={w.intervals} video={video} originalTiming={reference.original_timing} invalid={w.invalid} settings={w.tempo || {}} onSettings={tempo => patch({tempo})} concentricFirst={phases.concentricFirst}/></>}
   </>;

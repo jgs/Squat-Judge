@@ -52,6 +52,9 @@ describe('Diálogo local por huecos', () => {
     expect(talk(['¿Cuál fue mi última serie?'], context).replies[0]).toBe('Tu última serie fue de 60 kg × 3, con 180 segundos de descanso y una velocidad media de 0,55 m/s.');
     expect(talk(['¿Cómo va el modelo?'], context).replies[0]).toBe('El modelo todavía no está calibrado. Falta: Faltan 5 series válidas.');
     const recommended = talk(['¿Qué me recomiendas?', 'sí'], context);
+    expect(recommended.replies[0]).toMatch(/^Sobre tu última serie realizada \(60 kg × 3, velocidad media 0,55 m\/s\): Mantener la carga/);
+    expect(talk(['¿Qué me recomiendas?'], {session, last: {load: 60, reps: 3, rest: 180}, recommendation: {action: 'Decidir sin propuesta de carga', load: null, reasons: ['Faltan velocidades válidas']}}).replies[0])
+      .toBe('Sobre tu última serie realizada (60 kg × 3, sin medición de velocidad): Decidir sin propuesta de carga. Motivo: Faltan velocidades válidas. No propongo una carga concreta; la decisión es tuya.');
     expect(recommended.replies[0]).toContain('Mantener la carga: 60 kg con 180 segundos de descanso. Motivo: La pérdida está por debajo del umbral.');
     expect(recommended.command.patch).toEqual({load: '60', reps: '3', rest: '180'});
     expect(talk(['¿Qué me recomiendas?'], {session}).replies[0]).toContain('registra primero una serie');

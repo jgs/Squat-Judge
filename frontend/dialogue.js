@@ -68,6 +68,10 @@ function command(set) {
 
 const mean = values => values.reduce((a, b) => a+b, 0)/values.length;
 
+/** «60 kg × 3, sin medición de velocidad»: identifica la serie de la que parte una recomendación. */
+export const setLabel = set => `${kg(set.load)} × ${set.reps}` +
+  (set.velocities?.length ? `, velocidad media ${mean(set.velocities).toLocaleString('es-ES', {maximumFractionDigits: 2})} m/s` : ', sin medición de velocidad');
+
 /** Devuelve {state, reply, command?}. `command` solo aparece cuando la persona ha confirmado o la acción es inocua. */
 export function respond(state, text, context = {}) {
   const s = digits(normalize(text));
@@ -97,10 +101,11 @@ export function respond(state, text, context = {}) {
   if (/\b(recomiend\w*|que hago ahora|siguiente serie|proxima serie|que carga (pongo|uso|toca)|subo o bajo)\b/.test(s)) {
     const r = context.recommendation;
     if (!r) return {state: {}, reply: 'Aún no puedo recomendar nada: registra primero una serie realizada en esta sesión.'};
+    const about = context.last ? `Sobre tu última serie realizada (${setLabel(context.last)}): ` : '';
     const why = r.reasons?.[0] ? ` Motivo: ${r.reasons[0].replace(/[. ]+$/, '')}.` : '';
-    if (r.load == null) return {state: {}, reply: `${r.action}.${why} No propongo una carga concreta; la decisión es tuya.`};
+    if (r.load == null) return {state: {}, reply: `${about}${r.action}.${why} No propongo una carga concreta; la decisión es tuya.`};
     return {state: {pending: {load: r.load, rest: r.rest, reps: context.last?.reps, awaiting: 'confirm'}},
-      reply: `${r.action}: ${kg(r.load)} con ${r.rest} segundos de descanso.${why} Es una regla del prototipo, no una prescripción. ¿Preparo esa serie?`};
+      reply: `${about}${r.action}: ${kg(r.load)} con ${r.rest} segundos de descanso.${why} Es una regla del prototipo, no una prescripción. ¿Preparo esa serie?`};
   }
   if (/\b(como va|estado de|que le falta|que falta|esta calibrado)\b.*\b(modelo|gemelo|calibra\w*)\b|\besta calibrado\b/.test(s)) {
     const missing = (context.wizard?.checks || []).filter(([, ok]) => !ok).map(([label, , hint]) => hint || label);

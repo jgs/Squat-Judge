@@ -1,0 +1,578 @@
+{
+  "schema": 1,
+  "mode": "demo",
+  "athlete": {
+    "name": "Atleta de demostración",
+    "weight": 75
+  },
+  "sessions": [
+    {
+      "id": "8a278d7d893f4a57a5cbf25adb2c17e4",
+      "date": "2026-10-02",
+      "exercise": "Press banca",
+      "variant": "Agarre de competición",
+      "context": "Demostración",
+      "notes": "Datos sintéticos"
+    },
+    {
+      "id": "d3ed5d4c0694461b8f2a3383572493d6",
+      "date": "2026-10-02",
+      "exercise": "Peso muerto",
+      "variant": "Convencional",
+      "context": "Demostración",
+      "notes": "Datos sintéticos"
+    },
+    {
+      "id": "e74a8a1483cf4167b19b4a47b0cc3d70",
+      "date": "2026-10-02",
+      "exercise": "Sentadilla",
+      "variant": "Barra alta",
+      "context": "Demostración",
+      "notes": "Datos sintéticos"
+    }
+  ],
+  "sets": [
+    {
+      "id": "8d5e81a1f9dd4dadb8c9c0cf8e204b09",
+      "created": "2026-12-03T15:18:24.506955+00:00",
+      "session_id": "8a278d7d893f4a57a5cbf25adb2c17e4",
+      "status": "done",
+      "load": 40,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.59,
+        0.57,
+        0.5499999999999999
+      ]
+    },
+    {
+      "id": "88bdb3ce40554d88baadec684b90dcde",
+      "created": "2026-12-03T15:18:24.506955+00:00",
+      "session_id": "8a278d7d893f4a57a5cbf25adb2c17e4",
+      "status": "done",
+      "load": 50,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.5,
+        0.48,
+        0.45999999999999996
+      ]
+    },
+    {
+      "id": "2aeb0df6161748dfb5454fcf3b17abc2",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "8a278d7d893f4a57a5cbf25adb2c17e4",
+      "status": "done",
+      "load": 60,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.41000000000000003,
+        0.39,
+        0.37
+      ]
+    },
+    {
+      "id": "7fb70b55e5ee492aba8c727248c2a5b8",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "8a278d7d893f4a57a5cbf25adb2c17e4",
+      "status": "done",
+      "load": 40,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.59,
+        0.57,
+        0.5499999999999999
+      ]
+    },
+    {
+      "id": "ce17fadc00c14477af0dae3d3e5cfd56",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "8a278d7d893f4a57a5cbf25adb2c17e4",
+      "status": "done",
+      "load": 50,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.5,
+        0.48,
+        0.45999999999999996
+      ]
+    },
+    {
+      "id": "40b276afc160469f93cf65ec11922881",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "8a278d7d893f4a57a5cbf25adb2c17e4",
+      "status": "done",
+      "load": 60,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.41000000000000003,
+        0.39,
+        0.37
+      ]
+    },
+    {
+      "id": "a5376e0b494d40c4b3cc9f5d3f626ecb",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "d3ed5d4c0694461b8f2a3383572493d6",
+      "status": "done",
+      "load": 80,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.7000000000000001,
+        0.68,
+        0.66
+      ]
+    },
+    {
+      "id": "e4f1266b39bf4721be00768a93dd7827",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "d3ed5d4c0694461b8f2a3383572493d6",
+      "status": "done",
+      "load": 100,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.6000000000000001,
+        0.5800000000000001,
+        0.56
+      ]
+    },
+    {
+      "id": "cdbd8ca491724b20ae83b1c95271da4b",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "d3ed5d4c0694461b8f2a3383572493d6",
+      "status": "done",
+      "load": 120,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.5000000000000001,
+        0.4800000000000001,
+        0.4600000000000001
+      ]
+    },
+    {
+      "id": "987f767de35e40419c9a52158012169f",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "d3ed5d4c0694461b8f2a3383572493d6",
+      "status": "done",
+      "load": 80,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.7000000000000001,
+        0.68,
+        0.66
+      ]
+    },
+    {
+      "id": "e30829b871d9495aa3ba2d52179fe0eb",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "d3ed5d4c0694461b8f2a3383572493d6",
+      "status": "done",
+      "load": 100,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.6000000000000001,
+        0.5800000000000001,
+        0.56
+      ]
+    },
+    {
+      "id": "22790c6be1db48b08238a586b98a5622",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "d3ed5d4c0694461b8f2a3383572493d6",
+      "status": "done",
+      "load": 120,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.5000000000000001,
+        0.4800000000000001,
+        0.4600000000000001
+      ]
+    },
+    {
+      "id": "00727b34a1c64d2ca4d963d5b017424f",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "e74a8a1483cf4167b19b4a47b0cc3d70",
+      "status": "done",
+      "load": 60,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.64,
+        0.62,
+        0.6
+      ]
+    },
+    {
+      "id": "36276bc372ab4a5f93b72078b18e189f",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "e74a8a1483cf4167b19b4a47b0cc3d70",
+      "status": "done",
+      "load": 70,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.5800000000000001,
+        0.56,
+        0.54
+      ]
+    },
+    {
+      "id": "73f7e71eb5084565bf46226f5520edbf",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "e74a8a1483cf4167b19b4a47b0cc3d70",
+      "status": "done",
+      "load": 80,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.52,
+        0.5,
+        0.48
+      ]
+    },
+    {
+      "id": "c5bd4766c2ff4c928e08df7b03c6b799",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "e74a8a1483cf4167b19b4a47b0cc3d70",
+      "status": "done",
+      "load": 60,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.64,
+        0.62,
+        0.6
+      ]
+    },
+    {
+      "id": "b3415eaf2b42449ebe37ae887477ed87",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "e74a8a1483cf4167b19b4a47b0cc3d70",
+      "status": "done",
+      "load": 70,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.5800000000000001,
+        0.56,
+        0.54
+      ]
+    },
+    {
+      "id": "039510941a8c46ccbb3ac3312ed31386",
+      "created": "2026-12-03T15:18:24.507962+00:00",
+      "session_id": "e74a8a1483cf4167b19b4a47b0cc3d70",
+      "status": "done",
+      "load": 80,
+      "rest": 180,
+      "reps": 3,
+      "rpe": 7,
+      "rir": 3,
+      "pain": false,
+      "incident": "",
+      "source": "synthetic",
+      "quality": "valid",
+      "velocities": [
+        0.52,
+        0.5,
+        0.48
+      ]
+    },
+    {
+      "session_id": "e74a8a1483cf4167b19b4a47b0cc3d70",
+      "status": "done",
+      "load": 60.0,
+      "reps": 3,
+      "rest": 180,
+      "rpe": null,
+      "rir": null,
+      "pain": false,
+      "incident": "",
+      "notes": "",
+      "source": "synthetic",
+      "device": "",
+      "quality": "valid",
+      "velocities": [],
+      "plan_id": null,
+      "id": "69c4eafe22e74b17af75ce425f7a5939",
+      "created": "2026-12-03T15:18:24.753763+00:00",
+      "evidence": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "3bc1fd37ed7d49529cb84f3302943aa9",
+      "created": "2026-12-03T15:18:24.777549+00:00",
+      "after_set": "69c4eafe22e74b17af75ce425f7a5939",
+      "recommendation": {
+        "id": "4f74d75d2628486594971f20f43f5fc9",
+        "created": "2026-12-03T15:18:24.777549+00:00",
+        "model": {
+          "id": "f41c54c0e0314f81a48dac4e83b9b39b",
+          "created": "2026-12-03T15:18:24.776463+00:00",
+          "exercise": "Sentadilla",
+          "variant": "Barra alta",
+          "context": "Demostración",
+          "training_ids": [
+            "00727b34a1c64d2ca4d963d5b017424f",
+            "36276bc372ab4a5f93b72078b18e189f",
+            "73f7e71eb5084565bf46226f5520edbf",
+            "c5bd4766c2ff4c928e08df7b03c6b799",
+            "b3415eaf2b42449ebe37ae887477ed87",
+            "039510941a8c46ccbb3ac3312ed31386"
+          ],
+          "count": 6,
+          "calibrated": true,
+          "source": "demo",
+          "slope": -0.006,
+          "intercept": 0.98,
+          "references": [
+            {
+              "load": 60,
+              "velocity": 0.62,
+              "n": 2
+            },
+            {
+              "load": 70,
+              "velocity": 0.56,
+              "n": 2
+            },
+            {
+              "load": 80,
+              "velocity": 0.5,
+              "n": 2
+            }
+          ],
+          "min_load": 60,
+          "max_load": 80,
+          "version": "lineal-v1-431f6c0799cf"
+        },
+        "rules": {
+          "loss": 20.0,
+          "step": 2.5,
+          "max_change": 5.0
+        },
+        "action": "Revisión humana",
+        "load": null,
+        "rest": null,
+        "reasons": [
+          "Datos insuficientes o inválidos: no se emite un ajuste automático."
+        ],
+        "limitations": [
+          "Reglas experimentales; recuperación sin calibrar; decisión del atleta o entrenador."
+        ]
+      },
+      "action": "Modificar",
+      "load": 60.0,
+      "rest": 180,
+      "note": "Prueba piloto sintética",
+      "predicted": 0.62,
+      "outcome_id": null,
+      "observed": null,
+      "actual_load": null,
+      "actual_rest": null
+    }
+  ],
+  "models": [
+    {
+      "id": "ed73e7279f374cd4b41871d4d734d01d",
+      "created": "2026-12-03T15:18:24.754764+00:00",
+      "exercise": "Sentadilla",
+      "variant": "Barra alta",
+      "context": "Demostración",
+      "training_ids": [
+        "00727b34a1c64d2ca4d963d5b017424f",
+        "36276bc372ab4a5f93b72078b18e189f",
+        "73f7e71eb5084565bf46226f5520edbf",
+        "c5bd4766c2ff4c928e08df7b03c6b799",
+        "b3415eaf2b42449ebe37ae887477ed87",
+        "039510941a8c46ccbb3ac3312ed31386"
+      ],
+      "count": 6,
+      "calibrated": true,
+      "source": "demo",
+      "slope": -0.006,
+      "intercept": 0.98,
+      "references": [
+        {
+          "load": 60,
+          "velocity": 0.62,
+          "n": 2
+        },
+        {
+          "load": 70,
+          "velocity": 0.56,
+          "n": 2
+        },
+        {
+          "load": 80,
+          "velocity": 0.5,
+          "n": 2
+        }
+      ],
+      "min_load": 60,
+      "max_load": 80,
+      "version": "lineal-v1-431f6c0799cf"
+    },
+    {
+      "id": "f41c54c0e0314f81a48dac4e83b9b39b",
+      "created": "2026-12-03T15:18:24.776463+00:00",
+      "exercise": "Sentadilla",
+      "variant": "Barra alta",
+      "context": "Demostración",
+      "training_ids": [
+        "00727b34a1c64d2ca4d963d5b017424f",
+        "36276bc372ab4a5f93b72078b18e189f",
+        "73f7e71eb5084565bf46226f5520edbf",
+        "c5bd4766c2ff4c928e08df7b03c6b799",
+        "b3415eaf2b42449ebe37ae887477ed87",
+        "039510941a8c46ccbb3ac3312ed31386"
+      ],
+      "count": 6,
+      "calibrated": true,
+      "source": "demo",
+      "slope": -0.006,
+      "intercept": 0.98,
+      "references": [
+        {
+          "load": 60,
+          "velocity": 0.62,
+          "n": 2
+        },
+        {
+          "load": 70,
+          "velocity": 0.56,
+          "n": 2
+        },
+        {
+          "load": 80,
+          "velocity": 0.5,
+          "n": 2
+        }
+      ],
+      "min_load": 60,
+      "max_load": 80,
+      "version": "lineal-v1-431f6c0799cf"
+    }
+  ],
+  "comparisons": [],
+  "rules": {
+    "loss": 20.0,
+    "step": 2.5,
+    "max_change": 5.0
+  }
+}

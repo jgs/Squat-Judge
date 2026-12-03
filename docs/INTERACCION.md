@@ -38,9 +38,13 @@ La API devuelve puntos con `valid=false` y no escribe el historial ni modifica l
 
 - Entiende frases completas o incompletas («prepara una serie», «100 por 5», «descanso de tres minutos») y números dichos con palabras. Si falta un dato lo pregunta; si el valor es imposible lo dice y vuelve a preguntar ese dato.
 - Antes de cambiar el borrador pide confirmación y admite correcciones («no, 4 repeticiones») o cancelar. Nunca guarda una serie: eso sigue exigiendo el botón habitual.
-- Responde con datos del propio historial: última serie, recomendación de la siguiente (y ofrece prepararla) y estado de calibración del modelo con lo que falta.
+- Responde con datos del propio historial: última serie, recomendación de la siguiente (indica de qué serie parte, por ejemplo «Sobre tu última serie realizada (60 kg × 3, sin medición de velocidad)», y ofrece prepararla) y estado de calibración del modelo con lo que falta.
 - La entrada puede ser texto o reconocimiento de voz local; la salida es texto en un registro accesible (`role="log"`) y, si se activa, síntesis de voz local.
 - Límites: gramática cerrada en castellano, sin memoria entre sesiones ni comprensión de lenguaje libre. Lo que no entiende lo dice y propone ejemplos.
+
+## Estados «Propuesta», «Revisada» y «Guardada»
+
+`frontend/ReviewState.jsx` muestra el mismo indicador de tres pasos en los puntos donde la persona decide si sigue: al recibir los puntos del seguimiento visual, al ver las velocidades calculadas y en el registro de la serie. Cada estado dice qué significa y qué falta para avanzar. Tras guardar, el indicador pasa a «Guardada», resume la serie y avisa de que el formulario ya es un borrador nuevo; desaparece al empezar a editarlo. El panel de recomendación indica también a qué serie se refiere. Estos dos cambios salen del ensayo técnico del 3 de diciembre de 2026 (`hitos/sii/evaluacion/piloto-sesion-20261203.md`), no de sesiones con usuarios.
 
 ## Fusión y respuesta al conflicto
 
