@@ -32,6 +32,16 @@ La petición limita el intervalo a 240 transiciones y 10 segundos de vídeo, con
 
 La API devuelve puntos con `valid=false` y no escribe el historial ni modifica la revisión previa. React solo transforma las propuestas en anotaciones fiables después de una confirmación explícita. Los puntos existentes siempre prevalecen, incluidos los marcados como ocluidos. Incorporar puntos borra el cálculo y la confirmación anteriores del borrador. La calibración, procedencia de escala y revisión final siguen siendo necesarias para registrar velocidades.
 
+## Asistente conversacional local
+
+`frontend/dialogue.js` es un gestor de diálogo por huecos, determinista y sin modelo de lenguaje: todo se ejecuta en el navegador y no sale ningún texto ni audio del equipo. Se eligió frente a un modelo generativo porque las acciones tocan el registro de entrenamiento y deben ser predecibles, explicables y comprobables con pruebas.
+
+- Entiende frases completas o incompletas («prepara una serie», «100 por 5», «descanso de tres minutos») y números dichos con palabras. Si falta un dato lo pregunta; si el valor es imposible lo dice y vuelve a preguntar ese dato.
+- Antes de cambiar el borrador pide confirmación y admite correcciones («no, 4 repeticiones») o cancelar. Nunca guarda una serie: eso sigue exigiendo el botón habitual.
+- Responde con datos del propio historial: última serie, recomendación de la siguiente (y ofrece prepararla) y estado de calibración del modelo con lo que falta.
+- La entrada puede ser texto o reconocimiento de voz local; la salida es texto en un registro accesible (`role="log"`) y, si se activa, síntesis de voz local.
+- Límites: gramática cerrada en castellano, sin memoria entre sesiones ni comprensión de lenguaje libre. Lo que no entiende lo dice y propone ejemplos.
+
 ## Fusión y respuesta al conflicto
 
 `tempo.js` calcula duraciones usando los tiempos originales del decodificador y los extremos marcados. Comprueba orden, límites, visibilidad y coherencia vertical. No emplea FPS nominales, escala espacial ni el clasificador de profundidad. No estima una pausa separada: el usuario marca fondo/inicio de subida y el tiempo anterior pertenece a la primera fase.

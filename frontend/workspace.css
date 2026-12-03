@@ -62,3 +62,4 @@ summary{min-height:24px;padding-block:.15rem}
 input[type=date]:focus{outline:3px solid #448dba;outline-offset:3px}
 .high-contrast input[type=date]:focus{outline-color:#005fcc}
 .app-failure{max-width:640px;margin:4rem auto;padding:2rem}.app-failure p{color:var(--muted)}
+.dialogue{list-style:none;margin:.2rem 0 .8rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;max-height:15rem;overflow:auto;display:grid;gap:.45rem}.dialogue li{max-width:46rem}.dialogue .from-user{color:var(--muted)}.dialogue .from-assistant{border-left:3px solid #448dba;padding-left:.6rem}.high-contrast .dialogue .from-assistant{border-left-color:#005fcc}

@@ -20,6 +20,7 @@ Las siguientes son propuestas de objetivos para que el alumno las adapte antes d
 | T1 | Revisar el movimiento del archivo de prueba y obtener una trayectoria que se considere revisable | Identifica el vídeo, encuentra seguimiento o marcas manuales, revisa y conserva/corrige propuestas | Inicio, fin o abandono; no imponer un tiempo ideal inventado |
 | T2 | Comparar el ritmo del movimiento con un objetivo personal e indicar su percepción | Delimita una repetición y localiza la comparación; reconoce si las fuentes coinciden o difieren | Inicio, fin o abandono; anotar si necesita intervención |
 | T3 | Dejar constancia de una serie de demostración y decidir cómo continuar | Guarda una serie sintética y una decisión; encuentra la forma de consultar el historial | Inicio, fin o abandono; distinguir fallo de aplicación y dificultad de interfaz |
+| T4 | Preparar una serie y pedir la recomendación conversando con el asistente, por texto o voz | Encuentra los comandos, responde a las preguntas del asistente, confirma y la serie queda en el borrador | Inicio, fin o abandono; anotar si cambia de modalidad |
 
 En sesiones cortas puede priorizarse T1 y T2; registrar qué tareas hizo realmente cada persona. Para que T3 no se convierta en una prueba de conocimientos biomecánicos, usar exclusivamente los parámetros sintéticos preparados y no pedir interpretar sus valores como prescripción deportiva. No incluir riesgos físicos como parte de la prueba de usabilidad.
 
@@ -42,6 +43,7 @@ Con tres participantes, presentar hallazgos descriptivos y casos concretos. No i
 
 ## Archivos preparados
 
+- `evaluacion/guion-sesion.md`: hoja lista para usar en cada sesión, con la consigna, las tareas tal como se leen, la hoja de observación y las preguntas finales.
 - `evaluacion/participantes.csv`: registro mínimo con códigos y estado pendiente.
 - `evaluacion/tareas.csv`: objetivos previstos, sin resultados.
 - `evaluacion/observaciones.csv`: solo cabecera, para anotaciones reales.

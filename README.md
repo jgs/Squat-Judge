@@ -4,6 +4,10 @@ Aplicación local en castellano para registrar entrenamiento, revisar vídeos, m
 
 El registro, el modelo carga–velocidad y la medición de la barra admiten **sentadilla, press banca y peso muerto**, cada uno con sus variantes y su propio modelo. En peso muerto la barra sube primero y la velocidad se mide del inicio al bloqueo. La evaluación de profundidad y la webcam son específicas de sentadilla.
 
+## Escenario de demostración
+
+`python demo_sii.py` abre un espacio aislado con datos sintéticos y un vídeo generado, sin tocar el historial real. El recorrido, descrito paso a paso en [el guion de la demostración](hitos/sii/05-demostracion.md), es: activar el modo demostración, preparar una serie conversando con el asistente por texto o voz, cargar el vídeo, seguir la barra con el asistente de seguimiento y revisar sus propuestas, delimitar la repetición, contrastar el ritmo medido con la percepción propia, medir la velocidad con una referencia confirmada, guardar la serie, registrar la decisión sobre la siguiente y comprobar en el historial cómo se enlaza con su resultado. Incluye fallos provocados a propósito (un fotograma que no existe, una zona sin textura) para enseñar cómo avisa el sistema.
+
 ## Arranque
 
 Desde la raíz del proyecto:
@@ -51,4 +55,4 @@ python demo_sii.py --check
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **293 pruebas Python y 85 de interfaz aprobadas**. Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.
+Últimas baterías verificadas: **293 pruebas Python y 94 de interfaz aprobadas**. Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.

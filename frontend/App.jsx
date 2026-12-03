@@ -154,7 +154,8 @@ export default function App() {
   </aside><main id="main-content" tabIndex="-1">
     <header className="page-header"><div><p className="eyebrow">ENTRENAMIENTO / {section === 'Evaluar sentadilla' ? 'PROFUNDIDAD' : 'CUADERNO'}</p><h1>{section}</h1><p className="section-description">{section === 'Evaluar sentadilla' ? 'Una repetición. Una revisión clara de su profundidad.' : sectionDescriptions[section]}</p></div><span className={`badge ${mode === 'demo' ? 'demo-badge' : ''}`}><span className="status-dot" aria-hidden="true"/>{mode === 'demo' ? 'Demostración' : 'Registro real'}</span></header>
     <div className="workspace-tools" role="group" aria-label="Herramientas de interacción"><InteractionPreferences value={preferences} change={changePreferences}/>
-    <Commands key={activeKey} context={activeKey} disabled={busy || !data} apply={applyCommand}/></div>
+    <Commands key={activeKey} context={activeKey} disabled={busy || !data} apply={applyCommand}
+      assistant={{session, last: data?.sets.filter(r => r.session_id === sid && r.status === 'done').at(-1), recommendation: snapshot?.recommendation, model: snapshot?.model, wizard: snapshot?.wizard}}/></div>
     {mode === 'demo' && <Notice kind="warning">DEMOSTRACIÓN · Todos los registros de este espacio son sintéticos y están excluidos de la calibración y validación reales.</Notice>}
     {error && <div role="alert" className="notice danger">{error}<button onClick={() => run(() => refresh())} disabled={busy}>Actualizar datos</button></div>}
     {message && <div role="status" className="notice success">{message}</div>}

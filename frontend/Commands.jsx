@@ -1,4 +1,5 @@
 import {useEffect, useRef, useState} from 'react';
+import {respond} from './dialogue.js';
 
 export function parseCommand(text) {
   const s = text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().replace(/[.!?]+$/, '');
@@ -25,8 +26,11 @@ export function parseCommand(text) {
   return null;
 }
 
-export default function Commands({apply, disabled, context}) {
+export default function Commands({apply, disabled, context, assistant}) {
   const [text, setText] = useState('');
+  const [dialogue, setDialogue] = useState({});
+  const [turns, setTurns] = useState([]);
+  const [aloud, setAloud] = useState(false);
   const [status, setStatus] = useState('');
   const [listening, setListening] = useState(false);
   const [installable, setInstallable] = useState(false);
@@ -36,8 +40,25 @@ export default function Commands({apply, disabled, context}) {
   useEffect(() => {
     const token = generation;
     const engine = recognition;
-    return () => {token.current++; if (engine.current) engine.current.abort();};
+    return () => {token.current++; if (engine.current) engine.current.abort(); window.speechSynthesis?.cancel();};
   }, [context]);
+  function say(reply) {
+    if (!aloud) return;
+    const synth = window.speechSynthesis;
+    const voice = synth?.getVoices().find(v => v.localService && /^es(?:-|_)/i.test(v.lang));
+    if (!voice) {setStatus('No hay voz local en castellano; la respuesta queda por escrito.'); return;}
+    const message = new SpeechSynthesisUtterance(reply); message.voice = voice; message.lang = 'es-ES';
+    synth.cancel(); synth.speak(message);
+  }
+  function send(event) {
+    event.preventDefault();
+    if (!text.trim() || disabled || listening) return;
+    const result = respond(dialogue, text, assistant);
+    let reply = result.reply;
+    if (result.command && apply(result.command) === false) reply = 'No he podido aplicarlo. Revisa el aviso de la página: puede faltar una sesión o un vídeo cargado.';
+    setDialogue(result.state); setTurns(old => [...old, {who: 'Tú', text: text.trim()}, {who: 'Asistente', text: reply}].slice(-8));
+    setText(''); setStatus(''); say(reply);
+  }
   async function start() {
     const run = ++generation.current;
     setListening(true); setText(''); setStatus('Comprobando reconocimiento local en castellano…');
@@ -72,12 +93,14 @@ export default function Commands({apply, disabled, context}) {
     finally {if (generation.current === run) setListening(false);}
   }
   return <details className="card command-tools"><summary>Comandos por voz o texto</summary>
-    <p>Prepara acciones y revísalas antes de aplicarlas. Guardar una serie requiere su botón habitual. La voz solo se activa con procesamiento local compatible.</p>
-    <label className="field"><span>Instrucción</span><input value={text} disabled={disabled || listening} onChange={e => setText(e.target.value)} placeholder="Prepara una serie de 150 kilos y 3 repeticiones"/></label>
-    <div className="actions"><button type="button" disabled={disabled || listening} onClick={start}>Hablar en castellano</button>{listening && <button type="button" onClick={stop}>Cancelar escucha</button>}
+    <p>Conversa para preparar acciones y revísalas antes de aplicarlas: si falta un dato, el asistente lo pregunta y pide confirmación. Guardar una serie requiere su botón habitual. La voz solo se activa con procesamiento local compatible.</p>
+    {turns.length > 0 && <ol className="dialogue" role="log" aria-label="Conversación con el asistente">{turns.map((turn, index) => <li key={index} className={turn.who === 'Tú' ? 'from-user' : 'from-assistant'}><strong>{turn.who}:</strong> {turn.text}</li>)}</ol>}
+    <form onSubmit={send}><label className="field"><span>Instrucción</span><input value={text} disabled={disabled || listening} onChange={e => setText(e.target.value)} placeholder="Prepara una serie de 150 kilos y 3 repeticiones"/></label>
+    <div className="actions"><button type="submit" className="primary" disabled={disabled || listening || !text.trim()}>Enviar</button><button type="button" disabled={disabled || listening} onClick={start}>Hablar en castellano</button>{listening && <button type="button" onClick={stop}>Cancelar escucha</button>}
       {installable && <button type="button" disabled={disabled || listening} onClick={install}>Descargar castellano para voz local</button>}
-      <button type="button" disabled={disabled || listening || !command} onClick={() => {if (apply(command) === false) {setStatus('No se ha aplicado. Revisa el aviso y corrige la instrucción o el contexto.'); return;} setText(''); setStatus('Acción aplicada al borrador. No se ha guardado ninguna serie.');}}>Aplicar comando revisado</button></div>
-    <p aria-live="polite">{command ? `Acción propuesta: ${command.label}.` : text ? 'Comando no reconocido. Usa uno de los ejemplos.' : ''} {status}</p>
-    <small>Ejemplos: «Abre el análisis», «Prepara una serie de 150 kilos y 3 repeticiones», «Pon el descanso en 4 minutos», «Ve al fotograma 30», «Pon el objetivo de subida en 1,5 segundos», «He sentido la subida rápida». Los números deben aparecer como cifras. Los comandos de revisión requieren un vídeo cargado; no confirman visibilidad ni guardan mediciones.</small>
+      <button type="button" disabled={disabled || listening || !command} onClick={() => {if (apply(command) === false) {setStatus('No se ha aplicado. Revisa el aviso y corrige la instrucción o el contexto.'); return;} setText(''); setStatus('Acción aplicada al borrador. No se ha guardado ninguna serie.');}}>Aplicar comando revisado</button></div></form>
+    <label className="check"><input type="checkbox" checked={aloud} onChange={e => {setAloud(e.target.checked); if (!e.target.checked) window.speechSynthesis?.cancel();}}/> <span>Leer las respuestas en voz alta (voz local)</span></label>
+    <p aria-live="polite">{command ? `Acción propuesta: ${command.label}.` : text && !dialogue.pending ? 'Pulsa Enviar para conversar, o escribe un comando completo para aplicarlo directamente.' : ''} {status}</p>
+    <small>Ejemplos: «Prepara una serie» (te preguntará kilos y repeticiones), «¿Qué me recomiendas?», «¿Cuál fue mi última serie?», «¿Cómo va el modelo?», «Abre el análisis», «Prepara una serie de 150 kilos y 3 repeticiones», «Pon el descanso en 4 minutos», «Ve al fotograma 30», «Pon el objetivo de subida en 1,5 segundos», «He sentido la subida rápida». Los comandos de revisión requieren un vídeo cargado; no confirman visibilidad ni guardan mediciones.</small>
   </details>;
 }

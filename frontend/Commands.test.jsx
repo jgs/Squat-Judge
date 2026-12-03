@@ -20,6 +20,32 @@ describe('Comandos revisados', () => {
     expect(apply).toHaveBeenCalledWith(expect.objectContaining({patch: {rest: '240'}}));
     expect(screen.getByRole('textbox').value).toBe('');
   });
+  it('conversa: pregunta lo que falta, pide confirmación y lee la respuesta con voz local', async () => {
+    const spoken = [];
+    vi.stubGlobal('SpeechSynthesisUtterance', class {constructor(text) {this.text = text;}});
+    vi.stubGlobal('speechSynthesis', {getVoices: () => [{localService: true, lang: 'es-ES'}], cancel: vi.fn(), speak: message => spoken.push(message.text)});
+    const apply = vi.fn(), user = userEvent.setup();
+    render(<Commands apply={apply} context="real:s" assistant={{session: {id: 's'}}}/>);
+    await user.click(screen.getByText('Comandos por voz o texto'));
+    await user.click(screen.getByLabelText(/Leer las respuestas en voz alta/));
+    const box = screen.getByRole('textbox', {name: 'Instrucción'});
+    await user.type(box, 'Prepara una serie{Enter}');
+    expect(screen.getByRole('log').textContent).toContain('¿Con cuántos kilos?');
+    await user.type(box, '100{Enter}');
+    await user.type(box, '5{Enter}');
+    expect(screen.getByRole('log').textContent).toContain('Preparo 100 kg × 5 repeticiones. ¿Lo aplico?');
+    expect(apply).not.toHaveBeenCalled();
+    await user.type(box, 'sí{Enter}');
+    expect(apply).toHaveBeenCalledWith(expect.objectContaining({patch: {load: '100', reps: '5'}}));
+    expect(spoken.at(-1)).toContain('no se ha guardado nada');
+    expect(spoken).toHaveLength(4);
+  });
+  it('explica en la conversación cuando la página rechaza la acción', async () => {
+    const user = userEvent.setup(); render(<Commands apply={() => false} context="real:s" assistant={{}}/>);
+    await user.click(screen.getByText('Comandos por voz o texto'));
+    await user.type(screen.getByRole('textbox', {name: 'Instrucción'}), 'Ve al fotograma 30{Enter}');
+    expect(screen.getByRole('log').textContent).toContain('No he podido aplicarlo');
+  });
   it('no abre el micrófono si el idioma local no está disponible', async () => {
     const start = vi.fn();
     class Engine {static available = vi.fn(async () => 'unavailable'); start = start;}
