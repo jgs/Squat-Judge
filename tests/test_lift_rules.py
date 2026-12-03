@@ -166,6 +166,8 @@ def test_peso_muerto_se_abstiene_si_la_persona_se_ve_demasiado_pequena():
 def test_peso_muerto_ignora_el_gesto_de_colocarse_antes_del_despegue():
     hip_y, knee, hip = lift_parts()
     wiggle = np.concatenate([np.linspace(300, 340, 10), np.linspace(340, 305, 10)])
-    hip_y = np.concatenate([wiggle, hip_y]); knee = np.concatenate([np.full(20, 140.), knee]); hip = np.concatenate([np.full(20, 100.), hip])
+    hip_y = np.concatenate([wiggle, hip_y])
+    knee = np.concatenate([np.full(20, 140.), knee])
+    hip = np.concatenate([np.full(20, 100.), hip])
     result = rules.deadlift_lockout(*standing_lift(hip_y, knee, hip))
     assert result['reading'] == 'locked' and result['top_time'] > 3
