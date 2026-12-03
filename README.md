@@ -40,7 +40,7 @@ Los [wireframes, diagramas y entregables](hitos/sii/index.html) se mantienen en 
 
 V4 sigue como modelo principal experimental. En la interfaz se puede seleccionar **«Punto más bajo · experimental»**, un clasificador estático independiente que decide con la postura del fondo observado; el resto del clip localiza ese instante y comprueba la calidad. La comparación opcional de recorrido utiliza la mixta anterior; v6 está disponible mediante CLI. Las cifras de desarrollo no son precisión IPF ni garantizan el resultado de un vídeo nuevo.
 
-Press banca y peso muerto tienen lecturas experimentales frente a la referencia IPF: pausa en el pecho, bajadas de la barra y bloqueo mantenido en la trayectoria revisada, y cadera que se eleva o bloqueo de rodilla y cadera en la postura. Son reglas geométricas sin validar, descritas en [Modelos](docs/MODELO.md).
+Press banca y peso muerto tienen lecturas experimentales frente a la referencia IPF: pausa en el pecho, bajadas de la barra y bloqueo mantenido en la trayectoria revisada, y cadera que se eleva o bloqueo de rodilla y cadera en la postura. Con el entorno de voz opcional también busca en el audio las órdenes del juez y las compara con el inicio del movimiento. Son reglas geométricas sin validar, descritas en [Modelos](docs/MODELO.md).
 
 Las secuencias, vídeos, pesos y datos del atleta están en `data/`, excluidos de Git. Los resultados originales, manifiestos y scripts reproducibles se conservan en `output/`. Las fotografías de DepthCaptcha se mantienen como referencia estática, con los casos dudosos separados.
 
@@ -57,4 +57,4 @@ python demo_sii.py --check
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **302 pruebas Python y 106 de interfaz aprobadas**. Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.
+Últimas baterías verificadas: **314 pruebas Python y 109 de interfaz aprobadas**. Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.

@@ -17,6 +17,6 @@ export default function IpfBarChecks({points, intervals, video, exercise, ready}
         : rows.map(row => <div key={row.repetition} className="ipf-rep"><h4>Repetición {row.repetition}</h4>
           {row.valid ? <ul>{row.checks.map(check => <li key={check.id} className={`ipf-check ipf-${check.state}`}><strong>{STATE[check.state]} · {check.label}.</strong> {check.text}</li>)}</ul>
             : <p>Revisa el intervalo o la visibilidad de los puntos de esta repetición.</p>}</div>)}
-    <small>Lectura experimental de la trayectoria. No oye las órdenes del juez, no ve los glúteos, los pies ni el bloqueo de codos o rodillas, y no certifica el levantamiento.</small>
+    <small>Lectura experimental de la trayectoria. Aquí no se oyen las órdenes del juez (eso se hace con el audio en «Evaluar sentadilla → Press banca y peso muerto»), no se ven los glúteos, los pies ni el bloqueo de codos o rodillas, y no certifica el levantamiento.</small>
   </section>;
 }

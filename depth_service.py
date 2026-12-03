@@ -100,6 +100,36 @@ def evaluate_clip(content, start, end, confirmed, compare_candidate=False, decis
         return result
 
 
+def voice_python():
+    configured = os.environ.get('SQUAT_VOICE_PYTHON')
+    if configured:
+        return configured if Path(configured).is_file() else None
+    local = ROOT / '.venv-voice' / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')
+    return str(local) if local.is_file() else None
+
+
+def judge_commands(video, directory, start, stop, exercise, events):
+    """Órdenes del juez oídas en el audio. Opcional: si falta el entorno de voz o falla, se informa sin afectar a la postura."""
+    from judge_commands import timing_checks
+    python = voice_python()
+    if not python:
+        return dict(available=False, heard=[], checks=[], reason='El modelo de voz local no está instalado. Consulte docs/USO.md para activarlo.')
+    output = Path(directory) / 'ordenes.json'
+    try:
+        completed = subprocess.run([python, str(ROOT / 'judge_commands.py'), str(video), '--exercise', exercise, '--start', str(start),
+                                    '--end', str(stop), '--output', str(output)], cwd=ROOT, capture_output=True, timeout=240)
+        result = json.loads(output.read_text(encoding='utf-8')) if not completed.returncode and output.is_file() else None
+    except (subprocess.TimeoutExpired, ValueError, OSError):
+        result = None
+    if not isinstance(result, dict) or not isinstance(result.get('heard'), list):
+        return dict(available=False, heard=[], checks=[], reason='No se pudo analizar el audio de este vídeo.')
+    heard = [item for item in result['heard'] if isinstance(item, dict) and isinstance(item.get('command'), str) and isinstance(item.get('time'), (int, float))]
+    available = result.get('available') is True
+    return dict(available=available, heard=heard, checks=timing_checks(heard, events, exercise) if available else [],
+                reason=None if available else str(result.get('reason') or 'No se pudo analizar el audio de este vídeo.'),
+                scope='Reconocimiento de voz local (Whisper small). Solo cuenta órdenes en inglés dichas de forma aislada; con ruido de sala puede no oírlas.')
+
+
 def evaluate_lift(content, start, end, confirmed, exercise):
     """Señales de postura de press banca o peso muerto frente a la referencia IPF; nunca certifica."""
     if exercise not in ('Press banca', 'Peso muerto'):
@@ -135,7 +165,10 @@ def evaluate_lift(content, start, end, confirmed, exercise):
             result = json.loads(output.read_text(encoding='utf-8'))
         except subprocess.TimeoutExpired as error:
             raise ValueError('El análisis superó el tiempo disponible. Pruebe un clip más corto.') from error
-    if not isinstance(result, dict) or result.get('competition_valid') is not None or result.get('status') not in ('Evaluado', 'No evaluable'):
-        raise ValueError('Respuesta incompatible del análisis de postura.')
-    result.update(competition_valid=None, experimental=True, exercise=exercise, interval=dict(start=start, end=stop), retained_video=False)
+        if not isinstance(result, dict) or result.get('competition_valid') is not None or result.get('status') not in ('Evaluado', 'No evaluable'):
+            raise ValueError('Respuesta incompatible del análisis de postura.')
+        events = result.get('events') if isinstance(result.get('events'), dict) else {}
+        commands = judge_commands(video, directory, start, stop, exercise, events)
+    result.update(competition_valid=None, experimental=True, exercise=exercise, interval=dict(start=start, end=stop), retained_video=False,
+                  commands=commands)
     return result

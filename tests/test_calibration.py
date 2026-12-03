@@ -95,6 +95,16 @@ def test_video_reference_requires_reviewed_evidence():
     assert not video_measurement(record, 'real')
 
 
+def test_video_reference_accepts_a_deadlift_measured_from_the_floor():
+    from twin import analyse
+    points = [dict(frame=i, time=i*.1, y=y, valid=True) for i, y in enumerate([300, 250, 200, 150, 100, 100, 200, 300])]
+    intervals, calibration = [dict(start=0, bottom=4, end=7)], dict(y1=0, y2=100, meters=1)
+    velocities = analyse(points, intervals, calibration, True, True)['velocities']
+    record = dict(status='done', quality='valid', source='video', reps=1, velocities=velocities,
+                  evidence=dict(points=points, intervals=intervals, calibration=calibration, timing=True, movement='concentric_first', reference=None))
+    assert video_measurement(record, 'real')
+
+
 def test_demo_metrics_are_explicitly_synthetic():
     data, record = video_data('demo')
     reference(data, record)

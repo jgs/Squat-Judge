@@ -9,13 +9,16 @@ const adjacent = (a, b) => Math.abs(a.frame-b.frame) <= MAX_GAP;
 
 // Tiempo que la barra permanece dentro de la tolerancia alrededor de un punto, sin saltar oclusiones ni huecos sin anotar.
 // Devuelve null si el punto no tiene vecinos contiguos: sin ellos no se ha observado nada.
+// «cut» indica que la parada no termina porque la barra se mueva, sino porque se acaban los puntos seguidos.
 function dwell(list, index, times, tol) {
   const y = list[index].y, near = i => list[i].valid && Number.isFinite(times[list[i].frame]) && Math.abs(list[i].y-y) <= tol;
   let first = index, last = index;
   while (first > 0 && adjacent(list[first-1], list[first]) && near(first-1)) first--;
   while (last < list.length-1 && adjacent(list[last+1], list[last]) && near(last+1)) last++;
   const observed = (index > 0 && adjacent(list[index-1], list[index])) || (index < list.length-1 && adjacent(list[index+1], list[index]));
-  return observed ? times[list[last].frame]-times[list[first].frame] : null;
+  const following = list[last+1];
+  const cut = !following || !adjacent(following, list[last]) || !following.valid || !Number.isFinite(times[following.frame]);
+  return observed ? {value: times[list[last].frame]-times[list[first].frame], cut} : null;
 }
 const dense = list => list.every((p, i) => !i || adjacent(list[i-1], p));
 const SPARSE = {state: 'unknown', text: 'Hay pocos puntos seguidos en este tramo. Usa el seguimiento de la barra para verlo.'};
@@ -28,8 +31,10 @@ function reversal(points) {
 }
 
 const seconds = value => `${value.toLocaleString('es-ES', {minimumFractionDigits: 2, maximumFractionDigits: 2})} s`;
-const held = (value, yes, no, short) => value === null ? SPARSE : value >= PAUSE_SEEN ? {state: 'ok', text: `${yes} (${seconds(value)}).`}
-  : value < PAUSE_MISSING ? {state: 'warn', text: `${no} (${seconds(value)}).`} : {state: 'unknown', text: `${short} (${seconds(value)}). Revisa el vídeo.`};
+const CUT = {state: 'unknown', text: 'El seguimiento termina con la barra todavía quieta. Sigue la barra un poco más para ver cuánto dura.'};
+const held = (dwelt, yes, no, short) => dwelt === null ? SPARSE : heldFor(dwelt.value, dwelt.cut, yes, no, short);
+const heldFor = (value, cut, yes, no, short) => value >= PAUSE_SEEN ? {state: 'ok', text: `${yes} (${seconds(value)}).`}
+  : cut ? CUT : value < PAUSE_MISSING ? {state: 'warn', text: `${no} (${seconds(value)}).`} : {state: 'unknown', text: `${short} (${seconds(value)}). Revisa el vídeo.`};
 
 export function barRuleChecks(points, intervals, times, exercise) {
   const sorted = points.filter(p => Number.isFinite(p.y)).sort((a, b) => a.frame-b.frame);

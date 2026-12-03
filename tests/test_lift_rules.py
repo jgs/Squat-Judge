@@ -49,7 +49,7 @@ def test_press_banca_detecta_cadera_que_se_eleva_y_no_la_inventa():
     raw, times = bench(lift=30)
     result = rules.evaluate(raw, times, SIZE, 'Press banca', upright=False, frontal=False)
     assert result['reading'] == 'hips_lift' and .2 < result['hip_rise'] < .3 and .8 < result['peak_time'] < 1.6
-    raw, times = bench(lift=15)
+    raw, times = bench(lift=10)
     assert rules.evaluate(raw, times, SIZE, 'Press banca', upright=False, frontal=False)['reading'] == 'uncertain'
 
 
@@ -97,3 +97,60 @@ def test_huecos_de_seguimiento_y_ausencia_de_persona_dan_abstencion_sin_fallar()
     assert result['status'] in ('Evaluado', 'No evaluable') and result['competition_valid'] is None
     empty = rules.evaluate(np.zeros((40, 132)), np.arange(40)/20, SIZE, 'Press banca', upright=True, frontal=False)
     assert empty['reason_code'] == 'unstable_tracking' and 'No se detecta' in empty['reason']
+
+
+def standing_lift(hip_y, knee, hip, size=(1000, 1000)):
+    """Perfil de pie con altura de cadera y ángulos de rodilla y cadera dados fotograma a fotograma."""
+    raw = np.zeros((len(hip_y), 33, 4))
+    for i, (y, k, h) in enumerate(zip(hip_y, knee, hip)):
+        a, b = np.radians(180-k), np.radians(180-h)
+        joints = {11: (500+200*np.sin(b), y-200*np.cos(b)), 23: (500, y), 25: (500, y+150), 27: (500+150*np.sin(a), y+150+150*np.cos(a))}
+        for index, (px, py) in joints.items():
+            raw[i, index] = [px/size[0], py/size[1], 0, .9]
+    return raw.reshape(len(hip_y), 132), np.arange(len(hip_y))/30, list(size)
+
+
+def lift_parts(lock_y=300., knee=175., hip=175.):
+    stand, down, wait, up, top = np.full(20, 1.), np.linspace(0, 1, 30), np.full(10, 1.), np.linspace(1, 0, 30), np.full(40, 0.)
+    bend = np.concatenate([stand*0, down, wait, up, top])
+    hip_y = np.concatenate([np.full(20, 300.), np.linspace(300, 400, 30), np.full(10, 400.), np.linspace(400, lock_y, 30), np.full(40, lock_y)])
+    late = np.arange(len(bend)) >= 60
+    return hip_y, np.where(late, knee-(knee-120)*bend, 175-55*bend), np.where(late, hip-(hip-90)*bend, 175-85*bend)
+
+
+def test_peso_muerto_completo_aunque_el_bloqueo_quede_mas_bajo_que_la_postura_inicial():
+    for lock_y in (298, 303, 310):
+        result = rules.deadlift_lockout(*standing_lift(*lift_parts(lock_y)))
+        assert result['status'] == 'Evaluado' and result['reading'] == 'locked', lock_y
+
+
+def test_peso_muerto_no_cuenta_ponerse_de_pie_despues_de_dejar_la_barra():
+    hip_y, knee, hip = lift_parts(knee=158, hip=158)
+    hip_y = np.concatenate([hip_y, np.linspace(300, 400, 20), np.linspace(400, 300, 20), np.full(30, 300.)])
+    knee = np.concatenate([knee, np.linspace(158, 120, 20), np.linspace(120, 176, 20), np.full(30, 176.)])
+    hip = np.concatenate([hip, np.linspace(158, 90, 20), np.linspace(90, 176, 20), np.full(30, 176.)])
+    result = rules.deadlift_lockout(*standing_lift(hip_y, knee, hip))
+    assert result['reading'] != 'locked' and result['knee_angle'] < 160
+    assert 4 < result['events']['lowering_start_time'] < 5
+
+
+def test_peso_muerto_exige_rodilla_y_cadera_extendidas_a_la_vez():
+    hip_y, knee, hip = lift_parts()
+    knee[-40:], hip[-40:] = np.where(np.arange(40) < 20, 170, 150), np.where(np.arange(40) < 20, 150, 170)
+    result = rules.deadlift_lockout(*standing_lift(hip_y, knee, hip))
+    assert result['reading'] == 'not_locked' and min(result['knee_angle'], result['hip_angle']) < rules.UNLOCKED
+
+
+def test_peso_muerto_no_da_bloqueo_si_solo_dura_un_instante():
+    hip_y, knee, hip = lift_parts()
+    result = rules.deadlift_lockout(*standing_lift(hip_y[:92], knee[:92], hip[:92]))
+    assert result['reading'] == 'uncertain' and 'instante' in result['detail']
+
+
+def test_press_banca_se_abstiene_visto_desde_los_pies_y_avisa_en_oblicuo():
+    def view(width):
+        frames = [{11: (200, 300), 12: (200, 300+width), 23: (320, 300-(12 if 16 < i < 32 else 0)), 25: (410, 290)} for i in range(40)]
+        return rules.bench_hips(pose(frames), np.arange(40)/20, SIZE)
+    assert view(95)['reason_code'] == 'frontal_view'
+    assert view(65)['reading'] == 'hips_lift' and 'oblicuo' in view(65)['view_note']
+    assert 'view_note' not in view(20)

@@ -158,7 +158,7 @@ Comprobación con vídeos públicos sin etiqueta (prueba de humo, no validación
 
 ### Press banca y peso muerto frente a la referencia IPF · 3 de diciembre de 2026
 
-Se añaden dos lecturas experimentales para los otros dos levantamientos. Ninguna usa un modelo entrenado: son reglas geométricas con cortes propios del prototipo, que no figuran en el reglamento. No oyen las órdenes del juez y no certifican el levantamiento (`competition_valid` siempre vacío).
+Se añaden dos lecturas experimentales para los otros dos levantamientos. Ninguna usa un modelo entrenado: son reglas geométricas con cortes propios del prototipo, que no figuran en el reglamento. No certifican el levantamiento (`competition_valid` siempre vacío).
 
 **Trayectoria revisada de la barra** (`frontend/ipfChecks.js`, en «Análisis de series»). Con los puntos que la persona ya ha revisado y los tiempos originales del vídeo:
 
@@ -171,12 +171,20 @@ Se añaden dos lecturas experimentales para los otros dos levantamientos. Ningun
 
 **Postura** (`lift_rules.py`, en «Evaluar sentadilla → Press banca y peso muerto», con MediaPipe Holistic):
 
-- Peso muerto: ángulos de rodilla y de cadera del perfil visible en el punto más alto. 165° o más en ambos se lee como bloqueo observado, menos de 155° en alguno como bloqueo incompleto y el resto como no concluyente. Informa también del tiempo que ambos se mantienen extendidos.
-- Press banca: elevación de la cadera respecto al hombro, en longitudes de tronco, entre la postura apoyada que domina el clip y su nivel alto sostenido. Hasta 0,08 se lee como sin elevación apreciable, desde 0,18 como cadera que se eleva y el resto como no concluyente. Mide el centro articular de la cadera, no el contacto del glúteo con el banco.
+- Peso muerto: ángulos de rodilla y de cadera del perfil visible, leídos en el mismo fotograma, en lo alto de la primera subida que sigue a agacharse a por la barra. Estar de pie antes del despegue o después de dejar la barra no cuenta. 165° o más en ambos, mantenidos al menos 0,15 s, se lee como bloqueo observado; menos de 155° en alguno como bloqueo incompleto y el resto como no concluyente. Informa también del tiempo que ambos se mantienen extendidos.
+- Press banca: elevación de la cadera respecto al hombro, en longitudes de tronco, entre la postura apoyada que domina el clip y su nivel alto sostenido. Hasta 0,07 se lee como sin elevación apreciable, desde 0,10 como cadera que se eleva y el resto como no concluyente. Mide el centro articular de la cadera, no el contacto del glúteo con el banco, y no detecta una cadera que ya estaba despegada desde el principio del tramo.
 
-Se abstiene si la persona no está tumbada (banca) o de pie (peso muerto), si el plano es frontal, si las articulaciones no se siguen en al menos el 80 % (banca) o el 70 % (peso muerto) de los fotogramas, si el tronco mide menos de 60 píxeles o si su longitud varía demasiado.
+Se abstiene si la persona no está tumbada (banca) o de pie (peso muerto), si el plano es frontal, si las articulaciones no se siguen en al menos el 80 % (banca) o el 70 % (peso muerto) de los fotogramas, si el tronco mide menos de 60 píxeles o si su longitud varía demasiado. En banca se abstiene también cuando el plano está tomado desde los pies o la cabeza del banco (anchura de hombros mayor que 0,65 longitudes de tronco) y avisa de que la medida es menos fiable cuando el plano es oblicuo (más de 0,45).
 
-Prueba de humo con diez vídeos públicos sin etiqueta, que no se redistribuyen: de seis pesos muertos, cuatro dan bloqueo observado, uno queda no concluyente porque el clip termina antes del bloqueo y uno no es evaluable por oclusión. De cuatro press banca, uno se evalúa sin elevación apreciable, uno no es evaluable por tamaño, uno por oclusión con ayudantes delante y uno porque la persona aparece de pie en el tramo. **No hay ningún vídeo real con glúteos despegados ni con bloqueo incompleto etiquetado**: esos casos solo están cubiertos con posturas sintéticas en las pruebas. Los cortes no están validados.
+**Varias personas en el plano** (`person_select.py`). MediaPipe sigue a una sola persona y en una sala con público puede seguir a otra. Antes de extraer la postura, YOLOv8n-pose recorre el tramo, cuenta las personas y, en banca, localiza a quien está tumbado y recorta la imagen a su alrededor. El resultado indica cuántas personas se vieron y si se pudo centrar en quien levanta; si no, lo avisa y la lectura deja de mostrarse como favorable.
+
+**Órdenes del juez** (`judge_commands.py`, opcional). Si el vídeo tiene audio y existe el entorno de voz, Whisper small (faster-whisper, en local) transcribe el tramo y se buscan las órdenes en inglés: «Start», «Press» y «Rack» en banca y «Down» en peso muerto. Solo cuenta una orden dicha de forma aislada, con confianza de 0,5 o más; una frase que contenga la palabra no cuenta. Cada orden se compara con el instante en que empieza el movimiento que autoriza, leído en la postura: la bajada y el empuje con la muñeca en banca, y la bajada de la cadera en peso muerto. Si el movimiento empieza antes de la orden se señala; si la diferencia es menor de 0,25 s se declara que no se distingue. La precisión temporal es de unas décimas de segundo. No identifica quién habla.
+
+Prueba de humo con vídeos públicos sin etiqueta experta, que no se redistribuyen. Peso muerto, seis clips: tres dan bloqueo observado, dos quedan no concluyentes y uno no es evaluable por oclusión. **No hay ningún peso muerto real con bloqueo incompleto etiquetado**: ese caso solo está cubierto con posturas sintéticas.
+
+Press banca, once clips. De los cuatro iniciales, uno se lee sin elevación apreciable (0,06), uno no es evaluable por tamaño y dos por oclusión. Después se añadieron siete tramos de cuatro vídeos en los que el título o la imagen muestran la cadera despegada: seis se leen como cadera que se eleva (entre 0,12 y 0,20) y uno queda no concluyente (0,10). Un quinto vídeo, grabado desde los pies con la cadera apoyada, se leía por error como elevación (0,14) y motivó la abstención por plano; otro tomado de frente se rechaza porque no encuentra a nadie tumbado de lado. Los cortes 0,07 y 0,10 se fijaron mirando estos mismos clips: **hay un solo caso limpio sin elevación y el margen entre ese 0,06 y el 0,10 es estrecho**, así que no son una validación y pueden fallar en otro encuadre.
+
+Las órdenes del juez solo se han comprobado con voz sintética mezclada sobre un clip real: orden a tiempo, «Press» tardío señalado y vídeo sin audio declarado como tal. En el único clip de competición real probado, con ruido de sala, Whisper small no reconoció las órdenes. **No hay validación con jueces reales.**
 
 ## Representación e integración
 

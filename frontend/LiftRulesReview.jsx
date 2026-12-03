@@ -8,8 +8,19 @@ const GUIDE = {
   'Peso muerto': {title: 'Bloqueo final', rule: 'La IPF exige terminar con las rodillas bloqueadas, el cuerpo erguido y los hombros atrás, y mantener la barra hasta la orden «Tierra». La barra no puede bajar antes del bloqueo.',
     film: 'Graba de lado, con el cuerpo entero: hombro, cadera, rodilla y tobillo del mismo perfil.', measures: 'Mide la extensión de rodilla y cadera en el punto más alto y cuánto se mantiene.'}};
 const POSITIVE = ['hips_stay', 'locked'];
+const STATE = {ok: 'Correcto', warn: 'Revisar', unknown: 'Sin datos claros'};
 
-/** Señales de postura para press banca y peso muerto. Experimental: no oye órdenes ni certifica el levantamiento. */
+// Órdenes del juez oídas en el audio y su relación con el movimiento. Informa; no cambia la lectura de la postura.
+export function JudgeCommands({commands}) {
+  const moment = time => `${time.toLocaleString('es-ES', {minimumFractionDigits: 1, maximumFractionDigits: 1})} s`;
+  return <section className="cross-check" aria-label="Órdenes del juez"><h4>Órdenes del juez en el audio</h4>
+    {!commands.available ? <p>{commands.reason || 'No se pudo analizar el audio.'}</p> : <>
+      <p>{commands.heard.length ? `Se oye: ${commands.heard.map(item => `«${item.command}» en ${moment(item.time)}`).join(', ')}.` : 'No se oye ninguna orden aislada en este tramo.'}</p>
+      {commands.checks.length > 0 && <ul className="ipf-bar-checks-list">{commands.checks.map(check => <li key={check.command} className={`ipf-check ipf-${check.state}`}><strong>{STATE[check.state]} · «{check.command}».</strong> {check.text}</li>)}</ul>}</>}
+    <small>{commands.scope || 'Reconocimiento de voz local.'} Los tiempos tienen un margen de unas décimas de segundo.</small></section>;
+}
+
+/** Señales de postura y órdenes oídas para press banca y peso muerto. Experimental: no certifica el levantamiento. */
 export default function LiftRulesReview() {
   const [exercise, setExercise] = useState('Press banca');
   const [file, setFile] = useState(null);
@@ -59,12 +70,14 @@ export default function LiftRulesReview() {
       {!confirmed && <small>Confirma el encuadre y la repetición para continuar.</small>}</div>}
     {busy && <div className="analysis-progress" role="status"><strong>Analizando la postura</strong><p>Puede tardar algún minuto. El resultado aparecerá aquí al terminar.</p></div>}
     {error && <p role="alert" className="notice danger">{error}</p>}
-    {result && <section className={`depth-result ${POSITIVE.includes(result.reading) ? 'result-positive' : 'result-review'}`} role="status"><p className="eyebrow">RESULTADO DEL ANÁLISIS</p>
+    {result && <section className={`depth-result ${POSITIVE.includes(result.reading) && !result.note && !result.commands?.checks?.some(check => check.state === 'warn') ? 'result-positive' : 'result-review'}`} role="status"><p className="eyebrow">RESULTADO DEL ANÁLISIS</p>
       <h3>{result.status === 'No evaluable' ? 'No evaluable' : result.label}</h3><p>{result.status === 'No evaluable' ? result.reason : result.detail}</p>
       {result.status !== 'No evaluable' && Number.isFinite(result.held_seconds) && <p>Rodilla y cadera extendidas a la vez durante {result.held_seconds.toLocaleString('es-ES', {maximumFractionDigits: 1})} s. La IPF pide mantener el bloqueo hasta la orden «Tierra».</p>}
       {Number.isFinite(moment) && <button type="button" onClick={() => {if (preview.current) {preview.current.pause(); preview.current.currentTime = moment;}}}>Ir al instante que decide</button>}
+      {result.note && <p className="notice warning">{result.note}</p>}
+      {result.commands && <JudgeCommands commands={result.commands}/>}
       {result.rule && <p><strong>Referencia.</strong> {result.rule}</p>}
       <small>{result.scope || 'Estimación experimental. No certifica el levantamiento ni sustituye a un juez.'}</small></section>}
   </section><div className="evaluation-guidance"><aside className="card ipf-reference" aria-label="Referencia del reglamento IPF"><p className="eyebrow">REFERENCIA DEL REGLAMENTO</p><h2>{exercise}</h2><p>{guide.rule}</p>
-    <small>La pausa en el pecho, las bajadas de la barra y el bloqueo mantenido se leen en la trayectoria, en «Análisis de series». Aquí se mira la postura. Las órdenes del juez no se oyen.</small></aside></div></div>;
+    <small>La pausa en el pecho, las bajadas de la barra y el bloqueo mantenido se leen en la trayectoria, en «Análisis de series». Aquí se mira la postura y, si el vídeo tiene audio, se buscan las órdenes del juez dichas en inglés.</small></aside></div></div>;
 }

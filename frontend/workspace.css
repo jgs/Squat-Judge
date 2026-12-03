@@ -72,3 +72,4 @@ input[type=date]:focus{outline:3px solid #448dba;outline-offset:3px}
 .ipf-check.ipf-ok{border-left-color:#2e7d32}
 .ipf-check.ipf-warn{border-left-color:#b26a00}
 .ipf-rep h4{margin:.5rem 0 .25rem}
+.ipf-bar-checks-list{list-style:none;padding:0;margin:.25rem 0 .75rem;display:grid;gap:.4rem}

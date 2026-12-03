@@ -16,10 +16,12 @@ import numpy as np
 
 SHOULDER, HIP, KNEE, ANKLE = (11, 12), (23, 24), (25, 26), (27, 28)
 LOCKED, UNLOCKED = 165., 155.          # grados en rodilla y cadera para el bloqueo del peso muerto
-HIP_STAYS, HIP_LIFTS = .08, .18        # elevación de la cadera en longitudes de tronco, press banca
+HIP_STAYS, HIP_LIFTS = .07, .10        # elevación de la cadera en longitudes de tronco, press banca
 MIN_TORSO = 60                         # píxeles de tronco por debajo de los cuales el ruido tapa la señal
+MIN_HOLD = .15                         # segundos con rodilla y cadera extendidas a la vez para hablar de bloqueo
+OBLIQUE, TOO_OBLIQUE = .45, .65        # anchura de hombros entre longitud de tronco: de lado es pequeña
 SCOPE = ('Estimación experimental con centros articulares en un plano lateral. No certifica el levantamiento ni '
-         'sustituye a un juez; las órdenes del juez no se oyen.')
+         'sustituye a un juez.')
 
 
 def _abstain(reason, code):
@@ -53,6 +55,53 @@ def _smooth(values, width=5):
     return out
 
 
+def press_events(raw, times, size):
+    """Instantes del press banca leídos en la muñeca del perfil visible: inicio de la bajada, pecho e inicio del empuje."""
+    if len(raw) < 10:
+        return {}
+    points = raw.reshape(len(raw), 33, 4)
+    wrist = max((15, 16), key=lambda i: float(points[:, i, 3].mean()))
+    y = _smooth(np.where(points[:, wrist, 3] >= .5, points[:, wrist, 1]*size[1], np.nan))
+    valid = np.flatnonzero(np.isfinite(y))
+    if len(valid) < 10:
+        return {}
+    # El pecho es el fondo de la bajada más honda que después vuelve a subir: las manos que caen al dejar la barra no
+    # cuentan, y un salto breve del seguimiento tampoco (se busca en una señal más suavizada).
+    calm = _smooth(y, 15)
+    steady = np.flatnonzero(np.isfinite(calm))
+    if len(steady) < 10:
+        return {}
+    needed, top, low, dips = max(10., .35*float(np.nanmax(calm)-np.nanmin(calm))), calm[steady[0]], None, []
+    for i in steady:
+        if low is None:
+            top = min(top, calm[i])
+            if calm[i]-top >= needed:
+                low = int(i)
+        elif calm[i] > calm[low]:
+            low = int(i)
+        elif calm[i] <= calm[low] - .5*(calm[low]-top):
+            dips.append((float(calm[low]-top), low, int(i)))
+            top, low = calm[i], None
+    if not dips:
+        return {}
+    _, low, back = max(dips)
+    around = valid[(valid >= low-7) & (valid <= min(low+7, back))]
+    if not len(around):
+        return {}
+    chest = int(around[np.argmax(y[around])])
+    before, after = valid[valid < chest], valid[valid > chest]
+    travel = float(y[chest]-np.nanmin(y[before]))
+    margin = .08*travel
+    still = before[y[before] <= np.nanmin(y[before]) + margin]
+    moving = after[y[after] <= y[chest] - margin]
+    events = dict(chest_time=float(times[chest]))
+    if len(still):
+        events['descent_start_time'] = float(times[still[-1]])
+    if len(moving):
+        events['press_start_time'] = float(times[moving[0]])
+    return events
+
+
 def deadlift_lockout(raw, times, size):
     """Bloqueo del peso muerto: rodillas y cadera extendidas y mantenidas en el punto más alto."""
     xy, seen = _side(raw, size)
@@ -65,9 +114,27 @@ def deadlift_lockout(raw, times, size):
     if not np.isfinite(hip_y).any() or torso < 1:
         return _abstain('No se sigue la cadera durante el levantamiento.', 'unstable_tracking')
     # Solo cuenta lo que ocurre después de agacharse a por la barra: estar de pie antes no es un bloqueo.
-    bent = np.flatnonzero(hip_y >= np.nanmin(hip_y) + .15*torso)
-    after = np.arange(len(raw)) > (bent[0] if len(bent) else len(raw))
-    if not len(bent) or not np.isfinite(hip_y[after]).any() or (hip_y[bent[0]]-np.nanmin(hip_y[after])) / torso < .15:
+    order = np.arange(len(raw))
+    low = hip_y >= np.nanmin(hip_y) + .15*torso
+    filled = np.where(np.isfinite(hip_y), hip_y, np.inf)
+    after, begin = np.zeros(len(raw), bool), 0
+    while not after.any():
+        bent = np.flatnonzero(low & (order >= begin))
+        if not len(bent):
+            break
+        # Fondo de esta vez que se agacha; la subida se mide desde ahí.
+        up = np.flatnonzero((order > bent[0]) & np.isfinite(hip_y) & ~low)
+        begin = up[0] if len(up) else len(raw)
+        bottom = bent[0] + int(np.nanargmax(hip_y[bent[0]:begin]))
+        rising = order > bottom
+        # El levantamiento termina cuando la cadera vuelve a bajar: lo que pase después de dejar la barra no cuenta.
+        reached = np.minimum.accumulate(np.where(rising, filled, np.inf))
+        lowering = np.flatnonzero(rising & np.isfinite(hip_y) & (hip_y >= reached + .08*torso))
+        if len(lowering):
+            rising &= order < lowering[0]
+        if np.isfinite(hip_y[rising]).any() and (hip_y[bottom]-np.nanmin(hip_y[rising])) / torso >= .15:
+            after = rising
+    if not after.any():
         return _abstain('No se aprecia una subida completa desde el suelo. Delimita la repetición desde antes del despegue hasta después del bloqueo.', 'incomplete_motion')
     knee_angle, hip_angle = (_smooth(np.where(good, a, np.nan)) for a in (_angle(hip, knee, ankle), _angle(shoulder, hip, knee)))
     top = np.nanmin(hip_y[after])
@@ -76,7 +143,10 @@ def deadlift_lockout(raw, times, size):
         return _abstain('No se sigue la postura en el punto más alto del levantamiento.', 'unstable_tracking')
     index = np.flatnonzero(high)
     # Mejor postura mantenida en lo alto: se toma el percentil 80 para no depender de un solo fotograma.
-    knee_top, hip_top = (float(np.percentile(a[high], 80)) for a in (knee_angle, hip_angle))
+    # Rodilla y cadera se leen en el mismo fotograma: extender una y luego la otra no es un bloqueo.
+    both = np.minimum(knee_angle, hip_angle)
+    chosen = index[np.argmin(np.abs(both[index]-np.percentile(both[index], 80)))]
+    knee_top, hip_top = float(knee_angle[chosen]), float(hip_angle[chosen])
     locked = high & (knee_angle >= LOCKED) & (hip_angle >= LOCKED)
     held = 0.
     run_start = None
@@ -87,14 +157,20 @@ def deadlift_lockout(raw, times, size):
             held, run_start = max(held, float(times[i-1]-times[run_start])), None
     lowest = min(knee_top, hip_top)
     reading = 'locked' if lowest >= LOCKED else 'not_locked' if lowest < UNLOCKED else 'uncertain'
+    brief = reading == 'locked' and held < MIN_HOLD
+    if brief:
+        reading = 'uncertain'
     label = {'locked': 'Bloqueo observado', 'not_locked': 'Bloqueo incompleto', 'uncertain': 'No concluyente'}[reading]
     part = 'las rodillas' if knee_top < hip_top else 'la cadera'
     detail = {'locked': f'En lo alto, rodilla y cadera quedan extendidas ({knee_top:.0f}° y {hip_top:.0f}°).',
               'not_locked': f'En lo alto, {part} no llegan a extenderse ({knee_top:.0f}° en rodilla y {hip_top:.0f}° en cadera).',
               'uncertain': f'La extensión de {part} queda cerca del corte ({knee_top:.0f}° en rodilla y {hip_top:.0f}° en cadera). Revisa el vídeo en el punto más alto.'}[reading]
+    if brief:
+        detail = f'Rodilla y cadera llegan a extenderse ({knee_top:.0f}° y {hip_top:.0f}°), pero apenas un instante en lo visible. Revisa si el bloqueo se mantiene.'
     return dict(status='Evaluado', exercise='Peso muerto', reading=reading, label=label, detail=detail,
                 knee_angle=round(knee_top, 1), hip_angle=round(hip_top, 1), held_seconds=round(held, 2),
-                top_time=float(times[index[len(index)//2]]), thresholds=dict(locked=LOCKED, not_locked=UNLOCKED),
+                top_time=float(times[chosen]), thresholds=dict(locked=LOCKED, not_locked=UNLOCKED),
+                events=dict(lowering_start_time=float(times[lowering[0]])) if len(lowering) else {},
                 rule='Reglamento IPF: al terminar, rodillas bloqueadas, cuerpo erguido y hombros atrás, sin bajar la barra antes de la orden.',
                 competition_valid=None, experimental=True, scope=SCOPE)
 
@@ -110,6 +186,11 @@ def bench_hips(raw, times, size):
     torso = float(np.median(lengths))
     if torso < MIN_TORSO:
         return _abstain('La persona se ve demasiado pequeña para apreciar si la cadera se despega. Acerca la cámara o usa más resolución.', 'too_small')
+    points = raw.reshape(len(raw), 33, 4)
+    pair = good & (points[:, 11, 3] >= .5) & (points[:, 12, 3] >= .5)
+    width = float(np.median(np.hypot(*((points[:, 11, :2]-points[:, 12, :2])*np.asarray(size, float))[pair].T))) / torso if pair.sum() >= 5 else 0.
+    if width > TOO_OBLIQUE:
+        return _abstain('El vídeo parece grabado desde los pies o la cabeza del banco. La cadera se valora de lado, a la altura del banco.', 'frontal_view')
     if float(np.std(lengths))/torso > .15:
         return _abstain('El seguimiento del tronco cambia demasiado entre fotogramas para valorar la cadera.', 'unstable_tracking')
     # Altura de la cadera sobre el hombro: cancela el movimiento de cámara. Positivo = la cadera sube.
@@ -127,8 +208,10 @@ def bench_hips(raw, times, size):
     detail = {'hips_lift': f'La cadera sube alrededor de un {percent} % de la longitud del tronco respecto a su postura apoyada en el clip. Revisa si los glúteos se separan del banco.',
               'hips_stay': f'La cadera no cambia de altura durante el clip (variación de un {max(percent, 0)} % de la longitud del tronco). Si ya estaba despegada desde el principio, esta medida no lo detecta.',
               'uncertain': f'La cadera sube alrededor de un {percent} % de la longitud del tronco, cerca del corte. Revisa el vídeo en ese instante.'}[reading]
-    return dict(status='Evaluado', exercise='Press banca', reading=reading, label=label, detail=detail,
+    oblique = dict(view_note='El plano es oblicuo, no lateral: la medida de la cadera es menos fiable.') if width > OBLIQUE else {}
+    return dict(status='Evaluado', exercise='Press banca', reading=reading, label=label, detail=detail, **oblique,
                 hip_rise=round(lift, 3), peak_time=float(times[peak]), thresholds=dict(stays=HIP_STAYS, lifts=HIP_LIFTS),
+                events=press_events(raw, times, size),
                 rule='Reglamento IPF: cabeza, hombros y glúteos en contacto con el banco y pies apoyados durante todo el levantamiento.',
                 competition_valid=None, experimental=True, scope=SCOPE)
 
@@ -164,11 +247,21 @@ def main():
     if not math.isfinite(args.start) or not math.isfinite(args.end) or not 0 <= args.start < args.end:
         result = _abstain('Seleccione una repetición completa con tiempos de inicio y final en segundos.', 'bad_interval')
     else:
+        # Con más gente en el plano, se localiza antes a quien levanta. Si el detector no está disponible, se sigue sin recorte.
+        people, region = None, None
+        try:
+            import person_select
+            frames, frame_size = person_select.scan(args.video, args.start, args.end)
+            people = person_select.people_count(frames)
+            if args.exercise == 'Press banca' and frame_size:
+                region = person_select.lying_region(frames, frame_size)
+        except Exception:
+            people, region = None, None
         with tempfile.TemporaryDirectory(prefix='lift-pose-') as temporary:
             extracted = Path(temporary) / 'pose.npz'
-            completed = subprocess.run([args.pose_python or sys.executable, str(Path(__file__).with_name('extract_depth_pose.py')),
-                                        args.video, str(extracted), '--start', str(args.start), '--end', str(args.end)],
-                                       capture_output=True, timeout=300)
+            command = [args.pose_python or sys.executable, str(Path(__file__).with_name('extract_depth_pose.py')),
+                       args.video, str(extracted), '--start', str(args.start), '--end', str(args.end)]
+            completed = subprocess.run(command + (['--roi', *map(str, region)] if region else []), capture_output=True, timeout=300)
             if completed.returncode:
                 result = _abstain('No se pudo extraer la postura. Compruebe el entorno aislado de MediaPipe.', 'pose_failed')
             else:
@@ -176,6 +269,13 @@ def main():
                     raw, times = archive['raw'].copy(), archive['timestamps'].copy()
                     size = json.loads(str(archive['metadata'])).get('upright_size')
                 result = evaluate(raw, times, size, args.exercise, not not_upright(raw, size), frontal_view(raw, size))
+        result.update(people_seen=people, focused_on_lifter=bool(region))
+        notes = [result.pop('view_note', None)]
+        if people and people > 1:
+            notes.append('Hay varias personas en el plano. Se ha recortado la imagen alrededor de quien está tumbado en el banco.' if region
+                              else 'Hay varias personas en el plano y la postura puede corresponder a otra. Recorta el vídeo o graba sin gente alrededor.')
+        if any(notes):
+            result['note'] = ' '.join(note for note in notes if note)
     Path(args.output).write_text(json.dumps(result, ensure_ascii=False), encoding='utf-8')
 
 

@@ -17,6 +17,16 @@ python app.py
 
 Abra `http://127.0.0.1:8000`. FastAPI sirve la interfaz compilada y la API en un solo servidor. Reinicie Python después de la primera compilación o al cambiar el servidor. Las instalaciones iniciales descargan dependencias de los registros habituales; la ejecución del gemelo funciona localmente, sin servicios de pago ni una API de IA. No necesita Streamlit, YOLO, TensorFlow, Ollama o micrófono. La herramienta opcional de postura necesita `ultralytics` y el archivo local `yolov8n-pose.pt`; el servidor no descarga modelos automáticamente.
 
+**Órdenes del juez (opcional).** En «Evaluar sentadilla → Press banca y peso muerto», la aplicación puede buscar en el audio las órdenes «Start», «Press», «Rack» y «Down». Necesita un entorno aparte, para no mezclar dependencias, y descargar una vez el modelo de voz (unos 500 MB):
+
+```powershell
+python -m venv .venv-voice
+.\.venv-voice\Scripts\python.exe -m pip install -r requirements-voice.txt
+.\.venv-voice\Scripts\python.exe judge_commands.py --download
+```
+
+Sin ese entorno, todo lo demás funciona igual y el resultado indica que las órdenes no se han analizado. Después de la descarga no se conecta a ningún servicio. La variable `SQUAT_VOICE_PYTHON` permite señalar otro intérprete. El detector de personas de esa misma pantalla usa `yolov8n-pose.pt` con el entorno de postura y `ultralytics` (`requirements-webcam.txt`); si falta, se continúa sin recorte.
+
 Para desarrollo con recarga de React, use dos terminales:
 
 ```powershell

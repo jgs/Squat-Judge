@@ -43,6 +43,16 @@ describe('Referencia IPF en la trayectoria de la barra', () => {
     expect(find(rows, 'pause').state).toBe('unknown');
     expect(find(rows, 'reversal').state).toBe('unknown');
   });
+  it('no señala una parada corta cuando lo que se acaba es el seguimiento', () => {
+    const cut = bench(6).slice(0, 28);
+    expect(find(barRuleChecks(cut, [{start: 0, bottom: 13, end: 26}], times, 'Press banca'), 'lockout').state).toBe('unknown');
+    const lift = path([...Array.from({length: 11}, (_, i) => 300-20*i), 100, 100]);
+    const rows = barRuleChecks(lift, [{start: 0, bottom: 10, end: 12}], times, 'Peso muerto');
+    expect(find(rows, 'lockout').state).toBe('unknown');
+    expect(find(rows, 'lockout').text).toMatch(/todavía quieta/);
+    const moved = path([...Array.from({length: 11}, (_, i) => 300-20*i), 100, 160, 220]);
+    expect(find(barRuleChecks(moved, [{start: 0, bottom: 10, end: 13}], times, 'Peso muerto'), 'lockout').state).toBe('warn');
+  });
   it('se abstiene con oclusiones, extremos ausentes o fases invertidas', () => {
     const hidden = bench(6).map(p => p.frame === 5 ? {...p, valid: false} : p);
     expect(barRuleChecks(hidden, [{start: 0, bottom: 13, end: 26}], times, 'Press banca')[0].valid).toBe(false);

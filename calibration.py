@@ -32,7 +32,8 @@ def video_measurement(record, mode):
         return False
     try:
         validate_reference(evidence.get('reference'))
-        result = analyse(evidence['points'], evidence['intervals'], evidence['calibration'], bool(evidence.get('timing')))
+        result = analyse(evidence['points'], evidence['intervals'], evidence['calibration'], bool(evidence.get('timing')),
+                         evidence.get('movement') == 'concentric_first')
     except (ValueError, KeyError, TypeError):
         return False
     return (all(r['valid'] for r in result['rows']) and result['velocities'] == record.get('velocities')
