@@ -85,6 +85,9 @@ def evaluate_clip(content, start, end, confirmed, compare_candidate=False, decis
             if result.get('reason_code') == 'unstable_tracking':
                 return dict(status='No evaluable', reason='El seguimiento de las articulaciones no es estable. Revisa el encuadre y la visibilidad de hombro, cadera y rodilla.',
                             reason_code='unstable_tracking', competition_valid=None, experimental=True)
+            if result.get('reason_code') == 'frontal_view':
+                return dict(status='No evaluable', reason='El vídeo parece grabado de frente, de espaldas o en oblicuo. La profundidad solo se valora de lado, con la cadera y la rodilla del mismo perfil visibles. Graba desde el lateral, a la altura de la cadera.',
+                            reason_code='frontal_view', competition_valid=None, experimental=True)
             if result.get('reason_code') == 'incomplete_motion':
                 return dict(status='No evaluable', reason='No se aprecia una bajada y una recuperación completas. Delimita una repetición de pie a pie y revisa el seguimiento.',
                             reason_code='incomplete_motion', competition_valid=None, experimental=True)

@@ -74,3 +74,42 @@ def test_rescaled_coordinates_remain_in_original_pixels():
     assert result['stopped_frame'] is None
     assert result['points'][-1]['x'] == pytest.approx(520, abs=3)
     assert result['points'][-1]['y'] == pytest.approx(440, abs=3)
+
+
+def fading_texture(count=14):
+    rng = np.random.default_rng(23)
+    first, last = (rng.integers(0, 256, (21, 21, 3)).astype(float) for _ in range(2))
+    images = []
+    for i in range(count):
+        image = np.full((100, 120, 3), 30, np.uint8)
+        mix = .75*i/(count-1)
+        image[30+i*2:51+i*2, 40+i:61+i] = ((1-mix)*first+mix*last).astype(np.uint8)
+        images.append(image)
+    return images
+
+
+def test_follows_gradual_appearance_change_and_reports_renewed_reference():
+    result = track_bar(Frames(fading_texture()), 0, 13, 50, 40)
+    assert result['stopped_frame'] is None
+    assert [(p['x'], p['y']) for p in result['points']] == [(50+i, 40+i*2) for i in range(14)]
+    assert result['renewals'] >= 1 and 'cambios de aspecto' in result['reason']
+    assert min(p['correlation'] for p in result['points'][1:]) >= .6
+
+
+def test_abrupt_change_still_stops_even_after_gradual_change():
+    images = fading_texture()
+    images[9][:] = 30
+    result = track_bar(Frames(images), 0, 13, 50, 40)
+    assert result['stopped_frame'] == 9 and result['points'][-1]['frame'] == 8
+
+
+def test_straight_edge_uses_a_larger_patch_instead_of_sliding_along_it():
+    images = []
+    for i in range(6):
+        image = np.full((160, 200, 3), 30, np.uint8)
+        image[60+i*2:66+i*2, 40:140] = 220  # manguito horizontal
+        image[48+i*2:78+i*2, 136:142] = 220  # tope en su extremo
+        images.append(image)
+    result = track_bar(Frames(images), 0, 5, 126, 63)
+    assert result['template_radius'] > 10 and result['stopped_frame'] is None
+    assert [(p['x'], p['y']) for p in result['points']] == [(126, 63+i*2) for i in range(6)]

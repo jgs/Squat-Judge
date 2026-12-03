@@ -7,7 +7,7 @@ import numpy as np
 import pytest
 from numpy.testing import assert_allclose
 
-from evaluate_depth_video import evaluate
+from evaluate_depth_video import evaluate, frontal_view
 from visible_side import SIDE_CONTRACT
 from normalized_side import NORMALIZED_SIDE_CONTRACT
 from rehab26_dataset import REHAB_CONTRACT
@@ -169,3 +169,20 @@ def test_isotropic_worker_requires_real_dimensions_and_matching_detector(tmp_pat
     result = evaluate(args)
     assert ('score_valid' in result) is expected_inference
     assert result['competition_valid'] is None
+
+
+def pose(hip_gap, frames=20):
+    """Postura mínima en un fotograma de 720x1280: hombros y caderas con una separación horizontal dada."""
+    import numpy as np
+    raw = np.zeros((frames, 33, 4))
+    for left, right, height in ((11, 12, .3), (23, 24, .6)):
+        raw[:, left] = [.5-hip_gap/2, height, 0, 1]
+        raw[:, right] = [.5+hip_gap/2, height, 0, 1]
+    return raw.reshape(frames, 132)
+
+
+def test_frontal_view_is_recognised_from_hip_separation():
+    assert frontal_view(pose(.5), [720, 1280]) is True  # hombros y caderas a 360 px con un tronco de 384 px
+    assert frontal_view(pose(.1), [720, 1280]) is False  # 72 px: de lado casi se superponen
+    assert frontal_view(pose(.5), None) is False
+    assert frontal_view(pose(.5, frames=3), [720, 1280]) is False  # muy pocos fotogramas para decidir

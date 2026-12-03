@@ -24,6 +24,27 @@ from depth_tracking_quality import tracking_geometry_quality
 from depth_bottom import locate_bottom, predict_bottom
 
 
+def frontal_view(raw, size):
+    """Indica si el clip está grabado de frente, de espaldas o muy en oblicuo.
+
+    De lado, los dos hombros y las dos caderas casi se superponen en la imagen; de frente quedan separados. Se
+    compara su separación horizontal con la longitud del tronco, en píxeles. En los clips locales revisados, los
+    cuatro laterales dan medianas de hasta 0,17 (hombros) y 0,13 (caderas), y los seis frontales u oblicuos dan al
+    menos 0,29 y 0,28. Se exige superar ambos cortes para no rechazar un lateral por un solo punto mal seguido.
+    """
+    import numpy as np
+    if not isinstance(size, (list, tuple)) or len(size) != 2 or raw.ndim != 2 or raw.shape[1] != 132:
+        return False
+    points = raw.reshape(len(raw), 33, 4)
+    x, y = points[:, :, 0]*size[0], points[:, :, 1]*size[1]
+    torso = np.hypot((x[:, 11]+x[:, 12]-x[:, 23]-x[:, 24])/2, (y[:, 11]+y[:, 12]-y[:, 23]-y[:, 24])/2)
+    seen = torso > 1
+    if seen.sum() < 5:
+        return False
+    shoulders, hips = (float(np.median(np.abs(x[seen, left]-x[seen, right])/torso[seen])) for left, right in ((11, 12), (23, 24)))
+    return shoulders > .25 and hips > .2
+
+
 def evaluate(args):
     result = {'status': 'No evaluable', 'competition_valid': None, 'experimental': True}
     if not (args.target_confirmed and args.side_view and args.bottom_visible):
@@ -67,6 +88,9 @@ def evaluate(args):
         with np.load(extracted, allow_pickle=False) as archive:
             raw, times = archive['raw'].copy(), archive['timestamps'].copy()
             extraction = json.loads(str(archive['metadata']))
+    if frontal_view(raw, extraction.get('upright_size')):
+        return dict(result, reason_code='frontal_view', reason='El vídeo parece grabado de frente, de espaldas o en oblicuo. La profundidad solo se '
+                    'valora de lado, con la cadera y la rodilla del mismo perfil visibles.')
     try:
         if rehab:
             if extraction.get('mediapipe_version') != '0.10.20' or extraction.get('detector') != 'rehab26_pose':
