@@ -1,9 +1,12 @@
+import pytest
 from pathlib import Path
 
 from streamlit.testing.v1 import AppTest
 
 
 def test_old_judge_stops_before_loading_incompatible_lstm():
+    # El prototipo histórico importa el detector de la webcam, que es un paquete opcional.
+    pytest.importorskip('ultralytics', reason='Prueba del prototipo histórico: necesita requirements-webcam.txt')
     path = Path(__file__).resolve().parents[1] / 'legacy' / 'app_original.py'
     app = AppTest.from_file(str(path)).run(timeout=30)
     assert not app.exception

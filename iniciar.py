@@ -1,0 +1,221 @@
+"""Instala lo necesario la primera vez y arranca la aplicación con un solo comando.
+
+    python iniciar.py                 prepara el entorno si falta, compila la interfaz y abre la aplicación
+    python iniciar.py --port 8010     lo mismo en otro puerto
+    python iniciar.py --profundidad   añade los entornos opcionales de profundidad, postura y webcam (varios GB)
+    python iniciar.py --pruebas       instala las dependencias de desarrollo y ejecuta todas las comprobaciones
+    python iniciar.py --demo          arranca la demostración guiada con datos sintéticos aislados
+
+Solo usa la biblioteca estándar, así que funciona con el Python del sistema antes de instalar nada. Cada paso se
+salta si ya está hecho: la segunda vez arranca directamente. No descarga modelos ni toca el historial guardado.
+"""
+import argparse
+import os
+import shutil
+import subprocess
+import sys
+import threading
+import webbrowser
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+MIN_PYTHON, MIN_NODE = (3, 11), (22, 12)
+# Carpetas y archivos cuyo cambio obliga a recompilar la interfaz.
+INTERFACE_SOURCES = ('frontend', 'index.html', 'vite.config.js', 'package.json', 'public')
+
+
+class Problem(Exception):
+    """Fallo que se explica a la persona en una frase, sin traza."""
+
+
+def venv_python(folder):
+    """Ruta del intérprete de un entorno virtual, que cambia entre Windows y el resto."""
+    return ROOT / folder / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')
+
+
+def parse_version(text):
+    """«v22.12.0» o «Python 3.12.4» → (22, 12, 0). Devuelve () si no hay números."""
+    digits = ''.join(c if c.isdigit() or c == '.' else ' ' for c in text).split()
+    return tuple(int(part) for part in digits[0].split('.') if part) if digits else ()
+
+
+def needs_build(root=None):
+    """La interfaz se compila si no existe o si algún archivo fuente es más reciente que la compilación."""
+    root = root or ROOT
+    built = root / 'dist' / 'index.html'
+    if not built.exists():
+        return True
+    reference = built.stat().st_mtime
+    for name in INTERFACE_SOURCES:
+        source = root / name
+        files = [source] if source.is_file() else source.rglob('*') if source.is_dir() else []
+        if any(item.is_file() and item.stat().st_mtime > reference for item in files):
+            return True
+    return False
+
+
+def run(command, explanation):
+    """Ejecuta un paso mostrando qué hace; si falla, lo dice en castellano y se detiene."""
+    print(f'\n→ {explanation}', flush=True)
+    try:
+        subprocess.run([str(part) for part in command], cwd=ROOT, check=True)
+    except FileNotFoundError as error:
+        raise Problem(f'No se encuentra el programa «{command[0]}».') from error
+    except subprocess.CalledProcessError as error:
+        raise Problem(f'Ha fallado este paso: {explanation}. Revise el mensaje de arriba; '
+                      'el apartado «Problemas típicos» del README recoge los casos habituales.') from error
+
+
+def check_python():
+    if sys.version_info < MIN_PYTHON:
+        raise Problem(f'Hace falta Python {MIN_PYTHON[0]}.{MIN_PYTHON[1]} o superior y este es '
+                      f'{sys.version_info.major}.{sys.version_info.minor}. Instale una versión reciente desde python.org.')
+
+
+def find_npm():
+    """Localiza npm (npm.cmd en Windows) y comprueba la versión de Node.js."""
+    node, npm = shutil.which('node'), shutil.which('npm')
+    if not node or not npm:
+        raise Problem('No se encuentra Node.js. Instale la versión LTS desde nodejs.org, abra una terminal nueva y repita.')
+    version = parse_version(subprocess.run([node, '--version'], capture_output=True, text=True).stdout)
+    if version[:2] < MIN_NODE:
+        raise Problem(f'Hace falta Node.js {MIN_NODE[0]}.{MIN_NODE[1]} o superior y está instalada la '
+                      f'{".".join(map(str, version)) or "desconocida"}. Actualícela desde nodejs.org.')
+    return npm
+
+
+def has_modules(python, modules):
+    """Comprueba sin instalar nada si un intérprete ya tiene los paquetes indicados."""
+    if not Path(python).is_file():
+        return False
+    return subprocess.run([str(python), '-c', f'import {", ".join(modules)}'], capture_output=True).returncode == 0
+
+
+def prepare_python(development=False):
+    """Entorno principal en .venv con las dependencias de la aplicación (y las de desarrollo si se piden)."""
+    python = venv_python('.venv')
+    if not python.is_file():
+        run([sys.executable, '-m', 'venv', ROOT / '.venv'], 'Creando el entorno de Python en .venv (solo la primera vez)')
+    wanted = ['fastapi', 'uvicorn', 'multipart', 'cv2', 'pandas', 'numpy'] + (['pytest', 'ruff', 'httpx'] if development else [])
+    if not has_modules(python, wanted):
+        requirements = 'requirements-dev.txt' if development else 'requirements.txt'
+        run([python, '-m', 'pip', 'install', '--disable-pip-version-check', '-r', ROOT / requirements],
+            f'Instalando las dependencias de Python ({requirements}); puede tardar unos minutos')
+    return python
+
+
+def prepare_interface(required=False):
+    """Dependencias de npm y compilación de la interfaz, solo cuando hacen falta. Devuelve npm o None.
+
+    El ZIP de entrega ya trae la interfaz compilada en dist/: en ese caso la aplicación arranca aunque
+    no haya Node.js. Las comprobaciones (required=True) sí lo necesitan siempre.
+    """
+    if not required and not needs_build():
+        return None
+    try:
+        npm = find_npm()
+    except Problem as problem:
+        if required or not (ROOT / 'dist' / 'index.html').is_file():
+            raise
+        print(f'\nAviso: {problem}\nSe usa la interfaz ya compilada que viene en dist/.', flush=True)
+        return None
+    if not (ROOT / 'node_modules').is_dir():
+        run([npm, 'ci'], 'Instalando las dependencias de la interfaz (npm ci)')
+    if needs_build():
+        run([npm, 'run', 'build'], 'Compilando la interfaz (npm run build)')
+    return npm
+
+
+def python_312():
+    """Intérprete 3.12 para TensorFlow y MediaPipe, que no publican paquetes para versiones más nuevas."""
+    candidates = [['py', '-3.12']] if os.name == 'nt' else []
+    candidates += [['python3.12'], [sys.executable]]
+    for candidate in candidates:
+        if not shutil.which(candidate[0]) and not Path(candidate[0]).is_file():
+            continue
+        found = subprocess.run([*candidate, '--version'], capture_output=True, text=True)
+        if found.returncode == 0 and parse_version(found.stdout + found.stderr)[:2] == (3, 12):
+            return candidate
+    raise Problem('Los entornos opcionales necesitan Python 3.12 además del Python principal. '
+                  'Instálelo desde python.org (en Windows queda disponible como «py -3.12») y repita.')
+
+
+def prepare_depth(main_python):
+    """Entornos opcionales: clasificador de profundidad, MediaPipe aislado y detector de la webcam."""
+    training = venv_python('.venv-training')
+    if not training.is_file():
+        run([*python_312(), '-m', 'venv', ROOT / '.venv-training'], 'Creando el entorno del clasificador en .venv-training')
+    if not has_modules(training, ['tensorflow', 'cv2', 'sklearn']):
+        run([training, '-m', 'pip', 'install', '--disable-pip-version-check', '-r', ROOT / 'requirements-training.txt'],
+            'Instalando TensorFlow para el clasificador de profundidad (descarga grande)')
+    # MediaPipe y TensorFlow piden versiones distintas de protobuf: MediaPipe va en una carpeta aparte que solo
+    # cargan los procesos de extracción de postura.
+    runtime = ROOT / 'data' / 'runtime' / 'mediapipe'
+    if not (runtime / 'mediapipe').is_dir():
+        runtime.mkdir(parents=True, exist_ok=True)
+        run([training, '-m', 'pip', 'install', '--disable-pip-version-check', '--target', runtime, '-r', ROOT / 'requirements-pose.txt'],
+            'Instalando MediaPipe en data/runtime/mediapipe. El aviso de pip sobre protobuf es esperado y no afecta')
+    if not has_modules(main_python, ['ultralytics', 'torch']):
+        run([main_python, '-m', 'pip', 'install', '--disable-pip-version-check', '-r', ROOT / 'requirements-webcam.txt'],
+            'Instalando el detector de la webcam en directo (PyTorch; descarga grande)')
+    print('\nEntornos opcionales preparados. «Evaluar sentadilla» ya puede analizar vídeos y la webcam.', flush=True)
+
+
+def run_checks(python, npm):
+    """Las mismas comprobaciones que describe el README, una detrás de otra."""
+    steps = [([python, '-m', 'pytest', '-q'], 'Pruebas de Python'), ([python, '-m', 'ruff', 'check', '.'], 'Estilo de Python (Ruff)'),
+             ([npm, 'test'], 'Pruebas de la interfaz'), ([npm, 'run', 'lint'], 'Estilo de la interfaz (ESLint)'),
+             ([npm, 'run', 'build'], 'Compilación de la interfaz'), ([python, 'demo_sii.py', '--check'], 'Recorrido automático de la demostración')]
+    failed = []
+    for command, name in steps:
+        try:
+            run(command, name)
+        except Problem:
+            failed.append(name)
+    if failed:
+        raise Problem('Comprobaciones con fallos: ' + '; '.join(failed) + '.')
+    print('\nTodas las comprobaciones han pasado.', flush=True)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--port', type=int, help='Puerto local; por defecto 8000 (8001 en la demostración).')
+    parser.add_argument('--profundidad', action='store_true', help='Instala también los entornos opcionales de profundidad, postura y webcam.')
+    parser.add_argument('--pruebas', action='store_true', help='Ejecuta todas las comprobaciones y termina, sin arrancar la aplicación.')
+    parser.add_argument('--demo', action='store_true', help='Arranca la demostración guiada con datos sintéticos aislados.')
+    parser.add_argument('--sin-navegador', action='store_true', help='No abre el navegador automáticamente.')
+    parser.add_argument('--solo-preparar', action='store_true', help='Instala y compila, pero no arranca la aplicación.')
+    args = parser.parse_args(argv)
+    # Las consolas antiguas de Windows no saben escribir algunos signos; se sustituyen en vez de fallar.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, 'reconfigure'):
+            stream.reconfigure(errors='replace')
+    try:
+        check_python()
+        python = prepare_python(development=args.pruebas)
+        npm = prepare_interface(required=args.pruebas)
+        if args.profundidad:
+            prepare_depth(python)
+        if args.pruebas:
+            run_checks(python, npm)
+            return 0
+        if args.solo_preparar:
+            print('\nTodo preparado. Para arrancar: python iniciar.py', flush=True)
+            return 0
+    except Problem as problem:
+        print(f'\nNo se ha podido continuar. {problem}', file=sys.stderr)
+        return 1
+    port = args.port or (8001 if args.demo else 8000)
+    command = [str(python), 'demo_sii.py' if args.demo else 'app.py', '--port', str(port)]
+    if not args.sin_navegador:
+        # El servidor tarda un instante en estar listo; el navegador se abre un poco después.
+        threading.Timer(2.5, webbrowser.open, [f'http://127.0.0.1:{port}']).start()
+    print(f'\n→ Arrancando la aplicación en http://127.0.0.1:{port} · Ctrl+C para detenerla', flush=True)
+    try:
+        return subprocess.run(command, cwd=ROOT).returncode
+    except KeyboardInterrupt:
+        return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
