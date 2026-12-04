@@ -91,6 +91,10 @@ def main():
     parser.add_argument('--no-build', action='store_true', help='No recompila la interfaz antes de empaquetar.')
     parser.add_argument('--no-verify', action='store_true', help='No ejecuta pruebas sobre la copia extraída.')
     args = parser.parse_args()
+    if not (ROOT / '.git').exists():
+        raise SystemExit('El ZIP de entrega se genera desde un clon de Git del repositorio, que es de donde sale la lista de '
+                         'archivos. Esta carpeta no lo es (por ejemplo, es una entrega ya descomprimida). '
+                         'Clone el repositorio y ejecute allí `python empaquetar_entrega.py`.')
     if not args.no_build:
         if not shutil.which('npm'):
             raise SystemExit('No se encuentra npm. Instale Node o use --no-build con un dist/ ya compilado.')

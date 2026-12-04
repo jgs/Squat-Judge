@@ -14,7 +14,7 @@ Hay dos formas de conseguirla. Si solo quieres usarla, elige la primera.
 
 | | Qué descargas | Qué necesitas |
 | --- | --- | --- |
-| **Descargar la aplicación** | El ZIP `atleta-barra-….zip` de la página [Releases](../../releases/latest). Trae la interfaz ya compilada y los modelos | Solo [Python 3.11 o superior](https://www.python.org/downloads/) |
+| **Descargar la aplicación** | El ZIP `atleta-barra-….zip` de la página [Releases](../../releases) del repositorio. Trae la interfaz ya compilada y los modelos | Solo [Python 3.11 o superior](https://www.python.org/downloads/) |
 | **Trabajar con el código** | El repositorio: `git clone`, o el botón verde **Code → Download ZIP** | Python 3.11 o superior y [Node.js LTS](https://nodejs.org/), porque la interfaz se compila en tu equipo |
 
 Después, en los dos casos:
