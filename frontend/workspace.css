@@ -91,3 +91,19 @@ input[type=date]:focus{outline:3px solid #448dba;outline-offset:3px}
 main p,main h1,main h2,main h3,main li,main strong,main span{overflow-wrap:anywhere}main td,main td *{overflow-wrap:break-word}
 /* Sombras en los bordes de una tabla ancha: indican que hay más columnas al deslizar. */
 .table-scroll{background:linear-gradient(to right,var(--surface,#fff) 30%,transparent),linear-gradient(to left,var(--surface,#fff) 30%,transparent) 100% 0,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent),radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) 100% 0;background-repeat:no-repeat;background-size:40px 100%,40px 100%,14px 100%,14px 100%;background-attachment:local,local,scroll,scroll}
+/* La confirmación de guardado sigue a la vista aunque el formulario quede lejos del principio de la página. */
+main>.notice.success[role=status]{position:sticky;top:.5rem;z-index:5;box-shadow:0 2px 10px #0002}
+input[type=date]::-webkit-calendar-picker-indicator:focus-visible{outline:3px solid #448dba;outline-offset:2px}
+/* Pantallas táctiles: zonas de toque de 44 px, texto algo mayor y campos a 16 px para que Safari no amplíe la página. */
+@media(max-width:760px),(pointer:coarse){
+  .check{min-height:44px;align-items:center;margin:.4rem 0}
+  .check input{margin-top:0}
+  input[type=checkbox]{width:20px;height:20px}
+  summary,.workspace-tools summary,footer summary{padding-block:.75rem}
+  .ipf-reference a,.review-guide a{display:inline-block;padding:.7rem 0}
+}
+@media(max-width:760px){
+  input:not([type=checkbox]),select,textarea{font-size:16px}
+  .check,summary,.app-sidebar nav button{font-size:.85rem}
+  .app-sidebar nav{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+}
