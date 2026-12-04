@@ -133,9 +133,14 @@ export default function App() {
     setWork(old => ({...old, [activeKey]: {}}));
     patchDraft({retain_video: false, ...(draft.source === 'video' ? {source: 'manual', velocities: ''} : {})});
   };
-  const switchContext = (newMode, newSid) => run(async () => {
+  const switchContext = (newMode, newSid) => {
+    // Cambiar de sesión o de modo descarta el vídeo de trabajo y sus marcas: se pide confirmación y se puede cancelar.
+    const marks = workspace.used ? 0 : (workspace.points?.length || 0);
+    if (marks && !window.confirm(`Si cambias ahora se descartan el vídeo de trabajo y ${marks === 1 ? 'la marca que has puesto' : `las ${marks} marcas que has puesto`}, porque todavía no están guardadas en una serie. ¿Cambiar de todos modos?`)) return undefined;
+    return run(async () => {
     await releaseVideo(); setSnapshot(null); setMode(newMode); setSid(newSid); setMessage('');
-  });
+    });
+  };
   const uploadVideo = file => run(async () => {
     if (!sid) throw new Error('Cree una sesión antes de cargar el vídeo.');
     if (file.size > 100*1024*1024) throw new Error('El límite local es 100 MB por vídeo.');
@@ -197,7 +202,7 @@ export default function App() {
       {section === 'Evaluar sentadilla' && <DepthReview/>}
       {section === 'Resumen' && <><div className="metrics"><Metric label="Estado del bucle">{data.decisions.length ? 'Registrando decisiones y resultados' : data.sets.some(s => s.status === 'done') ? 'Solo monitorizando' : 'Sin calibrar'}</Metric><Metric label="Modelo de la sesión">{snapshot.model?.calibrated ? 'Calibrado · experimental' : 'Modelo sin calibrar'}</Metric><Metric label="Sesiones registradas">{number(data.sessions.length, 0)}</Metric></div>
         <section className="session-intro"><h2>{data.athlete.name ? `Sesión de ${data.athlete.name}` : session ? 'Continúa tu sesión' : 'Prepara tu primera sesión'}</h2><p>{session ? `${dateLabel(session.date)} · ${sessionName(session)} · ${session.context}` : 'Guarda tu perfil y crea una sesión para empezar.'}</p>
-          <div className="actions"><button className="primary" onClick={() => navigate('Evaluar sentadilla')}>Evaluar una sentadilla</button><button onClick={() => navigate('Sesión actual')}>Registrar una serie</button><button disabled={!session} aria-describedby={session ? undefined : 'video-needs-session'} onClick={() => navigate('Análisis de series')}>Revisar un vídeo</button></div>
+          <div className="actions"><button className="primary" onClick={() => navigate('Sesión actual')}>Registrar una serie</button><button onClick={() => navigate('Evaluar sentadilla')}>Evaluar una sentadilla</button><button disabled={!session} aria-describedby={session ? undefined : 'video-needs-session'} onClick={() => navigate('Análisis de series')}>Revisar un vídeo</button></div>
           {!session && <small id="video-needs-session">Para revisar un vídeo necesitas antes una sesión: créala en «Sesión actual».</small>}</section>
         {mode === 'real' && !data.sessions.length && <section className="card first-steps" aria-label="Primeros pasos"><h2>Primeros pasos</h2>
           <ol><li>Escribe tu nombre o un alias un poco más abajo y guarda el perfil.</li>
@@ -263,7 +268,7 @@ export function SeriesForm({draft, patch, workspace, records, save, upload, rele
       <option value="">Nueva serie</option>{plans.map(p => <option key={p.id} value={p.id}>{number(p.load, 1)} kg × {p.reps}</option>)}</Select>
     {workspace.video ? <Notice><strong>{workspace.video.name}</strong> · disponible para analizar o conservar al guardar. <button onClick={release}>Cambiar vídeo y liberar la caché</button></Notice> : <Upload label="Vídeo lateral opcional de esta serie" accept="video/mp4,video/quicktime,video/x-msvideo,.mp4,.mov,.avi" onFile={upload}/>}
     {workspace.analysis?.analysis_id && !workspace.dirty && draft.source === 'video' ? <ReviewState current={1} note={`Vídeo revisado: ${workspace.analysis.result.velocities.length} ${workspace.analysis.result.velocities.length === 1 ? 'repetición preparada' : 'repeticiones preparadas'}. Completa la carga, el descanso y el esfuerzo y pulsa «Guardar serie» para que pase al historial.`}/>
-      : saved ? <ReviewState current={2} label="Estado de la serie" note={`${number(saved.load, 1)} kg × ${saved.reps} ${saved.status === 'planned' ? 'queda planificada' : 'queda registrada'}${saved.velocities?.length ? ' con su medición de vídeo' : ', sin medición de velocidad'}. El formulario de abajo ya es un borrador nuevo.`}/> : null}
+      : saved ? <ReviewState current={2} label="Estado de la serie" note={`${number(saved.load, 1)} kg × ${saved.reps} ${saved.status === 'planned' ? 'queda planificada' : 'queda registrada'}${!saved.velocities?.length ? ', sin medición de velocidad' : saved.source === 'device' ? ' con la medición del dispositivo' : saved.source === 'video' ? ' con su medición de vídeo' : saved.source === 'synthetic' ? ' con velocidades de demostración' : ' con su medición de velocidad'}. El formulario de abajo ya es un borrador nuevo.`}/> : null}
     <form onSubmit={e => {e.preventDefault(); save();}}>
       <Select label="Estado de la serie" value={draft.status} onChange={set('status')}><option value="done">Realizada</option><option value="planned">Planificada</option></Select>
       <div className="grid three"><Field label="Carga aplicada (kg)" value={draft.load} onChange={set('load')} inputMode="decimal" required/>

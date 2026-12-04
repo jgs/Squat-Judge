@@ -179,6 +179,30 @@ describe('Navegación React y borradores', () => {
     fireEvent.load(image);
     await user.click(screen.getByRole('button', {name: 'Guardar o corregir punto'}));
     await waitFor(() => expect(closing()).toBe(true));
+    // Cambiar de sesión con marcas sin guardar pide confirmación; al cancelar no se pierde nada.
+    const confirm = vi.fn(() => false); vi.stubGlobal('confirm', confirm);
+    await user.selectOptions(screen.getByLabelText('Sesión seleccionada'), '');
+    expect(confirm).toHaveBeenCalledTimes(1);
+    expect(confirm.mock.calls[0][0]).toContain('la marca que has puesto');
+    expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s');
+    expect(closing()).toBe(true);
+    confirm.mockReturnValue(true);
+    await user.selectOptions(screen.getByLabelText('Sesión seleccionada'), '');
+    await waitFor(() => expect(closing()).toBe(false));
+  });
+  it('dice en la confirmación de dónde viene la velocidad guardada y destaca registrar una serie en la portada', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (_url, options) => ({ok: true, json: async () => options?.method === 'POST' ? {id: 'nueva', session_id: 's', load: 80, reps: 1, rest: 180, status: 'done', source: 'device', velocities: [.5]} : fixture()})));
+    const user = userEvent.setup();
+    render(<App/>);
+    await screen.findByText('Perfil individual');
+    await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s'));
+    expect(screen.getByRole('button', {name: 'Registrar una serie'}).className).toContain('primary');
+    expect(screen.getByRole('button', {name: 'Evaluar una sentadilla'}).className).not.toContain('primary');
+    await user.click(screen.getByRole('button', {name: 'Registrar una serie'}));
+    await user.click(screen.getByRole('button', {name: 'Guardar serie'}));
+    const state = await screen.findByRole('group', {name: 'Estado de la serie'});
+    expect(state.textContent).toContain('con la medición del dispositivo');
+    expect(state.textContent).not.toContain('vídeo');
   });
   it('orienta a quien llega por primera vez y deja probar con datos de ejemplo', async () => {
     const empty = fixture(); empty.data.sessions = []; empty.data.athlete.name = '';

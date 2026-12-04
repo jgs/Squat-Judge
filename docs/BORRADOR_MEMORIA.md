@@ -92,7 +92,7 @@ La voz y el texto son entradas alternativas al mismo intérprete; por sí solas 
 
 ## 4. Evaluación con usuarios
 
-> **Plantilla.** En el repositorio el protocolo figura como «preparado, no ejecutado» y los registros `participantes.csv`, `observaciones.csv` y `hallazgos.csv` están vacíos. Lo que sigue describe el método previsto y deja los huecos para los datos reales. El ensayo técnico del 3 de diciembre de 2026 (`hitos/sii/evaluacion/piloto-sesion-20261203.md`) no es una sesión con usuarios y no debe contarse como tal.
+> **Actualización del 4 de diciembre.** Las sesiones ya se hicieron con tres participantes (U01–U03); los resultados están en `hitos/sii/evaluacion/sesiones-usuarios.md` y la memoria final los recoge. Este borrador es anterior: lo que sigue describe el método previsto y conserva los huecos tal como se escribieron. El ensayo técnico del 3 de diciembre de 2026 (`hitos/sii/evaluacion/piloto-sesion-20261203.md`) no es una sesión con usuarios y no debe contarse como tal.
 
 **Método previsto.** Al menos tres personas ajenas al grupo y distintas del profesor, en sesiones individuales de 10 a 15 minutos, con el modo demostración, un historial sintético nuevo por persona y el vídeo generado `movimiento-sintetico.mp4`. No hace falta grabar a nadie ni que nadie haga sentadillas. Se leen las consignas, se observa sin ayudar y se pide a la persona que piense en voz alta. El guion completo está en `hitos/sii/evaluacion/guion-sesion.md`.
 

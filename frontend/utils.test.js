@@ -29,6 +29,11 @@ describe('Formato y contratos de registro', () => {
     const reset = resetAfterSet({...blankSeries(), source: 'device', velocities: '0,6', pain: true, incident: 'Revisar', rpe: '9', retain_video: true});
     expect(reset).toMatchObject({source: 'manual', velocities: '', pain: false, incident: '', rpe: '', retain_video: false});
   });
+  it('no envía velocidades escritas antes si después se elige «Sin medición»', () => {
+    const written = {...blankSeries(), source: 'device', device: 'Encoder', velocities: '0,62; 0,58'};
+    expect(seriesPayload(written, 's', {}).velocities).toEqual([.62, .58]);
+    expect(seriesPayload({...written, source: 'manual'}, 's', {}).velocities).toEqual([]);
+  });
   it('impide guardar vídeo sin revisión vigente', () => {
     const draft = {...blankSeries(), source: 'video'};
     for (const workspace of [{}, {analysis: {analysis_id: 'a'}, dirty: true}, {analysis: {analysis_id: 'a'}, used: true}]) expect(() => seriesPayload(draft, 's', workspace)).toThrow();

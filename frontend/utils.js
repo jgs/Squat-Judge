@@ -22,6 +22,8 @@ export function parseNumber(value, label, {min = 0, max = Infinity, integer = fa
 export const velocities = text => text.trim() ? text.trim().replace(/;\s*$/, '').split(';').map(x => parseNumber(x, 'Velocidad', {min: Number.MIN_VALUE, max: 5})) : [];
 export const blankSeries = () => ({status: 'done', load: '60', reps: '3', rest: '180', rpe: '', rir: '', pain: false, incident: '', notes: '', source: 'manual', device: '', velocities: '', quality: 'valid', plan_id: '', retain_video: false});
 export const resetAfterSet = draft => ({...draft, status: 'done', source: 'manual', velocities: '', pain: false, incident: '', notes: '', rpe: '', rir: '', plan_id: '', retain_video: false});
+// Solo «Dispositivo independiente» envía las velocidades escritas a mano: con «Sin medición» el campo se oculta
+// y lo que quedara escrito en él no debe viajar al servidor, que rechazaría la serie.
 export function seriesPayload(draft, sessionId, workspace) {
   const measured = draft.source === 'video';
   if (measured && (!workspace?.analysis?.analysis_id || workspace.used || workspace.dirty)) throw new Error('Revise y confirme el vídeo antes de guardar la medición.');
@@ -31,7 +33,7 @@ export function seriesPayload(draft, sessionId, workspace) {
     rpe: draft.rpe.trim() ? parseNumber(draft.rpe, 'RPE', {min: 1, max: 10}) : null,
     rir: draft.rir.trim() ? parseNumber(draft.rir, 'RIR', {max: 10, integer: true}) : null,
     pain: draft.pain, incident: draft.incident, notes: draft.notes, source: draft.source, device: draft.device,
-    quality: draft.quality, velocities: measured ? [] : velocities(draft.velocities), plan_id: draft.plan_id || null,
+    quality: draft.quality, velocities: draft.source === 'device' ? velocities(draft.velocities) : [], plan_id: draft.plan_id || null,
     video_token: workspace?.video?.token || null, analysis_id: measured ? workspace.analysis.analysis_id : null,
     retain_video: draft.retain_video};
 }

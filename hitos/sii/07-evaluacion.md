@@ -1,6 +1,10 @@
 # Protocolo y registro de evaluación con usuarios
 
-Estado: **preparado, no ejecutado**. Referencia: enunciado del proyecto §7.2, página 11 del PDF. Se requieren al menos tres personas ajenas al grupo y distintas del profesor, en sesiones de 10–15 minutos. No hay participantes ni resultados inventados.
+Estado: **ejecutado el 4 de diciembre de 2026 con tres participantes (U01, U02 y U03)**. Las notas de cada sesión, la comparación y los cambios que salieron de ellas están en [evaluacion/sesiones-usuarios.md](evaluacion/sesiones-usuarios.md). Esos cambios se aplicaron después y no se han vuelto a probar con participantes. Las plantillas `participantes.csv`, `observaciones.csv` y `hallazgos.csv` no se rellenaron: el registro válido son esas notas.
+
+Conviene no confundir dos cosas: las **sesiones con personas** son las tres anteriores; el **piloto técnico** del 3 de diciembre ([evaluacion/piloto-sesion-20261203.md](evaluacion/piloto-sesion-20261203.md)) lo recorrió el propio equipo, sin participantes, y solo comprueba que el recorrido funciona.
+
+Referencia: enunciado del proyecto §7.2, página 11 del PDF. Se requieren al menos tres personas ajenas al grupo y distintas del profesor, en sesiones de 10–15 minutos. No hay participantes ni resultados inventados. Lo que sigue es el protocolo que se preparó para esas sesiones.
 
 ## Preparación por el alumno
 
