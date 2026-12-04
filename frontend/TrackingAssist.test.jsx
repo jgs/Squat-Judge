@@ -38,6 +38,9 @@ describe('Seguimiento revisable y ritmo multimodal', () => {
     await user.type(screen.getByLabelText('Seguir hasta el fotograma'), '2');
     await user.click(screen.getByRole('button', {name: 'Proponer seguimiento visual'}));
     expect(await screen.findByRole('alert')).toHaveProperty('textContent', 'Zona sin textura suficiente.');
+    // Sesión U01: tras el fallo se enseña qué detalle conviene marcar, no solo que se reintente.
+    expect(screen.getByRole('group', {name: 'Ejemplos de detalle difícil y fácil de seguir'}).textContent).toContain('Borde liso del disco');
+    expect(screen.getByText('Prueba con otro detalle, no con el mismo sitio.')).toBeTruthy();
     await user.click(screen.getByRole('button', {name: 'Proponer seguimiento visual'}));
     await user.click(await screen.findByRole('button', {name: 'Descartar propuestas'}));
     expect(merge).not.toHaveBeenCalled();
@@ -61,6 +64,8 @@ describe('Seguimiento revisable y ritmo multimodal', () => {
     expect(screen.queryByRole('status')).toBe(null);
     expect(screen.queryByRole('table')).toBe(null);
     view.rerender(<TempoReview {...props} originalTiming/>);
+    // Sesión U02: se dice de qué fotograma a cuál va la subida, para no sumarle la bajada.
+    expect(screen.getByRole('list', {name: 'Tramo de subida que se mide en cada repetición'}).textContent).toContain('la subida se mide del fotograma 2 (0,40 s) al 4 (1,90 s). La bajada anterior no entra en ese tiempo.');
     await user.selectOptions(screen.getByLabelText('Cómo has sentido la subida respecto al objetivo'), 'rápida');
     expect(screen.getByRole('status').textContent).toContain('pero tu percepción es rápida');
     await user.click(screen.getByRole('button', {name: 'Escuchar revisión del ritmo'}));

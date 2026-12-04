@@ -79,7 +79,17 @@ Las capturas se tomaron el 04/12/2026 en una instalación nueva, en modo demostr
 
 Lo que **no** cambió: el recorrido central (vídeo, propuesta de trayectoria, revisión humana, fases, velocidad, decisión y siguiente serie), que la persona siempre decide, y que todo se ejecuta en el propio equipo. W04 a W07 siguen describiendo bien las pantallas actuales.
 
-**Ningún cambio de esta tabla viene de sesiones con usuarios**, porque todavía no constan en el repositorio. Cuando se hagan las sesiones con tres personas, los cambios que salgan de ahí hay que añadirlos aquí con su origen real.
+Ningún cambio de la tabla anterior viene de sesiones con usuarios. Los que sí vienen de ellas son posteriores a las capturas y están en la tabla siguiente.
+
+### Cambios derivados de las sesiones con usuarios (04/12/2026)
+
+| Sesión | Qué pasó | Cambio aplicado |
+| --- | --- | --- |
+| U01 | Tras la parada del seguimiento volvió a marcar el mismo borde liso del disco | El aviso dice que se pruebe con otro detalle y enseña un ejemplo de borde liso y otro de detalle con contraste |
+| U02 | Atribuyó a la subida el tiempo de la bajada y la subida juntas | Bajo la tabla de ritmo se indica de qué fotograma a cuál se mide la subida |
+| U03 | No consiguió colocar la primera marca solo con teclado | Vista ampliada ×4 del punto elegido, que se actualiza con las coordenadas y las flechas |
+
+Las capturas M08 no muestran todavía estos tres cambios. Están aplicados en el código, pero no se han vuelto a probar con participantes. El detalle de cada sesión está en [`hitos/sii/evaluacion/sesiones-usuarios.md`](../../hitos/sii/evaluacion/sesiones-usuarios.md).
 
 ## Un límite que los diagramas no deben esconder
 

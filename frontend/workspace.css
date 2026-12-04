@@ -76,3 +76,9 @@ input[type=date]:focus{outline:3px solid #448dba;outline-offset:3px}
 .first-steps ol{margin:.6rem 0 1rem;padding-left:1.3rem;line-height:1.6}.first-steps li{margin:.35rem 0}.first-steps p{font-size:.88rem}
 .glossary dl{margin:1rem 0 0;display:grid;grid-template-columns:minmax(9rem,max-content) 1fr;gap:.55rem 1.2rem;font-size:.88rem;line-height:1.5}.glossary dt{font-weight:600}.glossary dd{margin:0}
 @media(max-width:760px){.glossary dl{grid-template-columns:1fr;gap:.15rem}.glossary dd{margin-bottom:.6rem}}
+
+/* Cambios derivados de las sesiones con usuarios (U01 y U03). */
+.texture-hint{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.9rem;margin:.6rem 0}.texture-hint>figure{margin:0;display:flex;gap:.7rem;align-items:flex-start}.texture-hint svg{width:64px;height:64px;flex:none;border-radius:6px}.texture-hint figcaption{font-size:.85rem}
+.point-zoom-row{display:flex;gap:.9rem;align-items:center;margin:.6rem 0;flex-wrap:wrap}.point-zoom{width:160px;height:160px;flex:none;border:1px solid var(--line);border-radius:6px;background-color:#111;background-repeat:no-repeat;image-rendering:pixelated;position:relative}
+.point-zoom::before,.point-zoom::after{content:"";position:absolute;background:#ff4b4b}.point-zoom::before{left:50%;top:calc(50% - 14px);width:2px;height:28px;margin-left:-1px}.point-zoom::after{top:50%;left:calc(50% - 14px);height:2px;width:28px;margin-top:-1px}
+.ascent-spans{font-size:.85rem;margin:.5rem 0 0;padding-left:1.1rem}

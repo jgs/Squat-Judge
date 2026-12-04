@@ -12,7 +12,7 @@ Guía rápida para quien escribe la memoria o corrige el proyecto: qué pide la 
 | Memoria con las secciones del enunciado | [`docs/BORRADOR_MEMORIA.md`](BORRADOR_MEMORIA.md) es un borrador para reescribir | **Falta la memoria final**. El borrador marca cada hueco con «[PENDIENTE]» |
 | Reparto real del trabajo, si es en pareja | `hitos/sii/evaluacion/contribuciones.csv` (solo cabecera) | **Falta** |
 | Trabajo no visible: modelos descartados, entrenamientos fallidos | [`docs/MODELO.md`](MODELO.md) (evolución, candidatas descartadas, resultados con vídeos reales) y [`docs/DATOS.md`](DATOS.md) | Documentado; hay que resumirlo en la memoria |
-| Evaluación con al menos tres personas ajenas: guion, observaciones y conclusiones | Guion en `hitos/sii/evaluacion/guion-sesion.md`; plantillas `participantes.csv`, `observaciones.csv` y `hallazgos.csv` | **Faltan las sesiones**. Solo hay un ensayo técnico (`piloto-sesion-20261203.md`), que no cuenta como sesión con usuarios |
+| Evaluación con al menos tres personas ajenas: guion, observaciones y conclusiones | Guion en `hitos/sii/evaluacion/guion-sesion.md`; observaciones, comparación y cambios en [`hitos/sii/evaluacion/sesiones-usuarios.md`](../hitos/sii/evaluacion/sesiones-usuarios.md) | Hecho con tres personas (U01 a U03). Los tres cambios derivados están aplicados, pero no se han vuelto a probar con participantes |
 
 ## Dónde mirar para cada apartado de la memoria
 
@@ -22,7 +22,7 @@ Guía rápida para quien escribe la memoria o corrige el proyecto: qué pide la 
 | Diseño de interacción | `docs/diseno/README.md` (figuras y cambios), `docs/INTERACCION.md`, `hitos/sii/08-interaccion-datos.md` |
 | Arquitectura e implementación | `docs/diseno/final/diagramas/` (F02, F04 y F06), «Mapa del código» del `README.md`, `docs/USO.md` |
 | Modelos, alternativas descartadas y límites | `docs/MODELO.md`, `docs/DATOS.md` |
-| Evaluación con usuarios | `hitos/sii/07-evaluacion.md`, `hitos/sii/evaluacion/` |
+| Evaluación con usuarios | `hitos/sii/evaluacion/sesiones-usuarios.md` (sesiones reales), `hitos/sii/07-evaluacion.md` (protocolo), `piloto-sesion-20261203.md` (ensayo técnico, no cuenta como sesión) |
 | Accesibilidad | `docs/INTERACCION.md` («Accesibilidad y recuperación»), capturas M12 y M13 de `docs/diseno/final/mockups/` |
 | Datos y ética | `hitos/sii/08-interaccion-datos.md`, `docs/DATOS.md`, `docs/USO.md` («Persistencia, privacidad y demostración») |
 | Requisitos del enunciado uno por uno | `hitos/sii/06-requisitos.md` |

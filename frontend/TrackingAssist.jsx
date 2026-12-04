@@ -4,6 +4,17 @@ import {useEffect, useRef, useState} from 'react';
 import {ReviewState} from './ReviewState.jsx';
 import {number, parseNumber, request} from './utils.js';
 
+// Ejemplo visual de qué detalle conviene marcar. Sale de la sesión U01 de la evaluación con usuarios: tras una parada,
+// la persona volvió a marcar el mismo borde liso del disco porque el aviso no enseñaba qué buscar.
+export function TextureHint() {
+  return <div className="texture-hint" role="group" aria-label="Ejemplos de detalle difícil y fácil de seguir">
+    <figure><svg viewBox="0 0 64 64" role="img" aria-label="Borde liso de un disco, sin detalles"><rect width="64" height="64" fill="#2b3338"/><path d="M6 70 A64 64 0 0 1 70 6" fill="none" stroke="#8a969c" strokeWidth="16"/></svg>
+      <figcaption><strong>Difícil de seguir.</strong> Borde liso del disco o tramo liso de la barra: todo el borde se parece y la marca resbala.</figcaption></figure>
+    <figure><svg viewBox="0 0 64 64" role="img" aria-label="Detalle con contraste: letras y un tornillo"><rect width="64" height="64" fill="#2b3338"/><circle cx="20" cy="22" r="9" fill="#e9eef0"/><circle cx="20" cy="22" r="3" fill="#2b3338"/><path d="M36 14h18M36 24h12M10 44h44M10 52h26" stroke="#e9eef0" strokeWidth="5"/></svg>
+      <figcaption><strong>Fácil de seguir.</strong> Un detalle con contraste: letras o números del disco, un tornillo, el extremo de la barra o la esquina del cierre.</figcaption></figure>
+  </div>;
+}
+
 export default function TrackingAssist({api, video, frame, cursor, ready, points, merge, inspect}) {
   const [end, setEnd] = useState('');
   const [result, setResult] = useState(null);
@@ -42,6 +53,8 @@ export default function TrackingAssist({api, video, frame, cursor, ready, points
     <p>Inicio actual: {frame}. Máximo 240 fotogramas y 10 segundos por tramo. Las propuestas requieren tu revisión.</p>
     <button type="button" disabled={!ready || busy || frame >= video.times.length-1} onClick={track}>{busy ? 'Buscando la textura…' : 'Proponer seguimiento visual'}</button>
     {error && <p role="alert" className="notice danger">{error}</p>}
+    {(error || result?.stopped_frame != null) ? <><p><strong>Prueba con otro detalle, no con el mismo sitio.</strong> Mueve la cruz a un detalle como el de la derecha y vuelve a pedir el seguimiento; si no hay ninguno, marca los puntos a mano.</p><TextureHint/></>
+      : <details><summary>Qué detalle conviene marcar</summary><TextureHint/></details>}
     {result && <><p role="status">{result.reason} {result.points.length} puntos propuestos en {number(result.elapsed_ms, 0)} ms.{result.stopped_frame != null && ` Detenido antes del fotograma ${result.stopped_frame}.`}</p>
       <ReviewState current={reviewed ? 1 : 0} label="Estado del seguimiento" note={reviewed ? 'Falta incorporarlos: pulsa «Incorporar puntos revisados». Después tendrás que calcular y guardar la serie.' : `${result.points.length} puntos propuestos. No forman parte de la medición hasta que los compruebes y los incorpores.`}/>
       <p>La correlación expresa similitud de textura, no probabilidad de estar siguiendo la barra. Puedes revisar cada propuesta en el visor antes de incorporarla.</p>
