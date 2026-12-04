@@ -2,7 +2,7 @@
 // reglas geométricas (liveSquat.js) y, al acabar cada una, pide una lectura experimental de profundidad.
 import {useEffect, useRef, useState} from 'react';
 import {BottomSnapshot} from './BottomSnapshot.jsx';
-import {request} from './utils.js';
+import {request, cameraProblem} from './utils.js';
 import {initialSquat, updateSquat, calibrateStanding} from './liveSquat.js';
 import {selectLiveBottom} from './liveBottom.js';
 import {addDepthReference, personalDepth} from './liveDepthCalibration.js';
@@ -180,7 +180,7 @@ export default function LiveSquat() {
       tick();
     } catch(err) {
       if(generation.current!==token)return;
-      stop();setError(err.name==='NotAllowedError'?'No se ha permitido la cámara. Revisa el permiso del navegador.':err.message || 'No se pudo abrir la cámara.');
+      stop();setError(cameraProblem(err));
     }
   }
 

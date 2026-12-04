@@ -18,7 +18,7 @@ def main():
     with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as probe:
         if probe.connect_ex(('127.0.0.1', args.port)) == 0:
             raise SystemExit(f'El puerto {args.port} ya está en uso: puede que la aplicación siga abierta en otra terminal. '
-                             f'Ciérrela o arranque en otro puerto, por ejemplo: python app.py --port {args.port + 10}')
+                             f'Ciérrela o arranque en otro puerto, por ejemplo: python iniciar.py --port {args.port + 10}')
     print(f'Abra http://127.0.0.1:{args.port} en el navegador. Para detener el servidor, pulse Ctrl+C en esta terminal.', flush=True)
     uvicorn.run('server:app', host='127.0.0.1', port=args.port)
 

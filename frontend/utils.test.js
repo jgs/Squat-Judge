@@ -76,3 +76,13 @@ describe('Entradas tolerantes', () => {
     expect(dateLabel('2026-W40-5T10:00:00')).toBe('2026-W40-5T10:00:00');
   });
 });
+import {cameraProblem} from './utils.js';
+describe('Mensajes propios', () => {
+  it('explica que las velocidades se separan con punto y coma', () => {
+    expect(() => velocities('0,90, 0,88, 0,85')).toThrow('punto y coma');
+  });
+  it('describe en castellano por qué no abre la cámara', () => {
+    expect(cameraProblem({name: 'NotFoundError', message: 'Requested device not found'})).toContain('ninguna cámara');
+    expect(cameraProblem(new Error('x'))).toBe('No se pudo abrir la cámara.');
+  });
+});

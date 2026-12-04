@@ -136,7 +136,7 @@ class LivePose:
         except (OSError, RuntimeError, queue.Empty) as error:
             self._close()
             environment = 'YOLO/PyTorch y los pesos locales' if self.kind == 'yolo' else 'MediaPipe'
-            raise RuntimeError(f'No se pudo iniciar el detector local. Revise {environment}.') from error
+            raise RuntimeError(f'No se pudo iniciar el detector de la webcam, que es opcional. Para instalarlo: «python iniciar.py --profundidad». (Detalle: {environment}).') from error
         finally:
             self.lock.release()
 

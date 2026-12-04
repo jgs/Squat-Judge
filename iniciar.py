@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import os
 import shutil
+import signal
 import subprocess
 import sys
 import threading
@@ -271,9 +272,16 @@ def run_checks(python, npm):
     print('\nTodas las comprobaciones han pasado.', flush=True)
 
 
+def port_number(text):
+    """Puerto válido, comprobado antes de instalar o arrancar nada."""
+    if not text.isdigit() or not 1 <= int(text) <= 65535:
+        raise argparse.ArgumentTypeError('el puerto debe ser un número entre 1 y 65535.')
+    return int(text)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('--port', type=int, help='Puerto local; por defecto 8000 (8001 en la demostración).')
+    parser.add_argument('--port', type=port_number, help='Puerto local; por defecto 8000 (8001 en la demostración).')
     parser.add_argument('--profundidad', action='store_true', help='Instala también los entornos opcionales de profundidad, postura y webcam.')
     parser.add_argument('--pruebas', action='store_true', help='Ejecuta todas las comprobaciones y termina, sin arrancar la aplicación.')
     parser.add_argument('--demo', action='store_true', help='Arranca la demostración guiada con datos sintéticos aislados.')
@@ -302,6 +310,9 @@ def main(argv=None):
     except Problem as problem:
         print(f'\nNo se ha podido continuar. {problem}', file=sys.stderr)
         return 1
+    except KeyboardInterrupt:
+        print('\nCancelado. Puede repetir el comando cuando quiera: continúa donde lo dejó.', file=sys.stderr)
+        return 130
     port = args.port or (8001 if args.demo else 8000)
     command = [str(python), 'demo_sii.py' if args.demo else 'app.py', '--port', str(port)]
     print(f'\n→ Arrancando la aplicación en http://127.0.0.1:{port} · Ctrl+C para detenerla', flush=True)
@@ -311,6 +322,9 @@ def main(argv=None):
         # otro programa, el servidor se cierra con su aviso y no se abre nada.
         threading.Thread(target=open_browser_when_ready, args=(port, lambda: process.poll() is None, '?modo=demo' if args.demo else ''),
                          daemon=True).start()
+    # Si alguien cierra el lanzador (no con Ctrl+C), el servidor no debe quedar vivo ocupando el puerto.
+    if hasattr(signal, 'SIGTERM'):
+        signal.signal(signal.SIGTERM, lambda *_: (process.terminate(), sys.exit(143)))
     try:
         return process.wait()
     except KeyboardInterrupt:
@@ -319,6 +333,9 @@ def main(argv=None):
         except subprocess.TimeoutExpired:
             process.terminate()
         return 0
+    finally:
+        if process.poll() is None:
+            process.terminate()
 
 
 if __name__ == '__main__':

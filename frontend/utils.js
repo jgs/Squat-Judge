@@ -13,13 +13,23 @@ export const dateLabel = value => {
 };
 export function parseNumber(value, label, {min = 0, max = Infinity, integer = false} = {}) {
   const raw = String(value).trim();
-  if (!/^[+-]?\d+(?:[.,]\d+)?$/.test(raw)) throw new Error(`${label}: introduzca un número válido con coma decimal.`);
+  if (!/^[+-]?\d+(?:[.,]\d+)?$/.test(raw)) throw new Error(`${label}: introduzca un número válido (se admite coma decimal).`);
   const parsed = Number(raw.replace(',', '.'));
   if (!Number.isFinite(parsed) || parsed < min || parsed > max || (integer && !Number.isInteger(parsed))) throw new Error(`${label}: valor fuera de rango.`);
   return parsed;
 }
 // Un punto y coma sobrante al final («0,60;0,56;») no es un dato: se ignora en lugar de rechazar toda la lista.
-export const velocities = text => text.trim() ? text.trim().replace(/;\s*$/, '').split(';').map(x => parseNumber(x, 'Velocidad', {min: Number.MIN_VALUE, max: 5})) : [];
+export const velocities = text => text.trim() ? text.trim().replace(/;\s*$/, '').split(';').map(x => {
+  if (/\d[.,]\d+\s*[, ]\s*\d/.test(x)) throw new Error('Velocidad: separe las repeticiones con punto y coma, por ejemplo 0,62; 0,58; 0,55.');
+  return parseNumber(x, 'Velocidad', {min: Number.MIN_VALUE, max: 5});
+}) : [];
+// Los navegadores describen en inglés por qué no abre la cámara; aquí se dice en castellano.
+export function cameraProblem(error) {
+  return {NotAllowedError: 'No se ha permitido la cámara. Revisa el permiso del navegador.',
+    NotFoundError: 'No se ha encontrado ninguna cámara en este equipo.',
+    NotReadableError: 'La cámara está ocupada por otro programa o no responde.',
+    OverconstrainedError: 'La cámara no admite la resolución pedida.'}[error?.name] || 'No se pudo abrir la cámara.';
+}
 // «Calibrado» solo dice que hay datos para una recta. Esta frase añade si esa recta predice bien.
 export function fitLabel(model) {
   if (!model?.calibrated) return '';

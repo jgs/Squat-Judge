@@ -379,3 +379,19 @@ def test_import_applies_the_same_limits_as_the_forms(client, change, message):
     change(data)
     response = post(client, 'import', {'confirmed': True, 'data': data})
     assert response.status_code == 422 and message in response.json()['detail'], response.text
+
+
+def test_history_saved_with_bom_or_without_velocities_stays_readable(client, tmp_path):
+    sid = session(client)
+    assert post(client, 'sets', dict(session_id=sid, load=60, reps=3, rest=180)).status_code == 200
+    stored = json.loads((tmp_path / 'real.json').read_text(encoding='utf-8'))
+    del stored['sets'][0]['velocities']
+    (tmp_path / 'real.json').write_text(json.dumps(stored), encoding='utf-8-sig')
+    assert state(client)['data']['sets'][0]['velocities'] == []
+
+
+def test_unreadable_history_of_any_kind_offers_recovery(client, tmp_path):
+    (tmp_path / 'real.json').write_text('{"schema": 1, "mode": "real", "sessions": ["x"], "sets": [], "decisions": [], "models": []}', encoding='utf-8')
+    response = client.get('/api/real/state')
+    assert response.status_code == 422 and 'detail' in response.json()
+    assert client.get('/api/real/recover').json() == {'damaged': True}

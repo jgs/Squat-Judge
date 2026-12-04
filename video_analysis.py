@@ -36,7 +36,9 @@ class VideoFrames:
                 self.times.append(timestamp)
                 if len(self.times) > 18000:
                     raise ValueError('Vídeo demasiado largo: recorte la serie antes de importarla.')
-            if len(self.times) < 2:
+            if len(self.times) == 1:
+                raise ValueError('El vídeo solo tiene un fotograma; hacen falta al menos dos para medir.')
+            if not self.times:
                 raise ValueError('Vídeo vacío o ilegible.')
         except Exception:
             self.close()

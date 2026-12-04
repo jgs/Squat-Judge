@@ -215,7 +215,7 @@ export default function App() {
     <Commands key={activeKey} context={activeKey} disabled={busy || !data} apply={applyCommand}
       assistant={{session, last: data?.sets.filter(r => r.session_id === sid && r.status === 'done').at(-1), recommendation: snapshot?.recommendation, model: snapshot?.model, wizard: snapshot?.wizard}}/></div>
     {mode === 'demo' && <Notice kind="warning">DEMOSTRACIÓN · Todos los registros de este espacio son sintéticos y están excluidos de la calibración y validación reales.</Notice>}
-    {error && <div role="alert" ref={errorBox} className="notice danger">{error}<button onClick={() => run(() => refresh())} disabled={busy}>Actualizar datos</button></div>}
+    {error && <div role="alert" ref={errorBox} className="notice danger">{error}{/ha cambiado|servidor|conexión|Failed|fetch/i.test(error) && <button onClick={() => run(() => refresh())} disabled={busy}>Actualizar datos</button>}</div>}
     {message && <div role="status" className="notice success">{message}</div>}
     {busy && <div role="status" className="loading">Procesando en este equipo…</div>}
     {!data ? (broken ? <Recover api={api} mode={mode} run={run} done={async () => {await refresh(); setBroken(false);}}/> : <Notice>Conectando con el servidor local…</Notice>) : <fieldset className="content-fieldset" disabled={busy} aria-busy={busy}>
@@ -232,7 +232,7 @@ export default function App() {
           <p>¿Prefieres mirar antes de apuntar nada? Abre un cuaderno de ejemplo con datos inventados, separado del tuyo. Para volver, desmarca «Modo demostración» en el menú.</p>
           <div className="actions"><button onClick={() => switchContext('demo', '')}>Probar con datos de ejemplo</button></div></section>}
         <p className="workflow-explanation">Observa → asimila → predice → actúa: registra una serie, incorpora las mediciones válidas y compara opciones. Guarda tu decisión; la siguiente serie permitirá comprobar la predicción.</p>
-        <div className="grid"><Profile key={`${mode}:${data.athlete.name}`} athlete={data.athlete} save={payload => run(() => mutate('profile', {...payload, weight: parseNumber(payload.weight, 'Masa corporal', {min: 1, max: 500})}, 'PUT'), 'Perfil guardado.')}/><Wizard wizard={snapshot.wizard}/></div>
+        <div className="grid"><Profile key={`${mode}:${data.athlete.name}`} athlete={data.athlete} save={payload => run(() => {if (!payload.name.trim()) throw new Error('Escribe un nombre o alias antes de guardar el perfil.'); return mutate('profile', {...payload, weight: parseNumber(payload.weight, 'Masa corporal', {min: 1, max: 500})}, 'PUT');}, 'Perfil guardado.')}/><Wizard wizard={snapshot.wizard}/></div>
         <details className="card glossary"><summary>Qué significa cada término</summary><dl>
           <dt>Sesión</dt><dd>Un día de entrenamiento de un ejercicio. Dentro de ella apuntas las series.</dd>
           <dt>Serie</dt><dd>Un bloque de repeticiones seguidas con el mismo peso.</dd>
@@ -244,10 +244,10 @@ export default function App() {
           <dt>Modelo calibrado</dt><dd>Con seis series medidas y tres pesos distintos, la aplicación traza tu relación entre peso y velocidad y la usa para proponer la siguiente carga. Que esté calibrado no significa que acierte: junto al modelo verás cuánto se parecen tus series a esa recta.</dd>
           <dt>Experimental</dt><dd>Una estimación que puede fallar. Sirve para revisar tu vídeo con más criterio, no para dar un levantamiento por válido.</dd></dl></details>
         <Complementary run={run} weight={data.athlete.weight}/></>}
-      {section === 'Sesión actual' && <><h2>Sesiones y series</h2><NewSession startOpen={!data.sessions.length} exercises={snapshot.exercises || {Sentadilla: snapshot.variants}} create={payload => run(async () => {const s = await mutate('sessions', payload); setSid(s.id);}, 'Sesión creada.')}/>
+      {section === 'Sesión actual' && <><h2>Sesiones y series</h2><NewSession startOpen={!data.sessions.length} exercises={snapshot.exercises || {Sentadilla: snapshot.variants}} create={payload => run(async () => {if (data.sessions.some(s => s.date === payload.date && (s.exercise || 'Sentadilla') === payload.exercise && s.variant === payload.variant && s.context.trim() === payload.context.trim())) throw new Error('Ya existe una sesión igual (misma fecha, ejercicio, variante y grupo). Elígela en «Sesión seleccionada» o cambia el grupo.'); const s = await mutate('sessions', payload); setSid(s.id);}, 'Sesión creada.')}/>
         {session ? <><p className="context">{dateLabel(session.date)} · {sessionName(session)} · {session.context}</p>{session.notes && <p>{session.notes}</p>}
           <SeriesForm draft={draft} patch={patchDraft} workspace={workspace} saved={savedSet?.key === activeKey ? savedSet : null} records={data.sets.filter(r => r.session_id === sid)}
-            save={saveSeries} upload={uploadVideo} release={() => run(releaseVideo)} analyse={() => navigate('Análisis de series')}/>
+            save={saveSeries} onInvalid={() => {setMessage(''); setError('');}} upload={uploadVideo} release={() => run(releaseVideo)} analyse={() => navigate('Análisis de series')}/>
           <Recommendation snapshot={snapshot} sid={sid} run={run} mutate={mutate} onDecision={afterDecision}/>
           <SeriesTable records={data.sets.filter(r => r.session_id === sid)}/></> : <Notice>Cree una sesión para registrar series.{!data.sessions.length && ' Rellene el formulario de arriba: fecha, ejercicio y variante. El grupo «Habitual» sirve para empezar.'}</Notice>}</>}
       {section === 'Análisis de series' && <><h2>Análisis de vídeo lateral</h2>{session ? <VideoAnalysis key={workspace.video?.token || 'sin-video'} api={api} workspace={workspace} patch={patchWork} upload={uploadVideo} release={() => run(releaseVideo)} run={run} guided={preferences.guided} exercise={exerciseOf(session)}
@@ -282,7 +282,7 @@ function NewSession({exercises, create, startOpen = false}) {
 }
 // Etiqueta del error de validación → comienzo de la etiqueta del campo que lo corrige.
 const FIELD_OF_ERROR = {Carga: 'Carga aplicada', Repeticiones: 'Repeticiones', Descanso: 'Descanso realmente aplicado', RPE: 'RPE', RIR: 'RIR', Velocidad: 'Velocidades concéntricas'};
-export function SeriesForm({draft, patch, workspace, records, save, upload, release, analyse, saved}) {
+export function SeriesForm({draft, patch, workspace, records, save, upload, release, analyse, saved, onInvalid}) {
   const plans = records.filter(r => r.status === 'planned' && !r.completed_by);
   const [problem, setProblem] = useState('');
   const set = name => value => {setProblem(''); patch({[name]: value});};
@@ -293,7 +293,7 @@ export function SeriesForm({draft, patch, workspace, records, save, upload, rele
   // Se comprueba antes de enviar: el aviso sale junto al botón y el foco va al campo que hay que corregir.
   const submit = () => {
     try {seriesPayload(draft, '', workspace);} catch (e) {
-      setProblem(e.message);
+      setProblem(e.message); onInvalid?.();
       const label = FIELD_OF_ERROR[e.message.split(':')[0]];
       const field = label && [...(form.current?.querySelectorAll('input') || [])].find(input => input.getAttribute('aria-label')?.startsWith(label));
       field?.focus(); field?.scrollIntoView?.({block: 'center'});
@@ -323,7 +323,7 @@ export function SeriesForm({draft, patch, workspace, records, save, upload, rele
       <Check label="Conservar el vídeo adjunto en este equipo" checked={draft.retain_video} onChange={set('retain_video')} disabled={!workspace.video}/>
       <small>El vídeo se guarda solo con su elección. El JSON exportado contiene anotaciones y huella, sin multimedia.</small>
       {problem && !problemField && <div role="alert" className="notice danger">{problem}</div>}
-      <div className="actions"><button className="primary" type="submit">Guardar serie</button><button type="button" onClick={analyse}>Analizar el vídeo de esta serie</button></div>
+      <small>Una serie guardada no se puede borrar desde la aplicación: revisa los datos antes de guardar. Si te equivocas, guarda la correcta y anótalo en las notas.</small><div className="actions"><button className="primary" type="submit">Guardar serie</button><button type="button" onClick={analyse}>Analizar el vídeo de esta serie</button></div>
     </form></section>;
 }
 // Tabla de series. En «Sesión actual» recibe solo las de esa sesión. En el historial recibe todas y la lista
@@ -331,9 +331,9 @@ export function SeriesForm({draft, patch, workspace, records, save, upload, rele
 function SeriesTable({records, sessions}) {
   const order = {};
   const label = r => {const s = sessions.find(item => item.id === r.session_id); return s ? `${dateLabel(s.date)} · ${sessionName(s)}` : 'Sesión no disponible';};
-  return <section className="card"><h2>Series de la sesión</h2>{sessions && <p>Aquí aparecen las series de todas las sesiones guardadas; la primera columna indica a cuál pertenece cada una.</p>}
+  return <section className="card"><h2>{sessions ? 'Series de todas las sesiones' : 'Series de la sesión'}</h2>{sessions && <p>Aquí aparecen las series de todas las sesiones guardadas; la primera columna indica a cuál pertenece cada una.</p>}
     <Table headers={[...(sessions ? ['Sesión'] : []), 'Serie', 'Estado', 'Carga (kg)', 'Repeticiones', 'Descanso (segundos)', 'Velocidad media (m/s)', 'Procedencia', 'Calidad', 'Revisión humana']}
-    rows={records.map((r, i) => [...(sessions ? [label(r)] : []), sessions ? (order[r.session_id] = (order[r.session_id] || 0)+1) : i+1, r.status === 'done' ? 'Realizada' : 'Planificada', number(r.load, 1), r.reps, r.rest,
+    rows={records.map((r, i) => [...(sessions ? [label(r)] : []), sessions ? (order[r.session_id] = (order[r.session_id] || 0)+1) : i+1, r.status === 'done' ? 'Realizada' : r.completed_by ? 'Planificada · ya realizada' : 'Planificada', number(r.load, 1), r.reps, r.rest,
       r.velocities?.length ? number(r.velocities.reduce((a, b) => a+b, 0)/r.velocities.length, 3) : 'Sin medición', sourceLabels[r.source], r.quality === 'valid' ? 'Válida' : 'Inválida · excluida', r.pain || r.incident ? 'Dolor o incidencia' : 'Sin incidencias declaradas'])}/></section>;
 }
 function Recommendation({snapshot, sid, run, mutate, onDecision}) {
@@ -358,7 +358,7 @@ function DecisionForm({latest, recommendation, save}) {
     load: parseNumber(load, 'Carga decidida', {max: 1000}), rest: parseNumber(rest, 'Descanso decidido', {max: 3600, integer: true}), note});} catch (e) {setError(e.message);}}}>
     <Select label="Decisión del atleta o entrenador" value={action} onChange={setAction}>{['Aceptar', 'Modificar', 'Rechazar'].map(a => <option key={a}>{a}</option>)}</Select>
     <div className="grid"><Field label="Carga decidida (kg)" value={load} onChange={setLoad} inputMode="decimal"/><Field label="Descanso decidido (segundos)" value={rest} onChange={setRest} inputMode="numeric"/></div>
-    <Field label="Motivo de la decisión" value={note} onChange={setNote}/>{error && <div role="alert" className="notice danger">{error}</div>}<button className="primary">Registrar decisión</button></form>;
+    {action === 'Rechazar' && <small>Al rechazar la propuesta, deja apuntados aquí la carga y el descanso que vas a usar en su lugar.</small>}<Field label="Motivo de la decisión" value={note} onChange={setNote}/>{error && <div role="alert" className="notice danger">{error}</div>}<button className="primary">Registrar decisión</button></form>;
 }
 
 export function VideoAnalysis({api, workspace: w, patch, upload, release, run, back, confirm, guided = true, exercise = 'Sentadilla'}) {
@@ -384,7 +384,7 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
   });
   const calculate = () => run(async () => {
     if (reference.method === 'assumed') throw new Error('Una escala supuesta no permite registrar una velocidad medida. Confirme una longitud o una ficha del modelo exacto.');
-    if (!reference.description.trim()) throw new Error('Indique cómo obtuvo la longitud de referencia.');
+    if (!reference.description.trim()) throw new Error('Rellene «Detalle de la referencia»: qué objeto es y cómo conoce su longitud.');
     if (!reference.original_timing) throw new Error('Confirme que el vídeo conserva el tiempo original, sin cámara lenta ni aceleración.');
     const payload = {points: w.points, intervals: w.intervals, calibration: {y1: parseNumber(w.calibration.y1, 'Extremo superior'),
       y2: parseNumber(w.calibration.y2, 'Extremo inferior'), meters: parseNumber(w.calibration.meters, 'Longitud conocida', {min: .001, max: 20})}, spatial_confirmed: w.spatial, invalid: w.invalid, reference};
@@ -440,7 +440,7 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
         <details open={w.points.length <= 12}><summary>Puntos anotados ({w.points.length})</summary><Table headers={['Fotograma', 'Tiempo (segundos)', 'X (píxeles)', 'Y (píxeles)', 'Calidad']} rows={w.points.map(p => [p.frame, number(video.times[p.frame], 3), p.x, p.y, p.valid ? 'Visible y fiable' : 'Oclusión o seguimiento deficiente'])}/></details>
         <p>Marque en cada repetición: {phases.start.toLowerCase()}, {phases.bottom.toLowerCase()} y {phases.end.toLowerCase()}. Los puntos intermedios permiten revisar la trayectoria y detectar oclusiones.</p>
         <div className="grid three">{[['start', phases.start], ['bottom', phases.bottom], ['end', phases.end]].map(([key, label]) => <Select key={key} label={label} value={interval[key]} onChange={value => setInterval(old => ({...old, [key]: value}))}><option value="">Seleccione un punto</option>{w.points.map(p => <option key={p.frame} value={p.frame}>{p.frame} · {number(video.times[p.frame], 3)} s</option>)}</Select>)}</div>
-        <button onClick={() => run(async () => {if (Object.values(interval).some(v => v === '')) throw new Error(`Seleccione inicio, ${phases.turn.toLowerCase()} y final.`); edit({intervals: [...w.intervals, Object.fromEntries(Object.entries(interval).map(([k, v]) => [k, Number(v)]))]}); setInterval({start: '', bottom: '', end: ''});})}>Añadir intervalo de repetición</button>
+        <button onClick={() => run(async () => {if (Object.values(interval).some(v => v === '')) throw new Error(`Seleccione inicio, ${phases.turn.toLowerCase()} y final.`); const chosen = {start: Number(interval.start), bottom: Number(interval.bottom), end: Number(interval.end)}; if (!(chosen.start < chosen.bottom && chosen.bottom < chosen.end)) throw new Error(`El inicio debe ser anterior al ${phases.turn.toLowerCase()} y este al final.`); const clash = w.intervals.findIndex(other => chosen.start < other.end && other.start < chosen.end); if (clash >= 0) throw new Error(`Se solapa con la repetición ${clash+1}. Quítela o elija otros fotogramas.`); edit({intervals: [...w.intervals, Object.fromEntries(Object.entries(interval).map(([k, v]) => [k, Number(v)]))]}); setInterval({start: '', bottom: '', end: ''});})}>Añadir intervalo de repetición</button>
         <Table headers={['Repetición', 'Inicio', phases.turn, 'Final', 'Corrección']} rows={w.intervals.map((i, n) => [n+1, i.start, i.bottom, i.end, <button key={n} onClick={() => {setInterval(Object.fromEntries(Object.entries(i).map(([k, v]) => [k, String(v)]))); edit({intervals: w.intervals.filter((_, index) => index !== n)});}}>Corregir o quitar</button>])}/>
         <Check label="Vídeo inválido: movimiento de cámara, oclusión o seguimiento deficiente" checked={w.invalid} onChange={invalid => edit({invalid})}/><button className="primary" id="review-results" onClick={calculate}>Calcular y revisar resultados</button>
         {!w.analysis && <Notice>Sin calibración espacial y temporal válida no se muestran resultados en m/s.</Notice>}
@@ -473,7 +473,7 @@ function Model({snapshot, session, run, mutate}) {
       <Notice kind="warning">No se mezclan ejercicios, variantes ni grupos incompatibles. Dolor, incidencias y datos inválidos se excluyen. Los requisitos de ajuste no equivalen a validación científica.</Notice>
       <Table headers={['Carga (kg)', 'Referencia de velocidad (m/s)', 'Series']} rows={model.references.map(r => [number(r.load, 1), number(r.velocity, 3), r.n])}/>
       {model.calibrated && <p>Velocidad estimada = {number(model.intercept, 4)} + ({number(model.slope, 4)}) × carga en kg</p>}
-      {snapshot.recalibrate && <Notice kind="warning">Han transcurrido cuatro semanas desde las primeras mediciones comparables. Revise la calibración; abra un nuevo grupo tras cambios de técnica o equipamiento.</Notice>}
+      {snapshot.recalibrate && <Notice kind="warning">Han transcurrido más de cuatro semanas desde las primeras mediciones comparables. Revise la calibración; abra un nuevo grupo tras cambios de técnica o equipamiento.</Notice>}
       <h3>Indicadores estimados de fatiga</h3>{snapshot.fatigue.length ? <ul>{snapshot.fatigue.map(r => <li key={r}>{r}</li>)}</ul> : <Notice>Datos insuficientes para mostrar indicadores.</Notice>}
       <small>Reglas explícitas; no son un diagnóstico ni una probabilidad de fallo. No se estima RIR.</small></section>
     <form className="card" onSubmit={e => {e.preventDefault(); run(async () => mutate('rules', {loss: parseNumber(threshold, 'Umbral', {min: 5, max: 50}), step: Number(step)}, 'PUT'), 'Reglas guardadas.');}}><h3>Reglas configurables del prototipo</h3>
@@ -503,7 +503,7 @@ function Recover({api, mode, run, done}) {
       setCopy(null); setConfirmed(false);
       if (file.size > IMPORT_LIMIT) throw new Error('El límite del historial es 200 MB.');
       let parsed; try {parsed = JSON.parse(await file.text());} catch {throw new Error('El archivo no contiene un historial JSON válido.');}
-      if (!parsed || !Array.isArray(parsed.sessions) || !Array.isArray(parsed.sets) || parsed.mode !== mode) throw new Error('Historial incompleto o de otro modo.');
+      if (!parsed || !Array.isArray(parsed.sessions) || !Array.isArray(parsed.sets) || parsed.mode !== mode) throw new Error('El archivo no es un historial de este modo: los datos reales y los de demostración se importan por separado.');
       setCopy(parsed);})}/>
     {copy && <><Notice>Copia leída: {copy.sessions.length} sesiones y {copy.sets.length} series. El servidor la validará antes de recuperarla.</Notice>
       <Check label="He revisado la copia y quiero recuperar el historial desde ella" checked={confirmed} onChange={setConfirmed}/>
@@ -534,7 +534,7 @@ function History({snapshot, sid, api, run, mutate, onImport}) {
         <div><h4>2. Asimila</h4><p>{loop.recommendation.model.count} series comparables</p><small>{loop.recommendation.model.version}</small></div>
         <div><h4>3. Predice</h4><p>{number(loop.predicted, 3)} m/s</p><small>Propuesta: {loop.recommendation.action} · carga {number(loop.recommendation.load, 1)} kg</small></div>
         <div><h4>4. Actúa</h4><p>{loop.action} · {number(loop.load, 1)} kg</p><small>{loop.rest} segundos · decisión humana</small></div></div>
-      {loop.outcome_id ? <Notice>Aplicado: {number(loop.actual_load, 1)} kg · {loop.actual_rest} segundos. Observado: {number(loop.observed, 3)} m/s. Error absoluto: {loop.predicted != null && loop.observed != null ? `${number(Math.abs(loop.predicted-loop.observed), 3)} m/s` : 'Datos insuficientes'}.
+      {loop.outcome_id ? <Notice>Aplicado: {number(loop.actual_load, 1)} kg · {loop.actual_rest} segundos. Observado: {loop.observed != null ? `${number(loop.observed, 3)} m/s` : 'sin medición'}. Error absoluto: {loop.predicted != null && loop.observed != null ? `${number(Math.abs(loop.predicted-loop.observed), 3)} m/s` : 'Datos insuficientes'}.
         {(loop.actual_load !== loop.load || loop.actual_rest !== loop.rest) && <p>Lo aplicado difiere de la decisión. Se conserva el resultado y se excluye del MAE prospectivo.</p>}
         {loop.retrospective && <p>Decisión apuntada después del día de la sesión: es una reconstrucción y se excluye del MAE prospectivo.</p>}</Notice> : <Notice>Pendiente: registre la siguiente serie realizada de esta sesión.</Notice>}
     </> : <Notice>Registre una decisión para completar la vista del bucle. No se generan predicciones retrospectivas.</Notice>}</section>
@@ -552,8 +552,8 @@ function History({snapshot, sid, api, run, mutate, onImport}) {
       {selectedVideo && <video src={`${api}/sets/${selectedVideo}/video`} controls preload="none" onError={() => setVideoError(true)}/>} {videoError && <Notice>Archivo no disponible en este equipo o códec no reproducible en este navegador. La auditoría conserva la anotación.</Notice>}</section>}
     <details className="card"><summary>Auditoría: procedencia, calidad, anotaciones y parámetros</summary><pre>{JSON.stringify({sets: data.sets, models: data.models, decisions: data.decisions, comparisons: data.comparisons}, null, 2)}</pre></details>
     <section className="card"><h3>Exportación e importación local</h3><a className="button" href={`${api}/export`} download={`gemelo-${data.mode}.json`}>Exportar historial JSON (incluye datos personales)</a><p>El JSON no incluye los vídeos. Para trasladarlos copie también la carpeta local data/videos/. Las importaciones reales y de demostración permanecen separadas.</p>
-      <Upload label="Importar historial JSON del mismo modo" accept=".json,application/json" onFile={file => run(async () => {setImported(null); setConfirmed(false); if (file.size > IMPORT_LIMIT) throw new Error('El límite del historial es 200 MB.'); let parsed; try {parsed = JSON.parse(await file.text());} catch {throw new Error('El archivo no contiene un historial JSON válido.');} if (!parsed || !Array.isArray(parsed.sessions) || !Array.isArray(parsed.sets) || parsed.mode !== data.mode) throw new Error('Historial incompleto o de otro modo.'); setImported(parsed); setConfirmed(false);})}/>
-      {imported && <><Notice>Archivo leído: {imported.sessions.length} sesiones y {imported.sets.length} series. El servidor validará cálculos y trazabilidad antes de importar. Se crea una copia automática del historial actual.</Notice><Check label="He revisado el archivo y quiero sustituir este historial" checked={confirmed} onChange={setConfirmed}/><button className="primary" disabled={!confirmed} onClick={() => run(async () => {await mutate('import', {data: imported, confirmed: true}); onImport(); setImported(null); setConfirmed(false);}, 'Historial importado; copia anterior guardada en el equipo.')}>Importar historial revisado</button></>}
+      <Upload label="Importar historial JSON del mismo modo" accept=".json,application/json" onFile={file => run(async () => {setImported(null); setConfirmed(false); if (file.size > IMPORT_LIMIT) throw new Error('El límite del historial es 200 MB.'); let parsed; try {parsed = JSON.parse(await file.text());} catch {throw new Error('El archivo no contiene un historial JSON válido.');} if (!parsed || !Array.isArray(parsed.sessions) || !Array.isArray(parsed.sets) || parsed.mode !== data.mode) throw new Error('El archivo no es un historial de este modo: los datos reales y los de demostración se importan por separado.'); setImported(parsed); setConfirmed(false);})}/>
+      {imported && <><Notice>Archivo leído: {imported.sessions.length} {imported.sessions.length === 1 ? 'sesión' : 'sesiones'} y {imported.sets.length} {imported.sets.length === 1 ? 'serie' : 'series'}. El servidor validará cálculos y trazabilidad antes de importar. Se crea una copia automática del historial actual.</Notice><Check label="He revisado el archivo y quiero sustituir este historial" checked={confirmed} onChange={setConfirmed}/><button className="primary" disabled={!confirmed} onClick={() => run(async () => {await mutate('import', {data: imported, confirmed: true}); onImport(); setImported(null); setConfirmed(false);}, 'Historial importado; copia anterior guardada en el equipo.')}>Importar historial revisado</button></>}
     </section></>;
 }
 function ComparisonForm({records, save}) {

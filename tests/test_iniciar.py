@@ -165,3 +165,13 @@ def test_exact_versions_fall_back_to_ranges_when_unavailable(tmp_path, monkeypat
     iniciar.install_python('python', 'requirements.txt')
     assert len(calls) == 2 and '-c' in calls[0] and '-c' not in calls[1]
     assert 'no se han podido instalar las versiones exactas probadas' in capsys.readouterr().out
+
+
+def test_port_is_checked_before_anything_else():
+    import argparse
+
+    import pytest
+    assert iniciar.port_number('8010') == 8010
+    for wrong in ('0', '99999', '-5', 'abc'):
+        with pytest.raises(argparse.ArgumentTypeError):
+            iniciar.port_number(wrong)

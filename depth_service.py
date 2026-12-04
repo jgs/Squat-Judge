@@ -13,6 +13,16 @@ from video_analysis import VideoFrames
 ROOT = Path(__file__).resolve().parent
 
 
+OPTIONAL_MISSING = ('Esta lectura es opcional y no parece instalada en este equipo. Para activarla, cierre la aplicación y ejecute '
+                    '«python iniciar.py --profundidad» (descarga varios GB). El resto de la aplicación funciona sin ella.')
+
+
+def optional_installed():
+    """Indica si hay rastro del entorno opcional de profundidad y postura (carpetas del instalador o variables)."""
+    return bool(os.environ.get('SQUAT_DEPTH_PYTHON') or os.environ.get('SQUAT_POSE_PYTHON')
+                or (ROOT / '.venv-training').is_dir() or any((ROOT / 'data/runtime').glob('mediapipe*')))
+
+
 def depth_python():
     configured = os.environ.get('SQUAT_DEPTH_PYTHON')
     if configured:
@@ -94,6 +104,8 @@ def evaluate_clip(content, start, end, confirmed, compare_candidate=False, decis
             if result.get('reason_code') == 'incomplete_motion':
                 return dict(status='No evaluable', reason='No se aprecia una bajada y una recuperación completas. Delimita una repetición de pie a pie y revisa el seguimiento.',
                             reason_code='incomplete_motion', competition_valid=None, experimental=True)
+            if not optional_installed():
+                return dict(status='No evaluable', reason=OPTIONAL_MISSING, reason_code='optional_missing', competition_valid=None, experimental=True)
             return dict(status='No evaluable', reason='No hay seguimiento o entorno suficientes para clasificar. Revise el plano lateral y la visibilidad de cadera y rodilla.', competition_valid=None, experimental=True)
         result.update(competition_valid=None, experimental=True, interval=dict(start=start, end=stop),
                       retained_video=False)
@@ -161,7 +173,8 @@ def evaluate_lift(content, start, end, confirmed, exercise):
             environment = dict(os.environ, TMP=directory, TEMP=directory, TMPDIR=directory)
             completed = subprocess.run(command, cwd=ROOT, capture_output=True, timeout=360, env=environment)
             if completed.returncode or not output.is_file():
-                raise ValueError('El entorno de análisis de postura no pudo procesar el vídeo. Revise la instalación aislada de MediaPipe.')
+                raise ValueError(OPTIONAL_MISSING if not optional_installed() else
+                                 'El análisis de postura no pudo procesar el vídeo. Repita «python iniciar.py --profundidad» para revisar su instalación.')
             result = json.loads(output.read_text(encoding='utf-8'))
         except subprocess.TimeoutExpired as error:
             raise ValueError('El análisis superó el tiempo disponible. Pruebe un clip más corto.') from error

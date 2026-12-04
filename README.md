@@ -92,7 +92,7 @@ Después abra [http://127.0.0.1:8000](http://127.0.0.1:8000) en el navegador. En
 
 ### Qué se ve cuando funciona
 
-- La terminal muestra `Arrancando la aplicación en http://127.0.0.1:8000` y, a continuación, `Uvicorn running on http://127.0.0.1:8000`.
+- La terminal muestra `Arrancando la aplicación en http://127.0.0.1:8000` (con `iniciar.py`; con `python app.py` dice `Abra http://127.0.0.1:8000 en el navegador`) y, a continuación, `Uvicorn running on http://127.0.0.1:8000`.
 - El navegador muestra la aplicación **Atleta / Barra**, con el menú a la izquierda (Resumen, Evaluar sentadilla, Sesión actual, Análisis de series, Gemelo digital, Simulación de escenarios e Historial y validación) y la pantalla **Resumen** abierta.
 - La primera vez, **Resumen** muestra una tarjeta de **Primeros pasos** y, más abajo, **Qué significa cada término** (sesión, serie, RPE, RIR…).
 - Para probarla sin datos propios, pulse **«Probar con datos de ejemplo»** en esa tarjeta o marque **«Modo demostración · datos sintéticos»** bajo el menú: aparece un aviso amarillo de demostración y tres sesiones sintéticas (press banca, peso muerto y sentadilla) con seis series cada una. En **Gemelo digital** se ve el modelo carga-velocidad calibrado y en **Sesión actual** la recomendación para la siguiente serie.
@@ -218,4 +218,4 @@ Resultado esperado: todas las pruebas de `pytest` y de `npm test` aprobadas, `Al
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **350 pruebas Python y 128 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. Para el clasificador de profundidad se usa como referencia de desarrollo la revisión manual de 11 repeticiones hecha por un revisor externo; no es una validación. Los resultados y límites están en [Modelos](docs/MODELO.md).
+Últimas baterías verificadas: **353 pruebas Python y 130 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. Para el clasificador de profundidad se usa como referencia de desarrollo la revisión manual de 11 repeticiones hecha por un revisor externo; no es una validación. Los resultados y límites están en [Modelos](docs/MODELO.md).
