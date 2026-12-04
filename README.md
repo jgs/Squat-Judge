@@ -15,7 +15,7 @@ Hay dos formas de conseguirla. Si solo quieres usarla, elige la primera.
 | | Qué descargas | Qué necesitas |
 | --- | --- | --- |
 | **Descargar la aplicación** | El ZIP `atleta-barra-….zip` de la página [Releases](../../releases) del repositorio. Trae la interfaz ya compilada y los modelos | Solo [Python 3.11 o superior](https://www.python.org/downloads/) |
-| **Trabajar con el código** | El repositorio: `git clone`, o el botón verde **Code → Download ZIP** | Python 3.11 o superior y [Node.js LTS](https://nodejs.org/), porque la interfaz se compila en tu equipo |
+| **Trabajar con el código** | El repositorio: `git clone https://github.com/jgs/Squat-Judge.git` y `cd Squat-Judge`, o el botón verde **Code → Download ZIP** | Python 3.11 o superior y [Node.js LTS](https://nodejs.org/), porque la interfaz se compila en tu equipo |
 
 Después, en los dos casos:
 
@@ -218,4 +218,4 @@ Resultado esperado: todas las pruebas de `pytest` y de `npm test` aprobadas, `Al
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **342 pruebas Python y 128 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.
+Últimas baterías verificadas: **350 pruebas Python y 128 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.

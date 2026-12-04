@@ -86,3 +86,6 @@ input[type=date]:focus{outline:3px solid #448dba;outline-offset:3px}
 .depth-result section>p{font-size:.8rem;color:#566770}
 .page-header h1:focus{outline:none}.page-header h1:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}.fit-note{font-size:.8rem;color:var(--muted)}
 .field .field-error{display:block;color:#a12a22;font-weight:600;margin-top:.25rem}.field input[aria-invalid=true]{border-color:#a12a22;box-shadow:0 0 0 1px #a12a22}.high-contrast .field .field-error{color:#7a0000}
+
+/* Un contexto o una nota sin espacios no debe salirse de su tarjeta ni ensanchar la página. */
+main p,main h1,main h2,main h3,main li,main strong,main span{overflow-wrap:anywhere}main td,main td *{overflow-wrap:break-word}

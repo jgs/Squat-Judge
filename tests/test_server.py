@@ -354,3 +354,28 @@ def test_device_series_needs_velocities_and_missing_candidate_is_reported(client
     from pathlib import Path
     weights = Path(__file__).resolve().parents[1] / 'data/models/depth-mixed-research-20261023/research-classifier.npz'
     assert client.get('/api/depth/options').json() == {'candidate_available': weights.is_file()}
+
+
+def test_planned_series_cannot_carry_velocities(client):
+    sid = session(client)
+    response = post(client, 'sets', dict(series(sid), status='planned'))
+    assert response.status_code == 422 and 'planificada' in response.json()['detail']
+    assert post(client, 'sets', dict(session_id=sid, load=60, reps=3, rest=180, status='planned')).status_code == 200
+
+
+@pytest.mark.parametrize('change, message', [
+    (lambda data: data['sets'][0].update(load=1e6), 'fuera de los límites'),
+    (lambda data: data['sets'][0].update(reps=10**6), 'fuera de los límites'),
+    (lambda data: data['sets'][0].update(notes=5), 'Notas o dispositivo'),
+    (lambda data: data['sets'][0].update(created='ayer'), 'AAAA-MM-DD'),
+    (lambda data: data['sessions'][0].update(date='ayer'), 'AAAA-MM-DD'),
+    (lambda data: data['athlete'].update(name='x' * 121), 'Perfil no válido'),
+    (lambda data: data['athlete'].update(weight=5000), 'Perfil no válido'),
+])
+def test_import_applies_the_same_limits_as_the_forms(client, change, message):
+    sid = session(client)
+    assert post(client, 'sets', series(sid)).status_code == 200
+    data = state(client)['data']
+    change(data)
+    response = post(client, 'import', {'confirmed': True, 'data': data})
+    assert response.status_code == 422 and message in response.json()['detail'], response.text

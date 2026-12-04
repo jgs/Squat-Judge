@@ -71,7 +71,7 @@ def validate(data, mode):
     for session in data['sessions']:
         if exercise_of(session) not in EXERCISES or session.get('variant') not in EXERCISES[exercise_of(session)]:
             raise ValueError('Ejercicio o variante desconocidos.')
-        datetime.fromisoformat(session['date'])
+        moment(session['date'], 'Fecha de sesión')
         if not isinstance(session.get('context'), str) or not session['context'].strip() or not isinstance(session.get('notes'), str):
             raise ValueError('Sesión sin contexto comparable o notas.')
     for record in data['sets']:
@@ -82,6 +82,11 @@ def validate(data, mode):
                 raise ValueError('Carga, descanso o repeticiones no válidos.')
         if record['reps'] < 1 or int(record['reps']) != record['reps']:
             raise ValueError('Repeticiones no válidas.')
+        # Los mismos topes que aplica el formulario, para que un archivo editado a mano no los esquive.
+        if record['load'] > 1000 or record['reps'] > 100 or record['rest'] > 3600:
+            raise ValueError('Carga, descanso o repeticiones fuera de los límites: hasta 1000 kg, 100 repeticiones y 3600 s.')
+        if any(not isinstance(record.get(key, ''), str) for key in ('notes', 'device')):
+            raise ValueError('Notas o dispositivo no válidos.')
         if record.get('source') not in ('manual', 'video', 'device', 'synthetic'):
             raise ValueError('Procedencia desconocida.')
         if (mode == 'demo') != (record['source'] == 'synthetic'):
@@ -97,7 +102,7 @@ def validate(data, mode):
             raise ValueError('RIR fuera de rango.')
         if record.get('quality') not in ('valid', 'invalid') or not isinstance(record.get('pain'), bool) or not isinstance(record.get('incident'), str):
             raise ValueError('Calidad, dolor o incidencia no válidos.')
-        datetime.fromisoformat(record['created'])
+        moment(record['created'], 'Fecha de la serie')
         if record.get('video_hash') and (not isinstance(record['video_hash'], str) or len(record['video_hash']) != 64 or any(c not in '0123456789abcdef' for c in record['video_hash'])):
             raise ValueError('Huella de vídeo inválida.')
         if record['source'] == 'manual' and record.get('velocities'):
@@ -117,7 +122,8 @@ def validate(data, mode):
                 raise ValueError('Las velocidades no coinciden con la anotación de vídeo.')
     if not isinstance(data.get('athlete'), dict):
         raise ValueError('Perfil ausente.')
-    if not isinstance(data['athlete'].get('name'), str) or not finite(data['athlete'].get('weight')) or data['athlete']['weight'] <= 0:
+    if (not isinstance(data['athlete'].get('name'), str) or len(data['athlete']['name']) > 120
+            or not finite(data['athlete'].get('weight')) or not 0 < data['athlete']['weight'] <= 500):
         raise ValueError('Perfil no válido.')
     rules = data.get('rules', {})
     if not all(finite(rules.get(k)) for k in ('loss', 'step', 'max_change')):
@@ -134,7 +140,7 @@ def validate(data, mode):
             raise ValueError('Decisión inválida.')
         if d.get('action') not in ('Aceptar', 'Modificar', 'Rechazar') or not isinstance(d.get('note'), str):
             raise ValueError('Acción inválida.')
-        datetime.fromisoformat(d['created'])
+        moment(d['created'], 'Fecha de la decisión')
         recommendation = d.get('recommendation', {})
         check_model(recommendation.get('model', {}), sets, mode)
         if recommendation.get('action') not in ('Revisión humana', 'Mantener', 'Reducir', 'Aumentar'):
@@ -157,6 +163,14 @@ def validate(data, mode):
     from calibration import check_comparisons
     check_comparisons(data)
     return data
+
+
+def moment(text, label):
+    """Fecha ISO guardada en el historial; si no se entiende, lo dice en castellano en vez de con el error de Python."""
+    try:
+        return datetime.fromisoformat(text)
+    except (TypeError, ValueError) as error:
+        raise ValueError(f'{label} no válida: se espera el formato AAAA-MM-DD.') from error
 
 
 def check_model(model, sets, mode):

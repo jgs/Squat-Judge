@@ -3,7 +3,7 @@ import globals from 'globals';
 import hooks from 'eslint-plugin-react-hooks';
 
 export default [
-  { ignores: ['dist/**', 'node_modules/**'] },
+  { ignores: ['dist/**', 'node_modules/**', '.venv/**', 'data/**', 'output/**'] },
   js.configs.recommended,
   { files: ['frontend/**/*.{js,jsx}'], languageOptions: { globals: {...globals.browser, ...globals.es2021}, parserOptions: { ecmaFeatures: { jsx: true } } },
     plugins: {'react-hooks': hooks}, rules: { 'no-unused-vars': ['error', {varsIgnorePattern: '^[A-Z_]', argsIgnorePattern: '^_'}],

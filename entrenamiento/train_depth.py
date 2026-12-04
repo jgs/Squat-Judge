@@ -19,7 +19,8 @@ from normalized_side import NORMALIZED_SIDE_CONTRACT, prepare_normalized_side
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--dataset', default='archive (3)/Squat_Data/Squat_Data')
+    parser.add_argument('--dataset', default='data/datasets/Squat_Data',
+                        help='Carpeta del conjunto de vídeos etiquetados (no se distribuye; véase docs/DATOS.md).')
     parser.add_argument('--output')
     parser.add_argument('--epochs', type=int, default=60)
     parser.add_argument('--cache')
@@ -43,6 +44,9 @@ def main():
             records = [dict(row, sequence=sequence) for row, sequence in zip(metadata['records'], prepared['sequences'])]
             rejected = metadata['rejected']
     else:
+        if not Path(args.dataset).is_dir():
+            parser.error(f'No se encuentra el conjunto de datos en «{args.dataset}». No se distribuye con el proyecto: '
+                         'descárguelo (docs/DATOS.md) e indique su carpeta con --dataset.')
         preparer = {'visible': prepare_visible_side, 'normalized': prepare_normalized_side}.get(args.representation)
         records, rejected = load_dataset(args.dataset, preparer) if preparer else load_dataset(args.dataset)
         if not records:

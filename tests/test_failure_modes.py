@@ -1,4 +1,7 @@
 """Fallos recuperables: mensajes claros en castellano y ningún dato implausible en el modelo."""
+import json
+from datetime import date
+
 from fastapi.testclient import TestClient
 
 from server import create_app
@@ -44,10 +47,19 @@ def test_session_dated_at_the_end_of_the_calendar_keeps_history_readable(tmp_pat
     with TestClient(create_app(), raise_server_exceptions=False) as client:
         def revision():
             return client.get('/api/real/state').json()['revision']
-        created = client.post('/api/real/sessions', json=dict(date='9999-12-20', variant='Barra alta', context='Habitual'),
+        # El formulario ya no admite esa fecha, pero un historial antiguo que la traiga debe seguir leyéndose.
+        rejected = client.post('/api/real/sessions', json=dict(date='9999-12-20', variant='Barra alta', context='Habitual'),
+                               headers={'If-Match': revision()})
+        assert rejected.status_code == 422 and 'fuera de rango' in rejected.json()['detail']
+        assert client.post('/api/real/sessions', json=dict(date='0001-01-01', variant='Barra alta', context='Habitual'),
+                           headers={'If-Match': revision()}).status_code == 422
+        created = client.post('/api/real/sessions', json=dict(date=date.today().isoformat(), variant='Barra alta', context='Habitual'),
                               headers={'If-Match': revision()})
         assert created.status_code == 200, created.text
         sid = created.json()['id']
+        stored = json.loads((tmp_path / 'real.json').read_text(encoding='utf-8'))
+        stored['sessions'][0]['date'] = '9999-12-20'
+        (tmp_path / 'real.json').write_text(json.dumps(stored), encoding='utf-8')
         for load in (60, 70, 80, 60, 70, 80):
             saved = client.post('/api/real/sets', headers={'If-Match': revision()}, json=dict(
                 session_id=sid, load=load, reps=3, rest=180, rpe=7, source='device', device='Transductor de prueba',

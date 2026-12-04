@@ -378,6 +378,8 @@ def create_app():
             check_revision(request, data)
             if not payload.context.strip():
                 raise ValueError('Indique un grupo de técnica y equipamiento comparable.')
+            if not date(2000, 1, 1) <= payload.date <= date.today() + timedelta(days=366):
+                raise ValueError('Fecha de sesión fuera de rango: se admite desde el año 2000 hasta un año por delante.')
             if payload.variant not in EXERCISES[payload.exercise]:
                 raise ValueError(f'Variante no disponible para {payload.exercise.lower()}. Elija una de la lista.')
             session = dict(id=identifier(), **payload.model_dump(mode='json'))
@@ -419,6 +421,8 @@ def create_app():
                 record['velocities'] = record['evidence']['result']['velocities']
             if record['velocities'] and len(record['velocities']) != payload.reps:
                 raise ValueError('El número de velocidades debe coincidir con las repeticiones realizadas.')
+            if payload.status == 'planned' and record['velocities']:
+                raise ValueError('Una serie planificada todavía no tiene velocidades. Guárdela sin ellas y regístrela como realizada cuando la haga.')
             if payload.source == 'manual' and payload.velocities:
                 raise ValueError('No se aceptan velocidades sin procedencia medida.')
             if payload.source == 'device' and payload.status == 'done' and not record['velocities']:

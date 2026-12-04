@@ -4,7 +4,7 @@ Esta carpeta conserva la primera versión del proyecto, una aplicación Streamli
 
 | Archivo | Qué es |
 | --- | --- |
-| `README_original.md` | README del prototipo, en inglés. Sus instrucciones ya no sirven para la aplicación actual |
+| `README_original.md` | README del prototipo, en inglés y resumido: se le quitaron los pasos de instalación, que ya no servían |
 | `app_original.py` | Aplicación original con YOLOv8 Pose y el modelo LSTM |
 | `app_streamlit.py`, `workflow.py`, `video_picker.py`, `legacy_tools.py` | Versión intermedia del gemelo en Streamlit, anterior a la interfaz React |
 | `pose_classifier.py`, `modelo_squat_biomecanico.h5`, `modelo_squat_biomecanico.contract.json` | Clasificador LSTM original y su contrato; la aplicación actual no lo usa |
