@@ -10,11 +10,14 @@ Solo usa la biblioteca estándar, así que funciona con el Python del sistema an
 salta si ya está hecho: la segunda vez arranca directamente. No descarga modelos ni toca el historial guardado.
 """
 import argparse
+import hashlib
 import os
 import shutil
+import socket
 import subprocess
 import sys
 import threading
+import time
 import webbrowser
 from pathlib import Path
 
@@ -91,16 +94,60 @@ def has_modules(python, modules):
     return subprocess.run([str(python), '-c', f'import {", ".join(modules)}'], capture_output=True).returncode == 0
 
 
+def fingerprint(path):
+    """Huella del contenido de un archivo de dependencias, para saber si ha cambiado desde la última instalación."""
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def is_current(stamp, source, installed):
+    """¿Lo instalado corresponde al archivo de dependencias actual?
+
+    Cada instalación deja una marca con la huella del archivo. Si el archivo cambia (por ejemplo, tras
+    actualizar el proyecto), la marca deja de coincidir y se reinstala. Una instalación anterior a este
+    sistema no tiene marca: si funciona se da por buena y se marca, para no reinstalar sin motivo.
+    """
+    if not installed:
+        return False
+    if not stamp.is_file():
+        mark(stamp, source)
+        return True
+    return stamp.read_text(encoding='utf-8').strip() == fingerprint(source)
+
+
+def mark(stamp, source):
+    stamp.write_text(fingerprint(source), encoding='utf-8')
+
+
+def wait_for_server(port, timeout=60.0, pause=0.25):
+    """Espera a que el servidor acepte conexiones. Devuelve False si no llega a arrancar en el plazo."""
+    limit = time.monotonic() + timeout
+    while time.monotonic() < limit:
+        try:
+            with socket.create_connection(('127.0.0.1', port), timeout=1):
+                return True
+        except OSError:
+            time.sleep(pause)
+    return False
+
+
+def open_browser_when_ready(port):
+    """Abre el navegador solo cuando la aplicación ya responde, tarde lo que tarde en arrancar."""
+    if wait_for_server(port):
+        webbrowser.open(f'http://127.0.0.1:{port}')
+
+
 def prepare_python(development=False):
     """Entorno principal en .venv con las dependencias de la aplicación (y las de desarrollo si se piden)."""
     python = venv_python('.venv')
     if not python.is_file():
         run([sys.executable, '-m', 'venv', ROOT / '.venv'], 'Creando el entorno de Python en .venv (solo la primera vez)')
     wanted = ['fastapi', 'uvicorn', 'multipart', 'cv2', 'pandas', 'numpy'] + (['pytest', 'ruff', 'httpx'] if development else [])
-    if not has_modules(python, wanted):
-        requirements = 'requirements-dev.txt' if development else 'requirements.txt'
+    requirements = 'requirements-dev.txt' if development else 'requirements.txt'
+    stamp = ROOT / '.venv' / f'.instalado-{requirements}'
+    if not is_current(stamp, ROOT / requirements, has_modules(python, wanted)):
         run([python, '-m', 'pip', 'install', '--disable-pip-version-check', '-r', ROOT / requirements],
             f'Instalando las dependencias de Python ({requirements}); puede tardar unos minutos')
+        mark(stamp, ROOT / requirements)
     return python
 
 
@@ -119,8 +166,10 @@ def prepare_interface(required=False):
             raise
         print(f'\nAviso: {problem}\nSe usa la interfaz ya compilada que viene en dist/.', flush=True)
         return None
-    if not (ROOT / 'node_modules').is_dir():
+    stamp = ROOT / 'node_modules' / '.instalado-package-lock'
+    if not is_current(stamp, ROOT / 'package-lock.json', (ROOT / 'node_modules').is_dir()):
         run([npm, 'ci'], 'Instalando las dependencias de la interfaz (npm ci)')
+        mark(stamp, ROOT / 'package-lock.json')
     if needs_build():
         run([npm, 'run', 'build'], 'Compilando la interfaz (npm run build)')
     return npm
@@ -208,8 +257,8 @@ def main(argv=None):
     port = args.port or (8001 if args.demo else 8000)
     command = [str(python), 'demo_sii.py' if args.demo else 'app.py', '--port', str(port)]
     if not args.sin_navegador:
-        # El servidor tarda un instante en estar listo; el navegador se abre un poco después.
-        threading.Timer(2.5, webbrowser.open, [f'http://127.0.0.1:{port}']).start()
+        # El navegador se abre cuando el servidor ya responde, no tras una espera fija.
+        threading.Thread(target=open_browser_when_ready, args=(port,), daemon=True).start()
     print(f'\n→ Arrancando la aplicación en http://127.0.0.1:{port} · Ctrl+C para detenerla', flush=True)
     try:
         return subprocess.run(command, cwd=ROOT).returncode

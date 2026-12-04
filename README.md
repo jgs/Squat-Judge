@@ -4,6 +4,14 @@ Aplicación local en castellano para registrar entrenamiento, revisar vídeos, m
 
 El registro, el modelo carga–velocidad y la medición de la barra admiten **sentadilla, press banca y peso muerto**, cada uno con sus variantes y su propio modelo. En peso muerto la barra sube primero y la velocidad se mide del inicio al bloqueo. La evaluación de profundidad y la webcam son específicas de sentadilla.
 
+## Arrancar en un minuto
+
+1. Instala [Python 3.11 o superior](https://www.python.org/downloads/) y [Node.js LTS](https://nodejs.org/).
+2. Descarga el proyecto (botón verde **Code → Download ZIP**) y descomprímelo.
+3. En Windows, haz **doble clic en `Iniciar.bat`**. En cualquier sistema, abre una terminal en la carpeta y escribe `python iniciar.py`.
+
+La primera vez tarda uno o dos minutos en instalar lo necesario; después se abre sola en el navegador. Para verla con datos de ejemplo, sin grabar nada: `python iniciar.py --demo`. Los detalles están en [Inicio rápido](#inicio-rápido).
+
 ## Qué puedes hacer con ella
 
 - **Apuntar tus entrenamientos** de sentadilla, press banca y peso muerto: peso, repeticiones, descanso y cómo te ha ido cada serie.
@@ -26,7 +34,9 @@ python iniciar.py
 
 (En Windows, si `python` no se reconoce, use `py iniciar.py`; en Linux y macOS, `python3 iniciar.py`.)
 
-La primera vez prepara todo sin pedir nada: crea el entorno `.venv`, instala las dependencias, compila la interfaz, arranca la aplicación y abre el navegador en [http://127.0.0.1:8000](http://127.0.0.1:8000). Tarda uno o dos minutos. Las veces siguientes el mismo comando arranca directamente. Deje la terminal abierta; para detener la aplicación, pulse `Ctrl+C`.
+En Windows también vale hacer doble clic en `Iniciar.bat`, que ejecuta ese mismo comando y deja la ventana abierta para leer los mensajes.
+
+La primera vez prepara todo sin pedir nada: crea el entorno `.venv`, instala las dependencias, compila la interfaz, arranca la aplicación y abre el navegador en [http://127.0.0.1:8000](http://127.0.0.1:8000). Tarda uno o dos minutos. Las veces siguientes el mismo comando arranca directamente. Si una actualización del proyecto cambia las dependencias (`requirements.txt` o `package-lock.json`), el comando lo detecta y las reinstala. El navegador se abre cuando la aplicación ya responde. Deje la terminal abierta; para detener la aplicación, pulse `Ctrl+C`.
 
 | Quiero… | Comando |
 | --- | --- |
@@ -192,4 +202,4 @@ Resultado esperado: todas las pruebas de `pytest` y de `npm test` aprobadas, `Al
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **330 pruebas Python y 117 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.
+Últimas baterías verificadas: **332 pruebas Python y 117 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.

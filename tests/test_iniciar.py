@@ -1,5 +1,6 @@
 """El arranque con un solo comando: decisiones que no instalan nada y mensajes cuando falta algo."""
 import os
+import socket
 import time
 
 import pytest
@@ -75,3 +76,27 @@ def test_missing_modules_are_detected_without_installing(tmp_path):
     assert not iniciar.has_modules(tmp_path / 'no-existe', ['json'])
     assert iniciar.has_modules(iniciar.sys.executable, ['json', 'os'])
     assert not iniciar.has_modules(iniciar.sys.executable, ['modulo_que_no_existe_xyz'])
+
+
+def test_dependencies_are_reinstalled_only_when_their_file_changes(tmp_path):
+    source, stamp = tmp_path / 'requirements.txt', tmp_path / '.instalado'
+    source.write_text('fastapi==1\n')
+    assert not iniciar.is_current(stamp, source, installed=False)
+    # Instalación anterior sin marca: se da por buena y queda marcada.
+    assert iniciar.is_current(stamp, source, installed=True) and stamp.is_file()
+    source.write_text('fastapi==2\n')
+    assert not iniciar.is_current(stamp, source, installed=True)
+    iniciar.mark(stamp, source)
+    assert iniciar.is_current(stamp, source, installed=True)
+
+
+def test_browser_waits_until_the_server_answers(monkeypatch):
+    opened = []
+    monkeypatch.setattr(iniciar.webbrowser, 'open', opened.append)
+    with socket.socket() as server:
+        server.bind(('127.0.0.1', 0))
+        port = server.getsockname()[1]
+        assert not iniciar.wait_for_server(port, timeout=0.3, pause=0.05)
+        server.listen()
+        iniciar.open_browser_when_ready(port)
+    assert opened == [f'http://127.0.0.1:{port}']
