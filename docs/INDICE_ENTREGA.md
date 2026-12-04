@@ -1,6 +1,6 @@
 # Índice de la entrega
 
-Guía rápida para quien escribe la memoria o corrige el proyecto: qué pide la asignatura («Entrega y presentación»), dónde está cada cosa en este repositorio y qué falta todavía. Estado a 04/12/2026.
+Guía rápida para quien escribe la memoria o corrige el proyecto: qué pide la asignatura («Entrega y presentación»), dónde está cada cosa en este repositorio y en qué estado. Estado a 04/12/2026.
 
 ## Lo que pide la entrega
 

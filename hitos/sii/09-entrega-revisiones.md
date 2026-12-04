@@ -35,8 +35,8 @@ La reflexión personal es opcional según el enunciado y debe escribirla cada in
 - [ ] Caso de fallo y recuperación mostrado sin ocultarlo en una grabación editada.
 - [ ] Comparación de ritmo, revisión humana y datos sintéticos descritos sin exagerar precisión o seguridad.
 - [ ] Exportación revisada: sin datos privados de participantes, firmas, credenciales o vídeos personales innecesarios.
-- [ ] Versión previa y final de diseños conservadas y cambios justificados con su origen real.
-- [ ] Resultados de pruebas técnicas diferenciados de sesiones con usuarios.
+- [x] Versión previa y final de diseños conservadas y cambios justificados con su origen real.
+- [x] Resultados de pruebas técnicas diferenciados de sesiones con usuarios.
 
 ## Antes de exposición
 
@@ -48,9 +48,9 @@ La reflexión personal es opcional según el enunciado y debe escribirla cada in
 - [ ] Si es pareja, ambos ensayan y pueden defender su aportación individual.
 - [ ] Verificar entrega por el canal y fecha indicados en el campus; no se ha enviado ni publicado nada desde este dossier.
 
-## Registros vacíos disponibles
+## Registros de revisión y reparto
 
-`evaluacion/revisiones-docentes.csv` permite anotar revisiones reales y `evaluacion/contribuciones.csv` el reparto efectivo. Los archivos solo tienen cabecera y no acreditan asistencia ni trabajo realizado.
+`evaluacion/contribuciones.csv` recoge el reparto real del trabajo (completado el 4/12/2026). `evaluacion/revisiones-docentes.csv` es una plantilla con solo la cabecera.
 
 ## Cambios documentales de esta revisión
 

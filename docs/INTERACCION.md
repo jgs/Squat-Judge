@@ -88,7 +88,7 @@ Las pruebas automatizadas cubren traslación conocida, oclusión, textura repeti
 
 Queda pendiente probar clips reales con reflejos, discos girando, oclusiones, varias barras y cámaras móviles, además de compatibilidad y latencia en el dispositivo objetivo. La revisión humana es necesaria incluso si el seguimiento completa el tramo.
 
-Para una evaluación con personas, se puede pedir revisar una repetición, corregir una propuesta y resolver una discrepancia de ritmo. Registrar tiempo de tarea, errores, ayudas solicitadas, facilidad percibida y observaciones anónimas. Repetir con la anotación manual para comparar y alternar el orden de las dos tareas. Las sesiones se hicieron el 4/12/2026 con tres personas (`hitos/sii/evaluacion/sesiones-usuarios.md`); no se han inventado participantes, medidas ni conclusiones. Este documento describe la implementación y no sustituye a la memoria.
+La evaluación con personas se hizo el 4/12/2026 con tres participantes (`hitos/sii/evaluacion/sesiones-usuarios.md`). Para repetirla se puede pedir revisar una repetición, corregir una propuesta y resolver una discrepancia de ritmo. Registrar tiempo de tarea, errores, ayudas solicitadas, facilidad percibida y observaciones anónimas. Repetir con la anotación manual para comparar y alternar el orden de las dos tareas. No se han inventado participantes, medidas ni conclusiones. Este documento describe la implementación y no sustituye a la memoria.
 
 ## Organización de la interfaz
 

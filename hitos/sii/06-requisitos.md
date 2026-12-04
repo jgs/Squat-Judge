@@ -51,7 +51,7 @@ El contrato describe AE03 como producto multimodal; el enunciado admite vía A (
 | R24 | Grabación solo de adultos con consentimiento explícito; P §4, p. 6 | Protocolo de evaluación y registro separado de autorización | Pendiente para cualquier grabación real. Dar alternativa con clip sintético; no recolectar identidad innecesaria. |
 | R25 | Datos sensibles sin exposición a terceros que entrenen con ellos; P §4, p. 6 | Procesamiento local, fallback textual, modelo de datos y límites documentados | No se usan APIs externas para estos vídeos/audio. No garantiza anonimato ni cifrado del disco. Revisar exportaciones antes de compartir. |
 | R26 | Incertidumbre y fallos visibles; P §4 y rúbrica, pp. 6 y 12 | Propuestas sin validar, abstención, errores y revisión humana | Cubierto; no convertir correlación de textura en probabilidad semántica ni resultado experimental en certificación. |
-| R27 | Reparto real del trabajo en parejas; P §7.1/§9, pp. 10 y 15 | Plantilla de contribuciones con referencia a evidencias | Pendiente de completar por cada integrante; no inventar nombres ni porcentajes. |
+| R27 | Reparto real del trabajo en parejas; P §7.1/§9, pp. 10 y 15 | `evaluacion/contribuciones.csv` con la aportación de cada integrante | Hecho el 4/12/2026; se resume en el último apartado de la memoria. |
 | R28 | Reutilización de trabajo previo; P FAQ, p. 16 | Historial previo y referencias declaradas en README | **Pendiente de permiso docente:** distinguir proyecto anterior de aportación evaluable para SII. |
 
 ## Relación con resultados de aprendizaje
