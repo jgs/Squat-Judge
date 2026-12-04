@@ -57,7 +57,11 @@ def isolated_history(path):
 
 def verify_demo(manifest):
     # httpx solo es necesario en --check; el arranque habitual usa requirements.txt.
-    from fastapi.testclient import TestClient
+    import warnings
+    with warnings.catch_warnings():
+        # Aviso de una biblioteca ajena sobre su propio cliente de pruebas; no afecta al recorrido.
+        warnings.simplefilter('ignore')
+        from fastapi.testclient import TestClient
     from server import create_app
 
     checks = []

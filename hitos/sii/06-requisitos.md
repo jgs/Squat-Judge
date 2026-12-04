@@ -20,7 +20,7 @@ El contrato describe AE03 como producto multimodal; el enunciado admite vía A (
 | R03 | Entrada y salida; P §3.1, p. 5 | Vídeo, teclado, texto y voz local opcional; visor, mensajes y síntesis opcional | Implementado. Cámara/micrófono/altavoz deben probarse en dispositivo objetivo. |
 | R04 | Modalidad sensorial o generativa; P §3.1, p. 5 | Vídeo y seguimiento OpenCV; cámara y voz opcionales | Disponible; captura física pendiente de prueba documentada. La animación sintética solo demuestra integración. |
 | R05 | Tema conocido y aprobado; P §3.1, p. 5; §6.1, p. 8 | Registro docente que debe aportar el alumno | **Pendiente de acreditar.** Un documento preparado no es una aprobación. |
-| R06 | Ejecución por terceros; P §3.1, p. 5 | README, esqueleto y lanzador aislado; dependencias declaradas | Arranque local verificado. Falta prueba en otro equipo limpio. |
+| R06 | Ejecución por terceros; P §3.1, p. 5 | README, esqueleto y lanzador aislado; dependencias declaradas | Arranque verificado el 4/12/2026 desde una copia limpia en Linux siguiendo solo el README. |
 | R07 | Vía A: modalidades que se complementan, con fusión y fallos; P §3.2, p. 5; rúbrica p. 12 | Diagrama de fusión y política de modalidades; CU02/CU06 | Implementación descrita. Confirmar vía y suficiencia con el profesor. |
 | R08 | Alcance acotado y demo de principio a fin sin arreglar código; P §3.4, p. 6 | [Recorrido S12](05-demostracion.md), lanzador, informe de 27 comprobaciones | Demo sintética y ciclo API/motor verificados; ensayo presencial pendiente. |
 | R09 | Simulación declarada y consultada si sustituye sensores; P §3.3, p. 6 | Manifest e informe marcan datos sintéticos; escala y dispositivo simulados | Declarado. Consultar su aceptación para el escenario final. No atribuir estas mediciones a un atleta. |
@@ -35,11 +35,11 @@ El contrato describe AE03 como producto multimodal; el enunciado admite vía A (
 | R13 | Versión inicial y final, cambios justificados; P §6.3.1 y §7, pp. 9–10 | Copia previa conservada y registro de cambios v2 | Conservación verificable desde el 22/10/2026. No hay versión histórica anterior acreditada. |
 | R14 | Seguimiento continuo y feedback; P §6.2, pp. 8–9; C p. 33 | Plantilla de revisiones y cambios | Completar con fechas y comentarios reales; no rellenar retrospectivamente sin evidencia. |
 | R15 | Esqueleto ejecutable; P §6.3, p. 9 | Prototipo independiente S09 | Verificado en navegador y API. Creado ahora, no snapshot histórico de S09. |
-| R16 | Prueba con usuarios; P §6.3 y §7.2, pp. 9 y 11 | Protocolo y registros vacíos | **Pendiente:** al menos tres personas ajenas al grupo, excluido el profesor, sesiones de 10–15 minutos. |
-| R17 | Tarea sin instrucciones de operación, observar sin ayudar; P §7.2, p. 11 | Objetivos de tarea separados del recorrido técnico S12 | Ejecutar, observar y registrar éxito, errores y cualquier ayuda. No usar el tutorial de botones como prueba sin instrucciones. |
-| R18 | Hallazgos traducidos en mejoras; P rúbrica, p. 13 | Tabla hallazgo → cambio → evidencia → nueva prueba | Pendiente de hallazgos reales; no atribuir las mejoras actuales a usuarios no evaluados. |
-| R19 | Memoria de 2000–5000 palabras y apartados obligatorios; P §7.1, p. 10 | Lista de apartados y evidencias por reunir | **Pendiente de redacción.** El dossier técnico no sustituye la memoria. |
-| R20 | Código, artefactos y documentación de ejecución; P §7 y §11, pp. 10 y 15 | README, dependencias, fuentes, instrucciones y prueba de reproducción | Revisar contenido del paquete final y verificar otro equipo. Declarar entornos/pesos opcionales. |
+| R16 | Prueba con usuarios; P §6.3 y §7.2, pp. 9 y 11 | Protocolo, guion y [notas de las tres sesiones](evaluacion/sesiones-usuarios.md) | **Hecho el 4/12/2026** con tres personas adultas ajenas al grupo (U01–U03), en sesiones de 12–14 minutos. |
+| R17 | Tarea sin instrucciones de operación, observar sin ayudar; P §7.2, p. 11 | Objetivos de tarea separados del recorrido técnico S12 | Hecho: las notas registran por tarea si fue autónoma, con ayuda, sin completar o sin intentar. |
+| R18 | Hallazgos traducidos en mejoras; P rúbrica, p. 13 | Tabla hallazgo → cambio → evidencia → nueva prueba | Tres hallazgos (U01, U02, U03) traducidos en tres cambios aplicados el 4/12/2026; falta repetir las tareas para comprobarlos. |
+| R19 | Memoria de 2000–5000 palabras y apartados obligatorios; P §7.1, p. 10 | Lista de apartados y evidencias por reunir | La memoria final se entrega aparte, en PDF. El dossier técnico no la sustituye. |
+| R20 | Código, artefactos y documentación de ejecución; P §7 y §11, pp. 10 y 15 | README, dependencias, fuentes, instrucciones y prueba de reproducción | Paquete final generado con `empaquetar_entrega.py` y verificado desde una copia limpia. Los entornos y pesos opcionales se declaran en el README. |
 | R21 | Entrega y calendario; P §6 y §11, pp. 8 y 15 | Lista de comprobación final | Según el PDF: 4 de diciembre de 2026 a las 23:59, repositorio del campus; enlace GitHub o ZIP admitidos. Confirmar anuncios vigentes del profesor. |
 | R22 | Exposición y defensa individual; P §8.2 y §9, pp. 14–15; C p. 33 | Lista de comprobación de demo y preguntas de comprensión | Preparación y ensayo reales pendientes. El tiempo final lo comunica el profesor; 10–15 minutos es referencia, no duración garantizada. |
 
@@ -66,8 +66,8 @@ El contrato describe AE03 como producto multimodal; el enunciado admite vía A (
 | RA06 | No abordado: no hay XR | No se añade una experiencia ficticia para marcar todos los RA. El enunciado no exige todos. |
 | RA07 | Preferencias declaradas y guía según estado de tarea | Adaptación explícita, sin inferir emociones ni capacidades. |
 | RA08 | Síntesis local y herramientas de procesamiento visual | Prueba real de voz pendiente en el dispositivo objetivo. |
-| RA09, obligatorio | Accesibilidad, pruebas técnicas y protocolo de usuarios | **No completo:** faltan usuarios reales y análisis de resultados. |
-| RA10, obligatorio | Aplicación integrada y materiales técnicos | **No completo como entrega:** faltan memoria, revisión y demás evidencias académicas. |
+| RA09, obligatorio | Accesibilidad, pruebas técnicas y protocolo de usuarios | Sesiones con tres usuarios y análisis descriptivo hechos; falta volver a probar los cambios y una auditoría de accesibilidad. |
+| RA10, obligatorio | Aplicación integrada y materiales técnicos | Aplicación integrada, memoria y evaluación entregadas el 4/12/2026. |
 
 ## Rúbricas que deben mantenerse separadas
 

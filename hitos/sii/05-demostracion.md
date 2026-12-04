@@ -23,7 +23,7 @@ El lanzador imprime la carpeta nueva de esta ejecución y la ruta absoluta de `m
 
 | Paso | Acción en la aplicación | Resultado que debe observarse |
 |---|---|---|
-| 1 | Active Modo demostración. | Banner de datos sintéticos y sesión de demostración seleccionada con seis series de referencia. |
+| 1 | Active Modo demostración (ya activo si arrancó con `python iniciar.py --demo`). | Banner de datos sintéticos y sesión de demostración seleccionada con seis series de referencia. |
 | 2 | Abra Comandos por voz o texto. Escriba «Prepara una serie de 60 kilos y 3 repeticiones» y aplique tras revisar. Cambie Repeticiones a 1 en el formulario para este clip. | Sesión actual, borrador con 60 kg y una repetición; no se guarda todavía. El texto exacto usa una gramática limitada. |
 | 3 | Pulse Analizar el vídeo de esta serie y cargue el archivo impreso por el lanzador. | 61 fotogramas indexados; el archivo es una textura animada de prueba. |
 | 4 | En el fotograma 0 introduzca X=120 e Y=60. En Seguir la barra desde la cruz, indique final 60 y solicite propuestas. | 61 puntos propuestos, motivo de fin y tiempo de cálculo. No son válidos automáticamente. |

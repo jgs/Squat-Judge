@@ -1,6 +1,6 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hitos S04, S05, S09 y S12 · Sistemas Interactivos Inteligentes</title><style>*{box-sizing:border-box}body{font:17px/1.7 system-ui,sans-serif;max-width:1080px;margin:auto;padding:36px 28px;color:#24343e;background:#f5f5f2}main{background:white;border:1px solid #d4dbdc;border-radius:7px;padding:32px}h1{font-size:34px;line-height:1.25}h2{font-size:24px;border-top:1px solid #d4dbdc;margin-top:32px;padding-top:20px}h3{font-size:20px}a{color:#28536b}pre{background:#eef2f3;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere}code{font:14px/1.6 ui-monospace,monospace}p code,td code,li code{background:#eef2f3;padding:2px 4px}table{width:100%;border-collapse:collapse;font-size:14px;display:block;overflow:auto}th,td{padding:12px;border:1px solid #d4dbdc;vertical-align:top;text-align:left}th{background:#edf1f2}footer{font-size:14px;margin-top:25px}@media(max-width:600px){body{padding:15px}main{padding:20px}h1{font-size:28px}}@media print{body{padding:0;background:white;max-width:none;font-size:11px}main{border:0;padding:0}h1{font-size:24px}h2{font-size:18px;break-after:avoid}p,li{orphans:3;widows:3}table{display:table;overflow:visible;font-size:10px}tr{break-inside:avoid}pre{break-inside:avoid}nav,footer{display:none}a{color:inherit}}</style></head><body><nav><a href="index.html">← Dossier de hitos</a></nav><main><h1>Hitos S04, S05, S09 y S12 · Sistemas Interactivos Inteligentes</h1>
-<p>Versión 2 · 22/10/2026 · Proyecto Atleta / Barra.</p>
-<p>Este paquete reúne los entregables de diseño y demostración solicitados. Se ha preparado a partir de la implementación existente. Los wireframes son una reconstrucción del diseño actual: no se presentan como documentos históricos creados antes de programar. No constan revisiones del profesor ni evaluación con participantes.</p>
+<p>Versión 2 · 22/10/2026, actualizada el 04/12/2026 · Proyecto Atleta / Barra.</p>
+<p>Este paquete reúne los entregables de diseño y demostración solicitados. Se ha preparado a partir de la implementación existente. Los wireframes son una reconstrucción del diseño actual: no se presentan como documentos históricos creados antes de programar. La evaluación con tres participantes se hizo el 4/12/2026 (véase S13).</p>
 <p>Abra <code>index.html</code> en un navegador para recorrer el dossier. No necesita Internet, un servidor ni bibliotecas externas para leerlo. Los wireframes y los diagramas se pueden imprimir desde el navegador.</p>
 <table>
 <thead>
@@ -41,7 +41,7 @@
 <td>Lista de comprobación; memoria, revisión y entrega pendientes.</td>
 </tr>
 </tbody></table>
-<p>La <a href="06-requisitos.html">matriz de requisitos</a> relaciona contrato y enunciado con 29 requisitos, evidencias y pendientes. La <a href="08-interaccion-datos.html">política de interacción y datos</a> concreta fusión, conflicto, degradación y conservación. Se entrega una galería de nueve diagramas y una copia previa preservada en <code>versiones/v1-previa-revision/</code>.</p>
+<p>La <a href="06-requisitos.html">matriz de requisitos</a> relaciona contrato y enunciado con 28 requisitos, evidencias y pendientes. La <a href="08-interaccion-datos.html">política de interacción y datos</a> concreta fusión, conflicto, degradación y conservación. Se entrega una galería de nueve diagramas y una copia previa preservada en <code>versiones/v1-previa-revision/</code>.</p>
 <p>Las secuencias largas tienen dos láminas con numeración continua para lectura e impresión. La verificación documental está en <code>evidencias/verificacion-documental-v2.json</code>; comprueba enlaces, anclas, idioma, texto alternativo, SVG y recuentos. Es una comprobación de integridad del dossier, no una auditoría de accesibilidad ni una evaluación de usuarios.</p>
 <h2>Ejecución desde la raíz del proyecto</h2>
 <pre><code class="language-powershell"># Esqueleto S09, independiente de la aplicación completa:
@@ -52,7 +52,7 @@ python hitos/sii/esqueleto/app.py
 npm ci
 npm run build
 python demo_sii.py
-# Abra http://127.0.0.1:8001 y active Modo demostración.
+# Abra http://127.0.0.1:8001 y active Modo demostración (ya viene activo con `python iniciar.py --demo`).
 
 # Comprobación automática de la integración S12 (requiere requirements-dev.txt):
 python demo_sii.py --check
@@ -126,16 +126,16 @@ python demo_sii.py --check
 <p>W07 muestra dos vistas sucesivas, no un nuevo panel único que no exista en la aplicación.</p>
 <h2>Versiones y pendientes reales</h2>
 <p>Actualización de interacción del 22/10/2026: se incorpora guía contextual, preferencias explícitas de texto/contraste y comandos de revisión conectados al vídeo y al ritmo. Se actualiza CU02 y la conservación del objetivo/percepción; los wireframes mantienen su carácter de reconstrucción actual, sin aprobación docente acreditada.</p>
-<p>Tras esta actualización de interfaz pasan <strong>37 pruebas React</strong>, ESLint y la compilación. La descripción de 30 pruebas más abajo corresponde a la verificación inicial de este paquete, anterior a la ampliación guiada.</p>
+<p>Tras aquella actualización de interfaz (octubre; las cifras actuales están en el README principal) pasaban <strong>37 pruebas React</strong>, ESLint y la compilación. La descripción de 30 pruebas más abajo corresponde a la verificación inicial de este paquete, anterior a la ampliación guiada.</p>
 <ul>
-<li>Se entrega v1 de este paquete, con fecha actual. No hay una v0 histórica recuperada ni aprobación docente documentada.</li>
-<li>Una revisión futura debe conservar esta versión y añadir los cambios con su motivo y evidencia. No se atribuyen cambios de diseño a usuarios que todavía no han participado.</li>
+<li>Se entrega la v2 de este paquete; la v1 se conserva en <code>versiones/v1-previa-revision/</code>.</li>
+<li>Una revisión futura debe conservar esta versión y añadir los cambios con su motivo y evidencia. Solo se atribuyen a usuarios los tres cambios de <code>evaluacion/sesiones-usuarios.md</code>.</li>
 <li>La demostración usa una textura animada, referencias simuladas y registros sintéticos; muestra integración, no precisión deportiva.</li>
 <li>La comprobación automática no pulsa controles de navegador ni prueba micrófono, cámara, altavoces o comprensión humana. Esas verificaciones se describen por separado en S12.</li>
 </ul>
 <h2>Verificación de este paquete</h2>
-<p>El 22/10/2026 se ejecutó <code>python demo_sii.py --check</code>: 27 comprobaciones aprobadas sobre un historial nuevo, incluidas propuestas no válidas por defecto, cálculo, decisión, resultado siguiente y separación del modo real. La suite completa final pasó con <strong>163 pruebas Python</strong>; Ruff y compilación Python correctos. El esqueleto se comprobó además en navegador, con conexión y respuesta visibles. La ampliación React conserva las 30 pruebas aprobadas en la revisión anterior; este paquete no cambia componentes React.</p>
-<p>Evidencias guardadas: <a href="evidencias/s09-conexion.png">respuesta del esqueleto</a> e <a href="evidencias/s12-verificacion.json">informe de integración sintética</a>. La observación de usuarios y la revisión del profesor siguen pendientes.</p>
+<p>El 22/10/2026 se ejecutó <code>python demo_sii.py --check</code>: 27 comprobaciones aprobadas sobre un historial nuevo, incluidas propuestas no válidas por defecto, cálculo, decisión, resultado siguiente y separación del modo real. La suite completa de aquella fecha pasó con <strong>163 pruebas Python</strong>; Ruff y compilación Python correctos. El esqueleto se comprobó además en navegador, con conexión y respuesta visibles. La ampliación React conserva las 30 pruebas aprobadas en la revisión anterior; este paquete no cambia componentes React.</p>
+<p>Evidencias guardadas: <a href="evidencias/s09-conexion.png">respuesta del esqueleto</a> e <a href="evidencias/s12-verificacion.json">informe de integración sintética</a>. La observación de usuarios está en <code>evaluacion/sesiones-usuarios.md</code>.</p>
 <h2>Edición de materiales</h2>
 <p>Las fuentes principales de texto son los archivos Markdown de esta carpeta. Los SVG se regeneran con <code>python hitos/sii/generar_diagramas.py</code>, sin paquetes adicionales. Las páginas de lectura derivadas de Markdown se regeneran con <code>node hitos/sii/generar_paginas.mjs</code>, que usa <code>marked</code> solo durante la edición. Si no está en la resolución de módulos, se puede pasar como segundo argumento la ruta a su módulo ESM instalado. Leer el HTML entregado no necesita <code>marked</code>, Node ni conexión a Internet.</p>
-</main><footer>Fuente editable: <a href="README.md">README.md</a> · Versión documental del 22/10/2026</footer></body></html>
+</main><footer>Fuente editable: <a href="README.md">README.md</a> · Versión documental del 04/12/2026</footer></body></html>

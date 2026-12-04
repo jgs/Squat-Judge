@@ -1,5 +1,10 @@
 __pycache__/
-data/
+data/*
+!data/models/
+data/models/*
+!data/models/depth-bottom-v1-20261026/
+!data/models/depth-mediapipe-v4-normalized-20261023/
+!data/models/depth-yolo-bottom-v1-20261108/
 .pytest_cache/
 .ruff_cache/
 .venv/

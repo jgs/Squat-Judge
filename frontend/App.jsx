@@ -111,7 +111,13 @@ export default function App() {
     const controller = new AbortController();
     request(`${api}/state${sid ? `?session_id=${encodeURIComponent(sid)}` : ''}`, {signal: controller.signal})
       .then(result => {setSnapshot(result); setBroken(false); setError(''); if (!sid && result.data.sessions.length) setSid(result.data.sessions.at(-1).id);})
-      .catch(e => {if (e.name !== 'AbortError') {setError(e.message); if (e.message.includes('historial local está dañado')) setBroken(true);}});
+      .catch(async e => {
+        if (e.name === 'AbortError') return;
+        setError(e.message);
+        // El servidor dice si el historial guardado no se puede leer, sea cual sea el motivo.
+        if (e.message.includes('historial local está dañado')) setBroken(true);
+        else try {if ((await request(`${api}/recover`)).damaged) setBroken(true);} catch { /* sin servidor no hay nada que recuperar */ }
+      });
     return () => controller.abort();
   }, [api, sid]);
   const focusBeforeBusy = useRef(null);
@@ -244,7 +250,7 @@ export default function App() {
             save={saveSeries} upload={uploadVideo} release={() => run(releaseVideo)} analyse={() => navigate('Análisis de series')}/>
           <Recommendation snapshot={snapshot} sid={sid} run={run} mutate={mutate} onDecision={afterDecision}/>
           <SeriesTable records={data.sets.filter(r => r.session_id === sid)}/></> : <Notice>Cree una sesión para registrar series.{!data.sessions.length && ' Rellene el formulario de arriba: fecha, ejercicio y variante. El grupo «Habitual» sirve para empezar.'}</Notice>}</>}
-      {section === 'Análisis de series' && <><h2>Análisis de vídeo lateral</h2>{session ? <VideoAnalysis api={api} workspace={workspace} patch={patchWork} upload={uploadVideo} release={() => run(releaseVideo)} run={run} guided={preferences.guided} exercise={exerciseOf(session)}
+      {section === 'Análisis de series' && <><h2>Análisis de vídeo lateral</h2>{session ? <VideoAnalysis key={workspace.video?.token || 'sin-video'} api={api} workspace={workspace} patch={patchWork} upload={uploadVideo} release={() => run(releaseVideo)} run={run} guided={preferences.guided} exercise={exerciseOf(session)}
         back={() => navigate('Sesión actual')} confirm={() => {patchDraft({source: 'video', reps: String(workspace.analysis.result.velocities.length), quality: 'valid'}); navigate('Sesión actual'); setMessage('Medición revisada preparada. Complete los datos y guarde la serie.');}}/> : <Notice>Cree y seleccione una sesión primero.</Notice>}</>}
       {section === 'Gemelo digital' && <Model snapshot={snapshot} session={session} run={run} mutate={mutate}/>}
       {section === 'Simulación de escenarios' && <><Scenarios scenarios={snapshot.scenarios}/><Recommendation snapshot={snapshot} sid={sid} run={run} mutate={mutate} onDecision={afterDecision}/></>}
@@ -328,7 +334,7 @@ function SeriesTable({records, sessions}) {
   return <section className="card"><h2>Series de la sesión</h2>{sessions && <p>Aquí aparecen las series de todas las sesiones guardadas; la primera columna indica a cuál pertenece cada una.</p>}
     <Table headers={[...(sessions ? ['Sesión'] : []), 'Serie', 'Estado', 'Carga (kg)', 'Repeticiones', 'Descanso (segundos)', 'Velocidad media (m/s)', 'Procedencia', 'Calidad', 'Revisión humana']}
     rows={records.map((r, i) => [...(sessions ? [label(r)] : []), sessions ? (order[r.session_id] = (order[r.session_id] || 0)+1) : i+1, r.status === 'done' ? 'Realizada' : 'Planificada', number(r.load, 1), r.reps, r.rest,
-      r.velocities.length ? number(r.velocities.reduce((a, b) => a+b, 0)/r.velocities.length, 3) : 'Sin medición', sourceLabels[r.source], r.quality === 'valid' ? 'Válida' : 'Inválida · excluida', r.pain || r.incident ? 'Dolor o incidencia' : 'Sin incidencias declaradas'])}/></section>;
+      r.velocities?.length ? number(r.velocities.reduce((a, b) => a+b, 0)/r.velocities.length, 3) : 'Sin medición', sourceLabels[r.source], r.quality === 'valid' ? 'Válida' : 'Inválida · excluida', r.pain || r.incident ? 'Dolor o incidencia' : 'Sin incidencias declaradas'])}/></section>;
 }
 function Recommendation({snapshot, sid, run, mutate, onDecision}) {
   const records = snapshot.data.sets.filter(r => r.session_id === sid && r.status === 'done');

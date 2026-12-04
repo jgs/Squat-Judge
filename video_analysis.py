@@ -14,7 +14,7 @@ class VideoFrames:
     def __init__(self, content, max_cache_bytes=32 * 1024 * 1024):
         if len(content) > 100 * 1024 * 1024:
             raise ValueError('El límite local es 100 MB por vídeo.')
-        self._directory = tempfile.TemporaryDirectory(prefix='sentadilla-')
+        self._directory = tempfile.TemporaryDirectory(prefix='sentadilla-', ignore_cleanup_errors=True)
         self.path = Path(self._directory.name) / 'video.mp4'
         self.path.write_bytes(content)
         self.capture = cv2.VideoCapture(str(self.path))

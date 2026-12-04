@@ -75,6 +75,8 @@ def validate(data, mode):
         if not isinstance(session.get('context'), str) or not session['context'].strip() or not isinstance(session.get('notes'), str):
             raise ValueError('Sesión sin contexto comparable o notas.')
     for record in data['sets']:
+        if isinstance(record, dict):
+            record.setdefault('velocities', [])
         if record.get('session_id') not in session_ids or record.get('status') not in ('planned', 'done'):
             raise ValueError('Serie sin sesión o estado válido.')
         for key in ('load', 'rest', 'reps'):
@@ -195,7 +197,7 @@ class Store:
         """Devuelve el historial validado, o uno vacío si el archivo aún no existe."""
         if not self.path.exists():
             return empty(self.mode)
-        return validate(json.loads(self.path.read_text(encoding='utf-8')), self.mode)
+        return validate(json.loads(self.path.read_text(encoding='utf-8-sig')), self.mode)
 
     def write(self, data):
         """Valida y guarda. Escribe primero en un temporal y lo renombra, para no dejar un archivo a medias."""

@@ -8,10 +8,10 @@ Guía rápida para quien escribe la memoria o corrige el proyecto: qué pide la 
 | --- | --- | --- |
 | Código fuente con README de instalación, ejecución y escenario de demostración | [`README.md`](../README.md): «Inicio rápido» (un comando, `python iniciar.py`) y «Escenario de demostración» | Hecho. Comprobado el 04/12/2026 en una copia limpia |
 | Modelos y artefactos necesarios para ejecutar | `data/models/` (tres clasificadores de profundidad), `yolov8n-pose.pt`, `legacy/modelo_squat_biomecanico.h5` | Hecho. No se descarga ningún modelo al usar la aplicación básica |
-| Mockups y diagramas, versión inicial y final, con justificación de cambios | [`docs/diseno/`](diseno/README.md) | Hecho. **No consta la revisión del profesor en clase**, que el enunciado exige |
-| Memoria con las secciones del enunciado | [`docs/BORRADOR_MEMORIA.md`](BORRADOR_MEMORIA.md) es un borrador para reescribir | **Falta la memoria final**. El borrador marca cada hueco con «[PENDIENTE]» |
-| Reparto real del trabajo, si es en pareja | `hitos/sii/evaluacion/contribuciones.csv` (solo cabecera) | **Falta** |
-| Trabajo no visible: modelos descartados, entrenamientos fallidos | [`docs/MODELO.md`](MODELO.md) (evolución, candidatas descartadas, resultados con vídeos reales) y [`docs/DATOS.md`](DATOS.md) | Documentado; hay que resumirlo en la memoria |
+| Mockups y diagramas, versión inicial y final, con justificación de cambios | [`docs/diseno/`](diseno/README.md) | Hecho |
+| Memoria con las secciones del enunciado | Se entrega aparte, en PDF, junto a este repositorio | Hecho |
+| Reparto real del trabajo, si es en pareja | `hitos/sii/evaluacion/contribuciones.csv` y el último apartado de la memoria | Hecho |
+| Trabajo no visible: modelos descartados, entrenamientos fallidos | [`docs/MODELO.md`](MODELO.md) (evolución, candidatas descartadas, resultados con vídeos reales) y [`docs/DATOS.md`](DATOS.md) | Documentado y resumido en la memoria |
 | Evaluación con al menos tres personas ajenas: guion, observaciones y conclusiones | Guion en `hitos/sii/evaluacion/guion-sesion.md`; observaciones, comparación y cambios en [`hitos/sii/evaluacion/sesiones-usuarios.md`](../hitos/sii/evaluacion/sesiones-usuarios.md) | Hecho con tres personas (U01 a U03). Los tres cambios derivados están aplicados, pero no se han vuelto a probar con participantes |
 
 ## Dónde mirar para cada apartado de la memoria

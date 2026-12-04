@@ -121,7 +121,8 @@ def mark(stamp, source):
 def answers_as_this_app(port):
     """La dirección responde y quien responde es esta aplicación, no otro programa que ocupe el puerto."""
     try:
-        with urllib.request.urlopen(f'http://127.0.0.1:{port}/', timeout=2) as response:
+        # Sin proxy: una variable http_proxy del sistema desviaría también esta consulta al propio equipo.
+        with urllib.request.build_opener(urllib.request.ProxyHandler({})).open(f'http://127.0.0.1:{port}/', timeout=2) as response:
             return b'Atleta / Barra' in response.read(4096)
     except (OSError, ValueError):
         return False
@@ -150,11 +151,11 @@ def install_python(python, requirements):
     tested = ROOT / 'requirements-probadas.txt'
     if tested.is_file():
         try:
-            run([*install, '-c', tested], explanation + ' · versiones exactas probadas')
+            run([*install, '-c', tested], explanation + (' · versiones exactas probadas' if requirements == 'requirements.txt' else ''))
             return
         except Problem:
-            print('\nAviso: las versiones exactas probadas no están disponibles para este Python. '
-                  'Se instalan las versiones compatibles más recientes.', flush=True)
+            print('\nAviso: no se han podido instalar las versiones exactas probadas (pip lo explica arriba). '
+                  'Se intenta con las versiones compatibles más recientes.', flush=True)
     run(install, explanation)
 
 
@@ -285,6 +286,9 @@ def main(argv=None):
             stream.reconfigure(errors='replace')
     try:
         check_python()
+        # Si va a hacer falta Node.js, se comprueba antes de instalar nada de Python.
+        if args.pruebas or not (ROOT / 'dist' / 'index.html').is_file():
+            find_npm()
         python = prepare_python(development=args.pruebas)
         npm = prepare_interface(required=args.pruebas)
         if args.profundidad:

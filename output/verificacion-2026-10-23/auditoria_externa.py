@@ -16,7 +16,7 @@ from video_orientation import configure_orientation, upright_frame
 DATA = ROOT / 'data/video-review/external-2026-10-23'
 OUT = Path(__file__).resolve().parent / 'externa'
 MODEL = ROOT / 'data/models/depth-mediapipe-v3-visible-final/classifier.npz'
-PYTHON = Path('C:/Users/Anxo/AppData/Local/Programs/Python/Python312/python.exe')
+PYTHON = Path('C:/Users/usuario/AppData/Local/Programs/Python/Python312/python.exe')
 
 
 def digest(path):

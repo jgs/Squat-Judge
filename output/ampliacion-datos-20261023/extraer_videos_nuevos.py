@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT/'data/datasets/mendeley-multiview-20261023'
-PYTHON = Path('C:/Users/Anxo/AppData/Local/Programs/Python/Python312/python.exe')
+PYTHON = Path('C:/Users/usuario/AppData/Local/Programs/Python/Python312/python.exe')
 
 
 def extract(row):

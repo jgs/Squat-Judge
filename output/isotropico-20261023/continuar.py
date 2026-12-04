@@ -8,7 +8,7 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
 ROOT = OUT.parents[1]
-PYTHON = 'C:/Users/Anxo/AppData/Local/Programs/Python/Python312/python.exe'
+PYTHON = 'C:/Users/usuario/AppData/Local/Programs/Python/Python312/python.exe'
 
 
 def run(script, *args, log):

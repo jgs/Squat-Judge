@@ -11,7 +11,7 @@ from pathlib import Path
 OUT=Path(__file__).resolve().parent
 ROOT=OUT.parents[1]
 sys.path.insert(0,str(ROOT))
-PYTHON='C:/Users/Anxo/AppData/Local/Programs/Python/Python312/python.exe'
+PYTHON='C:/Users/usuario/AppData/Local/Programs/Python/Python312/python.exe'
 EXPORT=ROOT/'data/reviews/revision-independiente-20261026/observaciones-c136fa923b1f2567.json'
 DATA=ROOT/'data/reviews/revision-independiente-20261026/poses'
 

@@ -4,7 +4,7 @@ from pathlib import Path
 import cv2
 ROOT=Path(__file__).resolve().parents[2]
 OUT=Path(__file__).resolve().parent
-FFMPEG=Path('C:/Users/Anxo/AppData/Local/Programs/Python/Python312/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe')
+FFMPEG=Path('C:/Users/usuario/AppData/Local/Programs/Python/Python312/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe')
 MEDIA={'.mp4','.mov','.avi','.mkv'}
 def info(path):
  c=cv2.VideoCapture(str(path));fps=c.get(cv2.CAP_PROP_FPS);frames=int(c.get(cv2.CAP_PROP_FRAME_COUNT));samples=[]

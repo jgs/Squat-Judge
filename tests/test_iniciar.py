@@ -164,4 +164,4 @@ def test_exact_versions_fall_back_to_ranges_when_unavailable(tmp_path, monkeypat
     monkeypatch.setattr(iniciar, 'run', fake_run)
     iniciar.install_python('python', 'requirements.txt')
     assert len(calls) == 2 and '-c' in calls[0] and '-c' not in calls[1]
-    assert 'versiones exactas probadas no están disponibles' in capsys.readouterr().out
+    assert 'no se han podido instalar las versiones exactas probadas' in capsys.readouterr().out

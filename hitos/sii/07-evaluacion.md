@@ -4,7 +4,7 @@ Estado: **ejecutado el 4 de diciembre de 2026 con tres participantes (U01, U02 y
 
 Conviene no confundir dos cosas: las **sesiones con personas** son las tres anteriores; el **piloto técnico** del 3 de diciembre ([evaluacion/piloto-sesion-20261203.md](evaluacion/piloto-sesion-20261203.md)) lo recorrió el propio equipo, sin participantes, y solo comprueba que el recorrido funciona.
 
-Referencia: enunciado del proyecto §7.2, página 11 del PDF. Se requieren al menos tres personas ajenas al grupo y distintas del profesor, en sesiones de 10–15 minutos. No hay participantes ni resultados inventados. Lo que sigue es el protocolo que se preparó para esas sesiones.
+Referencia: enunciado del proyecto §7.2, página 11 del PDF. Se requieren al menos tres personas ajenas al grupo y distintas del profesor, en sesiones de 10–15 minutos. Ni los participantes ni los resultados son inventados. Lo que sigue es el protocolo que se preparó para esas sesiones.
 
 ## Preparación por el alumno
 
@@ -26,7 +26,7 @@ Las siguientes son propuestas de objetivos para que el alumno las adapte antes d
 | T3 | Dejar constancia de una serie de demostración y decidir cómo continuar | Guarda una serie sintética y una decisión; encuentra la forma de consultar el historial | Inicio, fin o abandono; distinguir fallo de aplicación y dificultad de interfaz |
 | T4 | Preparar una serie y pedir la recomendación conversando con el asistente, por texto o voz | Encuentra los comandos, responde a las preguntas del asistente, confirma y la serie queda en el borrador | Inicio, fin o abandono; anotar si cambia de modalidad |
 
-En sesiones cortas puede priorizarse T1 y T2; registrar qué tareas hizo realmente cada persona. Para que T3 no se convierta en una prueba de conocimientos biomecánicos, usar exclusivamente los parámetros sintéticos preparados y no pedir interpretar sus valores como prescripción deportiva. No incluir riesgos físicos como parte de la prueba de usabilidad.
+En sesiones cortas se priorizan T1, T3 y T4, como indica el guion; registrar qué tareas hizo realmente cada persona. Para que T3 no se convierta en una prueba de conocimientos biomecánicos, usar exclusivamente los parámetros sintéticos preparados y no pedir interpretar sus valores como prescripción deportiva. No incluir riesgos físicos como parte de la prueba de usabilidad.
 
 ## Observación y ayuda
 
@@ -48,12 +48,12 @@ Con tres participantes, presentar hallazgos descriptivos y casos concretos. No i
 ## Archivos preparados
 
 - `evaluacion/guion-sesion.md`: hoja lista para usar en cada sesión, con la consigna, las tareas tal como se leen, la hoja de observación y las preguntas finales.
-- `evaluacion/participantes.csv`: registro mínimo con códigos y estado pendiente.
-- `evaluacion/tareas.csv`: objetivos previstos, sin resultados.
+- `evaluacion/participantes.csv`: códigos U01–U03 con la fecha de su sesión (4/12/2026).
+- `evaluacion/tareas.csv`: objetivos de las cuatro tareas y su estado.
 - `evaluacion/observaciones.csv`: solo cabecera, para anotaciones reales.
 - `evaluacion/hallazgos.csv`: solo cabecera, para relacionar hallazgo, cambio y repetición de prueba.
 
-Estos archivos contienen plantillas; no son evidencias de sesiones realizadas. Una vez completados, revisar que no incluyan datos identificativos antes de compartir.
+Las evidencias de las sesiones son las notas de `evaluacion/sesiones-usuarios.md`; estos CSV son el registro mínimo. Antes de compartirlos, revisar que no incluyan datos identificativos antes de compartir.
 
 ## Cierre del análisis por el alumno
 

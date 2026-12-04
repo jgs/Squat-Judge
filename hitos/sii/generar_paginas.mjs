@@ -16,5 +16,5 @@ for (const [sourceName, outputName] of outputs) {
   for (const [input, output] of outputs) source = source.replaceAll(']('+input+')', ']('+output+')');
   const title = source.split('\n')[0].replace(/^#\s*/, '');
   const content = marked.parse(source).replaceAll('<img ', '<img style="max-width:100%;height:auto" ');
-  await writeFile(resolve(root, outputName), `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><style>${css}</style></head><body><nav><a href="index.html">← Dossier de hitos</a></nav><main>${content}</main><footer>Fuente editable: <a href="${sourceName}">${sourceName}</a> · Versión documental del 22/10/2026</footer></body></html>`, 'utf8');
+  await writeFile(resolve(root, outputName), `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><style>${css}</style></head><body><nav><a href="index.html">← Dossier de hitos</a></nav><main>${content}</main><footer>Fuente editable: <a href="${sourceName}">${sourceName}</a> · Versión documental del 04/12/2026</footer></body></html>`, 'utf8');
 }

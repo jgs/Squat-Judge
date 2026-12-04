@@ -1,8 +1,8 @@
 # Hitos S04, S05, S09 y S12 · Sistemas Interactivos Inteligentes
 
-Versión 2 · 22/10/2026 · Proyecto Atleta / Barra.
+Versión 2 · 22/10/2026, actualizada el 04/12/2026 · Proyecto Atleta / Barra.
 
-Este paquete reúne los entregables de diseño y demostración solicitados. Se ha preparado a partir de la implementación existente. Los wireframes son una reconstrucción del diseño actual: no se presentan como documentos históricos creados antes de programar. No constan revisiones del profesor ni evaluación con participantes.
+Este paquete reúne los entregables de diseño y demostración solicitados. Se ha preparado a partir de la implementación existente. Los wireframes son una reconstrucción del diseño actual: no se presentan como documentos históricos creados antes de programar. La evaluación con tres participantes se hizo el 4/12/2026 (véase S13).
 
 Abra `index.html` en un navegador para recorrer el dossier. No necesita Internet, un servidor ni bibliotecas externas para leerlo. Los wireframes y los diagramas se pueden imprimir desde el navegador.
 
@@ -15,7 +15,7 @@ Abra `index.html` en un navegador para recorrer el dossier. No necesita Internet
 | S13 | [Protocolo de evaluación](07-evaluacion.md) y [sesiones con tres personas](evaluacion/sesiones-usuarios.md) | Tres sesiones hechas (U01 a U03) y tres cambios aplicados; falta repetir las tareas para comprobarlos. |
 | S14 | [Preparación de memoria y entrega](09-entrega-revisiones.md) | Lista de comprobación; memoria, revisión y entrega pendientes. |
 
-La [matriz de requisitos](06-requisitos.md) relaciona contrato y enunciado con 29 requisitos, evidencias y pendientes. La [política de interacción y datos](08-interaccion-datos.md) concreta fusión, conflicto, degradación y conservación. Se entrega una galería de nueve diagramas y una copia previa preservada en `versiones/v1-previa-revision/`.
+La [matriz de requisitos](06-requisitos.md) relaciona contrato y enunciado con 28 requisitos, evidencias y pendientes. La [política de interacción y datos](08-interaccion-datos.md) concreta fusión, conflicto, degradación y conservación. Se entrega una galería de nueve diagramas y una copia previa preservada en `versiones/v1-previa-revision/`.
 
 Las secuencias largas tienen dos láminas con numeración continua para lectura e impresión. La verificación documental está en `evidencias/verificacion-documental-v2.json`; comprueba enlaces, anclas, idioma, texto alternativo, SVG y recuentos. Es una comprobación de integridad del dossier, no una auditoría de accesibilidad ni una evaluación de usuarios.
 
@@ -30,7 +30,7 @@ python hitos/sii/esqueleto/app.py
 npm ci
 npm run build
 python demo_sii.py
-# Abra http://127.0.0.1:8001 y active Modo demostración.
+# Abra http://127.0.0.1:8001 y active Modo demostración (ya viene activo con `python iniciar.py --demo`).
 
 # Comprobación automática de la integración S12 (requiere requirements-dev.txt):
 python demo_sii.py --check
@@ -58,18 +58,18 @@ W07 muestra dos vistas sucesivas, no un nuevo panel único que no exista en la a
 
 Actualización de interacción del 22/10/2026: se incorpora guía contextual, preferencias explícitas de texto/contraste y comandos de revisión conectados al vídeo y al ritmo. Se actualiza CU02 y la conservación del objetivo/percepción; los wireframes mantienen su carácter de reconstrucción actual, sin aprobación docente acreditada.
 
-Tras esta actualización de interfaz pasan **37 pruebas React**, ESLint y la compilación. La descripción de 30 pruebas más abajo corresponde a la verificación inicial de este paquete, anterior a la ampliación guiada.
+Tras aquella actualización de interfaz (octubre; las cifras actuales están en el README principal) pasaban **37 pruebas React**, ESLint y la compilación. La descripción de 30 pruebas más abajo corresponde a la verificación inicial de este paquete, anterior a la ampliación guiada.
 
-- Se entrega v1 de este paquete, con fecha actual. No hay una v0 histórica recuperada ni aprobación docente documentada.
-- Una revisión futura debe conservar esta versión y añadir los cambios con su motivo y evidencia. No se atribuyen cambios de diseño a usuarios que todavía no han participado.
+- Se entrega la v2 de este paquete; la v1 se conserva en `versiones/v1-previa-revision/`.
+- Una revisión futura debe conservar esta versión y añadir los cambios con su motivo y evidencia. Solo se atribuyen a usuarios los tres cambios de `evaluacion/sesiones-usuarios.md`.
 - La demostración usa una textura animada, referencias simuladas y registros sintéticos; muestra integración, no precisión deportiva.
 - La comprobación automática no pulsa controles de navegador ni prueba micrófono, cámara, altavoces o comprensión humana. Esas verificaciones se describen por separado en S12.
 
 ## Verificación de este paquete
 
-El 22/10/2026 se ejecutó `python demo_sii.py --check`: 27 comprobaciones aprobadas sobre un historial nuevo, incluidas propuestas no válidas por defecto, cálculo, decisión, resultado siguiente y separación del modo real. La suite completa final pasó con **163 pruebas Python**; Ruff y compilación Python correctos. El esqueleto se comprobó además en navegador, con conexión y respuesta visibles. La ampliación React conserva las 30 pruebas aprobadas en la revisión anterior; este paquete no cambia componentes React.
+El 22/10/2026 se ejecutó `python demo_sii.py --check`: 27 comprobaciones aprobadas sobre un historial nuevo, incluidas propuestas no válidas por defecto, cálculo, decisión, resultado siguiente y separación del modo real. La suite completa de aquella fecha pasó con **163 pruebas Python**; Ruff y compilación Python correctos. El esqueleto se comprobó además en navegador, con conexión y respuesta visibles. La ampliación React conserva las 30 pruebas aprobadas en la revisión anterior; este paquete no cambia componentes React.
 
-Evidencias guardadas: [respuesta del esqueleto](evidencias/s09-conexion.png) e [informe de integración sintética](evidencias/s12-verificacion.json). La observación de usuarios y la revisión del profesor siguen pendientes.
+Evidencias guardadas: [respuesta del esqueleto](evidencias/s09-conexion.png) e [informe de integración sintética](evidencias/s12-verificacion.json). La observación de usuarios está en `evaluacion/sesiones-usuarios.md`.
 
 ## Edición de materiales
 

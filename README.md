@@ -14,8 +14,8 @@ Hay dos formas de conseguirla. Si solo quieres usarla, elige la primera.
 
 | | Qué descargas | Qué necesitas |
 | --- | --- | --- |
-| **Descargar la aplicación** | El ZIP `atleta-barra-….zip` de la página [Releases](../../releases) del repositorio. Trae la interfaz ya compilada y los modelos | Solo [Python 3.11 o superior](https://www.python.org/downloads/) |
-| **Trabajar con el código** | El repositorio: `git clone https://github.com/jgs/Squat-Judge.git` y `cd Squat-Judge`, o el botón verde **Code → Download ZIP** | Python 3.11 o superior y [Node.js LTS](https://nodejs.org/), porque la interfaz se compila en tu equipo |
+| **Descargar la aplicación** | El ZIP `atleta-barra-….zip` de la página [Releases](https://github.com/jgs/Squat-Judge/releases) del repositorio. Trae la interfaz ya compilada y los modelos | Solo [Python 3.11 o superior](https://www.python.org/downloads/) |
+| **Trabajar con el código** | El repositorio: `git clone https://github.com/jgs/Squat-Judge.git` y `cd Squat-Judge`, o el botón verde **Code → Download ZIP** | Python 3.11 o superior y [Node.js 22.12 o superior](https://nodejs.org/), porque la interfaz se compila en tu equipo |
 
 Después, en los dos casos:
 
@@ -37,7 +37,7 @@ Todo se queda en tu ordenador: no hay cuentas y los vídeos no se suben a ningú
 
 ## Inicio rápido
 
-Solo hacen falta **Python 3.11 o superior**, **Node.js 22.12 o superior** (con npm) y un navegador actual. Comprobado en Windows con Python 3.11 y Node.js 24, y en Linux con Python 3.13 y Node.js 22. La primera instalación descarga dependencias de PyPI y npm; después todo funciona en el propio equipo, sin cuentas ni servicios externos.
+Solo hacen falta **Python 3.11 o superior**, **Node.js 22.12 o superior** (con npm) y un navegador actual. Con el ZIP de Releases, Node.js solo hace falta para `--pruebas`. Comprobado en Windows con Python 3.11 y Node.js 24, y en Linux con Python 3.13 y Node.js 22. La primera instalación descarga dependencias de PyPI y npm; después todo funciona en el propio equipo, sin cuentas ni servicios externos.
 
 Abra una terminal en la carpeta del proyecto (la que contiene este archivo) y ejecute **un solo comando**:
 
@@ -124,7 +124,7 @@ Nada de esto es necesario para arrancar, usar el registro, el modelo carga-veloc
 python iniciar.py --profundidad
 ```
 
-Crea el entorno `.venv-training` con TensorFlow, coloca MediaPipe aparte en `data/runtime/mediapipe` (sus dependencias son incompatibles con las de TensorFlow; el aviso de pip sobre `protobuf` es esperado) e instala el detector de la webcam en el entorno principal. Ocupa entre 3 y 10 GB según el sistema (en Linux, PyTorch trae además sus bibliotecas de GPU) y tarda varios minutos. No hay que definir ninguna variable: la aplicación encuentra sola esas carpetas. Comprobado en Linux con Python 3.12 en una copia limpia: después de este comando, «Evaluar sentadilla» procesa un vídeo de principio a fin y la webcam muestra las articulaciones.
+Crea el entorno `.venv-training` con TensorFlow, coloca MediaPipe aparte en `data/runtime/mediapipe` (sus dependencias son incompatibles con las de TensorFlow; el aviso de pip sobre `protobuf` es esperado) e instala el detector de la webcam en el entorno principal. Ocupa entre 3 y 10 GB según el sistema (en Linux, PyTorch trae además sus bibliotecas de GPU) y tarda varios minutos. No hay que definir ninguna variable: la aplicación encuentra sola esas carpetas. Comprobado en Linux con Python 3.12 en una copia limpia: después de este comando, «Evaluar sentadilla» procesa un vídeo de principio a fin y la pantalla de webcam dibuja las articulaciones sobre imágenes de prueba (falta probarla con una cámara física).
 
 La lectura de profundidad es experimental y **no es fiable en sentadillas reales con barra**; los resultados y sus límites están en [Modelos](docs/MODELO.md). La instalación manual con entornos separados (`.venv-pose` y la variable `SQUAT_POSE_PYTHON`) sigue funcionando y se describe en esa misma guía.
 
@@ -147,13 +147,13 @@ Los datos se guardan en la carpeta `data/` del proyecto (`real.json` y `demo.jso
 
 ## Escenario de demostración
 
-`python demo_sii.py` abre un espacio aislado con datos sintéticos y un vídeo generado, sin tocar el historial real. El recorrido, descrito paso a paso en [el guion de la demostración](hitos/sii/05-demostracion.md), es: activar el modo demostración, preparar una serie conversando con el asistente por texto o voz, cargar el vídeo, seguir la barra con el asistente de seguimiento y revisar sus propuestas, delimitar la repetición, contrastar el ritmo medido con la percepción propia, medir la velocidad con una referencia confirmada, guardar la serie, registrar la decisión sobre la siguiente y comprobar en el historial cómo se enlaza con su resultado. Incluye fallos provocados a propósito (un fotograma que no existe, una zona sin textura) para enseñar cómo avisa el sistema.
+`python iniciar.py --demo` (o `python demo_sii.py` con el entorno activado) abre un espacio aislado con datos sintéticos y un vídeo generado, sin tocar el historial real. El recorrido, descrito paso a paso en [el guion de la demostración](hitos/sii/05-demostracion.md), es: activar el modo demostración, preparar una serie conversando con el asistente por texto o voz, cargar el vídeo, seguir la barra con el asistente de seguimiento y revisar sus propuestas, delimitar la repetición, contrastar el ritmo medido con la percepción propia, medir la velocidad con una referencia confirmada, guardar la serie, registrar la decisión sobre la siguiente y comprobar en el historial cómo se enlaza con su resultado. Incluye fallos provocados a propósito (un fotograma que no existe, una zona sin textura) para enseñar cómo avisa el sistema.
 
 ## Arranque y alcance
 
 Los pasos de instalación están en [Inicio rápido](#inicio-rápido). El servidor debe mantenerse en localhost; la aplicación no está preparada para exposición pública o varios usuarios.
 
-En **Evaluar sentadilla → Webcam en directo** se pueden visualizar articulaciones con **YOLOv8n Pose**, fases y un contador geométrico de repeticiones. La valoración del fondo mantiene Holistic por compatibilidad con el clasificador. Al completar cada repetición aparece una estimación experimental de profundidad basada en cinco imágenes del fondo observado; puede abstenerse si faltan datos. Consulte [los pasos y límites de la webcam](docs/USO.md#webcam-seguimiento-de-sentadillas-en-directo).
+En **Evaluar sentadilla → Webcam en directo** se pueden visualizar articulaciones con **YOLOv8n Pose**, fases y un contador geométrico de repeticiones. La valoración del punto más bajo usa MediaPipe Holistic, que es con lo que se entrenó el clasificador. Al completar cada repetición aparece una estimación experimental de profundidad basada en cinco imágenes del fondo observado; puede abstenerse si faltan datos. Consulte [los pasos y límites de la webcam](docs/USO.md#webcam-seguimiento-de-sentadillas-en-directo).
 
 ## Mapa del código
 
@@ -167,7 +167,7 @@ En **Evaluar sentadilla → Webcam en directo** se pueden visualizar articulacio
 | `frontend/` | Interfaz React: `App.jsx` reúne las pantallas; el resto son piezas de cada una, con sus pruebas al lado (`*.test.jsx`) |
 | `tests/` | Pruebas de Python |
 | `demo_sii.py`, `hitos/sii/` | Demostración guiada y materiales de la asignatura (casos de uso, diagramas, guion de evaluación) |
-| `depth_*.py`, `*_side.py`, `extract_depth_pose.py`, `person_select.py`, `rehab26_dataset.py`, `judge_commands.py` | Piezas que usan esas lecturas al analizar un vídeo (red, normalización de la postura, calidad del seguimiento, voz) |
+| `depth_*.py`, `*_side.py`, `extract_depth_pose.py`, `person_select.py`, `rehab26_dataset.py`, `judge_commands.py` | Piezas auxiliares de las lecturas de profundidad y postura al analizar un vídeo (red, normalización de la postura, calidad del seguimiento, voz) |
 | `entrenamiento/` | Guiones para entrenar, auditar y comparar los modelos de profundidad; no hacen falta para usar la aplicación ([qué es cada uno](entrenamiento/README.md)) |
 | `output/` | Informes y guiones archivados de cada experimento, tal como se ejecutaron ([índice](output/README.md)) |
 | `legacy/` | Prototipo anterior en Streamlit con su modelo, sus cuadernos y sus dependencias, conservado como referencia ([detalle](legacy/README.md)) |
@@ -184,15 +184,15 @@ En **Evaluar sentadilla → Webcam en directo** se pueden visualizar articulacio
 | [Diagramas y mockups](docs/diseno/README.md) | Versión inicial y final del diseño, con capturas de la aplicación y la justificación de los cambios |
 | [Índice de la entrega](docs/INDICE_ENTREGA.md) | Qué pide la asignatura, dónde está cada cosa y qué falta |
 
-Los [wireframes, diagramas y entregables](hitos/sii/index.html) se mantienen en `hitos/sii/`, con su [índice técnico](hitos/sii/README.md). El banco de vídeos está en [revisión local](output/busqueda-videos-20261023/banco-videos.html).
+Los [wireframes, diagramas y entregables](hitos/sii/index.html) se mantienen en `hitos/sii/`, con su [índice técnico](hitos/sii/README.md). La lista de vídeos públicos revisados para los experimentos está en [esta página](output/busqueda-videos-20261023/banco-videos.html).
 
 ## Estado del clasificador
 
-V4 sigue como modelo principal experimental. En la interfaz se puede seleccionar **«Punto más bajo · experimental»**, un clasificador estático independiente que decide con la postura del fondo observado; el resto del clip localiza ese instante y comprueba la calidad. La comparación opcional de recorrido utiliza la mixta anterior; v6 está disponible mediante CLI. Las cifras de desarrollo no son precisión IPF ni garantizan el resultado de un vídeo nuevo.
+El clasificador de profundidad que usa la aplicación es experimental (versión 4). En la interfaz se puede elegir además **«Punto más bajo · experimental»**, que decide solo con la postura en el punto más bajo; el resto del clip sirve para localizar ese instante y comprobar la calidad. Hay otras dos variantes de investigación, la «mixta» y la v6, explicadas en [Modelos](docs/MODELO.md); sus pesos no van en la entrega. Las cifras de desarrollo no equivalen a la precisión de un juez ni garantizan el resultado de un vídeo nuevo.
 
 Press banca y peso muerto tienen lecturas experimentales frente a la referencia IPF: pausa en el pecho, bajadas de la barra y bloqueo mantenido en la trayectoria revisada, y cadera que se eleva o bloqueo de rodilla y cadera en la postura. Con el entorno de voz opcional también busca en el audio las órdenes del juez y las compara con el inicio del movimiento. Son reglas geométricas sin validar, descritas en [Modelos](docs/MODELO.md).
 
-Las secuencias, vídeos, pesos y datos del atleta están en `data/`, excluidos de Git. Los resultados originales, manifiestos y scripts reproducibles se conservan en `output/`. Las fotografías de DepthCaptcha se mantienen como referencia estática, con los casos dudosos separados.
+Los vídeos y los datos del atleta están en `data/`, fuera de Git; solo se versionan los tres clasificadores de `data/models/`. Los resultados originales, manifiestos y scripts de los experimentos se conservan en `output/`.
 
 ## Comprobaciones
 
@@ -218,4 +218,4 @@ Resultado esperado: todas las pruebas de `pytest` y de `npm test` aprobadas, `Al
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **350 pruebas Python y 128 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.
+Últimas baterías verificadas: **350 pruebas Python y 128 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. Para el clasificador de profundidad se usa como referencia de desarrollo la revisión manual de 11 repeticiones hecha por un revisor externo; no es una validación. Los resultados y límites están en [Modelos](docs/MODELO.md).

@@ -2,7 +2,7 @@
 import concurrent.futures,hashlib,json,subprocess
 from pathlib import Path
 import cv2
-ROOT=Path(__file__).resolve().parents[2];OUT=Path(__file__).resolve().parent;DATA=ROOT/'data/datasets/video-previews-20261023';DATA.mkdir(parents=True,exist_ok=True);FFMPEG='C:/Users/Anxo/AppData/Local/Programs/Python/Python312/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe'
+ROOT=Path(__file__).resolve().parents[2];OUT=Path(__file__).resolve().parent;DATA=ROOT/'data/datasets/video-previews-20261023';DATA.mkdir(parents=True,exist_ok=True);FFMPEG='C:/Users/usuario/AppData/Local/Programs/Python/Python312/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe'
 rows=[r for r in json.loads((OUT/'catalogo-videos.json').read_text(encoding='utf-8')) if Path(r['file']).suffix.lower() in ('.mov','.avi') or r.get('synthetic')]
 def preview(row):
  dest=DATA/(row['sha256'][:20]+'.mp4')

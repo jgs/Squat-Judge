@@ -14,4 +14,4 @@ de conservación (22/10/2026), no una fecha anterior a la programación.
 
 Los registros de evaluación recogen el piloto técnico del 3/12/2026 y las tres
 sesiones con participantes del 4/12/2026.
-Consultar 06-requisitos.html y 09-entrega-revisiones.html.
+Consultar 07-evaluacion.html y evaluacion/sesiones-usuarios.md.

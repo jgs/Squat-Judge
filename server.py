@@ -241,7 +241,7 @@ def bundle(data, session_id=None):
              if model and any(r['session_id'] == s['id'] and r['id'] in model['training_ids'] for r in data['sets'])]
     groups = sorted({(c['device'], c['protocol']) for c in data.get('comparisons', [])})
     try:
-        recalibrate = bool(dates and date.today() >= min(dates)+timedelta(weeks=4))
+        recalibrate = bool(data['mode'] == 'real' and dates and date.today() >= min(dates)+timedelta(weeks=4))
     except OverflowError:
         # Una fecha de sesión al final del calendario no debe impedir abrir el historial.
         recalibrate = False
@@ -350,6 +350,7 @@ def create_app():
 
     @app.exception_handler(KeyError)
     @app.exception_handler(TypeError)
+    @app.exception_handler(AttributeError)
     async def incomplete_data(request, error):
         """Historial con campos ausentes o de tipo inesperado."""
         return JSONResponse({'detail': 'Datos incompletos o incompatibles. Conserve el historial antes de repararlo.'}, status_code=422)

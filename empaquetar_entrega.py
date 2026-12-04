@@ -22,6 +22,8 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+# Carpeta única dentro del ZIP, para que al descomprimir no se esparzan los archivos.
+FOLDER = 'atleta-barra'
 EXCLUDED = {
     'Material de otra asignatura': ['NLP_portfolio_fandi-o_anxo/*'],
     'Conjunto de datos descargado (se cita en docs/DATOS.md)': ['archive (3)/*', 'archive/*'],
@@ -70,6 +72,7 @@ def verify(archive):
     with tempfile.TemporaryDirectory(prefix='gemelo-entrega-') as folder:
         with zipfile.ZipFile(archive) as bundle:
             bundle.extractall(folder)
+        folder = Path(folder) / FOLDER
         environment = {k: v for k, v in os.environ.items() if k != 'GEMELO_DATA_DIR'}
         absent = [name for name in models() if not (Path(folder) / name).is_file()]
         print(f'  modelos de profundidad: {"correcto" if not absent else "FALTAN " + ", ".join(absent)}')
@@ -107,7 +110,7 @@ def main():
     archive = destination / f'atleta-barra-{datetime.now():%Y%m%d-%H%M}.zip'
     with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as bundle:
         for name in kept:
-            bundle.write(ROOT / name, name)
+            bundle.write(ROOT / name, f'{FOLDER}/{name}')
     print(f'{archive}\n{len(kept)} archivos · {archive.stat().st_size/1024/1024:.1f} MB')
     for reason, names in dropped.items():
         if names:

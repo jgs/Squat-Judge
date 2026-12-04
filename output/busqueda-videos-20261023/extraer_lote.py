@@ -3,7 +3,7 @@ import hashlib,json,subprocess,sys
 from concurrent.futures import ThreadPoolExecutor,as_completed
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2];OUT=Path(__file__).resolve().parent
-PYTHON='C:/Users/Anxo/AppData/Local/Programs/Python/Python312/python.exe'
+PYTHON='C:/Users/usuario/AppData/Local/Programs/Python/Python312/python.exe'
 POSE=ROOT/'data/datasets/expanded-poses-20261023';POSE.mkdir(parents=True,exist_ok=True)
 def extract(row):
  key=hashlib.sha256(json.dumps([row['file'],row['start'],row['end']]).encode()).hexdigest()[:20]

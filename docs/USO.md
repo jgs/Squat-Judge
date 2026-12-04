@@ -164,7 +164,7 @@ No hay envío de vídeos o registros a terceros por parte del gemelo. Los archiv
 
 ## Validación y limitaciones
 
-**Medición:** en Historial y validación está disponible **Comparar medición de vídeo con referencia independiente**. Seleccione una serie registrada con evidencia completa de vídeo revisada e introduzca las velocidades independientes por repetición. Identifique dispositivo, fecha y protocolo (calibración, fase concéntrica y sincronización); confirme independencia y emparejamiento de las mismas repeticiones, en el mismo orden. No copie la predicción del gemelo como referencia. Las series de dispositivo sin anotaciones de vídeo no permiten esta comparación.
+**Medición:** en Historial y validación está disponible **Comparar vídeo con referencia independiente**. Seleccione una serie registrada con evidencia completa de vídeo revisada e introduzca las velocidades independientes por repetición. Identifique dispositivo, fecha y protocolo (calibración, fase concéntrica y sincronización); confirme independencia y emparejamiento de las mismas repeticiones, en el mismo orden. No copie la predicción del gemelo como referencia. Las series de dispositivo sin anotaciones de vídeo no permiten esta comparación.
 
 Se guardan las referencias junto al historial y se calculan error por repetición, MAE, sesgo firmado (vídeo − referencia), RMSE y número de repeticiones dentro del objetivo inicial ±0,05 m/s. El resumen se separa por dispositivo y protocolo. Cada serie solo admite una referencia activa para evitar duplicar observaciones. La importación valida los emparejamientos y conserva historiales antiguos que todavía no tienen este campo. La comparación no modifica las velocidades del vídeo ni las predicciones del gemelo.
 
@@ -200,19 +200,18 @@ Para una comprobación rápida, active Modo demostración, compare escenarios, r
 
 | Archivo | Función |
 |---|---|
+| `iniciar.py` | Instala lo necesario y arranca la aplicación con un solo comando |
 | `app.py` | Arranque local de FastAPI en el puerto 8000 |
 | `server.py` | API, escrituras con revisión, recursos de vídeo y entrega de React |
 | `frontend/` | Interfaz React, formularios, visor y gráficos locales |
 | `package.json` / `package-lock.json` | Dependencias reproducibles, pruebas, lint y build |
 | `twin.py` | Cálculos, reglas, modelo, persistencia y trazabilidad |
 | `video_analysis.py` | Decodificación local y marcas temporales |
-| `legacy/workflow.py` | Borradores, transición del análisis al registro y valores de la decisión humana |
-| `legacy/app_streamlit.py` | Copia operativa del gemelo anterior en Streamlit |
-| `legacy/video_picker.py` | Selector de barra/referencia con clic y teclado, sin dependencias añadidas |
+| `bar_tracking.py` | Seguimiento propuesto de la barra a partir de un punto marcado |
+| `demo_sii.py` | Demostración guiada con datos sintéticos y su recorrido automático |
 | `calibration.py` | Asistente, referencias independientes y errores de medición |
-| `legacy/legacy_tools.py` | Postura y ranking complementarios |
 | `tests/` | Pruebas de dominio, vídeo e interfaz |
-| `legacy/` | Copia histórica de la aplicación y documentación originales |
+| `legacy/` | Prototipo anterior en Streamlit, conservado como referencia |
 
 ## Preparación del vídeo e interfaz revisada
 
@@ -220,7 +219,7 @@ En Análisis de series hay una guía de grabación con el móvil. La interfaz us
 
 Las nuevas anotaciones realizadas desde React guardan en `evidence.reference` la procedencia de la longitud (medida o ficha del modelo exacto), su descripción y la declaración de tiempo original. Cambiar esos datos invalida la revisión anterior. La API y la importación rechazan procedencias supuestas, descripciones vacías o tiempo no confirmado cuando este campo está presente. Los historiales y clientes anteriores sin este campo siguen siendo compatibles; la ausencia no demuestra que se verificara la escala y debe revisarse antes de usar esas mediciones en una validación científica. Estas confirmaciones son declaraciones humanas, no detección automática de cámara lenta ni verificación automática de fichas.
 
-Verificación de esta mejora el 02/10/2026: **76 pruebas Python y 12 pruebas React aprobadas**, Ruff, ESLint, compilación Python y build de React correctos. Las nuevas pruebas cubren procedencia y tiempo sin confirmar, invalidación de revisión, persistencia en exportación/importación y bloqueo de supuestos desde la interfaz.
+Verificación de esta mejora el 02/10/2026 (cifras de aquella fecha; las actuales están en el README): **76 pruebas Python y 12 pruebas React aprobadas**, Ruff, ESLint, compilación Python y build de React correctos. Las nuevas pruebas cubren procedencia y tiempo sin confirmar, invalidación de revisión, persistencia en exportación/importación y bloqueo de supuestos desde la interfaz.
 
 ## Evaluar una sentadilla con cámara o vídeo
 

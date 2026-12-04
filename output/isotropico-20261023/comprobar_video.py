@@ -79,7 +79,7 @@ def main():
                                           end=(provenance['frames']-1)/provenance['fps'],
                                           roi=None, target_confirmed=True, side_view=True, bottom_visible=True,
                                           compare_candidate=False,
-                                          pose_python='C:/Users/Anxo/AppData/Local/Programs/Python/Python312/python.exe')
+                                          pose_python='C:/Users/usuario/AppData/Local/Programs/Python/Python312/python.exe')
                 record['results'][name] = evaluate(args)
                 print(row['name'], padded, name, record['results'][name].get('score_valid', record['results'][name].get('reason')), flush=True)
             results.append(record)

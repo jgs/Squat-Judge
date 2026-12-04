@@ -29,7 +29,7 @@ La reflexión personal es opcional según el enunciado y debe escribirla cada in
 
 ## Antes de cerrar el paquete técnico
 
-- [ ] Instrucciones reproducidas desde una instalación limpia en otro equipo.
+- [x] Instrucciones reproducidas desde una instalación limpia (4/12/2026, Linux).
 - [ ] Dependencias, modelos opcionales y hardware que solo funciona en un equipo declarados.
 - [ ] Demo ensayada de principio a fin sin editar código ni reparar datos durante el recorrido.
 - [ ] Caso de fallo y recuperación mostrado sin ocultarlo en una grabación editada.
@@ -57,7 +57,7 @@ La reflexión personal es opcional según el enunciado y debe escribirla cada in
 | Versión | Cambio | Motivo y evidencia | Qué no acredita |
 |---|---|---|---|
 | Copia previa | Se conserva el dossier y sus cuatro diagramas antes de esta ampliación | Archivos en `versiones/v1-previa-revision/` | Diseño anterior a programar ni revisión docente |
-| V2 | Nueve casos, preferencias/guía, estados, arquitectura, fusión, datos y secuencia de comandos | Cambios de interfaz ya implementados y revisión del código actual | Hallazgos de usuarios inexistentes |
+| V2 | Nueve casos, preferencias/guía, estados, arquitectura, fusión, datos y secuencia de comandos | Cambios de interfaz ya implementados y revisión del código actual | Hallazgos de usuarios (son posteriores: 4/12/2026, en `evaluacion/sesiones-usuarios.md`) |
 | V2 | Matriz de requisitos y plantillas de evaluación/entrega | Lectura de contrato y enunciado facilitados | Cumplimiento automático de normas o futura calificación |
 
 No se modifica ni reemplaza silenciosamente la copia previa. Las futuras revisiones deben añadir fecha, autor real, motivo, evidencia y resultado de comprobación.

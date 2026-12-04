@@ -2,7 +2,7 @@
 import concurrent.futures,csv,hashlib,json,subprocess
 from pathlib import Path
 import cv2
-ROOT=Path(__file__).resolve().parents[2];OUT=Path(__file__).resolve().parent;DATA=ROOT/'data/datasets/mmfit-20261023';FFMPEG='C:/Users/Anxo/AppData/Local/Programs/Python/Python312/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe'
+ROOT=Path(__file__).resolve().parents[2];OUT=Path(__file__).resolve().parent;DATA=ROOT/'data/datasets/mmfit-20261023';FFMPEG='C:/Users/usuario/AppData/Local/Programs/Python/Python312/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe'
 record=json.loads((DATA/'record.json').read_text());jobs=[]
 for source in record['files']:
  name=source['key'].split('_')[0];labels=DATA/f'annotations/mm-fit/{name}/{name}_labels.csv'

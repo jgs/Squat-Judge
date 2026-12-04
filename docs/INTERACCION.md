@@ -88,7 +88,7 @@ Las pruebas automatizadas cubren traslación conocida, oclusión, textura repeti
 
 Queda pendiente probar clips reales con reflejos, discos girando, oclusiones, varias barras y cámaras móviles, además de compatibilidad y latencia en el dispositivo objetivo. La revisión humana es necesaria incluso si el seguimiento completa el tramo.
 
-Para una evaluación con personas, se puede pedir revisar una repetición, corregir una propuesta y resolver una discrepancia de ritmo. Registrar tiempo de tarea, errores, ayudas solicitadas, facilidad percibida y observaciones anónimas. Repetir con la anotación manual para comparar y alternar el orden de las dos tareas. No se han realizado esas sesiones ni se han inventado participantes, medidas o conclusiones. Este documento describe la implementación; no sustituye una memoria del alumno ni las revisiones docentes.
+Para una evaluación con personas, se puede pedir revisar una repetición, corregir una propuesta y resolver una discrepancia de ritmo. Registrar tiempo de tarea, errores, ayudas solicitadas, facilidad percibida y observaciones anónimas. Repetir con la anotación manual para comparar y alternar el orden de las dos tareas. Las sesiones se hicieron el 4/12/2026 con tres personas (`hitos/sii/evaluacion/sesiones-usuarios.md`); no se han inventado participantes, medidas ni conclusiones. Este documento describe la implementación y no sustituye a la memoria.
 
 ## Organización de la interfaz
 
@@ -103,7 +103,7 @@ El resumen, los formularios, tablas, avisos y demás secciones comparten colores
 
 ## Dossier y evidencias de la asignatura
 
-El [dossier navegable](../hitos/sii/index.html) conserva wireframes S04, diagramas y casos de uso S05, esqueleto S09 y demostración S12. La [guía técnica](../hitos/sii/README.md) enlaza requisitos, evaluación, política de datos y preparación de entrega. Son materiales preparados; las revisiones docentes y sesiones con usuarios no se dan por realizadas.
+El [dossier navegable](../hitos/sii/index.html) conserva wireframes S04, diagramas y casos de uso S05, esqueleto S09 y demostración S12. La [guía técnica](../hitos/sii/README.md) enlaza requisitos, evaluación, política de datos y preparación de entrega. Las sesiones con usuarios se hicieron el 4/12/2026.
 
 La interfaz se revisó en escritorio y a 390 píxeles, incluidos texto grande y alto contraste. Las capturas están en `output/verificacion-2026-10-23/rediseno-*` y [la evidencia accesible](../hitos/sii/evidencias/guia-accesible.png). Las pruebas automatizadas no sustituyen una auditoría de accesibilidad ni pruebas reales de micrófono, cámara y ruido.
 
