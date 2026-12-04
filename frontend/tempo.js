@@ -25,7 +25,8 @@ export function tempoFeedback(rows, target, perception) {
   const mean = valid.reduce((sum, row) => sum+row.ascent, 0)/valid.length;
   const category = mean > target*1.2 ? 'lenta' : mean < target*.8 ? 'rápida' : 'dentro del objetivo';
   const conflict = perception !== 'sin indicar' && perception !== category;
+  const verb = text => text === 'dentro del objetivo' ? 'está' : 'es';
   return {mean, category, conflict, message: conflict
-    ? `La subida medida es ${category}, pero tu percepción es ${perception}. Revisa los límites de fase y el tiempo original; ambas fuentes se conservan sin sustituirse.`
-    : `La subida medida es ${category}.${perception === 'sin indicar' ? ' Puedes añadir tu percepción para contrastarla.' : ' Coincide con tu percepción.'}`};
+    ? `La subida medida ${verb(category)} ${category}, pero tu percepción ${verb(perception)} ${perception}. Revisa los límites de fase y el tiempo original; ambas fuentes se conservan sin sustituirse.`
+    : `La subida medida ${verb(category)} ${category}.${perception === 'sin indicar' ? ' Puedes añadir tu percepción para contrastarla.' : ' Coincide con tu percepción.'}`};
 }

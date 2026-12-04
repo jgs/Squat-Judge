@@ -165,6 +165,7 @@ def read_data(mode):
     """Lee el historial del modo; la primera vez que se abre la demostración genera sus datos sintéticos."""
     store = store_for(mode)
     data = store.read()
+    shallow(data)
     if mode == 'demo' and not data['sessions']:
         data = demo()
         store.write(data)
@@ -218,7 +219,20 @@ def damaged(mode):
 def sendable(data):
     """Falla si el historial no puede calcular su revisión ni enviarse al navegador (texto mal codificado, anidamiento excesivo)."""
     json.dumps(data, sort_keys=True, ensure_ascii=False, allow_nan=False).encode()
+    shallow(data)
     jsonable_encoder(data)
+
+
+def shallow(data):
+    """Falla si el historial tiene un anidamiento absurdo, antes de que agote la pila al calcular o responder."""
+    # Un historial real no pasa de unos diez niveles; el tope deja mucho margen.
+    pending = [(data, 0)]
+    while pending:
+        value, depth = pending.pop()
+        if depth > 100:
+            raise RecursionError('Historial con demasiados niveles anidados.')
+        if isinstance(value, (dict, list)):
+            pending.extend((child, depth+1) for child in (value.values() if isinstance(value, dict) else value))
 
 
 def checked(data, mode, message):

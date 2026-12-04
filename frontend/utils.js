@@ -15,7 +15,7 @@ export function parseNumber(value, label, {min = 0, max = Infinity, integer = fa
   const raw = String(value).trim();
   if (!/^[+-]?\d+(?:[.,]\d+)?$/.test(raw)) throw new Error(`${label}: introduzca un número válido (se admite coma decimal).`);
   const parsed = Number(raw.replace(',', '.'));
-  if (!Number.isFinite(parsed) || parsed < min || parsed > max || (integer && !Number.isInteger(parsed))) throw new Error(`${label}: valor fuera de rango.`);
+  if (!Number.isFinite(parsed) || parsed < min || parsed > max || (integer && !Number.isInteger(parsed))) throw new Error(`${label}: valor fuera de rango${Number.isFinite(max) && !integer ? ` (entre ${decimal(min)} y ${decimal(max)})` : ''}.`);
   return parsed;
 }
 // Un punto y coma sobrante al final («0,60;0,56;») no es un dato: se ignora en lugar de rechazar toda la lista.

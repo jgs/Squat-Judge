@@ -404,7 +404,7 @@ def test_damaged_also_covers_history_that_cannot_be_sent(client, tmp_path):
     assert client.get('/api/real/recover').json() == {'damaged': True}
 
 
-@pytest.mark.parametrize('extra', ['"zz": "\\ud800"', '"zz": ' + '[' * 2000 + ']' * 2000])
+@pytest.mark.parametrize('extra', ['"zz": "\\ud800"', '"zz": ' + '[' * 2000 + ']' * 2000, '"zz": ' + '[' * 980 + ']' * 980, '"zz": ' + '[' * 150 + ']' * 150])
 def test_damaged_covers_unpaired_surrogates_and_deep_nesting(client, tmp_path, extra):
     good = state(client)['data']
     (tmp_path / 'real.json').write_text('{"schema": 1, "mode": "real", "athlete": {"name": "", "weight": 75, ' + extra + '}, "sessions": [], "sets": [], '
