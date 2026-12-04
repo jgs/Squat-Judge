@@ -5,7 +5,8 @@ from fastapi import FastAPI
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, ConfigDict, Field
 
-app = FastAPI(title='SII · Esqueleto mínimo', docs_url=None, redoc_url=None)
+app = FastAPI(title='SII · Esqueleto mínimo', docs_url=None, redoc_url=None,
+              telemetry={'tracing': False, 'metrics': False, 'logs': False})  # aplicación local: sin telemetría
 
 
 class Interaction(BaseModel):

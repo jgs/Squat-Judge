@@ -34,6 +34,7 @@ Mode = Literal['real', 'demo']
 LOCK = threading.RLock()
 MAX_VIDEO = 100 * 1024 * 1024
 VIDEO_TTL = 30 * 60
+NO_TELEMETRY = {'tracing': False, 'metrics': False, 'logs': False}
 DEPTH_LOCK = threading.Lock()
 
 
@@ -266,7 +267,9 @@ def create_app():
             bottom_detector.close()
             yolo_bottom_detector.close()
 
-    app = FastAPI(title='Gemelo digital de sentadilla', docs_url=None, redoc_url=None, lifespan=lifespan)
+    # La aplicación es local y no exporta telemetría. Se desactiva de forma explícita porque las versiones recientes de
+    # FastAPI la activan solas y, con algunas versiones de opentelemetry-api, cada petición terminaba en un error 500.
+    app = FastAPI(title='Gemelo digital de sentadilla', docs_url=None, redoc_url=None, lifespan=lifespan, telemetry=NO_TELEMETRY)
     app.state.videos = {}
 
     @app.middleware('http')
