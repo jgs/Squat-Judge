@@ -13,11 +13,11 @@ import argparse
 import hashlib
 import os
 import shutil
-import socket
 import subprocess
 import sys
 import threading
 import time
+import urllib.request
 import webbrowser
 from pathlib import Path
 
@@ -118,22 +118,29 @@ def mark(stamp, source):
     stamp.write_text(fingerprint(source), encoding='utf-8')
 
 
-def wait_for_server(port, timeout=60.0, pause=0.25):
-    """Espera a que el servidor acepte conexiones. Devuelve False si no llega a arrancar en el plazo."""
+def answers_as_this_app(port):
+    """La dirección responde y quien responde es esta aplicación, no otro programa que ocupe el puerto."""
+    try:
+        with urllib.request.urlopen(f'http://127.0.0.1:{port}/', timeout=2) as response:
+            return b'Atleta / Barra' in response.read(4096)
+    except (OSError, ValueError):
+        return False
+
+
+def wait_for_server(port, timeout=60.0, pause=0.25, alive=lambda: True):
+    """Espera a que la aplicación responda. Devuelve False si su proceso termina o no llega a arrancar en el plazo."""
     limit = time.monotonic() + timeout
-    while time.monotonic() < limit:
-        try:
-            with socket.create_connection(('127.0.0.1', port), timeout=1):
-                return True
-        except OSError:
-            time.sleep(pause)
+    while time.monotonic() < limit and alive():
+        if answers_as_this_app(port):
+            return alive()
+        time.sleep(pause)
     return False
 
 
-def open_browser_when_ready(port):
-    """Abre el navegador solo cuando la aplicación ya responde, tarde lo que tarde en arrancar."""
-    if wait_for_server(port):
-        webbrowser.open(f'http://127.0.0.1:{port}')
+def open_browser_when_ready(port, alive=lambda: True, path=''):
+    """Abre el navegador solo cuando esta aplicación ya responde, tarde lo que tarde en arrancar."""
+    if wait_for_server(port, alive=alive):
+        webbrowser.open(f'http://127.0.0.1:{port}/{path}')
 
 
 def install_python(python, requirements):
@@ -293,13 +300,20 @@ def main(argv=None):
         return 1
     port = args.port or (8001 if args.demo else 8000)
     command = [str(python), 'demo_sii.py' if args.demo else 'app.py', '--port', str(port)]
-    if not args.sin_navegador:
-        # El navegador se abre cuando el servidor ya responde, no tras una espera fija.
-        threading.Thread(target=open_browser_when_ready, args=(port,), daemon=True).start()
     print(f'\n→ Arrancando la aplicación en http://127.0.0.1:{port} · Ctrl+C para detenerla', flush=True)
+    process = subprocess.Popen(command, cwd=ROOT)
+    if not args.sin_navegador:
+        # El navegador se abre cuando responde esta aplicación y su proceso sigue vivo: si el puerto lo ocupa
+        # otro programa, el servidor se cierra con su aviso y no se abre nada.
+        threading.Thread(target=open_browser_when_ready, args=(port, lambda: process.poll() is None, '?modo=demo' if args.demo else ''),
+                         daemon=True).start()
     try:
-        return subprocess.run(command, cwd=ROOT).returncode
+        return process.wait()
     except KeyboardInterrupt:
+        try:
+            process.wait(timeout=10)
+        except subprocess.TimeoutExpired:
+            process.terminate()
         return 0
 
 

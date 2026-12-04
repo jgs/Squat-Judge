@@ -10,11 +10,20 @@ El registro, el modelo carga–velocidad y la medición de la barra admiten **se
 
 ## Arrancar en un minuto
 
-1. Instala [Python 3.11 o superior](https://www.python.org/downloads/) y [Node.js LTS](https://nodejs.org/).
-2. Descarga el proyecto (botón verde **Code → Download ZIP**) y descomprímelo.
+Hay dos formas de conseguirla. Si solo quieres usarla, elige la primera.
+
+| | Qué descargas | Qué necesitas |
+| --- | --- | --- |
+| **Descargar la aplicación** | El ZIP `atleta-barra-….zip` de la página [Releases](../../releases/latest). Trae la interfaz ya compilada y los modelos | Solo [Python 3.11 o superior](https://www.python.org/downloads/) |
+| **Trabajar con el código** | El repositorio: `git clone`, o el botón verde **Code → Download ZIP** | Python 3.11 o superior y [Node.js LTS](https://nodejs.org/), porque la interfaz se compila en tu equipo |
+
+Después, en los dos casos:
+
+1. Descomprime el ZIP (o entra en la carpeta clonada).
+2. Comprueba que tienes lo que pide tu opción en la tabla de arriba.
 3. En Windows, haz **doble clic en `Iniciar.bat`**. En cualquier sistema, abre una terminal en la carpeta y escribe `python iniciar.py`.
 
-La primera vez tarda uno o dos minutos en instalar lo necesario; después se abre sola en el navegador. Para verla con datos de ejemplo, sin grabar nada: `python iniciar.py --demo`. Los detalles están en [Inicio rápido](#inicio-rápido).
+La primera vez tarda uno o dos minutos en instalar lo necesario; después se abre sola en el navegador. Para verla con datos de ejemplo, sin grabar nada: `python iniciar.py --demo`, que abre directamente una sesión de ejemplo con sus series. Un primer recorrido de tres pasos: abre una sesión, guarda una serie y encuéntrala en «Historial y validación». Los detalles están en [Inicio rápido](#inicio-rápido).
 
 ## Qué puedes hacer con ella
 
@@ -209,4 +218,4 @@ Resultado esperado: todas las pruebas de `pytest` y de `npm test` aprobadas, `Al
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **338 pruebas Python y 126 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.
+Últimas baterías verificadas: **342 pruebas Python y 128 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.

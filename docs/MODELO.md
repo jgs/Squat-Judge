@@ -267,9 +267,11 @@ Los clips control y con margen se recodifican con el mismo procedimiento. No son
 
 ## Artefactos y reproducción
 
-La candidata y su contrato ejecutable están en `data/models/depth-holistic-isotropic-v6-20261023/`. El control está en `data/models/depth-holistic-aspect-control-20261023/`. No se sobrescribieron modelos anteriores.
+La candidata y su contrato ejecutable se generaron en `data/models/depth-holistic-isotropic-v6-20261023/` y el control en `data/models/depth-holistic-aspect-control-20261023/`. No se sobrescribieron modelos anteriores.
 
-Para probar la candidata con un vídeo propio, desde la raíz del proyecto, sustituir el nombre y los tiempos por una repetición completa lateral con referencias visibles:
+> **Estos pesos no se distribuyen.** Ni el repositorio ni el ZIP de entrega incluyen la candidata v6, el control ni la candidata mixta (`data/models/depth-mixed-research-20261023/`): solo viajan los tres clasificadores que usa la aplicación. Por eso la interfaz ofrece «Comparar con candidata nueva» únicamente cuando esos pesos están en el equipo, y el comando siguiente solo funciona después de regenerarlos con los guiones de [`entrenamiento/`](../entrenamiento/README.md) y los datos descritos en [Datos](DATOS.md).
+
+Para probar la candidata con un vídeo propio una vez regenerados sus pesos, desde la raíz del proyecto, sustituir el nombre y los tiempos por una repetición completa lateral con referencias visibles:
 
 ```powershell
 py -3.12 evaluate_depth_video.py "mi-sentadilla.mp4" --model data/models/depth-holistic-isotropic-v6-20261023/classifier.npz --start 0 --end 3 --target-confirmed --side-view --bottom-visible

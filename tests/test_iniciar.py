@@ -90,16 +90,45 @@ def test_dependencies_are_reinstalled_only_when_their_file_changes(tmp_path):
     assert iniciar.is_current(stamp, source, installed=True)
 
 
-def test_browser_waits_until_the_server_answers(monkeypatch):
+def serve(body):
+    """Servidor mínimo en un puerto libre que responde siempre con el cuerpo dado."""
+    import http.server
+    import threading
+
+    class Handler(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            self.send_response(200)
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, *args):
+            pass
+    server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), Handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    return server
+
+
+def test_browser_opens_only_when_this_application_answers(monkeypatch):
     opened = []
     monkeypatch.setattr(iniciar.webbrowser, 'open', opened.append)
-    with socket.socket() as server:
-        server.bind(('127.0.0.1', 0))
-        port = server.getsockname()[1]
-        assert not iniciar.wait_for_server(port, timeout=0.3, pause=0.05)
-        server.listen()
-        iniciar.open_browser_when_ready(port)
-    assert opened == [f'http://127.0.0.1:{port}']
+    with socket.socket() as free:
+        free.bind(('127.0.0.1', 0))
+        assert not iniciar.wait_for_server(free.getsockname()[1], timeout=0.3, pause=0.05)
+    other = serve(b'<title>Otro programa</title>')
+    try:
+        # Otro programa ocupa el puerto: no se da por arrancada la aplicación.
+        assert not iniciar.wait_for_server(other.server_address[1], timeout=0.5, pause=0.05)
+    finally:
+        other.shutdown()
+    ours = serve('<title>Atleta / Barra · Cuaderno de entrenamiento</title>'.encode())
+    try:
+        port = ours.server_address[1]
+        # Responde la aplicación pero su proceso ya terminó: tampoco se abre.
+        assert not iniciar.wait_for_server(port, timeout=0.5, pause=0.05, alive=lambda: False)
+        iniciar.open_browser_when_ready(port, path='?modo=demo')
+    finally:
+        ours.shutdown()
+    assert opened == [f'http://127.0.0.1:{port}/?modo=demo']
 
 
 def test_changed_package_lock_is_noticed_even_with_a_fresh_build(tmp_path):

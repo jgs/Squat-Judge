@@ -25,7 +25,7 @@ Para integrar YOLO hay que adaptar el esquema de 17 puntos al contador. El clasi
 ## Artefactos
 
 - [Informe visual](comparacion.html), [resumen completo](summary.json) y [métricas del contador](counter-comparison.json).
-- [Lámina 1](comparacion-1.jpg) y [lámina 2](comparacion-2.jpg): puntos reales sobre las mismas imágenes.
+- Lámina 1 y lámina 2 (`comparacion-1.jpg`, `comparacion-2.jpg`): puntos reales sobre las mismas imágenes. No se distribuyen porque muestran a personas.
 - `manifest.json`: intervalos, orientación de trabajo, lado, tiempos y SHA256 de cada JPEG y vídeo fuente.
 - Un JSON por detector: puntos, tiempos y metadatos reales de ejecución.
 - `verification.json`: 5.048 comprobaciones de integridad; no son pruebas de precisión.

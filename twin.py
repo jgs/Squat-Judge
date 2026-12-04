@@ -142,6 +142,8 @@ def validate(data, mode):
         for key in ('predicted', 'observed', 'actual_load', 'actual_rest'):
             if key not in d or (d[key] is not None and (not finite(d[key]) or d[key] < 0)):
                 raise ValueError('Predicción o resultado inválido.')
+        if not isinstance(d.get('retrospective', False), bool):
+            raise ValueError('Decisión inválida.')
         if d['predicted'] != predict(recommendation['model'], d['load']):
             raise ValueError('Predicción incoherente con la versión guardada.')
         if d['outcome_id'] is not None:
@@ -217,8 +219,11 @@ def fit(data, session):
     «Calibrado» significa que hay datos para trazar la recta, no que prediga bien: eso lo indica r2.
     La versión es una huella del contenido: mismos datos, misma versión.
     """
+    # Solo sesiones de esa fecha o anteriores: la propuesta de una sesión antigua no puede apoyarse en entrenamientos
+    # posteriores, aunque ya estén en el historial (por ejemplo, al pasar a limpio una libreta atrasada).
     comparable = {s['id'] for s in data['sessions'] if
-                  (exercise_of(s), s['variant'], s['context']) == (exercise_of(session), session['variant'], session['context'])}
+                  (exercise_of(s), s['variant'], s['context']) == (exercise_of(session), session['variant'], session['context'])
+                  and s['date'][:10] <= session['date'][:10]}
     rows = [r for r in data['sets'] if r['session_id'] in comparable and valid(r, data['mode'] == 'demo')]
     model = dict(id=identifier(), created=now(), exercise=exercise_of(session), variant=session['variant'], context=session['context'],
                  training_ids=[r['id'] for r in rows], count=len(rows), calibrated=False,
@@ -310,10 +315,14 @@ def decide(data, record, recommendation, action, load, rest, note):
     """Registra la decisión humana tras una serie, con la predicción hecha en ese momento. Solo una por serie."""
     if any(d['after_set'] == record['id'] for d in data['decisions']):
         raise ValueError('Esta serie ya tiene una decisión registrada.')
+    session = next((s for s in data['sessions'] if s['id'] == record['session_id']), None)
     d = dict(id=identifier(), created=now(), after_set=record['id'], recommendation=copy.deepcopy(recommendation),
              action=action, load=load, rest=rest, note=note,
              predicted=predict(recommendation['model'], load), outcome_id=None, observed=None,
              actual_load=None, actual_rest=None)
+    # Una decisión apuntada días después de la sesión es una reconstrucción: se conserva, pero no es una predicción previa.
+    # (La demostración usa fechas inventadas y queda fuera de esta regla.)
+    d['retrospective'] = bool(data['mode'] == 'real' and session and session['date'][:10] < datetime.now().date().isoformat())
     data['decisions'].append(d)
     return d
 
@@ -336,11 +345,12 @@ def validation(data):
 
     Solo cuentan decisiones cuya serie siguiente aplicó la carga y el descanso decididos y no formaba parte del
     ajuste del modelo que predijo: así la comparación es prospectiva y no se evalúa con sus propios datos.
+    Las decisiones reconstruidas después del día de la sesión (retrospective) tampoco cuentan.
     """
     errors = []
     for d in data['decisions']:
         model = d['recommendation']['model']
-        if (d['predicted'] is not None and d['observed'] is not None and
+        if (d['predicted'] is not None and d['observed'] is not None and not d.get('retrospective') and
                 d['outcome_id'] not in model['training_ids'] and
                 d['actual_load'] == d['load'] and d['actual_rest'] == d['rest']):
             errors.append(abs(d['predicted']-d['observed']))

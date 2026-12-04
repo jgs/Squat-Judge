@@ -1,6 +1,7 @@
 import copy
 import hashlib
 import json
+from datetime import date, timedelta
 
 import pytest
 from fastapi.testclient import TestClient
@@ -27,8 +28,9 @@ def post(client, route, payload, mode='real', method='POST', revision=None):
                           headers={'If-Match': revision or state(client, mode)['revision']})
 
 
-def session(client, mode='real'):
-    response = post(client, 'sessions', dict(date='2026-10-02', variant='Barra alta', context='Habitual', notes=''), mode)
+def session(client, mode='real', day=None):
+    # Por defecto la sesión es de hoy: una decisión apuntada otro día se trata como reconstrucción retrospectiva.
+    response = post(client, 'sessions', dict(date=day or date.today().isoformat(), variant='Barra alta', context='Habitual', notes=''), mode)
     assert response.status_code == 200, response.text
     return response.json()['id']
 
@@ -279,3 +281,76 @@ def test_long_history_export_can_be_imported_again(client):
     assert len(exported.content) > 20 * 1024 * 1024
     assert exported.json() == data
     assert post(client, 'import', dict(data=exported.json(), confirmed=True)).status_code == 200
+
+
+def test_old_session_recommendation_ignores_later_training_and_is_not_prospective(client):
+    """Pasar a limpio una libreta: la sesión antigua no usa series posteriores ni cuenta como predicción previa."""
+    today = date.today()
+    old, new = session(client, day=(today - timedelta(days=2)).isoformat()), session(client)
+    assert post(client, 'sets', dict(series(old, 60), rpe=6)).status_code == 200
+    for load in (60, 70, 80, 60, 70, 80):
+        assert post(client, 'sets', dict(series(new, load), rpe=6)).status_code == 200
+    recent, past = state(client, sid=new), state(client, sid=old)
+    assert recent['model']['calibrated'] and recent['model']['count'] == 7
+    assert not past['model']['calibrated'] and past['model']['count'] == 1
+    assert past['recommendation']['action'] == 'Mantener'
+    latest = past['data']['sets'][0]
+    decision = post(client, 'decisions', dict(after_set=latest['id'], model_version=past['recommendation']['model']['version'],
+                                              action='Aceptar', load=60, rest=180, note='')).json()
+    assert decision['retrospective'] is True
+    assert post(client, 'sets', dict(series(old, 60), rpe=6)).status_code == 200
+    assert state(client, sid=old)['validation']['n'] == 0
+
+
+def test_damaged_history_can_be_recovered_from_a_copy_and_is_kept_aside(client, tmp_path):
+    sid = session(client)
+    assert post(client, 'sets', series(sid)).status_code == 200
+    good = client.get('/api/real/export').json()
+    assert client.get('/api/real/recover').json() == {'damaged': False}
+    assert client.post('/api/real/recover', json=dict(data=good, confirmed=True)).status_code == 409
+    (tmp_path / 'real.json').write_text('{"esto": no es json', encoding='utf-8')
+    broken = client.get('/api/real/state')
+    assert broken.status_code == 422 and 'recuperarlo aquí mismo' in broken.json()['detail']
+    assert client.get('/api/real/recover').json() == {'damaged': True}
+    assert client.post('/api/real/recover', json=dict(data=good, confirmed=False)).status_code == 422
+    assert client.post('/api/real/recover', json=dict(data=dict(good, mode='demo'), confirmed=True)).status_code == 422
+    assert (tmp_path / 'real.json').read_text(encoding='utf-8') == '{"esto": no es json'
+    response = client.post('/api/real/recover', json=dict(data=good, confirmed=True))
+    assert response.status_code == 200, response.text
+    assert (tmp_path / response.json()['damaged_copy']).read_text(encoding='utf-8') == '{"esto": no es json'
+    assert state(client)['data'] == good
+
+
+def test_avi_is_kept_and_served_as_avi_and_old_mp4_names_still_open(client, tmp_path):
+    import cv2
+    import numpy as np
+    path = tmp_path / 'serie.avi'
+    writer = cv2.VideoWriter(str(path), cv2.VideoWriter_fourcc(*'MJPG'), 10, (64, 64))
+    for i in range(10):
+        writer.write(np.full((64, 64, 3), i*20, dtype=np.uint8))
+    writer.release()
+    content = path.read_bytes()
+    assert content[:4] == b'RIFF'
+    sid = session(client)
+    video = client.post('/api/real/videos', data={'session_id': sid}, files={'file': ('serie.avi', content, 'video/x-msvideo')}).json()
+    assert client.get(f"/api/real/videos/{video['token']}/media").headers['content-type'] == 'video/x-msvideo'
+    saved = post(client, 'sets', dict(session_id=sid, load=60, reps=1, rest=180, video_token=video['token'], retain_video=True))
+    assert saved.status_code == 200, saved.text
+    stored = tmp_path / 'videos' / 'real' / f"{video['hash']}.avi"
+    assert stored.read_bytes() == content
+    response = client.get(f"/api/real/sets/{saved.json()['id']}/video")
+    assert response.headers['content-type'] == 'video/x-msvideo' and response.content == content
+    # Un vídeo guardado por una versión anterior, siempre con .mp4, sigue abriéndose y anuncia su tipo real.
+    stored.rename(stored.with_suffix('.mp4'))
+    legacy = client.get(f"/api/real/sets/{saved.json()['id']}/video")
+    assert legacy.status_code == 200 and legacy.headers['content-type'] == 'video/x-msvideo'
+
+
+def test_device_series_needs_velocities_and_missing_candidate_is_reported(client):
+    sid = session(client)
+    rejected = post(client, 'sets', dict(series(sid), velocities=[]))
+    assert rejected.status_code == 422 and 'Sin medición' in rejected.json()['detail']
+    assert post(client, 'sets', dict(session_id=sid, load=60, reps=3, rest=180)).status_code == 200
+    from pathlib import Path
+    weights = Path(__file__).resolve().parents[1] / 'data/models/depth-mixed-research-20261023/research-classifier.npz'
+    assert client.get('/api/depth/options').json() == {'candidate_available': weights.is_file()}

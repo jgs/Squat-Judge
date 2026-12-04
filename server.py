@@ -183,6 +183,36 @@ def session_for(data, session_id):
     return session
 
 
+VIDEO_KINDS = {'.mp4': 'video/mp4', '.mov': 'video/quicktime', '.avi': 'video/x-msvideo', '.webm': 'video/webm', '.mkv': 'video/x-matroska'}
+
+
+def video_extension(head):
+    """Formato real del vídeo según sus primeros bytes, no según el nombre con que se subió."""
+    if head[:4] == b'RIFF' and head[8:12] == b'AVI ':
+        return '.avi'
+    if head[4:8] == b'ftyp':
+        return '.mov' if head[8:12] == b'qt  ' else '.mp4'
+    if head[:4] == b'\x1a\x45\xdf\xa3':
+        return '.webm' if b'webm' in head[:64] else '.mkv'
+    return '.mp4'
+
+
+def video_response(path):
+    """Devuelve un vídeo anunciando el tipo que realmente tiene."""
+    with open(path, 'rb') as handle:
+        extension = video_extension(handle.read(64))
+    return FileResponse(path, media_type=VIDEO_KINDS[extension])
+
+
+def damaged(mode):
+    """El archivo del historial existe pero no se puede leer o no supera la validación."""
+    try:
+        store_for(mode).read()
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return True
+    return False
+
+
 def check_revision(request, data):
     """Rechaza la escritura (409) si el historial cambió desde que el navegador lo leyó."""
     if request.headers.get('if-match') != revision(data):
@@ -310,7 +340,7 @@ def create_app():
         """Devuelve como 422 los errores de datos, con el mensaje en castellano que los explica."""
         if isinstance(error, (json.JSONDecodeError, UnicodeError)):
             # El texto del analizador llega en inglés y no ayuda a recuperar el archivo.
-            return JSONResponse({'detail': 'El historial local está dañado o no es un JSON válido. Conserve una copia del archivo y restaure una exportación anterior.'}, status_code=422)
+            return JSONResponse({'detail': 'El historial local está dañado o no es un JSON válido. Puede recuperarlo aquí mismo desde una exportación anterior; el archivo dañado se conserva aparte.'}, status_code=422)
         return JSONResponse({'detail': str(error)}, status_code=422)
 
     @app.exception_handler(OSError)
@@ -391,6 +421,8 @@ def create_app():
                 raise ValueError('El número de velocidades debe coincidir con las repeticiones realizadas.')
             if payload.source == 'manual' and payload.velocities:
                 raise ValueError('No se aceptan velocidades sin procedencia medida.')
+            if payload.source == 'device' and payload.status == 'done' and not record['velocities']:
+                raise ValueError('Una serie medida con un dispositivo necesita sus velocidades. Si no las tiene, elija «Sin medición».')
             if payload.source == 'device' and not payload.device.strip():
                 raise ValueError('Identifique el dispositivo y protocolo de medición.')
             if mode == 'demo':
@@ -410,7 +442,8 @@ def create_app():
                     raise ValueError('Cargue un vídeo antes de solicitar su conservación.')
                 folder = store_for(mode).path.parent / 'videos' / mode
                 folder.mkdir(parents=True, exist_ok=True)
-                (folder / f"{video['hash']}.mp4").write_bytes(video['reader'].path.read_bytes())
+                content = video['reader'].path.read_bytes()
+                (folder / f"{video['hash']}{video_extension(content[:64])}").write_bytes(content)
                 record['video_hash'] = video['hash']
             store_for(mode).write(data)
             if video and payload.source == 'video' and payload.status == 'done':
@@ -460,6 +493,34 @@ def create_app():
         with LOCK:
             return Response(json.dumps(read_data(mode), ensure_ascii=False, allow_nan=False, indent=2),
                             media_type='application/json', headers={'Content-Disposition': f'attachment; filename="gemelo-{mode}.json"'})
+
+    @app.get('/api/{mode}/recover')
+    def recovery_status(mode: Mode):
+        """Indica si el historial guardado no se puede leer y, por tanto, procede recuperarlo desde una copia."""
+        with LOCK:
+            return {'damaged': damaged(mode)}
+
+    @app.post('/api/{mode}/recover')
+    def recover(mode: Mode, payload: dict):
+        """Sustituye un historial ilegible por una copia válida. El archivo dañado se aparta, no se borra."""
+        if payload.get('confirmed') is not True or not isinstance(payload.get('data'), dict):
+            raise ValueError('Revise la copia y confirme que quiere recuperar el historial desde ella.')
+        with LOCK:
+            if not damaged(mode):
+                raise HTTPException(409, 'El historial actual se lee correctamente. Use la importación de «Historial y validación».')
+            try:
+                candidate = validate(payload['data'], mode)
+            except (KeyError, TypeError, AttributeError) as error:
+                raise ValueError('La copia está incompleta o es incompatible.') from error
+            store = store_for(mode)
+            aside = store.path.with_name(f'{mode}-danado-{identifier()}.json')
+            os.replace(store.path, aside)
+            try:
+                store.write(candidate)
+            except Exception:
+                os.replace(aside, store.path)
+                raise
+            return {'saved': True, 'damaged_copy': aside.name}
 
     @app.post('/api/{mode}/import')
     def import_data(mode: Mode, request: Request, payload: dict):
@@ -521,7 +582,7 @@ def create_app():
         """Vídeo de trabajo completo, para reproducirlo en el navegador."""
         with LOCK:
             video = owned_video(request, mode, token)
-            return FileResponse(video['reader'].path, media_type='video/mp4')
+            return video_response(video['reader'].path)
 
     @app.delete('/api/{mode}/videos/{token}')
     def release(mode: Mode, token: str, request: Request):
@@ -586,10 +647,13 @@ def create_app():
             record = next((r for r in read_data(mode)['sets'] if r['id'] == set_id), None)
             if not record or not re.fullmatch(r'[a-f0-9]{64}', record.get('video_hash', '')):
                 raise HTTPException(404, 'Esta serie no tiene un vídeo conservado localmente.')
-            path = store_for(mode).path.parent / 'videos' / mode / f"{record['video_hash']}.mp4"
-            if not path.exists():
+            folder = store_for(mode).path.parent / 'videos' / mode
+            # Los vídeos guardados por versiones anteriores llevan siempre .mp4; los nuevos, su extensión real.
+            path = next((folder / f"{record['video_hash']}{extension}" for extension in VIDEO_KINDS
+                         if (folder / f"{record['video_hash']}{extension}").exists()), None)
+            if not path:
                 raise HTTPException(404, 'El vídeo no está disponible en este equipo. El historial conserva sus anotaciones.')
-            return FileResponse(path, media_type='video/mp4')
+            return video_response(path)
 
     @app.post('/api/live/depth')
     def live_depth(files: list[UploadFile] = File(...), timestamps: str = Form(...), side: str = Form(...)):
@@ -651,6 +715,11 @@ def create_app():
         finally:
             file.file.close()
 
+    @app.get('/api/depth/options')
+    def depth_options():
+        """Funciones opcionales de profundidad cuyos archivos están realmente en este equipo."""
+        return {'candidate_available': (ROOT / 'data/models/depth-mixed-research-20261023/research-classifier.npz').is_file()}
+
     @app.post('/api/depth/evaluate')
     def evaluate_depth(file: UploadFile = File(...), start: float = Form(0), end: float | None = Form(None), confirmed: bool = Form(False),
                        compare_candidate: bool = Form(False), decision_mode: str = Form('sequence')):
@@ -668,8 +737,12 @@ def create_app():
             try:
                 if decision_mode == 'bottom':
                     return evaluate_clip(content, start, end, confirmed, decision_mode='bottom')
-                return (evaluate_clip(content, start, end, confirmed, compare_candidate=True) if compare_candidate
-                        else evaluate_clip(content, start, end, confirmed))
+                result = (evaluate_clip(content, start, end, confirmed, compare_candidate=True) if compare_candidate
+                          else evaluate_clip(content, start, end, confirmed))
+                # La comparación con la candidata solo se ofrece si sus pesos están en este equipo: no se distribuyen.
+                if isinstance(result, dict):
+                    result['candidate_available'] = depth_options()['candidate_available']
+                return result
             finally:
                 DEPTH_LOCK.release()
         finally:

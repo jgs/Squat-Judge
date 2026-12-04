@@ -45,8 +45,13 @@ def models():
 
 
 def candidates():
-    listed = subprocess.run(['git', 'ls-files', '-z', '--cached', '--others', '--exclude-standard'], cwd=ROOT,
-                            capture_output=True, check=True).stdout.decode('utf-8').split('\0')
+    try:
+        listed = subprocess.run(['git', 'ls-files', '-z', '--cached', '--others', '--exclude-standard'], cwd=ROOT,
+                                capture_output=True, check=True).stdout.decode('utf-8').split('\0')
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        raise SystemExit('El ZIP de entrega se genera desde un clon de Git del repositorio, que es de donde sale la lista de '
+                         'archivos. Esta carpeta no lo es (por ejemplo, es una entrega ya descomprimida). '
+                         'Clone el repositorio y ejecute allí `python empaquetar_entrega.py`.') from None
     files = [name for name in listed if name and (ROOT / name).is_file()]
     files += [path.relative_to(ROOT).as_posix() for path in sorted((ROOT / 'dist').rglob('*')) if path.is_file()]
     return sorted(set(files + models()))

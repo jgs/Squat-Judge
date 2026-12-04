@@ -59,13 +59,16 @@ function Wizard({wizard}) {
 }
 
 export default function App() {
-  const [mode, setMode] = useState('real');
+  // «python iniciar.py --demo» abre la dirección con ?modo=demo: quien pide la demostración ve ya los datos de ejemplo.
+  const [mode, setMode] = useState(() => new URLSearchParams(window.location.search).get('modo') === 'demo' ? 'demo' : 'real');
   const [sid, setSid] = useState('');
   const [section, setSection] = useState('Resumen');
   const [snapshot, setSnapshot] = useState(null);
   const [error, setError] = useState('');
   const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false);
+  // El historial guardado no se puede leer: se ofrece recuperarlo desde una copia.
+  const [broken, setBroken] = useState(false);
   const [drafts, setDrafts] = useState(readDrafts);
   useEffect(() => {writeDrafts(drafts);}, [drafts]);
   const [work, setWork] = useState({});
@@ -107,8 +110,8 @@ export default function App() {
   useEffect(() => {
     const controller = new AbortController();
     request(`${api}/state${sid ? `?session_id=${encodeURIComponent(sid)}` : ''}`, {signal: controller.signal})
-      .then(result => {setSnapshot(result); setError(''); if (!sid && result.data.sessions.length) setSid(result.data.sessions.at(-1).id);})
-      .catch(e => {if (e.name !== 'AbortError') setError(e.message);});
+      .then(result => {setSnapshot(result); setBroken(false); setError(''); if (!sid && result.data.sessions.length) setSid(result.data.sessions.at(-1).id);})
+      .catch(e => {if (e.name !== 'AbortError') {setError(e.message); if (e.message.includes('historial local está dañado')) setBroken(true);}});
     return () => controller.abort();
   }, [api, sid]);
   const focusBeforeBusy = useRef(null);
@@ -197,7 +200,7 @@ export default function App() {
   return <div className={`app-shell${preferences.largeText ? ' large-text' : ''}${preferences.highContrast ? ' high-contrast' : ''}`}><a className="skip-link" href="#main-content">Saltar al contenido principal</a><aside className="app-sidebar">
     <div className="brand"><span className="brand-mark" aria-hidden="true">a/b</span><div><strong>Atleta / Barra</strong><small>Cuaderno de entrenamiento</small></div></div>
     <nav aria-label="Navegación principal">{sections.map((name, index) => <div key={name} className="nav-item">{[0, 2, 4].includes(index) && <p className="nav-group">{index === 0 ? 'Inicio y evaluación' : index === 2 ? 'Entrenamiento' : 'Modelo y seguimiento'}</p>}<button className={section === name ? 'active' : ''} aria-current={section === name ? 'page' : undefined} onClick={() => navigate(name)}><Icon name={sectionIcons[index]}/><span>{name}</span></button></div>)}</nav>
-    <div className="sidebar-context">{data && <Select label="Sesión seleccionada" value={sid} disabled={busy} onChange={value => switchContext(mode, value)}><option value="">Sin sesión</option>{data.sessions.map(s => <option key={s.id} value={s.id}>{dateLabel(s.date)} · {sessionName(s)} · {s.context}</option>)}</Select>}
+    <div className="sidebar-context">{data && <Select label="Sesión seleccionada" value={sid} disabled={busy} onChange={value => switchContext(mode, value)}>{!data.sessions.length && <option value="">Sin sesión</option>}{data.sessions.map(s => <option key={s.id} value={s.id}>{dateLabel(s.date)} · {sessionName(s)} · {s.context}</option>)}</Select>}
     <Check label="Modo demostración · datos sintéticos" checked={mode === 'demo'} disabled={busy} onChange={on => switchContext(on ? 'demo' : 'real', '')}/></div>
     <p className="local-note"><Icon name="shield" size={16}/><span>Procesamiento local<br/>Tus vídeos se quedan en este equipo</span></p>
   </aside><main id="main-content" tabIndex="-1">
@@ -209,7 +212,7 @@ export default function App() {
     {error && <div role="alert" ref={errorBox} className="notice danger">{error}<button onClick={() => run(() => refresh())} disabled={busy}>Actualizar datos</button></div>}
     {message && <div role="status" className="notice success">{message}</div>}
     {busy && <div role="status" className="loading">Procesando en este equipo…</div>}
-    {!data ? <Notice>Conectando con el servidor local…</Notice> : <fieldset className="content-fieldset" disabled={busy} aria-busy={busy}>
+    {!data ? (broken ? <Recover api={api} mode={mode} run={run} done={async () => {await refresh(); setBroken(false);}}/> : <Notice>Conectando con el servidor local…</Notice>) : <fieldset className="content-fieldset" disabled={busy} aria-busy={busy}>
       {section === 'Evaluar sentadilla' && <DepthReview/>}
       {section === 'Resumen' && <><div className="metrics"><Metric label="Estado del bucle">{data.decisions.length ? 'Registrando decisiones y resultados' : data.sets.some(s => s.status === 'done') ? 'Solo monitorizando' : 'Sin calibrar'}</Metric><Metric label="Modelo de la sesión">{snapshot.model?.calibrated ? fitLabel(snapshot.model) : 'Modelo sin calibrar'}</Metric><Metric label="Sesiones registradas">{number(data.sessions.length, 0)}</Metric></div>
         <section className="session-intro"><h2>{data.athlete.name ? `Sesión de ${data.athlete.name}` : session ? 'Continúa tu sesión' : 'Prepara tu primera sesión'}</h2><p>{session ? `${dateLabel(session.date)} · ${sessionName(session)} · ${session.context}` : 'Guarda tu perfil y crea una sesión para empezar.'}</p>
@@ -335,7 +338,7 @@ function Recommendation({snapshot, sid, run, mutate, onDecision}) {
   return <section className="card recommendation"><h2>Recomendación para la siguiente serie</h2><p className="context">Se refiere a tu última serie realizada: {setLabel(latest)}.</p><h3>{snapshot.recommendation.action}</h3>
     {snapshot.recommendation.load != null && <p>Carga propuesta: <strong>{number(snapshot.recommendation.load, 1)} kg</strong> · descanso propuesto: <strong>{snapshot.recommendation.rest} segundos</strong></p>}
     <ul>{snapshot.recommendation.reasons.map(r => <li key={r}>{r}</li>)}</ul>{snapshot.recommendation.model?.calibrated && <p className="fit-note">{fitLabel(snapshot.recommendation.model)}.</p>}{snapshot.recommendation.limitations.map(l => <small key={l}>{l}</small>)}
-    {existing ? <Notice kind="success">Decisión registrada: {existing.action} · {number(existing.load, 1)} kg · {existing.rest} segundos. {existing.outcome_id ? 'Resultado enlazado.' : 'Pendiente de la siguiente serie.'}</Notice>
+    {existing ? <Notice kind="success">Decisión registrada: {existing.action} · {number(existing.load, 1)} kg · {existing.rest} segundos. {existing.outcome_id ? 'Resultado enlazado.' : 'Pendiente de la siguiente serie.'}{existing.retrospective && ' Apuntada después del día de la sesión: se guarda como reconstrucción y no cuenta como predicción previa.'}</Notice>
       : <DecisionForm key={`${latest.id}:${snapshot.revision}`} latest={latest} recommendation={snapshot.recommendation} save={payload => run(async () => {const decision = await mutate('decisions', payload); onDecision(decision);}, 'Decisión registrada. La siguiente carga y descanso están preparados y siguen siendo editables.')}/>}
   </section>;
 }
@@ -484,6 +487,23 @@ function Scenarios({scenarios}) {
       <p>La predicción por carga no incorpora recuperación. Fuera del rango observado no se extrapola. Los supuestos de descanso no se usan para recomendar ni validar.</p></section>}</>;
 }
 
+// Pantalla de recuperación: aparece cuando el historial guardado no se puede leer, que es justo cuando el
+// importador normal (dentro de «Historial y validación») no está disponible.
+function Recover({api, mode, run, done}) {
+  const [copy, setCopy] = useState(null), [confirmed, setConfirmed] = useState(false);
+  return <section className="card"><h2>Recuperar desde una copia</h2>
+    <p>El historial guardado en este equipo no se puede leer. Elige una exportación anterior ({mode === 'demo' ? 'de demostración' : 'de datos reales'}) para sustituirlo. El archivo dañado no se borra: se aparta con otro nombre en la carpeta de datos, por si se puede reparar.</p>
+    <Upload label="Elegir una copia exportada (JSON)" accept=".json,application/json" onFile={file => run(async () => {
+      setCopy(null); setConfirmed(false);
+      if (file.size > IMPORT_LIMIT) throw new Error('El límite del historial es 200 MB.');
+      let parsed; try {parsed = JSON.parse(await file.text());} catch {throw new Error('El archivo no contiene un historial JSON válido.');}
+      if (!parsed || !Array.isArray(parsed.sessions) || !Array.isArray(parsed.sets) || parsed.mode !== mode) throw new Error('Historial incompleto o de otro modo.');
+      setCopy(parsed);})}/>
+    {copy && <><Notice>Copia leída: {copy.sessions.length} sesiones y {copy.sets.length} series. El servidor la validará antes de recuperarla.</Notice>
+      <Check label="He revisado la copia y quiero recuperar el historial desde ella" checked={confirmed} onChange={setConfirmed}/>
+      <button className="primary" disabled={!confirmed} onClick={() => run(async () => {await request(`${api}/recover`, {method: 'POST', body: {data: copy, confirmed: true}}); setCopy(null); setConfirmed(false); await done();}, 'Historial recuperado desde la copia. El archivo dañado se ha conservado aparte.')}>Recuperar el historial</button></>}
+  </section>;
+}
 // Una copia exportada por la propia aplicación tiene que poder restaurarse: el límite queda muy por encima
 // del tamaño de un historial largo (unas mil series medidas ocupan unos 25 MB).
 const IMPORT_LIMIT = 200*1024*1024;
@@ -509,7 +529,8 @@ function History({snapshot, sid, api, run, mutate, onImport}) {
         <div><h4>3. Predice</h4><p>{number(loop.predicted, 3)} m/s</p><small>Propuesta: {loop.recommendation.action} · carga {number(loop.recommendation.load, 1)} kg</small></div>
         <div><h4>4. Actúa</h4><p>{loop.action} · {number(loop.load, 1)} kg</p><small>{loop.rest} segundos · decisión humana</small></div></div>
       {loop.outcome_id ? <Notice>Aplicado: {number(loop.actual_load, 1)} kg · {loop.actual_rest} segundos. Observado: {number(loop.observed, 3)} m/s. Error absoluto: {loop.predicted != null && loop.observed != null ? `${number(Math.abs(loop.predicted-loop.observed), 3)} m/s` : 'Datos insuficientes'}.
-        {(loop.actual_load !== loop.load || loop.actual_rest !== loop.rest) && <p>Lo aplicado difiere de la decisión. Se conserva el resultado y se excluye del MAE prospectivo.</p>}</Notice> : <Notice>Pendiente: registre la siguiente serie realizada de esta sesión.</Notice>}
+        {(loop.actual_load !== loop.load || loop.actual_rest !== loop.rest) && <p>Lo aplicado difiere de la decisión. Se conserva el resultado y se excluye del MAE prospectivo.</p>}
+        {loop.retrospective && <p>Decisión apuntada después del día de la sesión: es una reconstrucción y se excluye del MAE prospectivo.</p>}</Notice> : <Notice>Pendiente: registre la siguiente serie realizada de esta sesión.</Notice>}
     </> : <Notice>Registre una decisión para completar la vista del bucle. No se generan predicciones retrospectivas.</Notice>}</section>
     <section className="card"><h3>Comparar vídeo con referencia independiente</h3><p>Empareje las mismas repeticiones y fases, en el mismo orden. Declare dispositivo, calibración y sincronización. La independencia es una declaración del usuario que requiere revisión.</p>
       {snapshot.measurement_groups.length > 0 && <><Select label="Grupo de referencia: dispositivo y protocolo" value={group} onChange={setGroup}>{snapshot.measurement_groups.map((g, i) => <option key={i} value={i}>{g.device} · {g.protocol}</option>)}</Select>

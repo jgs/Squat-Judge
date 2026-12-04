@@ -15,6 +15,5 @@ Esta carpeta no forma parte de la aplicación. Guarda, tal como se ejecutaron, l
 | `comparacion-pose-20261108/` | Comparación entre MediaPipe y YOLO Pose para la webcam (`README.md`) |
 | `prueba-profundidad-20261108/` | Prueba con vídeos locales: el sistema no es fiable como juez de profundidad en vídeos variados (`README.md`) |
 | `yolo-profundidad-20261108/` | Candidata de profundidad para YOLO; se decidió no sustituir el modelo activo (`README.md`) |
-| `sii/` | Dossier de la asignatura generado por la demostración |
 
 Los guiones de estas carpetas se escribieron cuando los de entrenamiento estaban en la raíz del proyecto. Hoy están en [`entrenamiento/`](../entrenamiento/README.md); para repetir un experimento, ejecútelo desde la raíz con `PYTHONPATH=entrenamiento`.

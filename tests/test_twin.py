@@ -119,11 +119,14 @@ def test_persistence_import_and_isolation(tmp_path):
 
 
 def test_closed_loop_and_held_out_validation(tmp_path):
+    from datetime import date
     data = real_data()
+    data['sessions'][0]['date'] = date.today().isoformat()  # decisión tomada el mismo día: cuenta como prospectiva
     record = data['sets'][-1]
     model = fit(data, data['sessions'][0])
     rec = recommend(record, model, data['rules'])
     decision = decide(data, record, rec, 'Modificar', 70, 180, 'Prueba')
+    assert decision['retrospective'] is False
     outcome = dict(record, id=identifier(), load=70, velocities=[.6, .56, .52])
     add_set(data, outcome)
     assert decision['actual_load'] == 70

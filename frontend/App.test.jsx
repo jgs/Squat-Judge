@@ -181,13 +181,14 @@ describe('Navegación React y borradores', () => {
     await waitFor(() => expect(closing()).toBe(true));
     // Cambiar de sesión con marcas sin guardar pide confirmación; al cancelar no se pierde nada.
     const confirm = vi.fn(() => false); vi.stubGlobal('confirm', confirm);
-    await user.selectOptions(screen.getByLabelText('Sesión seleccionada'), '');
+    expect([...screen.getByLabelText('Sesión seleccionada').options].map(o => o.textContent)).not.toContain('Sin sesión');
+    await user.click(screen.getByLabelText(/Modo demostración/));
     expect(confirm).toHaveBeenCalledTimes(1);
     expect(confirm.mock.calls[0][0]).toContain('la marca que has puesto');
     expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s');
     expect(closing()).toBe(true);
     confirm.mockReturnValue(true);
-    await user.selectOptions(screen.getByLabelText('Sesión seleccionada'), '');
+    await user.click(screen.getByLabelText(/Modo demostración/));
     await waitFor(() => expect(closing()).toBe(false));
   });
   it('dice en la confirmación de dónde viene la velocidad guardada y destaca registrar una serie en la portada', async () => {
@@ -295,6 +296,39 @@ describe('Trabajo sin guardar, errores y copias', () => {
     expect((await screen.findByRole('alert')).textContent).toContain('no contiene un historial JSON válido');
     expect(screen.queryByRole('button', {name: 'Importar historial revisado'})).toBeNull();
     expect(fetch.mock.calls.some(([url, options]) => String(url).endsWith('/import') && options?.method === 'POST')).toBe(false);
+  });
+});
+
+describe('Recuperación y demostración', () => {
+  it('ofrece recuperar desde una copia cuando el historial guardado está dañado', async () => {
+    const detail = 'El historial local está dañado o no es un JSON válido. Puede recuperarlo aquí mismo desde una exportación anterior; el archivo dañado se conserva aparte.';
+    let repaired = false;
+    const fetch = vi.fn(async (url, options) => {
+      if (String(url).endsWith('/recover') && options?.method === 'POST') {repaired = true; return {ok: true, json: async () => ({saved: true})};}
+      return repaired ? {ok: true, json: async () => fixture()} : {ok: false, json: async () => ({detail})};
+    });
+    vi.stubGlobal('fetch', fetch);
+    const user = userEvent.setup(); render(<App/>);
+    await screen.findByRole('heading', {name: 'Recuperar desde una copia'});
+    const content = JSON.stringify({mode: 'real', sessions: [], sets: []});
+    await user.upload(screen.getByLabelText('Elegir una copia exportada (JSON)'), Object.assign(new File([content], 'copia.json', {type: 'application/json'}), {text: async () => content}));
+    const button = await screen.findByRole('button', {name: 'Recuperar el historial'});
+    expect(button.disabled).toBe(true);
+    await user.click(screen.getByLabelText('He revisado la copia y quiero recuperar el historial desde ella'));
+    await user.click(button);
+    await screen.findByText('Perfil individual');
+    const sent = fetch.mock.calls.find(([url, options]) => String(url).endsWith('/api/real/recover') && options?.method === 'POST');
+    expect(JSON.parse(sent[1].body)).toMatchObject({confirmed: true, data: {mode: 'real'}});
+  });
+  it('abre directamente los datos de ejemplo cuando la dirección pide la demostración', async () => {
+    const fetch = vi.fn(async () => ({ok: true, json: async () => ({...fixture(), data: {...fixture().data, mode: 'demo'}})}));
+    vi.stubGlobal('fetch', fetch);
+    window.history.replaceState(null, '', '/?modo=demo');
+    try {
+      render(<App/>);
+      await waitFor(() => expect(screen.getByLabelText(/Modo demostración/).checked).toBe(true));
+      expect(String(fetch.mock.calls[0][0])).toContain('/api/demo/state');
+    } finally {window.history.replaceState(null, '', '/');}
   });
 });
 

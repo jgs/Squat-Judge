@@ -170,7 +170,7 @@ def main():
         raise SystemExit('Primero compile la interfaz: npm ci y npm run build. Los datos preparados se conservan.')
     import uvicorn
     from server import create_app
-    print(f'Abra http://127.0.0.1:{args.port} y active Modo demostración.\nNo recargue durante la revisión del vídeo.', flush=True)
+    print(f'Abra http://127.0.0.1:{args.port}/?modo=demo (ya en modo demostración).\nNo recargue durante la revisión del vídeo.', flush=True)
     with isolated_history(manifest['history']):
         uvicorn.run(create_app(), host='127.0.0.1', port=args.port)
 

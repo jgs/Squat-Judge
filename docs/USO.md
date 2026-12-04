@@ -107,7 +107,7 @@ No se ha aumentado globalmente el umbral de rechazo: en 35 registros de desarrol
 
 Las series planificadas no cierran decisiones. Una decisión nunca se enlaza a otra sesión. Si omite registrar una decisión antes de la siguiente serie, no se reconstruye una predicción retroactiva.
 
-El borrador de cada serie se conserva al cambiar entre las seis secciones, también desde la navegación lateral. El botón **Analizar el vídeo de esta serie** abre directamente el visor y **Confirmar revisión y registrar serie** vuelve al formulario. Cada sesión y modo tiene su propio borrador. Los borradores y anotaciones aún sin guardar viven en la memoria de la página: guarde antes de recargar o cerrar el navegador. Cambiar de sesión o de modo libera el vídeo de trabajo; si vuelve, deberá cargarlo de nuevo para medir. Las series guardadas permanecen en disco.
+El borrador de cada serie se conserva al cambiar entre las siete secciones, también desde la navegación lateral. El botón **Analizar el vídeo de esta serie** abre directamente el visor y **Confirmar revisión y registrar serie** vuelve al formulario. Cada sesión y modo tiene su propio borrador. El texto del borrador (carga, repeticiones, descanso, notas) también sobrevive a recargar la pestaña; se pierde al cerrarla. El vídeo de trabajo y sus marcas viven solo en la memoria de la página: guarde la serie antes de recargar o cerrar. Cambiar de sesión o de modo libera el vídeo de trabajo y, si hay marcas sin guardar, la aplicación pide confirmación antes; si vuelve, deberá cargarlo de nuevo para medir. Las series guardadas permanecen en disco.
 
 ## Medición de vídeo y calibración
 
