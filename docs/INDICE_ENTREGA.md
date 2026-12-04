@@ -7,7 +7,7 @@ Guía rápida para quien escribe la memoria o corrige el proyecto: qué pide la 
 | Se pide | Dónde está | Estado |
 | --- | --- | --- |
 | Código fuente con README de instalación, ejecución y escenario de demostración | [`README.md`](../README.md): «Inicio rápido» (un comando, `python iniciar.py`) y «Escenario de demostración» | Hecho. Comprobado el 04/12/2026 en una copia limpia |
-| Modelos y artefactos necesarios para ejecutar | `data/models/` (tres clasificadores de profundidad), `yolov8n-pose.pt`, `modelo_squat_biomecanico.h5` | Hecho. No se descarga ningún modelo al usar la aplicación básica |
+| Modelos y artefactos necesarios para ejecutar | `data/models/` (tres clasificadores de profundidad), `yolov8n-pose.pt`, `legacy/modelo_squat_biomecanico.h5` | Hecho. No se descarga ningún modelo al usar la aplicación básica |
 | Mockups y diagramas, versión inicial y final, con justificación de cambios | [`docs/diseno/`](diseno/README.md) | Hecho. **No consta la revisión del profesor en clase**, que el enunciado exige |
 | Memoria con las secciones del enunciado | [`docs/BORRADOR_MEMORIA.md`](BORRADOR_MEMORIA.md) es un borrador para reescribir | **Falta la memoria final**. El borrador marca cada hueco con «[PENDIENTE]» |
 | Reparto real del trabajo, si es en pareja | `hitos/sii/evaluacion/contribuciones.csv` (solo cabecera) | **Falta** |

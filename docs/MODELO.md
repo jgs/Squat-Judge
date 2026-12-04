@@ -65,7 +65,7 @@ Cada revisor debe trabajar por separado, mantener una identificación consistent
 Tras obtener los JSON reales de ambos revisores, desde la raíz del proyecto:
 
 ```powershell
-python manual_depth_review.py --catalog output/atletas-nuevos-20261023/catalogo-revision-independiente.json --observations revisor-a.json revisor-b.json --output output/atletas-nuevos-20261023/auditoria-observaciones.json
+python entrenamiento/manual_depth_review.py --catalog output/atletas-nuevos-20261023/catalogo-revision-independiente.json --observations revisor-a.json revisor-b.json --output output/atletas-nuevos-20261023/auditoria-observaciones.json
 ```
 
 El comando anterior ilustra una comparación posible entre dos revisores. Se recibió una exportación real y el usuario cerró la recogida con lo aportado por Pedro; no se solicita un segundo archivo para seguir trabajando en desarrollo. El validador conserva las restricciones de derechos e identidad del catálogo incluso con etiquetas coincidentes; nunca aprueba entrenamiento o independencia por sí solo. Se verificaron **22 pruebas del validador** y siete comprobaciones del formulario mediante DOM. Estas últimas verifican selección, confirmación, aislamiento del almacenamiento y exportación disponible; no acreditan reproducción de vídeo en un navegador real.
@@ -307,7 +307,7 @@ En Linux o macOS los mismos pasos usan `python3.12 -m venv` y `.venv-training/bi
 
 | Etapa | Decisión que sigue vigente | Evidencia local |
 | --- | --- | --- |
-| H5 histórico y v2 | El H5 no acepta las entradas YOLO antiguas; permanece bloqueado. La prueba por clips de v2 no verificaba separación por atleta. | `data/models/depth-mediapipe-v2-final/`, `pose_classifier.py` |
+| H5 histórico y v2 | El H5 no acepta las entradas YOLO antiguas; permanece bloqueado. La prueba por clips de v2 no verificaba separación por atleta. | `data/models/depth-mediapipe-v2-final/`, `legacy/pose_classifier.py` |
 | v3 y orientación | Se usa un solo lado visible y se controla explícitamente la rotación antes de extraer o mostrar. Los resultados anteriores afectados por orientación no son validación limpia. | `visible_side.py`, `video_orientation.py`, `output/verificacion-2026-10-23/` |
 | v4 | Normaliza escala, pero no proporción de imagen. Sigue predeterminada; 30 correctas, cinco errores y dos abstenciones en las 37 referencias locales. | `data/models/depth-mediapipe-v4-normalized-20261023/` |
 | v5 | Corrige proporción con el Pose 0.10.20 de REHAB26; no se mezcla con contratos Holistic. | `rehab26_dataset.py`, `data/models/depth-rehab26-v5-20261023/` |

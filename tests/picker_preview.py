@@ -6,6 +6,7 @@ import numpy as np
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'legacy'))
 from video_picker import pick_pixel  # noqa: E402
 
 st.set_page_config(page_title='Prueba del selector de barra', layout='wide')

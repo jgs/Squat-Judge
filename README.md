@@ -1,8 +1,12 @@
-# Gemelo digital del sistema atleta–barra en sentadilla
+# Atleta / Barra
+
+**Gemelo digital del sistema atleta–barra para sentadilla, press banca y peso muerto.**
 
 Aplicación local en castellano para registrar entrenamiento, revisar vídeos, medir velocidad con calibración y explorar recomendaciones de carga. Interfaz React y API FastAPI. La revisión y decisión final corresponden a la persona.
 
 El registro, el modelo carga–velocidad y la medición de la barra admiten **sentadilla, press banca y peso muerto**, cada uno con sus variantes y su propio modelo. En peso muerto la barra sube primero y la velocidad se mide del inicio al bloqueo. La evaluación de profundidad y la webcam son específicas de sentadilla.
+
+> **Sobre el nombre.** La aplicación se llama **Atleta / Barra** en todas partes: interfaz, paquete y ZIP de entrega. El repositorio conserva el nombre *Squat-Judge* del primer prototipo, que juzgaba la profundidad de la sentadilla con la webcam. El proyecto cambió de objetivo: hoy lo principal es el registro, la velocidad de la barra y la propuesta de carga, que funcionan con la instalación básica. La lectura de profundidad sigue disponible, pero es experimental y opcional porque necesita TensorFlow y MediaPipe (varios GB) y no es fiable con barra real.
 
 ## Arrancar en un minuto
 
@@ -36,7 +40,7 @@ python iniciar.py
 
 En Windows también vale hacer doble clic en `Iniciar.bat`, que ejecuta ese mismo comando y deja la ventana abierta para leer los mensajes.
 
-La primera vez prepara todo sin pedir nada: crea el entorno `.venv`, instala las dependencias, compila la interfaz, arranca la aplicación y abre el navegador en [http://127.0.0.1:8000](http://127.0.0.1:8000). Tarda uno o dos minutos. Las veces siguientes el mismo comando arranca directamente. Si una actualización del proyecto cambia las dependencias (`requirements.txt` o `package-lock.json`), el comando lo detecta y las reinstala. El navegador se abre cuando la aplicación ya responde. Deje la terminal abierta; para detener la aplicación, pulse `Ctrl+C`.
+La primera vez prepara todo sin pedir nada: crea el entorno `.venv`, instala las dependencias, compila la interfaz, arranca la aplicación y abre el navegador en [http://127.0.0.1:8000](http://127.0.0.1:8000). Tarda uno o dos minutos. Las veces siguientes el mismo comando arranca directamente. Si una actualización del proyecto cambia las dependencias (`requirements.txt` o `package-lock.json`), el comando lo detecta y las reinstala. El navegador se abre cuando la aplicación ya responde. Las dependencias de Python se instalan con las versiones exactas con las que se pasaron las pruebas (`requirements-probadas.txt`); si alguna no existe para el Python del equipo, se usan las compatibles más recientes y el comando lo avisa. Deje la terminal abierta; para detener la aplicación, pulse `Ctrl+C`.
 
 | Quiero… | Comando |
 | --- | --- |
@@ -102,7 +106,7 @@ Nada de esto es necesario para arrancar, usar el registro, el modelo carga-veloc
 | --- | --- | --- |
 | Evaluación de profundidad de sentadilla y postura de press banca y peso muerto («Evaluar sentadilla») | Python 3.12 además del principal, para TensorFlow y MediaPipe. Los clasificadores ya están en `data/models/`; no se descarga ningún modelo al usarlos | `python iniciar.py --profundidad`, explicado bajo esta tabla, y [Modelos · Entornos opcionales](docs/MODELO.md#entornos-opcionales) |
 | Webcam en directo y detector de personas | `ultralytics` y PyTorch en el entorno principal (`requirements-webcam.txt`). El archivo `yolov8n-pose.pt` ya está en el repositorio | Lo instala el mismo `python iniciar.py --profundidad`; detalles en [Uso · Webcam](docs/USO.md#webcam-seguimiento-de-sentadillas-en-directo) |
-| Órdenes del juez en el audio | Entorno `.venv-voice` con `requirements-voice.txt` y una descarga única del modelo de voz (unos 500 MB) | [Uso · Instalación](docs/USO.md#instalación-y-ejecución) |
+| Órdenes del juez en el audio (experimental: solo comprobado con voz sintética) | Entorno `.venv-voice` con `requirements-voice.txt` y una descarga única del modelo de voz (unos 500 MB) | [Uso · Instalación](docs/USO.md#instalación-y-ejecución) |
 | Pruebas automáticas | `requirements-dev.txt` | `python iniciar.py --pruebas` y [Comprobaciones](#comprobaciones) |
 
 **Evaluación de profundidad, postura y webcam (opcional).** Hace falta tener instalado **Python 3.12** (en Windows queda disponible como `py -3.12`), porque TensorFlow y MediaPipe no publican paquetes para versiones más nuevas. Con eso:
@@ -154,8 +158,11 @@ En **Evaluar sentadilla → Webcam en directo** se pueden visualizar articulacio
 | `frontend/` | Interfaz React: `App.jsx` reúne las pantallas; el resto son piezas de cada una, con sus pruebas al lado (`*.test.jsx`) |
 | `tests/` | Pruebas de Python |
 | `demo_sii.py`, `hitos/sii/` | Demostración guiada y materiales de la asignatura (casos de uso, diagramas, guion de evaluación) |
-| `train_*.py`, `rehab26_*.py`, `squat35_*.py`, `output/` | Entrenamiento y evaluación de los modelos de profundidad; no hacen falta para usar la aplicación |
-| `legacy/` | Prototipo anterior en Streamlit, conservado como referencia |
+| `depth_*.py`, `*_side.py`, `extract_depth_pose.py`, `person_select.py`, `rehab26_dataset.py`, `judge_commands.py` | Piezas que usan esas lecturas al analizar un vídeo (red, normalización de la postura, calidad del seguimiento, voz) |
+| `entrenamiento/` | Guiones para entrenar, auditar y comparar los modelos de profundidad; no hacen falta para usar la aplicación ([qué es cada uno](entrenamiento/README.md)) |
+| `output/` | Informes y guiones archivados de cada experimento, tal como se ejecutaron ([índice](output/README.md)) |
+| `legacy/` | Prototipo anterior en Streamlit con su modelo, sus cuadernos y sus dependencias, conservado como referencia ([detalle](legacy/README.md)) |
+| `requirements*.txt` | Dependencias: `requirements.txt` (aplicación), `requirements-probadas.txt` (versiones exactas probadas), y las opcionales `-dev`, `-training`, `-pose`, `-webcam` y `-voice` |
 
 ## Documentación
 
@@ -202,4 +209,4 @@ Resultado esperado: todas las pruebas de `pytest` y de `npm test` aprobadas, `Al
 
 Para preparar la entrega, `python empaquetar_entrega.py` compila la interfaz, crea un ZIP en `data/entrega/` sin datos personales, vídeos ni conjuntos descargados, lo extrae en una carpeta limpia y ejecuta allí las pruebas y la demostración.
 
-Últimas baterías verificadas: **332 pruebas Python y 119 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.
+Últimas baterías verificadas: **335 pruebas Python y 119 de interfaz aprobadas** (una prueba Python menos, omitida, si no está instalado el paquete opcional `ultralytics`). Las pruebas de software comprueban funcionamiento; no acreditan precisión deportiva. La revisión de Pedro se utiliza como referencia de desarrollo de 11 casos; el control de seguimiento descarta colapsos sostenidos de los puntos antes de inferir. Consultar las guías para resultados y límites de validación.

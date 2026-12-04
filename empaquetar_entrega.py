@@ -24,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 EXCLUDED = {
     'Material de otra asignatura': ['NLP_portfolio_fandi-o_anxo/*'],
-    'Conjunto de datos descargado (se cita en docs/DATOS.md)': ['archive (3)/*'],
+    'Conjunto de datos descargado (se cita en docs/DATOS.md)': ['archive (3)/*', 'archive/*'],
     'Adjuntos de herramientas': ['.codex-remote-attachments/*', '.claude/*'],
     'Vídeo personal y derivados': ['output/video-usuario-*'],
     'Inventarios con rutas del equipo': ['output/mantenimiento-*'],
@@ -95,7 +95,7 @@ def main():
     kept, dropped = select(candidates())
     destination = ROOT / 'data' / 'entrega'
     destination.mkdir(parents=True, exist_ok=True)
-    archive = destination / f'gemelo-sentadilla-{datetime.now():%Y%m%d-%H%M}.zip'
+    archive = destination / f'atleta-barra-{datetime.now():%Y%m%d-%H%M}.zip'
     with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as bundle:
         for name in kept:
             bundle.write(ROOT / name, name)

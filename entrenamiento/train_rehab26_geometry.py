@@ -1,4 +1,5 @@
 """Comparación interpretable de desarrollo; no declara una nueva prueba ciega."""
+import _raiz  # noqa: F401  (añade la raíz del proyecto a la ruta de importación)
 import hashlib
 import json
 from pathlib import Path

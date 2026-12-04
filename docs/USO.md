@@ -205,11 +205,11 @@ Para una comprobación rápida, active Modo demostración, compare escenarios, r
 | `package.json` / `package-lock.json` | Dependencias reproducibles, pruebas, lint y build |
 | `twin.py` | Cálculos, reglas, modelo, persistencia y trazabilidad |
 | `video_analysis.py` | Decodificación local y marcas temporales |
-| `workflow.py` | Borradores, transición del análisis al registro y valores de la decisión humana |
+| `legacy/workflow.py` | Borradores, transición del análisis al registro y valores de la decisión humana |
 | `legacy/app_streamlit.py` | Copia operativa del gemelo anterior en Streamlit |
-| `video_picker.py` | Selector de barra/referencia con clic y teclado, sin dependencias añadidas |
+| `legacy/video_picker.py` | Selector de barra/referencia con clic y teclado, sin dependencias añadidas |
 | `calibration.py` | Asistente, referencias independientes y errores de medición |
-| `legacy_tools.py` | Postura y ranking complementarios |
+| `legacy/legacy_tools.py` | Postura y ranking complementarios |
 | `tests/` | Pruebas de dominio, vídeo e interfaz |
 | `legacy/` | Copia histórica de la aplicación y documentación originales |
 

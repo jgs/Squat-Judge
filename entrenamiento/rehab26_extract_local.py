@@ -1,4 +1,5 @@
 """Reextraer los 37 intervalos reservados con el detector local, sin TensorFlow."""
+import _raiz  # noqa: F401  (añade la raíz del proyecto a la ruta de importación)
 import json
 from pathlib import Path
 
@@ -7,7 +8,7 @@ import numpy as np
 from benchmark_rehab26 import crop_reference
 from extract_depth_pose import extract
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT/'data/datasets/rehab26'
 OUT = DATA/'local-holistic-holdout'
 

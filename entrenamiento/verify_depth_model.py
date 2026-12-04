@@ -1,4 +1,5 @@
 """Recargar los pesos exportados y reproducir las puntuaciones de prueba."""
+import _raiz  # noqa: F401  (añade la raíz del proyecto a la ruta de importación)
 import argparse
 import hashlib
 import json

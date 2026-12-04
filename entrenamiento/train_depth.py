@@ -1,4 +1,5 @@
 """Reentrenar artefactos locales nuevos; selección SOLO con validación."""
+import _raiz  # noqa: F401  (añade la raíz del proyecto a la ruta de importación)
 import argparse
 import hashlib
 import json

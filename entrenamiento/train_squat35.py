@@ -1,4 +1,5 @@
 """Experimento de investigación con personas separadas; no promueve modelos a la aplicación."""
+import _raiz  # noqa: F401  (añade la raíz del proyecto a la ruta de importación)
 import hashlib
 import argparse
 import json

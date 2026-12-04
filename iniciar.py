@@ -24,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 MIN_PYTHON, MIN_NODE = (3, 11), (22, 12)
 # Carpetas y archivos cuyo cambio obliga a recompilar la interfaz.
-INTERFACE_SOURCES = ('frontend', 'index.html', 'vite.config.js', 'package.json', 'public')
+INTERFACE_SOURCES = ('frontend', 'index.html', 'vite.config.js', 'package.json', 'package-lock.json', 'public')
 
 
 class Problem(Exception):
@@ -136,6 +136,40 @@ def open_browser_when_ready(port):
         webbrowser.open(f'http://127.0.0.1:{port}')
 
 
+def install_python(python, requirements):
+    """Instala primero la combinación exacta probada; si no existe para este Python, usa los intervalos."""
+    install = [python, '-m', 'pip', 'install', '--disable-pip-version-check', '-r', ROOT / requirements]
+    explanation = f'Instalando las dependencias de Python ({requirements}); puede tardar unos minutos'
+    tested = ROOT / 'requirements-probadas.txt'
+    if tested.is_file():
+        try:
+            run([*install, '-c', tested], explanation + ' · versiones exactas probadas')
+            return
+        except Problem:
+            print('\nAviso: las versiones exactas probadas no están disponibles para este Python. '
+                  'Se instalan las versiones compatibles más recientes.', flush=True)
+    run(install, explanation)
+
+
+def stamp_changed(stamp, source):
+    """Hay una instalación marcada y su archivo de dependencias ha cambiado desde entonces."""
+    return stamp.is_file() and stamp.read_text(encoding='utf-8').strip() != fingerprint(source)
+
+
+def mediapipe_ready(training, runtime):
+    """MediaPipe está completo si su instalación terminó (marca) o, en instalaciones antiguas, si se puede importar."""
+    if not (runtime / 'mediapipe').is_dir():
+        return False
+    stamp = runtime / '.instalado'
+    if stamp.is_file():
+        return True
+    check = f'import sys; sys.path.insert(0, {str(runtime)!r}); import mediapipe; assert mediapipe.__file__'
+    if subprocess.run([str(training), '-c', check], capture_output=True).returncode != 0:
+        return False
+    stamp.write_text('ok', encoding='utf-8')
+    return True
+
+
 def prepare_python(development=False):
     """Entorno principal en .venv con las dependencias de la aplicación (y las de desarrollo si se piden)."""
     python = venv_python('.venv')
@@ -145,8 +179,7 @@ def prepare_python(development=False):
     requirements = 'requirements-dev.txt' if development else 'requirements.txt'
     stamp = ROOT / '.venv' / f'.instalado-{requirements}'
     if not is_current(stamp, ROOT / requirements, has_modules(python, wanted)):
-        run([python, '-m', 'pip', 'install', '--disable-pip-version-check', '-r', ROOT / requirements],
-            f'Instalando las dependencias de Python ({requirements}); puede tardar unos minutos')
+        install_python(python, requirements)
         mark(stamp, ROOT / requirements)
     return python
 
@@ -157,7 +190,8 @@ def prepare_interface(required=False):
     El ZIP de entrega ya trae la interfaz compilada en dist/: en ese caso la aplicación arranca aunque
     no haya Node.js. Las comprobaciones (required=True) sí lo necesitan siempre.
     """
-    if not required and not needs_build():
+    lock_stamp = ROOT / 'node_modules' / '.instalado-package-lock'
+    if not required and not needs_build() and not stamp_changed(lock_stamp, ROOT / 'package-lock.json'):
         return None
     try:
         npm = find_npm()
@@ -166,7 +200,7 @@ def prepare_interface(required=False):
             raise
         print(f'\nAviso: {problem}\nSe usa la interfaz ya compilada que viene en dist/.', flush=True)
         return None
-    stamp = ROOT / 'node_modules' / '.instalado-package-lock'
+    stamp = lock_stamp
     if not is_current(stamp, ROOT / 'package-lock.json', (ROOT / 'node_modules').is_dir()):
         run([npm, 'ci'], 'Instalando las dependencias de la interfaz (npm ci)')
         mark(stamp, ROOT / 'package-lock.json')
@@ -200,10 +234,13 @@ def prepare_depth(main_python):
     # MediaPipe y TensorFlow piden versiones distintas de protobuf: MediaPipe va en una carpeta aparte que solo
     # cargan los procesos de extracción de postura.
     runtime = ROOT / 'data' / 'runtime' / 'mediapipe'
-    if not (runtime / 'mediapipe').is_dir():
+    if not mediapipe_ready(training, runtime):
+        # Una instalación interrumpida deja la carpeta a medias: se borra y se repite entera.
+        shutil.rmtree(runtime, ignore_errors=True)
         runtime.mkdir(parents=True, exist_ok=True)
         run([training, '-m', 'pip', 'install', '--disable-pip-version-check', '--target', runtime, '-r', ROOT / 'requirements-pose.txt'],
             'Instalando MediaPipe en data/runtime/mediapipe. El aviso de pip sobre protobuf es esperado y no afecta')
+        (runtime / '.instalado').write_text('ok', encoding='utf-8')
     if not has_modules(main_python, ['ultralytics', 'torch']):
         run([main_python, '-m', 'pip', 'install', '--disable-pip-version-check', '-r', ROOT / 'requirements-webcam.txt'],
             'Instalando el detector de la webcam en directo (PyTorch; descarga grande)')

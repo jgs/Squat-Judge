@@ -34,7 +34,7 @@ def test_invalid_output_rejected(scores):
 def test_old_model_abstains_on_known_high_squat_without_inference():
     # Salida observada en el clip confirmado como alto: nunca debe convertirse
     # en un «válida» por el pipeline YOLO incompatible con ese artefacto.
-    path = Path(__file__).resolve().parents[1] / 'modelo_squat_biomecanico.h5'
+    path = Path(__file__).resolve().parents[1] / 'legacy' / 'modelo_squat_biomecanico.h5'
     calls = []
 
     def predictor(_):

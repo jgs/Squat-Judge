@@ -1,4 +1,5 @@
 """Entrenar un detector académico de sentadilla superficial con personas separadas."""
+import _raiz  # noqa: F401  (añade la raíz del proyecto a la ruta de importación)
 import argparse
 import hashlib
 import json

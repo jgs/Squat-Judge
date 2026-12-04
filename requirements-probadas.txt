@@ -1,0 +1,26 @@
+# Combinación exacta de dependencias con la que se pasaron todas las pruebas el 4 de diciembre de 2026
+# (Linux, Python 3.13, 3.12 y 3.11). `python iniciar.py` la usa como restricción: instala estas versiones si existen
+# para el Python del equipo y, si alguna no está publicada para él, recurre a los intervalos de
+# requirements.txt y lo avisa. Para instalarla a mano: pip install -r requirements.txt -c requirements-probadas.txt
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+click==8.5.1
+fastapi==0.165.1
+h11==0.16.0
+idna==3.21
+numpy==2.5.5; python_version >= "3.12"
+numpy==2.4.6; python_version < "3.12"
+opencv-python==4.14.0.94
+opentelemetry-api==1.46.0
+pandas==2.3.3
+pydantic==2.14.4
+pydantic_core==2.50.5
+python-dateutil==4.0.0
+python-multipart==0.0.34
+pytz==2026.6
+starlette==1.10.0
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+tzdata==2026.6
+uvicorn==0.55.0

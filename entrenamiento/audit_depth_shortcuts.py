@@ -1,4 +1,5 @@
 """Auditoría de atajos del conjunto; no modifica ni selecciona el clasificador."""
+import _raiz  # noqa: F401  (añade la raíz del proyecto a la ruta de importación)
 import json
 from pathlib import Path
 

@@ -14,11 +14,11 @@ const STATE = {ok: 'Correcto', warn: 'Revisar', unknown: 'Sin datos claros'};
 // Órdenes del juez oídas en el audio y su relación con el movimiento. Informa; no cambia la lectura de la postura.
 export function JudgeCommands({commands}) {
   const moment = time => `${time.toLocaleString('es-ES', {minimumFractionDigits: 1, maximumFractionDigits: 1})} s`;
-  return <section className="cross-check" aria-label="Órdenes del juez"><h4>Órdenes del juez en el audio</h4>
+  return <section className="cross-check" aria-label="Órdenes del juez"><h4>Órdenes del juez en el audio · experimental</h4>
     {!commands.available ? <p>{commands.reason || 'No se pudo analizar el audio.'}</p> : <>
       <p>{commands.heard.length ? `Se oye: ${commands.heard.map(item => `«${item.command}» en ${moment(item.time)}`).join(', ')}.` : 'No se oye ninguna orden aislada en este tramo.'}</p>
       {commands.checks.length > 0 && <ul className="ipf-bar-checks-list">{commands.checks.map(check => <li key={check.command} className={`ipf-check ipf-${check.state}`}><strong>{STATE[check.state]} · «{check.command}».</strong> {check.text}</li>)}</ul>}</>}
-    <small>{commands.scope || 'Reconocimiento de voz local.'} Los tiempos tienen un margen de unas décimas de segundo.</small></section>;
+    <small>{commands.scope || 'Reconocimiento de voz local.'} Los tiempos tienen un margen de unas décimas de segundo. Función experimental: solo se ha comprobado con voz sintética y puede no reconocer las órdenes en una grabación real de competición.</small></section>;
 }
 
 /** Señales de postura y órdenes oídas para press banca y peso muerto. Experimental: no certifica el levantamiento. */

@@ -2,10 +2,12 @@ import streamlit as st
 import cv2
 from ultralytics import YOLO
 import numpy as np
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pose_classifier import model_status, normalize_yolo
 
-classifier_status = model_status(Path(__file__).resolve().parents[1] / 'modelo_squat_biomecanico.h5')
+classifier_status = model_status(Path(__file__).resolve().parent / 'modelo_squat_biomecanico.h5')
 if not classifier_status['ready']:
     st.error('Clasificador no evaluable: ' + classifier_status['reason'])
     st.stop()
@@ -30,7 +32,7 @@ st.markdown("""
 @st.cache_resource
 def load_models():
     """Load YOLO pose estimation and LSTM biomechanical classification models."""
-    lstm_model = load_model('modelo_squat_biomecanico.h5')
+    lstm_model = load_model(str(Path(__file__).resolve().parent / 'modelo_squat_biomecanico.h5'))
     yolo_model = YOLO('yolov8n-pose.pt')
     return lstm_model, yolo_model
 

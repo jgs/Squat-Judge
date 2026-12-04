@@ -13,7 +13,7 @@ def render(weight):
         if photo and st.button('Detectar postura localmente'):
             try:
                 from ultralytics import YOLO
-                model_path = Path(__file__).resolve().parent / 'yolov8n-pose.pt'
+                model_path = Path(__file__).resolve().parents[1] / 'yolov8n-pose.pt'
                 if not model_path.exists():
                     raise ValueError('Falta yolov8n-pose.pt. No se descargará automáticamente.')
                 image = cv2.imdecode(np.frombuffer(photo.getvalue(), np.uint8), cv2.IMREAD_COLOR)

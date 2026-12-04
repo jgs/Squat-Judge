@@ -1,4 +1,5 @@
 """Importar coordenadas públicas de Zenodo 19550070, conservando las etiquetas de origen."""
+import _raiz  # noqa: F401  (añade la raíz del proyecto a la ruta de importación)
 import csv
 import hashlib
 import io

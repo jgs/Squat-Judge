@@ -1,4 +1,5 @@
 """Comparar referencias y comprobar transferencia a vídeo con el extractor local."""
+import _raiz  # noqa: F401  (añade la raíz del proyecto a la ruta de importación)
 import hashlib
 import json
 import subprocess
@@ -13,7 +14,7 @@ from depth_training import classification_metrics
 from normalized_side import prepare_normalized_side
 from visible_side import prepare_visible_side
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data/datasets/rehab26'
 OUT = ROOT / 'output/verificacion-2026-10-23/rehab26'
 

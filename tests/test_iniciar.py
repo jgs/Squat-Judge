@@ -100,3 +100,39 @@ def test_browser_waits_until_the_server_answers(monkeypatch):
         server.listen()
         iniciar.open_browser_when_ready(port)
     assert opened == [f'http://127.0.0.1:{port}']
+
+
+def test_changed_package_lock_is_noticed_even_with_a_fresh_build(tmp_path):
+    lock, stamp = tmp_path / 'package-lock.json', tmp_path / '.instalado-package-lock'
+    lock.write_text('{"a": 1}')
+    assert not iniciar.stamp_changed(stamp, lock)  # sin instalación previa no hay nada que comparar
+    iniciar.mark(stamp, lock)
+    assert not iniciar.stamp_changed(stamp, lock)
+    lock.write_text('{"a": 2}')
+    assert iniciar.stamp_changed(stamp, lock)
+    assert 'package-lock.json' in iniciar.INTERFACE_SOURCES
+
+
+def test_half_installed_mediapipe_is_not_taken_as_ready(tmp_path):
+    import sys
+    runtime = tmp_path / 'mediapipe-runtime'
+    assert not iniciar.mediapipe_ready(sys.executable, runtime)
+    (runtime / 'mediapipe').mkdir(parents=True)  # carpeta creada, instalación interrumpida
+    assert not iniciar.mediapipe_ready(sys.executable, runtime)
+    (runtime / 'mediapipe' / '__init__.py').write_text('')
+    assert iniciar.mediapipe_ready(sys.executable, runtime) and (runtime / '.instalado').is_file()
+
+
+def test_exact_versions_fall_back_to_ranges_when_unavailable(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(iniciar, 'ROOT', tmp_path)
+    (tmp_path / 'requirements-probadas.txt').write_text('fastapi==0.0.0\n')
+    calls = []
+
+    def fake_run(command, explanation):
+        calls.append([str(part) for part in command])
+        if '-c' in calls[-1]:
+            raise iniciar.Problem('sin versión')
+    monkeypatch.setattr(iniciar, 'run', fake_run)
+    iniciar.install_python('python', 'requirements.txt')
+    assert len(calls) == 2 and '-c' in calls[0] and '-c' not in calls[1]
+    assert 'versiones exactas probadas no están disponibles' in capsys.readouterr().out
