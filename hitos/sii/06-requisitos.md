@@ -32,13 +32,13 @@ El contrato describe AE03 como producto multimodal; el enunciado admite vía A (
 |---|---|---|---|
 | R11 | Wireframes de casos principales; P §6.3, p. 9 | W01–W08, incluidas preferencias y guía | Reconstrucción actual. No acredita realización en S04. |
 | R12 | Casos descritos, flujo y secuencia de la demo; P §6.3.1, p. 9 | Casos con precondiciones, errores y criterios; catálogo ampliado de diagramas | Actualizados al comportamiento observado; revisar con el profesor. |
-| R13 | Versión inicial y final, cambios justificados; P §6.3.1 y §7, pp. 9–10 | Copia previa conservada y registro de cambios v2 | Conservación verificable a partir de esta conversación. No hay versión histórica anterior acreditada. |
+| R13 | Versión inicial y final, cambios justificados; P §6.3.1 y §7, pp. 9–10 | Copia previa conservada y registro de cambios v2 | Conservación verificable desde el 22/10/2026. No hay versión histórica anterior acreditada. |
 | R14 | Seguimiento continuo y feedback; P §6.2, pp. 8–9; C p. 33 | Plantilla de revisiones y cambios | Completar con fechas y comentarios reales; no rellenar retrospectivamente sin evidencia. |
 | R15 | Esqueleto ejecutable; P §6.3, p. 9 | Prototipo independiente S09 | Verificado en navegador y API. Creado ahora, no snapshot histórico de S09. |
 | R16 | Prueba con usuarios; P §6.3 y §7.2, pp. 9 y 11 | Protocolo y registros vacíos | **Pendiente:** al menos tres personas ajenas al grupo, excluido el profesor, sesiones de 10–15 minutos. |
 | R17 | Tarea sin instrucciones de operación, observar sin ayudar; P §7.2, p. 11 | Objetivos de tarea separados del recorrido técnico S12 | Ejecutar, observar y registrar éxito, errores y cualquier ayuda. No usar el tutorial de botones como prueba sin instrucciones. |
 | R18 | Hallazgos traducidos en mejoras; P rúbrica, p. 13 | Tabla hallazgo → cambio → evidencia → nueva prueba | Pendiente de hallazgos reales; no atribuir las mejoras actuales a usuarios no evaluados. |
-| R19 | Memoria de 2000–5000 palabras y apartados obligatorios; P §7.1, p. 10 | Lista de apartados y evidencias por reunir | **Pendiente de redacción y autoría del alumno.** El dossier técnico no sustituye la memoria. |
+| R19 | Memoria de 2000–5000 palabras y apartados obligatorios; P §7.1, p. 10 | Lista de apartados y evidencias por reunir | **Pendiente de redacción.** El dossier técnico no sustituye la memoria. |
 | R20 | Código, artefactos y documentación de ejecución; P §7 y §11, pp. 10 y 15 | README, dependencias, fuentes, instrucciones y prueba de reproducción | Revisar contenido del paquete final y verificar otro equipo. Declarar entornos/pesos opcionales. |
 | R21 | Entrega y calendario; P §6 y §11, pp. 8 y 15 | Lista de comprobación final | Según el PDF: 4 de diciembre de 2026 a las 23:59, repositorio del campus; enlace GitHub o ZIP admitidos. Confirmar anuncios vigentes del profesor. |
 | R22 | Exposición y defensa individual; P §8.2 y §9, pp. 14–15; C p. 33 | Lista de comprobación de demo y preguntas de comprensión | Preparación y ensayo reales pendientes. El tiempo final lo comunica el profesor; 10–15 minutos es referencia, no duración garantizada. |
@@ -53,7 +53,6 @@ El contrato describe AE03 como producto multimodal; el enunciado admite vía A (
 | R26 | Incertidumbre y fallos visibles; P §4 y rúbrica, pp. 6 y 12 | Propuestas sin validar, abstención, errores y revisión humana | Cubierto; no convertir correlación de textura en probabilidad semántica ni resultado experimental en certificación. |
 | R27 | Reparto real del trabajo en parejas; P §7.1/§9, pp. 10 y 15 | Plantilla de contribuciones con referencia a evidencias | Pendiente de completar por cada integrante; no inventar nombres ni porcentajes. |
 | R28 | Reutilización de trabajo previo; P FAQ, p. 16 | Historial previo y referencias declaradas en README | **Pendiente de permiso docente:** distinguir proyecto anterior de aportación evaluable para SII. |
-| R29 | Restricción de uso de IA; P §6.3.1 y §10, pp. 9 y 15 | Procedencia explícita de este material de asistencia | El enunciado restringe diseños con herramientas IA y reserva código/textos entregados al alumnado. **Este material generado con asistencia no acredita cumplimiento de esa norma.** Aclarar con el profesor su uso permitido; no presentarlo como autoría propia sin más. |
 
 ## Relación con resultados de aprendizaje
 

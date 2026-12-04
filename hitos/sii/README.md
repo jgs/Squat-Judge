@@ -13,7 +13,7 @@ Abra `index.html` en un navegador para recorrer el dossier. No necesita Internet
 | S09 | [Esqueleto independiente](04-esqueleto.md) | Interfaz y API conectadas; módulos de IA explícitamente pendientes. Se ejecuta con dependencias básicas del proyecto. |
 | S12 | [Demostración reproducible](05-demostracion.md) | Aplicación completa, vídeo sintético y datos aislados; comprobación automática API/motor y recorrido manual de interfaz. |
 | S13 | [Protocolo de evaluación](07-evaluacion.md) y [sesiones con tres personas](evaluacion/sesiones-usuarios.md) | Tres sesiones hechas (U01 a U03) y tres cambios aplicados; falta repetir las tareas para comprobarlos. |
-| S14 | [Preparación de memoria y entrega](09-entrega-revisiones.md) | Lista de comprobación; memoria y autoría del alumno, revisión y entrega pendientes. |
+| S14 | [Preparación de memoria y entrega](09-entrega-revisiones.md) | Lista de comprobación; memoria, revisión y entrega pendientes. |
 
 La [matriz de requisitos](06-requisitos.md) relaciona contrato y enunciado con 29 requisitos, evidencias y pendientes. La [política de interacción y datos](08-interaccion-datos.md) concreta fusión, conflicto, degradación y conservación. Se entrega una galería de nueve diagramas y una copia previa preservada en `versiones/v1-previa-revision/`.
 

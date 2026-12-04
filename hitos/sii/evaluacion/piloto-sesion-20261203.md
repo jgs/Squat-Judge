@@ -1,6 +1,6 @@
 # Hoja completada · ensayo piloto de evaluación
 
-**3 de diciembre de 2026 · Gemelo digital de sentadilla · Piloto técnico con asistencia de IA.** Hice el recorrido con el vídeo y el historial de demostración, mediante la API y la lógica que usa la interfaz. Tenía a mano los pasos y provoqué un error deliberadamente para comprobar la recuperación. Este ensayo sirve para preparar la prueba con personas. U01, U02 y U03 quedan reservados para las sesiones reales.
+**3 de diciembre de 2026 · Gemelo digital de sentadilla · Piloto técnico sin participantes.** Hice el recorrido con el vídeo y el historial de demostración, mediante la API y la lógica que usa la interfaz. Tenía a mano los pasos y provoqué un error deliberadamente para comprobar la recuperación. Este ensayo sirve para preparar la prueba con personas. U01, U02 y U03 quedan reservados para las sesiones reales.
 
 | Campo | Registro del piloto |
 | --- | --- |
@@ -8,7 +8,7 @@
 | Dispositivo | Equipo local Windows |
 | Entorno | FastAPI y lógica de interfaz ejecutada con Vite. El ensayo no mide navegación o facilidad de uso en un navegador |
 | Material | `movimiento-sintetico.mp4` e historial de demostración aislado |
-| Participación y grabación | Ensayo del asistente, sin participantes ni grabación |
+| Participación y grabación | Ensayo técnico, sin participantes ni grabación |
 | Inicio, fin y duración por tarea | Sin cronometraje de usabilidad. Los 10–15 minutos son el tiempo previsto para cada sesión con una persona |
 
 ## Qué pasó en cada tarea

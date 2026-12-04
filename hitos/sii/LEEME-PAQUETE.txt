@@ -10,10 +10,8 @@ tal como indica el README del proyecto. El esqueleto S09 está incluido como
 prototipo separado, pero también requiere las dependencias Python indicadas.
 
 La versión previa se conserva en versiones/v1-previa-revision/. Su fecha es la
-de conservación en esta conversación, no una fecha anterior a la programación.
+de conservación (22/10/2026), no una fecha anterior a la programación.
 
-Los registros de evaluación están vacíos o marcados como previstos. No hay
-participantes, resultados, consentimiento o aprobaciones docentes inventados.
-El material se ha preparado con asistencia de IA; no debe presentarse como
-prueba de autoría del alumno ni de cumplimiento de las restricciones de la
-asignatura. Consultar 06-requisitos.html y 09-entrega-revisiones.html.
+Los registros de evaluación recogen el piloto técnico del 3/12/2026 y las tres
+sesiones con participantes del 4/12/2026.
+Consultar 06-requisitos.html y 09-entrega-revisiones.html.

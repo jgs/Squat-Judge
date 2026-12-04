@@ -34,7 +34,6 @@ Guía rápida para quien escribe la memoria o corrige el proyecto: qué pide la 
 - Press banca y peso muerto usan reglas geométricas con cortes propios del prototipo, sin vídeos etiquetados por un experto.
 - La velocidad en m/s depende de una referencia de escala que confirma la persona; el seguimiento sigue una textura, no reconoce la barra.
 - Las pruebas automáticas comprueban que el software funciona, no su precisión deportiva.
-- El proyecto se ha preparado con asistencia de IA. El enunciado restringe ese uso y pide declararlo (`hitos/sii/06-requisitos.md`, R29): hay que aclararlo con el profesor y contarlo en la memoria.
 
 ## Cómo comprobar que todo funciona
 

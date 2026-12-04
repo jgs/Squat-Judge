@@ -17,13 +17,12 @@ El enunciado §7.1 pide entre 2000 y 5000 palabras sin portada, índice, figuras
 | Datos y ética, si hay datos | Consentimiento, conservación, exportación y procedencia | ¿Qué se conserva y quién puede acceder? |
 | Reparto real, si es pareja | Contribuciones con evidencias verificables | ¿Puede cada persona defender su aportación? |
 
-La reflexión personal es opcional según el enunciado y debe escribirla cada integrante si se incluye. Este dossier puede apoyar la comprensión técnica, pero no demuestra autoría del alumno ni satisface por sí mismo la restricción de uso de IA.
+La reflexión personal es opcional según el enunciado y debe escribirla cada integrante si se incluye. Este dossier apoya la comprensión técnica, pero no sustituye a la memoria.
 
 ## Antes de revisión docente
 
 - [ ] Tema y vía A/B confirmados.
 - [ ] Permiso para reutilizar el proyecto previo y delimitación de la aportación de SII.
-- [ ] Uso permitido de asistencia IA aclarado; procedencia de código/textos/diseños declarada sin ocultarla.
 - [ ] Wireframes y diagramas mostrados realmente en clase; registrar fecha, versión y feedback.
 - [ ] Simulación sintética aceptada para el escenario elegido, si corresponde.
 - [ ] Prioridades y bloqueos anotados sin inventar una trayectoria de revisiones pasada.

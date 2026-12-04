@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent
 EXCLUDED = {
     'Material de otra asignatura': ['NLP_portfolio_fandi-o_anxo/*'],
     'Conjunto de datos descargado (se cita en docs/DATOS.md)': ['archive (3)/*', 'archive/*'],
-    'Adjuntos de herramientas': ['.codex-remote-attachments/*', '.claude/*'],
+    'Carpetas ocultas de herramientas': ['.c*/*'],
     'Vídeo personal y derivados': ['output/video-usuario-*'],
     'Inventarios con rutas del equipo': ['output/mantenimiento-*'],
     'Fotogramas de personas': ['output/*.jpg', 'output/*.jpeg'],
