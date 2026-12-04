@@ -1,0 +1,25 @@
+flowchart LR
+  E1[/Series registradas: carga, velocidad y esfuerzo/] --> M1[Gemelo carga–velocidad: recta de mínimos cuadrados por ejercicio y variante]
+  M1 --> S1([Predicción de velocidad dentro del rango observado, o «sin calibrar» y qué falta])
+  M1 --> M2[Reglas de recomendación explícitas y configurables]
+  M2 --> S2([Propuesta: mantener, subir o bajar hasta 5 kg, con motivos. Decide la persona])
+  E2[/Vídeo lateral y detalle de la barra marcado por la persona/] --> M3[Seguimiento de textura por correlación · OpenCV]
+  M3 --> S3([Puntos propuestos sin validar, o parada con motivo. Tras revisión y escala confirmada dan la velocidad de la serie])
+  E3[/Vídeo de una sentadilla/] --> M4[Postura con MediaPipe Holistic y comprobaciones previas]
+  M4 --> M5[Clasificador del recorrido completo · v4]
+  M4 --> M6[Clasificador del punto más bajo]
+  M5 --> S4([Profundidad: lectura experimental con comprobación cruzada, «No concluyente» o «No evaluable»])
+  M6 --> S4
+  S4 -.- L[Límite conocido: no es fiable en sentadillas reales con barra. Los dos clasificadores se contradicen o se abstienen]
+  E5[/Webcam en directo/] --> M7[YOLOv8n-pose y reglas geométricas]
+  M7 --> S5([Articulaciones dibujadas y repeticiones contadas])
+  E4[/Vídeo de press banca o peso muerto/] --> M8[Reglas geométricas con cortes propios del prototipo]
+  M8 --> S6([Señales frente a la referencia IPF, sin veredicto de validez])
+  classDef entrada fill:#eef3f8,stroke:#4a6a8a,color:#20333e
+  classDef salida fill:#edf4f1,stroke:#4a7c67,color:#20333e
+  classDef limite fill:#fceeea,stroke:#b4513a,color:#20333e
+  classDef nuevo fill:#fff4d9,stroke:#b7791f,color:#20333e
+  class E1,E2,E3,E4,E5 entrada
+  class S1,S2,S3,S4,S5,S6 salida
+  class L limite
+  class M6,M7,M8 nuevo

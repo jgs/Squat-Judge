@@ -1,0 +1,29 @@
+sequenceDiagram
+  autonumber
+  actor P as Persona
+  participant R as Interfaz React
+  participant A as API FastAPI local
+  participant G as Gemelo y reglas
+  participant H as Historial JSON
+  Note over P,H: OBSERVA
+  P->>R: Guarda la serie revisada (formulario, asistente o vídeo)
+  R->>A: POST sets, con la versión del historial que vio
+  alt El historial cambió en otra pestaña
+    A-->>R: Conflicto: aviso y borrador conservado
+  else Versión correcta
+    A->>H: Escribe la serie con su evidencia
+  end
+  Note over P,H: ASIMILA
+  A->>G: Reajusta la recta carga–velocidad de ese ejercicio y variante
+  G-->>A: Modelo calibrado, o sin calibrar y qué falta
+  Note over P,H: PREDICE
+  A-->>R: Recomendación con motivos, límites y serie de origen
+  R-->>P: Mantener, subir o bajar (texto y voz opcional)
+  Note over P,H: ACTÚA
+  P->>R: Acepta, modifica o rechaza
+  R->>A: POST decisions
+  A->>H: Guarda la decisión y la predicción de ese momento
+  P->>R: Registra la siguiente serie realizada
+  R->>A: POST sets
+  A->>H: Enlaza el resultado con la decisión, antes de reajustar
+  A-->>R: Historial y validación: predicción frente a resultado

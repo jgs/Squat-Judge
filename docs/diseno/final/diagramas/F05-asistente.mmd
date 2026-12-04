@@ -1,0 +1,21 @@
+stateDiagram-v2
+  [*] --> Escucha
+  Escucha: Esperando una frase (texto o voz)
+  Huecos: Falta un dato. Lo pregunta
+  Confirmar: Resume lo entendido y pide confirmación
+  Borrador: Borrador preparado. Nunca guarda. Guardar exige el botón
+  Respuesta: Responde con datos del historial
+  NoEntiende: Dice que no lo entiende y propone ejemplos
+  Escucha --> Huecos: «prepara una serie» sin peso o sin repeticiones
+  Escucha --> Confirmar: «100 por 5», «descanso de tres minutos»
+  Escucha --> Respuesta: «¿cuál fue mi última serie?», «¿qué me recomiendas?», «¿cómo va el modelo?»
+  Escucha --> NoEntiende: frase fuera de la gramática
+  Huecos --> Huecos: valor imposible, vuelve a preguntar ese dato
+  Huecos --> Confirmar: dato recibido
+  Confirmar --> Confirmar: corrección («no, 4 repeticiones»)
+  Confirmar --> Borrador: «sí»
+  Confirmar --> Escucha: «cancela»
+  Respuesta --> Confirmar: ofrece preparar la serie recomendada
+  Respuesta --> Escucha
+  NoEntiende --> Escucha
+  Borrador --> [*]

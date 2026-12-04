@@ -1,0 +1,31 @@
+flowchart LR
+  A((Atleta o entrenador))
+  subgraph S[Aplicación local Atleta / Barra · versión final]
+    direction TB
+    subgraph G1[Preparar y registrar]
+      C1([CU01 Preparar perfil y sesión])
+      C2([CU02 Preparar acciones con texto o voz])
+      C12([CU12 Hablar con el asistente: pregunta lo que falta y pide confirmación])
+    end
+    subgraph G2[Medir la barra en un vídeo]
+      C4([CU04 Revisar vídeo y proponer trayectoria])
+      C5([CU05 Delimitar fases y registrar velocidad])
+      C6([CU06 Contrastar ritmo, objetivo y percepción])
+    end
+    subgraph G3[Decidir y seguir]
+      C7([CU07 Decidir y observar la siguiente serie])
+      C8([CU08 Consultar historial y exportar])
+      C9([CU09 Adaptar lectura y guía])
+    end
+    subgraph G4[Lecturas experimentales · pueden abstenerse]
+      C3([CU03 Consultar profundidad de sentadilla])
+      C10([CU10 Seguir sentadillas con la webcam en directo])
+      C11([CU11 Revisar postura en press banca y peso muerto])
+    end
+  end
+  A --- C1 & C2 & C12
+  A --- C4 & C5 & C6
+  A --- C7 & C8 & C9
+  A --- C3 & C10 & C11
+  classDef nuevo fill:#fff4d9,stroke:#b7791f,color:#20333e
+  class C10,C11,C12 nuevo

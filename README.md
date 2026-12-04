@@ -155,6 +155,8 @@ En **Evaluar sentadilla → Webcam en directo** se pueden visualizar articulacio
 | [Modelos de profundidad](docs/MODELO.md) | Modelos activos, candidata v6, resultados completos, límites y reproducción |
 | [Datos y revisión](docs/DATOS.md) | Fuentes, condiciones, ubicación, duplicados, anotaciones y banco local |
 | [Interacción y asignatura](docs/INTERACCION.md) | Arquitectura, accesibilidad, visión, voz, interfaz y materiales SII |
+| [Diagramas y mockups](docs/diseno/README.md) | Versión inicial y final del diseño, con capturas de la aplicación y la justificación de los cambios |
+| [Índice de la entrega](docs/INDICE_ENTREGA.md) | Qué pide la asignatura, dónde está cada cosa y qué falta |
 
 Los [wireframes, diagramas y entregables](hitos/sii/index.html) se mantienen en `hitos/sii/`, con su [índice técnico](hitos/sii/README.md). El banco de vídeos está en [revisión local](output/busqueda-videos-20261023/banco-videos.html).
 

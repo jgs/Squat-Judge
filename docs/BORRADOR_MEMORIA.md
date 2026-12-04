@@ -46,9 +46,11 @@ La voz y el texto son entradas alternativas al mismo intérprete; por sí solas 
 
 **La incertidumbre se enseña.** El sistema se abstiene en lugar de adivinar: «No evaluable», «No concluyente» y los avisos de «experimental» forman parte de la interfaz, y cuando dos lecturas automáticas se contradicen el resultado deja de mostrarse como favorable.
 
-**[PENDIENTE: lo rellena el autor]** Wireframes y diagramas mostrados en clase, con fecha, versión y comentarios recibidos; versión inicial y final del diseño y motivo de cada cambio. El repositorio conserva una copia previa en `hitos/sii/versiones/`, pero no acredita revisiones docentes.
+**Versión inicial y final del diseño.** Las figuras para este apartado están en `docs/diseno/`: wireframes y diagramas iniciales (22/10/2026), seis diagramas finales y trece capturas de la aplicación (04/12/2026), con una tabla que explica cada cambio y de dónde sale. Ningún cambio procede todavía de sesiones con usuarios.
 
-*Fuentes: `docs/INTERACCION.md`, `hitos/sii/08-interaccion-datos.md`, `hitos/sii/02-casos-de-uso.md`, `hitos/sii/01-wireframes.html`, `hitos/sii/03-diagramas.html`.*
+**[PENDIENTE: lo rellena el autor]** Wireframes y diagramas mostrados en clase, con fecha, versión y comentarios recibidos. El repositorio no acredita revisiones docentes.
+
+*Fuentes: `docs/diseno/README.md`, `docs/INTERACCION.md`, `hitos/sii/08-interaccion-datos.md`, `hitos/sii/02-casos-de-uso.md`, `hitos/sii/01-wireframes.html`, `hitos/sii/03-diagramas.html`.*
 
 ## 3. Arquitectura e implementación
 

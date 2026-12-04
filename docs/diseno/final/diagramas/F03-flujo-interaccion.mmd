@@ -1,0 +1,38 @@
+flowchart TD
+  I[Abrir la aplicación con python iniciar.py] --> M{¿Datos propios o de ejemplo?}
+  M -->|Ejemplo| D[Modo demostración: historial sintético aislado]
+  M -->|Propios| P[Completar perfil]
+  D --> S
+  P --> S[Crear sesión: sentadilla, press banca o peso muerto]
+  S --> Q{¿Cómo se apunta la serie?}
+  Q -->|Formulario| F[Rellenar peso, repeticiones, descanso y esfuerzo]
+  Q -->|Asistente por texto o voz| AS[El asistente pregunta lo que falta y pide confirmación]
+  AS -->|No entiende: lo dice y propone ejemplos| AS
+  AS --> F
+  Q -->|Con vídeo| V[Cargar vídeo lateral]
+  V --> T[Marcar un detalle de la barra y pedir propuesta de trayectoria]
+  T --> OK{¿Propuestas aprovechables?}
+  OK -->|No: sin textura, salto o pérdida| C[Elegir otro detalle o marcar a mano]
+  C --> T
+  OK -->|Sí| R[Revisar, corregir e incorporar puntos · estado Revisada]
+  C -->|Marcas manuales| R
+  R --> FA[Delimitar cada repetición: inicio, giro y final]
+  FA --> RI[Ver ritmo y señales en la trayectoria; declarar percepción]
+  RI -->|Medida y percepción no coinciden: se muestran las dos| FA
+  FA --> ES{¿Escala y tiempo original confirmados?}
+  ES -->|No| SV[Sin velocidad en m/s: se explica qué falta]
+  SV --> FA
+  ES -->|Sí| VE[Calcular velocidad y revisar el resultado]
+  VE -->|Error explicado| FA
+  VE --> F
+  F --> G[Guardar la serie con el botón · estado Guardada]
+  G -->|Otra pestaña cambió el historial: aviso y borrador conservado| F
+  G --> RE[El gemelo se reajusta y propone mantener, subir o bajar, con motivos]
+  RE --> DE[La persona acepta, modifica o rechaza: la decisión es suya y queda apuntada]
+  DE --> NX[Registrar la siguiente serie: queda enlazada a la decisión]
+  NX --> H[Historial y validación: predicción frente a lo que ocurrió; exportar JSON]
+  NX --> Q
+  classDef fallo fill:#fceeea,stroke:#b4513a,color:#20333e
+  classDef nuevo fill:#fff4d9,stroke:#b7791f,color:#20333e
+  class C,SV fallo
+  class AS,D nuevo

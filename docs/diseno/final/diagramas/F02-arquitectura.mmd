@@ -1,0 +1,48 @@
+flowchart TB
+  subgraph N[NAVEGADOR · interfaz React compilada con Vite]
+    direction TB
+    IN1[Vídeo lateral o webcam]
+    IN2[Texto o voz reconocida en el equipo]
+    IN3[Ratón, táctil y teclado]
+    APP[App.jsx · siete secciones, sesión actual y borradores]
+    DLG[Asistente por huecos · dialogue.js]
+    VIS[Visor de vídeo, puntos y fases · TrackingAssist, VideoAnalysis]
+    RIT[Ritmo y señales IPF en la trayectoria · tempo.js, ipfChecks.js]
+    LIVE[Webcam en directo y conteo · LiveSquat]
+    OUT[Salida: texto, estados Propuesta / Revisada / Guardada y voz sintetizada opcional]
+    LS[(localStorage: solo preferencias de lectura)]
+    IN2 --> DLG --> APP
+    IN3 --> APP
+    IN1 --> VIS
+    IN1 --> LIVE
+    APP --> VIS --> RIT --> OUT
+    LIVE --> OUT
+    LS -.-> APP
+  end
+  subgraph SV[SERVIDOR LOCAL · un proceso FastAPI en 127.0.0.1]
+    direction TB
+    API[server.py · valida entradas, solo acepta el propio equipo, control de versión del historial]
+    TW[Gemelo carga–velocidad y reglas de recomendación · twin.py, calibration.py]
+    CV[Vídeo con OpenCV: tiempos reales y seguimiento de textura · video_analysis.py, bar_tracking.py]
+    YO[Detector de personas YOLOv8n-pose para la webcam · live_pose.py · opcional]
+    TMP[(Vídeos de trabajo temporales, con caducidad)]
+    JS[(Historial JSON local · real y demostración separados)]
+    API --> TW --> JS
+    API --> CV --> TMP
+    API --> YO
+  end
+  subgraph EX[PROCESOS SEPARADOS OPCIONALES · mismo equipo]
+    direction TB
+    DP[Profundidad de sentadilla: MediaPipe + dos clasificadores · depth_service.py]
+    LR[Postura en press banca y peso muerto: reglas geométricas · lift_rules.py]
+    JC[Órdenes del juez en el audio · judge_commands.py]
+  end
+  APP <-->|HTTP local · JSON| API
+  API -->|Sugerencia o «No evaluable»| DP
+  API --> LR
+  LR -.-> JC
+  NET[Sin cuentas ni servicios externos: nada sale del equipo]
+  classDef nuevo fill:#fff4d9,stroke:#b7791f,color:#20333e
+  classDef nota fill:#edf4f1,stroke:#4a7c67,color:#20333e
+  class DLG,LIVE,YO,LR,JC nuevo
+  class NET nota
