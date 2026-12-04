@@ -2,7 +2,7 @@
 // con prudencia (favorable solo si las comprobaciones cruzadas no lo contradicen; si no, dudoso o no evaluable).
 import {useEffect, useRef, useState} from 'react';
 import {BottomSnapshot, grabVideoFrame} from './BottomSnapshot.jsx';
-import {parseNumber, request} from './utils.js';
+import {cameraProblem, parseNumber, request} from './utils.js';
 import Icon from './Icon.jsx';
 import LiveSquat from './LiveSquat.jsx';
 import LiftRulesReview from './LiftRulesReview.jsx';
@@ -92,7 +92,7 @@ export default function DepthReview() {
       const media = await navigator.mediaDevices.getUserMedia({audio: false, video: {facingMode: {ideal: 'environment'}, width: {ideal: 640}, height: {ideal: 480}}});
       if (!active.current || cameraRequest.current !== opening) {media.getTracks().forEach(track => track.stop()); return;}
       capture.current = media; setStream(media);
-    } catch {if (active.current && cameraRequest.current === opening) setError('No se pudo abrir la cámara. Revisa el permiso y usa localhost o HTTPS; también puedes cargar un vídeo.');}
+    } catch (error) {if (active.current && cameraRequest.current === opening) setError(`${cameraProblem(error)} También puedes cargar un vídeo.`);}
     finally {if (cameraRequest.current === opening) cameraRequest.current = null;}
   }
   function closeCamera() {cameraRequest.current = null; capture.current?.getTracks().forEach(track => track.stop()); capture.current = null; setStream(null);}
@@ -152,7 +152,7 @@ export default function DepthReview() {
       <div className="card-heading"><div><p className="eyebrow">{file || stream ? 'TU REPETICIÓN' : 'EMPIEZA AQUÍ'}</p><h2>{file || stream ? 'Revisa tu vídeo' : 'Una repetición, un resultado revisable'}</h2></div><span className="format-tag">Vídeo o cámara</span></div>
       {!file && !stream && <div className="video-empty"><span className="empty-icon"><Icon name="video" size={32}/></span><h3>Todo empieza con una sentadilla</h3><p>Carga un vídeo o graba desde la cámara.<br/>Una repetición completa, de pie a pie.</p><span className="file-hint">Plano lateral · un atleta · hasta 100 MB</span></div>}
       {stream && <div className="video-stage"><video ref={camera} autoPlay muted playsInline aria-label="Vista de cámara en directo"/>{recording && <span className="recording-label"><span/>Grabando</span>}</div>}
-      {file && !stream && <><div className="video-stage"><video ref={preview} src={url} controls playsInline aria-label="Repetición para revisar"/></div><div className="file-caption"><Icon name="video" size={17}/><span>{file.name}</span><small>{(file.size / (1024 * 1024)).toLocaleString('es-ES', {maximumFractionDigits: 1})} MB</small></div></>}
+      {file && !stream && <><div className="video-stage"><video ref={preview} src={url} controls playsInline aria-label="Repetición para revisar"/></div><div className="file-caption"><Icon name="video" size={17}/><span>{file.name}</span><small>{file.size < 104858 ? 'menos de 0,1' : (file.size / (1024 * 1024)).toLocaleString('es-ES', {maximumFractionDigits: 1})} MB</small></div></>}
       <div className="actions capture-actions"><label className={`upload upload-action${busy || recording || stream ? ' disabled' : ''}`}><Icon name="upload" size={18}/><span>{file ? 'Cambiar vídeo' : 'Cargar vídeo de una repetición'}</span><input aria-label="Vídeo para evaluar profundidad" type="file" accept="video/*" disabled={busy || recording || !!stream} onChange={e => {if (e.target.files[0]) choose(e.target.files[0]); e.target.value = '';}}/></label>
         {!stream ? <button type="button" disabled={busy} onClick={openCamera}><Icon name="camera" size={18}/>Abrir cámara</button> : <><button type="button" className="primary" disabled={recording} onClick={record}>Grabar repetición</button><button type="button" onClick={recording ? finish : closeCamera}>{recording ? 'Terminar grabación' : 'Cerrar cámara'}</button></>}</div>
       {stream && <p role="status" className="capture-note">{recording ? 'Grabando sin audio. Termina al completar la repetición; límite de 60 segundos.' : 'Cámara abierta. Apoya el dispositivo y encuadra un único atleta de lado.'}</p>}

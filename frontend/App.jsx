@@ -54,7 +54,7 @@ const whyUncalibrated = wizard => {
 function Wizard({wizard}) {
   return <section className="card"><h2>Asistente de calibración</h2><progress value={wizard.checks.filter(c => c[1]).length} max={wizard.checks.length} aria-label="Avance de calibración"/>
     <ul className="steps">{wizard.checks.map(([label, complete, tip]) => <li key={label}><span className={complete ? 'complete' : ''}>{label}</span><small>{complete ? 'Completado' : tip}</small></li>)}</ul>
-    <p>{wizard.count} series válidas · {wizard.loads} cargas distintas.</p><Notice kind={wizard.ready ? 'success' : 'info'}>{wizard.ready ? 'Recta experimental disponible dentro de las cargas observadas.' : `Modelo sin calibrar · ${whyUncalibrated(wizard)}.`}</Notice>
+    <p>{wizard.count} {wizard.count === 1 ? 'serie válida' : 'series válidas'} · {wizard.loads} {wizard.loads === 1 ? 'carga distinta' : 'cargas distintas'}.</p><Notice kind={wizard.ready ? 'success' : 'info'}>{wizard.ready ? 'Recta experimental disponible dentro de las cargas observadas.' : `Modelo sin calibrar · ${whyUncalibrated(wizard)}.`}</Notice>
     <small>Estos pasos habilitan el ajuste; no validan su precisión. Compare con una referencia independiente. Recuperación y RIR estimado siguen sin calibrar.</small></section>;
 }
 
@@ -77,7 +77,7 @@ export default function App() {
   const navigate = next => {
     setSection(next);
     // Un aviso de éxito pertenece a la pantalla donde se produjo.
-    if (next !== section) setMessage('');
+    if (next !== section) {setMessage(''); setError('');}
     if (next !== section) document.getElementById('main-content')?.scrollIntoView?.({block: 'start', behavior: 'instant'});
   };
   useEffect(() => {document.title = `${section} · Atleta / Barra`;}, [section]);
@@ -354,10 +354,14 @@ function DecisionForm({latest, recommendation, save}) {
   const [rest, setRest] = useState(String(recommendation.rest ?? 180));
   const [note, setNote] = useState('');
   const [error, setError] = useState('');
+  // Aceptar es aplicar la propuesta tal cual: sus valores se muestran fijos y lo escrito para otra opción no estorba.
+  const fixed = action === 'Aceptar' && recommendation.load != null;
+  const shownLoad = fixed ? decimal(recommendation.load) : load, shownRest = fixed ? String(recommendation.rest ?? 180) : rest;
   return <form onSubmit={e => {e.preventDefault(); try {setError(''); save({after_set: latest.id, model_version: recommendation.model.version, action,
-    load: parseNumber(load, 'Carga decidida', {max: 1000}), rest: parseNumber(rest, 'Descanso decidido', {max: 3600, integer: true}), note});} catch (e) {setError(e.message);}}}>
+    load: parseNumber(shownLoad, 'Carga decidida', {max: 1000}), rest: parseNumber(shownRest, 'Descanso decidido', {max: 3600, integer: true}), note});} catch (e) {setError(e.message);}}}>
     <Select label="Decisión del atleta o entrenador" value={action} onChange={setAction}>{['Aceptar', 'Modificar', 'Rechazar'].map(a => <option key={a}>{a}</option>)}</Select>
-    <div className="grid"><Field label="Carga decidida (kg)" value={load} onChange={setLoad} inputMode="decimal"/><Field label="Descanso decidido (segundos)" value={rest} onChange={setRest} inputMode="numeric"/></div>
+    <div className="grid"><Field label="Carga decidida (kg)" value={shownLoad} onChange={setLoad} inputMode="decimal" readOnly={fixed}/><Field label="Descanso decidido (segundos)" value={shownRest} onChange={setRest} inputMode="numeric" readOnly={fixed}/></div>
+    {fixed && <small>Al aceptar se aplican la carga y el descanso propuestos. Para usar otros, elige «Modificar».</small>}
     {action === 'Rechazar' && <small>Al rechazar la propuesta, deja apuntados aquí la carga y el descanso que vas a usar en su lugar.</small>}<Field label="Motivo de la decisión" value={note} onChange={setNote}/>{error && <div role="alert" className="notice danger">{error}</div>}<button className="primary">Registrar decisión</button></form>;
 }
 
@@ -532,7 +536,7 @@ function History({snapshot, sid, api, run, mutate, onImport}) {
       <Select label="Bucle de decisión a revisar" value={loop.id} onChange={setSelectedLoop}>{[...decisions].reverse().map(d => <option key={d.id} value={d.id}>{dateLabel(d.created)} · {d.action} · {number(d.load, 1)} kg</option>)}</Select>
       <div className="loop-grid"><div><h4>1. Observa</h4><p>{number(data.sets.find(r => r.id === loop.after_set).load, 1)} kg</p><small>Serie realizada · {data.mode === 'demo' ? 'simulada' : 'registro real'}</small></div>
         <div><h4>2. Asimila</h4><p>{loop.recommendation.model.count} series comparables</p><small>{loop.recommendation.model.version}</small></div>
-        <div><h4>3. Predice</h4><p>{number(loop.predicted, 3)} m/s</p><small>Propuesta: {loop.recommendation.action} · carga {number(loop.recommendation.load, 1)} kg</small></div>
+        <div><h4>3. Predice</h4><p>{loop.predicted != null ? `${number(loop.predicted, 3)} m/s` : 'Datos insuficientes'}</p><small>Propuesta: {loop.recommendation.action} · carga {number(loop.recommendation.load, 1)} kg</small></div>
         <div><h4>4. Actúa</h4><p>{loop.action} · {number(loop.load, 1)} kg</p><small>{loop.rest} segundos · decisión humana</small></div></div>
       {loop.outcome_id ? <Notice>Aplicado: {number(loop.actual_load, 1)} kg · {loop.actual_rest} segundos. Observado: {loop.observed != null ? `${number(loop.observed, 3)} m/s` : 'sin medición'}. Error absoluto: {loop.predicted != null && loop.observed != null ? `${number(Math.abs(loop.predicted-loop.observed), 3)} m/s` : 'Datos insuficientes'}.
         {(loop.actual_load !== loop.load || loop.actual_rest !== loop.rest) && <p>Lo aplicado difiere de la decisión. Se conserva el resultado y se excluye del MAE prospectivo.</p>}

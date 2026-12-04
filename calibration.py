@@ -13,8 +13,8 @@ def calibration_status(data, session):
     checks = [
         ('Perfil individual', bool(data['athlete']['name'].strip()), 'Guarde un nombre o alias en Resumen.'),
         ('Sesión y protocolo comparable', session is not None, 'Cree una sesión y defina variante, técnica y equipamiento.'),
-        ('Seis series medidas válidas', count >= 6, f'Faltan {max(0, 6-count)} series válidas del mismo grupo.'),
-        ('Tres cargas distintas', loads >= 3, f'Faltan {max(0, 3-loads)} cargas distintas dentro de un protocolo comparable.'),
+        ('Seis series medidas válidas', count >= 6, ('Falta 1 serie válida' if count == 5 else f'Faltan {max(0, 6-count)} series válidas') + ' del mismo grupo.'),
+        ('Tres cargas distintas', loads >= 3, ('Falta 1 carga distinta' if loads == 2 else f'Faltan {max(0, 3-loads)} cargas distintas') + ' dentro de un protocolo comparable.'),
         ('Relación carga–velocidad descendente', bool(model and model['calibrated']),
          'Cuando haya datos suficientes, se comprobará que la pendiente sea negativa. Si no lo es, revise mediciones y comparabilidad.'),
     ]
