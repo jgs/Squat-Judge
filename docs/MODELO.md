@@ -18,7 +18,7 @@ Se congelaron pesos, umbrales y selección de la muestra antes de inferir. Las 1
 
 Son distribuciones de salida, no recuentos de aciertos. Los 55 rechazos son 43 por seguimiento insuficiente y 12 por ciclo no reconocido como completo. Los límites se construyeron, según el plan previo, entre puntos medios de fondos consecutivos publicados; no son segmentaciones manuales certificadas.
 
-La fuente no publica referencias expertas de profundidad. Antes de ver las predicciones se hizo una **revisión visual provisional del asistente**, sobre la tercera repetición de cada persona y fotogramas vecinos: 12 aparentemente superficiales, una profunda y siete sin puntuar por proximidad al límite o referencias cubiertas. No son etiquetas humanas independientes ni validación IPF; no se usan para entrenar.
+La fuente no publica referencias expertas de profundidad. Antes de ver las predicciones se hizo una **revisión visual provisional, no experta**, sobre la tercera repetición de cada persona y fotogramas vecinos: 12 aparentemente superficiales, una profunda y siete sin puntuar por proximidad al límite o referencias cubiertas. No son etiquetas humanas independientes ni validación IPF; no se usan para entrenar.
 
 En la muestra con detector reiniciado:
 

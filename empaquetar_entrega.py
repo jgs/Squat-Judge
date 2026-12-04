@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent
 # Carpeta única dentro del ZIP, para que al descomprimir no se esparzan los archivos.
 FOLDER = 'atleta-barra'
 EXCLUDED = {
-    'Material de otra asignatura': ['NLP_portfolio_fandi-o_anxo/*'],
+    'Material de otra asignatura': ['NLP_portfolio_*/*'],
     'Conjunto de datos descargado (se cita en docs/DATOS.md)': ['archive (3)/*', 'archive/*'],
     'Carpetas ocultas de herramientas': ['.c*/*'],
     'Vídeo personal y derivados': ['output/video-usuario-*'],
