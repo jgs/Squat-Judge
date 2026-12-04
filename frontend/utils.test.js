@@ -1,5 +1,5 @@
 import {describe, expect, it} from 'vitest';
-import {blankSeries, coordinates, dateLabel, exerciseOf, parseNumber, phaseLabels, resetAfterSet, scenarioRows, seriesPayload, sessionName, velocities} from './utils.js';
+import {blankSeries, fitLabel, coordinates, dateLabel, exerciseOf, parseNumber, phaseLabels, resetAfterSet, scenarioRows, seriesPayload, sessionName, velocities} from './utils.js';
 
 describe('Ejercicios', () => {
   it('trata las sesiones antiguas como sentadilla y cambia las fases en peso muerto', () => {
@@ -38,6 +38,14 @@ describe('Formato y contratos de registro', () => {
     const draft = {...blankSeries(), source: 'video'};
     for (const workspace of [{}, {analysis: {analysis_id: 'a'}, dirty: true}, {analysis: {analysis_id: 'a'}, used: true}]) expect(() => seriesPayload(draft, 's', workspace)).toThrow();
     expect(seriesPayload(draft, 's', {video: {token: 'v'}, analysis: {analysis_id: 'a'}})).toMatchObject({analysis_id: 'a', video_token: 'v', velocities: []});
+  });
+});
+describe('Calidad del ajuste', () => {
+  it('distingue tener una recta de que la recta prediga bien', () => {
+    expect(fitLabel({calibrated: false})).toBe('');
+    expect(fitLabel({calibrated: true, r2: .93})).toBe('Recta disponible · explica el 93 % de la variación entre series');
+    expect(fitLabel({calibrated: true, r2: .0003})).toContain('poco fiable · explica solo el 0 %');
+    expect(fitLabel({calibrated: true})).toBe('Recta disponible · experimental');
   });
 });
 describe('Marcación y escenarios', () => {

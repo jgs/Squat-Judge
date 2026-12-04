@@ -20,6 +20,27 @@ export function parseNumber(value, label, {min = 0, max = Infinity, integer = fa
 }
 // Un punto y coma sobrante al final («0,60;0,56;») no es un dato: se ignora en lugar de rechazar toda la lista.
 export const velocities = text => text.trim() ? text.trim().replace(/;\s*$/, '').split(';').map(x => parseNumber(x, 'Velocidad', {min: Number.MIN_VALUE, max: 5})) : [];
+// «Calibrado» solo dice que hay datos para una recta. Esta frase añade si esa recta predice bien.
+export function fitLabel(model) {
+  if (!model?.calibrated) return '';
+  if (!Number.isFinite(model.r2)) return 'Recta disponible · experimental';
+  const share = Math.round(model.r2*100);
+  return model.r2 >= .5 ? `Recta disponible · explica el ${share} % de la variación entre series` : `Recta disponible, pero poco fiable · explica solo el ${share} % de la variación entre series`;
+}
+// El borrador de la serie sobrevive a una recarga de la pestaña. Solo texto del formulario: nunca vídeo ni marcas.
+const DRAFTS = 'gemelo-borradores';
+export function readDrafts() {
+  try {
+    const stored = JSON.parse(sessionStorage.getItem(DRAFTS) || '{}');
+    if (!stored || typeof stored !== 'object' || Array.isArray(stored)) return {};
+    // Una medición de vídeo depende de un análisis que no sobrevive a la recarga: vuelve a «Sin medición».
+    return Object.fromEntries(Object.entries(stored).filter(([, d]) => d && typeof d === 'object')
+      .map(([key, d]) => [key, {...blankSeries(), ...d, retain_video: false, ...(d.source === 'video' ? {source: 'manual', velocities: ''} : {})}]));
+  } catch {return {};}
+}
+export function writeDrafts(drafts) {
+  try {sessionStorage.setItem(DRAFTS, JSON.stringify(drafts));} catch {/* almacenamiento no disponible: se sigue sin recordar */}
+}
 export const blankSeries = () => ({status: 'done', load: '60', reps: '3', rest: '180', rpe: '', rir: '', pain: false, incident: '', notes: '', source: 'manual', device: '', velocities: '', quality: 'valid', plan_id: '', retain_video: false});
 export const resetAfterSet = draft => ({...draft, status: 'done', source: 'manual', velocities: '', pain: false, incident: '', notes: '', rpe: '', rir: '', plan_id: '', retain_video: false});
 // Solo «Dispositivo independiente» envía las velocidades escritas a mano: con «Sin medición» el campo se oculta

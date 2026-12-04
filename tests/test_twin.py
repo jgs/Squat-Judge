@@ -194,3 +194,38 @@ def test_same_load_evolution_is_also_reported_with_synthetic_data():
     assert any('Evolución a la misma carga: -10,0 %' in reason for reason in fatigue(second, first, synthetic=True))
     # Sin indicarlo, los registros sintéticos siguen sin contar como medición real.
     assert not any('Evolución' in reason for reason in fatigue(second, first))
+
+
+def scattered_data():
+    """Seis series en tres cargas donde la velocidad casi no depende del peso: mucha dispersión, pendiente apenas negativa."""
+    data = real_data()
+    template = data['sets'][0]
+    data['sets'] = []
+    for load, speed in [(60, .40), (60, .90), (70, .41), (70, .88), (80, .39), (80, .89)]:
+        data['sets'].append(dict(copy.deepcopy(template), id=identifier(), load=load, velocities=[speed, speed, speed], rpe=6, rir=None,
+                                 pain=False, incident=''))
+    return data
+
+
+def test_calibrated_line_with_large_scatter_does_not_propose_increase():
+    data = scattered_data()
+    model = fit(data, data['sessions'][0])
+    assert model['calibrated'] and model['slope'] < 0
+    assert model['r2'] < .01
+    record = next(r for r in data['sets'] if r['load'] == 70)
+    result = recommend(record, model, data['rules'])
+    assert result['action'] == 'Mantener' and result['load'] == 70
+    assert any('variación de velocidad' in reason for reason in result['reasons'])
+    validate(dict(data, models=[model]), 'real')
+
+
+def test_good_fit_reports_its_quality_and_old_models_stay_valid():
+    data = real_data()
+    model = fit(data, data['sessions'][0])
+    assert model['r2'] > .9
+    legacy = {k: v for k, v in model.items() if k != 'r2'}
+    validate(dict(data, models=[legacy]), 'real')
+    record = dict(data['sets'][0], rpe=6, rir=None, pain=False, incident='')
+    assert recommend(record, legacy, data['rules'])['action'] == recommend(record, model, data['rules'])['action']
+    with pytest.raises(ValueError):
+        validate(dict(data, models=[dict(model, r2=1.5)]), 'real')

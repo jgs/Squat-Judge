@@ -166,6 +166,8 @@ def check_model(model, sets, mode):
     if model['calibrated']:
         if not all(finite(model.get(k)) for k in ('slope', 'intercept', 'min_load', 'max_load')) or model['slope'] >= 0:
             raise ValueError('Parámetros del modelo inválidos.')
+        if 'r2' in model and (not finite(model['r2']) or not 0 <= model['r2'] <= 1):
+            raise ValueError('Parámetros del modelo inválidos.')
 
 
 class Store:
@@ -212,6 +214,7 @@ def fit(data, session):
 
     Son comparables las sesiones con el mismo ejercicio, variante y contexto. El modelo solo queda calibrado con
     al menos seis series válidas en tres cargas distintas y pendiente negativa (a más carga, menos velocidad).
+    «Calibrado» significa que hay datos para trazar la recta, no que prediga bien: eso lo indica r2.
     La versión es una huella del contenido: mismos datos, misma versión.
     """
     comparable = {s['id'] for s in data['sessions'] if
@@ -228,11 +231,24 @@ def fit(data, session):
         mx, my = mean(xs), mean(ys)
         slope = sum((x-mx)*(y-my) for x, y in zip(xs, ys)) / sum((x-mx)**2 for x in xs)
         if slope < 0:
-            model.update(calibrated=True, slope=slope, intercept=my-slope*mx,
-                         min_load=min(xs), max_load=max(xs))
+            intercept = my-slope*mx
+            total = sum((y-my)**2 for y in ys)
+            residual = sum((y-(intercept+slope*x))**2 for x, y in zip(xs, ys))
+            # r2: parte de la variación de velocidad entre series que explica la carga. «Calibrado» solo dice
+            # que hay datos para trazar una recta; r2 dice si esa recta sirve para predecir.
+            model.update(calibrated=True, slope=slope, intercept=intercept,
+                         min_load=min(xs), max_load=max(xs), r2=max(0.0, 1-residual/total) if total else 0.0)
     digest = json.dumps({k: v for k, v in model.items() if k not in ('id', 'created')}, sort_keys=True)
     model['version'] = 'lineal-v1-' + hashlib.sha256(digest.encode()).hexdigest()[:12]
     return model
+
+
+MIN_R2 = 0.5  # Decisión de diseño del prototipo: por debajo, la recta no se usa para proponer aumentos.
+
+
+def predictive(model):
+    """La recta explica al menos la mitad de la variación observada. Los modelos guardados antes de medirlo se respetan."""
+    return bool(model.get('calibrated')) and model.get('r2', 1.0) >= MIN_R2
 
 
 def predict(model, load):
@@ -279,6 +295,9 @@ def recommend(record, model, rules, synthetic=False):
     if vl >= rules['loss'] or (record.get('rpe') or 0) >= 9 or record.get('rir') == 0:
         result.update(action='Reducir', load=max(0, record['load']-step), rest=240)
         result['reasons'].append('Se supera el umbral de pérdida o esfuerzo alto declarado.')
+    elif model['calibrated'] and not predictive(model):
+        result['reasons'].append(f"Hay datos para trazar una recta, pero explica solo el {model['r2']*100:.0f} % de la variación de velocidad "
+                                 'entre series: la dispersión es demasiado grande para proponer un aumento con ella.')
     elif model['calibrated'] and vl < 10 and record.get('rpe') is not None and record['rpe'] <= 7 and predict(model, record['load']+step) is not None:
         result.update(action='Aumentar', load=record['load']+step)
         result['reasons'].append('Modelo calibrado, esfuerzo bajo y pérdida inferior al 10 %.')

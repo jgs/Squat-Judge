@@ -4,7 +4,7 @@ import userEvent from '@testing-library/user-event';
 import {useState} from 'react';
 import App, {VideoAnalysis} from './App.jsx';
 
-afterEach(() => {cleanup(); localStorage.clear();});
+afterEach(() => {cleanup(); localStorage.clear(); sessionStorage.clear(); vi.unstubAllGlobals();});
 
 describe('Comandos conectados a la revisión visual', () => {
   it('recuerda solo preferencias de interfaz y ofrece un salto de teclado al contenido', async () => {
@@ -234,6 +234,67 @@ describe('Navegación React y borradores', () => {
     await user.click(screen.getByRole('button', {name: 'Guardar serie'}));
     expect(await screen.findByRole('alert')).toHaveProperty('textContent', expect.stringContaining('El historial ha cambiado.'));
     expect(screen.getByLabelText('Carga aplicada (kg)').value).toBe('80');
+  });
+});
+
+describe('Trabajo sin guardar, errores y copias', () => {
+  const ready = async () => {await screen.findByText('Perfil individual'); await waitFor(() => expect(screen.getByLabelText('Sesión seleccionada').value).toBe('s'));};
+  it('conserva el borrador de la serie al recargar la pestaña', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => ({ok: true, json: async () => fixture()})));
+    const user = userEvent.setup(); const view = render(<App/>);
+    await ready();
+    await user.click(screen.getByRole('button', {name: /Sesión actual/}));
+    const load = screen.getByLabelText('Carga aplicada (kg)');
+    await user.clear(load); await user.type(load, '72,5');
+    await user.type(screen.getByLabelText('Notas de la serie'), 'Última seria');
+    view.unmount(); render(<App/>);
+    await ready();
+    await user.click(screen.getByRole('button', {name: /Sesión actual/}));
+    expect(screen.getByLabelText('Carga aplicada (kg)').value).toBe('72,5');
+    expect(screen.getByLabelText('Notas de la serie').value).toBe('Última seria');
+  });
+  it('muestra el error junto al botón, enfoca el campo y no envía nada', async () => {
+    const fetch = vi.fn(async () => ({ok: true, json: async () => fixture()}));
+    vi.stubGlobal('fetch', fetch);
+    const user = userEvent.setup(); render(<App/>);
+    await ready();
+    await user.click(screen.getByRole('button', {name: /Sesión actual/}));
+    const load = screen.getByLabelText('Carga aplicada (kg)');
+    await user.clear(load); await user.type(load, 'abc');
+    const calls = fetch.mock.calls.length;
+    await user.click(screen.getByRole('button', {name: 'Guardar serie'}));
+    const alert = await screen.findByRole('alert');
+    expect(alert.textContent).toContain('Carga: introduzca un número válido');
+    expect(alert.closest('label').textContent).toContain('Carga aplicada (kg)');
+    expect(load.getAttribute('aria-invalid')).toBe('true');
+    expect(document.activeElement).toBe(load);
+    expect(fetch.mock.calls.length).toBe(calls);
+    await user.clear(load); await user.type(load, '80');
+    expect(screen.queryByRole('alert')).toBeNull();
+  });
+  it('lleva el foco al título de la sección al navegar con el menú', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => ({ok: true, json: async () => fixture()})));
+    const user = userEvent.setup(); render(<App/>);
+    await ready();
+    await user.click(screen.getByRole('button', {name: /Sesión actual/}));
+    await waitFor(() => expect(document.activeElement).toBe(screen.getByRole('heading', {level: 1, name: 'Sesión actual'})));
+  });
+  it('olvida el historial leído y su confirmación en cuanto se elige otro archivo', async () => {
+    const fetch = vi.fn(async () => ({ok: true, json: async () => fixture()}));
+    vi.stubGlobal('fetch', fetch);
+    const user = userEvent.setup(); render(<App/>);
+    await ready();
+    await user.click(screen.getByRole('button', {name: /Historial y validación/}));
+    const picker = screen.getByLabelText('Importar historial JSON del mismo modo');
+    // jsdom no implementa File.text(): se añade para leer el contenido como hace el navegador.
+    const jsonFile = (content, name) => Object.assign(new File([content], name, {type: 'application/json'}), {text: async () => content});
+    await user.upload(picker, jsonFile(JSON.stringify({mode: 'real', sessions: [], sets: []}), 'a.json'));
+    await user.click(await screen.findByLabelText('He revisado el archivo y quiero sustituir este historial'));
+    expect(screen.getByRole('button', {name: 'Importar historial revisado'}).disabled).toBe(false);
+    await user.upload(picker, jsonFile('esto no es JSON', 'b.json'));
+    expect((await screen.findByRole('alert')).textContent).toContain('no contiene un historial JSON válido');
+    expect(screen.queryByRole('button', {name: 'Importar historial revisado'})).toBeNull();
+    expect(fetch.mock.calls.some(([url, options]) => String(url).endsWith('/import') && options?.method === 'POST')).toBe(false);
   });
 });
 

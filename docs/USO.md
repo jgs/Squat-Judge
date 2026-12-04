@@ -143,6 +143,7 @@ Reglas iniciales, configurables en Gemelo digital:
 - Datos insuficientes o inválidos: sin ajuste automático.
 - Pérdida ≥20 %, RPE ≥9 o RIR declarado =0: proponer reducir la carga un paso y descansar 240 segundos.
 - Aumento: únicamente con modelo calibrado, pérdida <10 %, RPE declarado ≤7 y carga propuesta dentro del rango observado.
+- «Calibrado» solo significa que hay datos para trazar una recta (seis series válidas, tres cargas y pendiente negativa). La aplicación muestra además qué parte de la variación de velocidad entre series explica esa recta (R²). Si explica menos de la mitad, la dispersión es demasiado grande y no se propone aumentar con ella. El umbral de 0,5 es una decisión de diseño del prototipo, no un valor validado.
 - En los demás casos medidos: mantener y proponer 180 segundos.
 - Paso de 2,5 o 5 kg, limitado a ±5 kg. Umbral de pérdida configurable entre 5 y 50 %.
 

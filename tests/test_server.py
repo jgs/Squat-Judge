@@ -264,3 +264,18 @@ def test_video_expiration_closes_reader_and_removes_private_file(client, video_b
     assert reader.capture is None
     assert not reader.path.exists()
     assert not client.app.state.videos
+
+
+def test_long_history_export_can_be_imported_again(client):
+    """Una copia exportada de más de 20 MiB (el límite antiguo de la interfaz) se restaura intacta."""
+    sid = session(client)
+    assert post(client, 'sets', series(sid)).status_code == 200
+    data = state(client)['data']
+    data['sessions'][0]['notes'] = 'n' * (21 * 1024 * 1024)
+    assert len(json.dumps(data)) > 20 * 1024 * 1024
+    response = post(client, 'import', dict(data=data, confirmed=True))
+    assert response.status_code == 200, response.text
+    exported = client.get('/api/real/export')
+    assert len(exported.content) > 20 * 1024 * 1024
+    assert exported.json() == data
+    assert post(client, 'import', dict(data=exported.json(), confirmed=True)).status_code == 200
