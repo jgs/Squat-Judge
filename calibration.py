@@ -59,12 +59,17 @@ def check_comparisons(data):
         values = c.get('reference_velocities')
         if not isinstance(values, list) or len(values) != record['reps'] or any(not finite(v) or v <= 0 for v in values):
             raise ValueError('La referencia necesita una velocidad positiva por cada repetición del vídeo.')
+        if any(v > 5 for v in values):
+            raise ValueError('Velocidad de referencia fuera de un rango plausible: se admiten hasta 5 m/s por repetición. Revise la coma decimal.')
         if not isinstance(c.get('device'), str) or not c['device'].strip() or not isinstance(c.get('protocol'), str) or not c['protocol'].strip():
             raise ValueError('Identifique el dispositivo y el protocolo independiente.')
         if c.get('paired') is not True or c.get('independent') is not True:
             raise ValueError('Confirme las mismas repeticiones y una referencia independiente del vídeo.')
-        datetime.fromisoformat(c['created'])
-        datetime.fromisoformat(c['reference_date'])
+        for key, label in (('created', 'Fecha de la comparación'), ('reference_date', 'Fecha de la referencia')):
+            try:
+                datetime.fromisoformat(c[key])
+            except (TypeError, ValueError) as error:
+                raise ValueError(f'{label} no válida: se espera el formato AAAA-MM-DD.') from error
 
 
 def add_comparison(data, record, velocities, device, protocol, reference_date, paired, independent):

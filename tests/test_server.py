@@ -395,3 +395,10 @@ def test_unreadable_history_of_any_kind_offers_recovery(client, tmp_path):
     response = client.get('/api/real/state')
     assert response.status_code == 422 and 'detail' in response.json()
     assert client.get('/api/real/recover').json() == {'damaged': True}
+
+
+def test_damaged_also_covers_history_that_cannot_be_sent(client, tmp_path):
+    (tmp_path / 'real.json').write_text('{"schema": 1, "mode": "real", "athlete": {"name": "", "weight": 75, "notes": NaN}, "sessions": [], "sets": [], '
+                                        '"decisions": [], "models": [], "rules": {"loss": 20, "step": 2.5, "max_change": 5}}', encoding='utf-8')
+    assert client.get('/api/real/state').status_code == 422
+    assert client.get('/api/real/recover').json() == {'damaged': True}

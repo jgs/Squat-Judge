@@ -46,7 +46,7 @@ class Payload(BaseModel):
 class Profile(Payload):
     """Perfil del atleta."""
     name: str = Field(max_length=120)
-    weight: float = Field(gt=0, le=500)
+    weight: float = Field(ge=1, le=500)
     notes: str = Field(default='', max_length=5000)
 
 
@@ -124,7 +124,7 @@ class Calibration(Payload):
     """Referencia vertical de longitud conocida para pasar de píxeles a metros."""
     y1: float = Field(ge=0)
     y2: float = Field(ge=0)
-    meters: float = Field(gt=0, le=20)
+    meters: float = Field(ge=0.01, le=20)
 
 
 class VideoReference(Payload):
@@ -207,8 +207,9 @@ def video_response(path):
 def damaged(mode):
     """El archivo del historial existe pero no se puede leer o no supera la validación."""
     try:
-        store_for(mode).read()
-    except (ValueError, KeyError, TypeError, AttributeError):
+        # Además de leerse, debe poder enviarse al navegador: un NaN o un texto mal codificado lo impedirían.
+        json.dumps(store_for(mode).read(), allow_nan=False).encode()
+    except (ValueError, KeyError, TypeError, AttributeError, RecursionError):
         return True
     return False
 
@@ -299,7 +300,7 @@ def create_app():
 
     # La aplicación es local y no exporta telemetría. Se desactiva de forma explícita porque las versiones recientes de
     # FastAPI la activan solas y, con algunas versiones de opentelemetry-api, cada petición terminaba en un error 500.
-    app = FastAPI(title='Gemelo digital de sentadilla', docs_url=None, redoc_url=None, lifespan=lifespan, telemetry=NO_TELEMETRY)
+    app = FastAPI(title='Gemelo digital de sentadilla', docs_url=None, redoc_url=None, openapi_url=None, lifespan=lifespan, telemetry=NO_TELEMETRY)
     app.state.videos = {}
 
     @app.middleware('http')
@@ -338,7 +339,7 @@ def create_app():
     @app.exception_handler(ValueError)
     async def invalid_data(request, error):
         """Devuelve como 422 los errores de datos, con el mensaje en castellano que los explica."""
-        if isinstance(error, (json.JSONDecodeError, UnicodeError)):
+        if isinstance(error, (json.JSONDecodeError, UnicodeError)) or 'JSON compliant' in str(error) or 'integer string conversion' in str(error):
             # El texto del analizador llega en inglés y no ayuda a recuperar el archivo.
             return JSONResponse({'detail': 'El historial local está dañado o no es un JSON válido. Puede recuperarlo aquí mismo desde una exportación anterior; el archivo dañado se conserva aparte.'}, status_code=422)
         return JSONResponse({'detail': str(error)}, status_code=422)
@@ -351,6 +352,7 @@ def create_app():
     @app.exception_handler(KeyError)
     @app.exception_handler(TypeError)
     @app.exception_handler(AttributeError)
+    @app.exception_handler(RecursionError)
     async def incomplete_data(request, error):
         """Historial con campos ausentes o de tipo inesperado."""
         return JSONResponse({'detail': 'Datos incompletos o incompatibles. Conserve el historial antes de repararlo.'}, status_code=422)
@@ -625,6 +627,8 @@ def create_app():
             # El orden de fases lo fija el ejercicio de la sesión del vídeo, no el cliente.
             lifts_first = concentric_first(session_for(read_data(mode), video['session_id']))
             result = analyse(points, intervals, calibration, True, lifts_first)
+            if any(v > 5 for v in result['velocities']):
+                raise ValueError('La medición da más de 5 m/s en alguna repetición, que no es plausible. Revise la longitud de la referencia y sus dos extremos.')
             analysis_id = identifier() if all(r['valid'] for r in result['rows']) else None
             evidence = dict(video_hash=video['hash'], created=now(), timing='OpenCV POS_MSEC: marcas reales del decodificador',
                             points=points, intervals=intervals, calibration=calibration, result=result)
@@ -669,7 +673,7 @@ def create_app():
             images = [file.file.read(MAX_FRAME + 1) for file in files]
             try:
                 times = json.loads(timestamps)
-            except (ValueError, TypeError) as error:
+            except (ValueError, TypeError, RecursionError) as error:
                 raise ValueError('Tiempos del fondo no válidos.') from error
             if not isinstance(times, list):
                 raise ValueError('Tiempos del fondo no válidos.')
@@ -760,6 +764,8 @@ def create_app():
         await file.close()
         if len(content) > 10*1024*1024:
             raise HTTPException(413, 'El límite de la fotografía es 10 MB.')
+        if not content:
+            raise ValueError('La imagen está vacía o no se puede leer.')
         image = cv2.imdecode(np.frombuffer(content, np.uint8), cv2.IMREAD_COLOR)
         if image is None:
             raise ValueError('Imagen ilegible.')
