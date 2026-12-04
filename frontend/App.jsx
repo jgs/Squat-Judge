@@ -179,7 +179,11 @@ export default function App() {
     }
     setSavedSet({key: activeKey, ...saved});
   }, 'Serie guardada. Revise la recomendación y registre su decisión.');
-  const afterDecision = decision => patchDraft({load: decimal(decision.load), rest: String(decision.rest)});
+  const afterDecision = decision => {
+    patchDraft({load: decimal(decision.load), rest: String(decision.rest)});
+    // El formulario de decisión desaparece: el foco pasa a la carga de la siguiente serie, ya preparada.
+    requestAnimationFrame(() => document.querySelector('[aria-label^="Carga aplicada"]')?.focus({preventScroll: true}));
+  };
   const applyCommand = command => {
     if (command.patch) {
       if (!session) {setError('Cree y seleccione una sesión antes de preparar una serie.'); return false;}
