@@ -99,7 +99,7 @@ export default function App() {
   const session = data?.sessions.find(s => s.id === sid);
   const draft = drafts[activeKey] || blankSeries();
   const workspace = work[activeKey] || {};
-  const patchDraft = patch => {setSavedSet(null); setDrafts(old => ({...old, [activeKey]: {...(old[activeKey] || blankSeries()), ...patch}}));};
+  const patchDraft = patch => {setSavedSet(null); setMessage(''); setDrafts(old => ({...old, [activeKey]: {...(old[activeKey] || blankSeries()), ...patch}}));};
   const patchWork = patch => setWork(old => ({...old, [activeKey]: {...old[activeKey], ...patch}}));
   const refresh = useCallback(async (sessionId = sid) => {
     const result = await request(`/api/${mode}/state${sessionId ? `?session_id=${encodeURIComponent(sessionId)}` : ''}`);
@@ -387,7 +387,7 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
     if (!reference.description.trim()) throw new Error('Rellene «Detalle de la referencia»: qué objeto es y cómo conoce su longitud.');
     if (!reference.original_timing) throw new Error('Confirme que el vídeo conserva el tiempo original, sin cámara lenta ni aceleración.');
     const payload = {points: w.points, intervals: w.intervals, calibration: {y1: parseNumber(w.calibration.y1, 'Extremo superior'),
-      y2: parseNumber(w.calibration.y2, 'Extremo inferior'), meters: parseNumber(w.calibration.meters, 'Longitud conocida', {min: .001, max: 20})}, spatial_confirmed: w.spatial, invalid: w.invalid, reference};
+      y2: parseNumber(w.calibration.y2, 'Extremo inferior'), meters: parseNumber(w.calibration.meters, 'Longitud conocida', {min: .01, max: 20})}, spatial_confirmed: w.spatial, invalid: w.invalid, reference};
     const analysis = await request(`${api}/videos/${video.token}/analysis`, {method: 'POST', body: payload});
     patch({analysis, dirty: false});
   }, 'Resultados calculados. Revise trayectoria, intervalos y repeticiones antes de confirmar.');
@@ -440,7 +440,7 @@ export function VideoAnalysis({api, workspace: w, patch, upload, release, run, b
         <details open={w.points.length <= 12}><summary>Puntos anotados ({w.points.length})</summary><Table headers={['Fotograma', 'Tiempo (segundos)', 'X (píxeles)', 'Y (píxeles)', 'Calidad']} rows={w.points.map(p => [p.frame, number(video.times[p.frame], 3), p.x, p.y, p.valid ? 'Visible y fiable' : 'Oclusión o seguimiento deficiente'])}/></details>
         <p>Marque en cada repetición: {phases.start.toLowerCase()}, {phases.bottom.toLowerCase()} y {phases.end.toLowerCase()}. Los puntos intermedios permiten revisar la trayectoria y detectar oclusiones.</p>
         <div className="grid three">{[['start', phases.start], ['bottom', phases.bottom], ['end', phases.end]].map(([key, label]) => <Select key={key} label={label} value={interval[key]} onChange={value => setInterval(old => ({...old, [key]: value}))}><option value="">Seleccione un punto</option>{w.points.map(p => <option key={p.frame} value={p.frame}>{p.frame} · {number(video.times[p.frame], 3)} s</option>)}</Select>)}</div>
-        <button onClick={() => run(async () => {if (Object.values(interval).some(v => v === '')) throw new Error(`Seleccione inicio, ${phases.turn.toLowerCase()} y final.`); const chosen = {start: Number(interval.start), bottom: Number(interval.bottom), end: Number(interval.end)}; if (!(chosen.start < chosen.bottom && chosen.bottom < chosen.end)) throw new Error(`El inicio debe ser anterior al ${phases.turn.toLowerCase()} y este al final.`); const clash = w.intervals.findIndex(other => chosen.start < other.end && other.start < chosen.end); if (clash >= 0) throw new Error(`Se solapa con la repetición ${clash+1}. Quítela o elija otros fotogramas.`); edit({intervals: [...w.intervals, Object.fromEntries(Object.entries(interval).map(([k, v]) => [k, Number(v)]))]}); setInterval({start: '', bottom: '', end: ''});})}>Añadir intervalo de repetición</button>
+        <button onClick={() => run(async () => {if (Object.values(interval).some(v => v === '')) throw new Error(`Seleccione inicio, ${phases.turn.toLowerCase()} y final.`); const chosen = {start: Number(interval.start), bottom: Number(interval.bottom), end: Number(interval.end)}; if (!(chosen.start < chosen.bottom && chosen.bottom < chosen.end)) throw new Error(`El inicio debe ser anterior al ${phases.turn.toLowerCase()} y este al final.`); const clash = w.intervals.findIndex(other => chosen.start < other.end && other.start < chosen.end); if (clash >= 0) throw new Error(`Se solapa con la repetición ${clash+1}. Quítela o elija otros fotogramas.`); edit({intervals: [...w.intervals, chosen].sort((a, b) => a.start - b.start)}); setInterval({start: '', bottom: '', end: ''});})}>Añadir intervalo de repetición</button>
         <Table headers={['Repetición', 'Inicio', phases.turn, 'Final', 'Corrección']} rows={w.intervals.map((i, n) => [n+1, i.start, i.bottom, i.end, <button key={n} onClick={() => {setInterval(Object.fromEntries(Object.entries(i).map(([k, v]) => [k, String(v)]))); edit({intervals: w.intervals.filter((_, index) => index !== n)});}}>Corregir o quitar</button>])}/>
         <Check label="Vídeo inválido: movimiento de cámara, oclusión o seguimiento deficiente" checked={w.invalid} onChange={invalid => edit({invalid})}/><button className="primary" id="review-results" onClick={calculate}>Calcular y revisar resultados</button>
         {!w.analysis && <Notice>Sin calibración espacial y temporal válida no se muestran resultados en m/s.</Notice>}
@@ -505,7 +505,7 @@ function Recover({api, mode, run, done}) {
       let parsed; try {parsed = JSON.parse(await file.text());} catch {throw new Error('El archivo no contiene un historial JSON válido.');}
       if (!parsed || !Array.isArray(parsed.sessions) || !Array.isArray(parsed.sets) || parsed.mode !== mode) throw new Error('El archivo no es un historial de este modo: los datos reales y los de demostración se importan por separado.');
       setCopy(parsed);})}/>
-    {copy && <><Notice>Copia leída: {copy.sessions.length} sesiones y {copy.sets.length} series. El servidor la validará antes de recuperarla.</Notice>
+    {copy && <><Notice>Copia leída: {copy.sessions.length} {copy.sessions.length === 1 ? 'sesión' : 'sesiones'} y {copy.sets.length} {copy.sets.length === 1 ? 'serie' : 'series'}. El servidor la validará antes de recuperarla.</Notice>
       <Check label="He revisado la copia y quiero recuperar el historial desde ella" checked={confirmed} onChange={setConfirmed}/>
       <button className="primary" disabled={!confirmed} onClick={() => run(async () => {await request(`${api}/recover`, {method: 'POST', body: {data: copy, confirmed: true}}); setCopy(null); setConfirmed(false); await done();}, 'Historial recuperado desde la copia. El archivo dañado se ha conservado aparte.')}>Recuperar el historial</button></>}
   </section>;

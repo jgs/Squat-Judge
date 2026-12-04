@@ -92,7 +92,7 @@ main p,main h1,main h2,main h3,main li,main strong,main span{overflow-wrap:anywh
 /* Sombras en los bordes de una tabla ancha: indican que hay más columnas al deslizar. */
 .table-scroll{background:linear-gradient(to right,var(--surface,#fff) 30%,transparent),linear-gradient(to left,var(--surface,#fff) 30%,transparent) 100% 0,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent),radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) 100% 0;background-repeat:no-repeat;background-size:40px 100%,40px 100%,14px 100%,14px 100%;background-attachment:local,local,scroll,scroll}
 /* La confirmación de guardado sigue a la vista aunque el formulario quede lejos del principio de la página. */
-main>.notice.success[role=status]{position:sticky;top:.5rem;z-index:5;box-shadow:0 2px 10px #0002}
+html{scroll-padding-top:5rem}main>.notice.success[role=status]{position:sticky;top:.5rem;z-index:5;box-shadow:0 2px 10px #0002}
 input[type=date]::-webkit-calendar-picker-indicator:focus-visible{outline:3px solid #448dba;outline-offset:2px}
 /* Pantallas táctiles: zonas de toque de 44 px, texto algo mayor y campos a 16 px para que Safari no amplíe la página. */
 @media(max-width:760px),(pointer:coarse){

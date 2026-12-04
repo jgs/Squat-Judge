@@ -125,7 +125,7 @@ def validate(data, mode):
     if not isinstance(data.get('athlete'), dict):
         raise ValueError('Perfil ausente.')
     if (not isinstance(data['athlete'].get('name'), str) or len(data['athlete']['name']) > 120
-            or not finite(data['athlete'].get('weight')) or not 0 < data['athlete']['weight'] <= 500):
+            or not finite(data['athlete'].get('weight')) or not 1 <= data['athlete']['weight'] <= 500):
         raise ValueError('Perfil no válido.')
     rules = data.get('rules', {})
     if not all(finite(rules.get(k)) for k in ('loss', 'step', 'max_change')):

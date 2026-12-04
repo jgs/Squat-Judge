@@ -402,3 +402,32 @@ def test_damaged_also_covers_history_that_cannot_be_sent(client, tmp_path):
                                         '"decisions": [], "models": [], "rules": {"loss": 20, "step": 2.5, "max_change": 5}}', encoding='utf-8')
     assert client.get('/api/real/state').status_code == 422
     assert client.get('/api/real/recover').json() == {'damaged': True}
+
+
+@pytest.mark.parametrize('extra', ['"zz": "\\ud800"', '"zz": ' + '[' * 2000 + ']' * 2000])
+def test_damaged_covers_unpaired_surrogates_and_deep_nesting(client, tmp_path, extra):
+    good = state(client)['data']
+    (tmp_path / 'real.json').write_text('{"schema": 1, "mode": "real", "athlete": {"name": "", "weight": 75, ' + extra + '}, "sessions": [], "sets": [], '
+                                        '"decisions": [], "models": [], "rules": {"loss": 20, "step": 2.5, "max_change": 5}}', encoding='utf-8')
+    assert client.get('/api/real/state').status_code == 422
+    assert client.get('/api/real/recover').json() == {'damaged': True}
+    assert client.post('/api/real/recover', json={'confirmed': True, 'data': good}).status_code == 200
+    assert client.get('/api/real/state').status_code == 200
+
+
+def test_import_with_badly_encoded_text_blames_the_file_and_leaves_no_copy(client, tmp_path):
+    current = state(client)
+    data = current['data']
+    data['athlete']['name'] = '\udc00'
+    response = client.post('/api/real/import', content=json.dumps({'confirmed': True, 'data': data}),
+                           headers={'If-Match': current['revision'], 'Content-Type': 'application/json'})
+    assert response.status_code == 422 and 'Historial incompleto' in response.json()['detail']
+    assert not list(tmp_path.glob('real-copia-*.json'))
+    assert client.get('/api/real/state').status_code == 200
+
+
+def test_import_rejects_a_body_mass_below_one_kilogram(client):
+    data = state(client)['data']
+    data['athlete']['weight'] = 1e-300
+    response = post(client, 'import', {'confirmed': True, 'data': data})
+    assert response.status_code == 422

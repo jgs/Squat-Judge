@@ -15,6 +15,7 @@ from urllib.parse import urlparse
 
 import cv2
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
@@ -208,10 +209,29 @@ def damaged(mode):
     """El archivo del historial existe pero no se puede leer o no supera la validación."""
     try:
         # Además de leerse, debe poder enviarse al navegador: un NaN o un texto mal codificado lo impedirían.
-        json.dumps(store_for(mode).read(), allow_nan=False).encode()
+        sendable(store_for(mode).read())
     except (ValueError, KeyError, TypeError, AttributeError, RecursionError):
         return True
     return False
+
+
+def sendable(data):
+    """Falla si el historial no puede calcular su revisión ni enviarse al navegador (texto mal codificado, anidamiento excesivo)."""
+    json.dumps(data, sort_keys=True, ensure_ascii=False, allow_nan=False).encode()
+    jsonable_encoder(data)
+
+
+def checked(data, mode, message):
+    """Valida un historial recibido (importación o copia) y explica el rechazo sin culpar al historial local."""
+    try:
+        candidate = validate(data, mode)
+    except (KeyError, TypeError, AttributeError, RecursionError) as error:
+        raise ValueError(message) from error
+    try:
+        sendable(candidate)
+    except (ValueError, TypeError, RecursionError):
+        raise ValueError(message + ' Contiene texto mal codificado o valores que no se pueden guardar.') from None
+    return candidate
 
 
 def check_revision(request, data):
@@ -515,10 +535,7 @@ def create_app():
         with LOCK:
             if not damaged(mode):
                 raise HTTPException(409, 'El historial actual se lee correctamente. Use la importación de «Historial y validación».')
-            try:
-                candidate = validate(payload['data'], mode)
-            except (KeyError, TypeError, AttributeError) as error:
-                raise ValueError('La copia está incompleta o es incompatible.') from error
+            candidate = checked(payload['data'], mode, 'La copia está incompleta o es incompatible.')
             store = store_for(mode)
             aside = store.path.with_name(f'{mode}-danado-{identifier()}.json')
             os.replace(store.path, aside)
@@ -537,10 +554,7 @@ def create_app():
         with LOCK:
             data = read_data(mode)
             check_revision(request, data)
-            try:
-                candidate = validate(payload['data'], mode)
-            except (KeyError, TypeError, AttributeError) as error:
-                raise ValueError('Historial incompleto o incompatible.') from error
+            candidate = checked(payload['data'], mode, 'Historial incompleto o incompatible.')
             store = store_for(mode)
             backup = store.path.with_name(f'{mode}-copia-{identifier()}.json')
             Store(backup, mode).write(data)

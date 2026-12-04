@@ -182,8 +182,9 @@ def mediapipe_ready(training, runtime):
 def prepare_python(development=False):
     """Entorno principal en .venv con las dependencias de la aplicación (y las de desarrollo si se piden)."""
     python = venv_python('.venv')
-    if not python.is_file():
-        run([sys.executable, '-m', 'venv', ROOT / '.venv'], 'Creando el entorno de Python en .venv (solo la primera vez)')
+    # Un entorno a medias (creación interrumpida) tiene intérprete pero no pip: se rehace entero.
+    if not python.is_file() or subprocess.run([str(python), '-m', 'pip', '--version'], capture_output=True).returncode != 0:
+        run([sys.executable, '-m', 'venv', '--clear', ROOT / '.venv'], 'Creando el entorno de Python en .venv (solo la primera vez)')
     wanted = ['fastapi', 'uvicorn', 'multipart', 'cv2', 'pandas', 'numpy'] + (['pytest', 'ruff', 'httpx'] if development else [])
     requirements = 'requirements-dev.txt' if development else 'requirements.txt'
     stamp = ROOT / '.venv' / f'.instalado-{requirements}'
@@ -210,7 +211,8 @@ def prepare_interface(required=False):
         print(f'\nAviso: {problem}\nSe usa la interfaz ya compilada que viene en dist/.', flush=True)
         return None
     stamp = lock_stamp
-    if not is_current(stamp, ROOT / 'package-lock.json', (ROOT / 'node_modules').is_dir()):
+    # npm escribe node_modules/.package-lock.json al terminar: sin él, la instalación quedó a medias.
+    if not is_current(stamp, ROOT / 'package-lock.json', (ROOT / 'node_modules' / '.package-lock.json').is_file()):
         run([npm, 'ci'], 'Instalando las dependencias de la interfaz (npm ci)')
         mark(stamp, ROOT / 'package-lock.json')
     if needs_build():
@@ -274,7 +276,7 @@ def run_checks(python, npm):
 
 def port_number(text):
     """Puerto válido, comprobado antes de instalar o arrancar nada."""
-    if not text.isdigit() or not 1 <= int(text) <= 65535:
+    if not (text.isascii() and text.isdigit()) or not 1 <= int(text) <= 65535:
         raise argparse.ArgumentTypeError('el puerto debe ser un número entre 1 y 65535.')
     return int(text)
 
@@ -330,7 +332,7 @@ def main(argv=None):
     except KeyboardInterrupt:
         try:
             process.wait(timeout=10)
-        except subprocess.TimeoutExpired:
+        except (subprocess.TimeoutExpired, KeyboardInterrupt):
             process.terminate()
         return 0
     finally:

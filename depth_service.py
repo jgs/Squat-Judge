@@ -180,6 +180,8 @@ def evaluate_lift(content, start, end, confirmed, exercise):
             raise ValueError('El análisis superó el tiempo disponible. Pruebe un clip más corto.') from error
         if not isinstance(result, dict) or result.get('competition_valid') is not None or result.get('status') not in ('Evaluado', 'No evaluable'):
             raise ValueError('Respuesta incompatible del análisis de postura.')
+        if result.get('reason_code') == 'pose_failed' and not optional_installed():
+            result.update(reason=OPTIONAL_MISSING, reason_code='optional_missing')
         events = result.get('events') if isinstance(result.get('events'), dict) else {}
         commands = judge_commands(video, directory, start, stop, exercise, events)
     result.update(competition_valid=None, experimental=True, exercise=exercise, interval=dict(start=start, end=stop), retained_video=False,
