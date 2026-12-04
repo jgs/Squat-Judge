@@ -82,3 +82,5 @@ input[type=date]:focus{outline:3px solid #448dba;outline-offset:3px}
 .point-zoom-row{display:flex;gap:.9rem;align-items:center;margin:.6rem 0;flex-wrap:wrap}.point-zoom{width:160px;height:160px;flex:none;border:1px solid var(--line);border-radius:6px;background-color:#111;background-repeat:no-repeat;image-rendering:pixelated;position:relative}
 .point-zoom::before,.point-zoom::after{content:"";position:absolute;background:#ff4b4b}.point-zoom::before{left:50%;top:calc(50% - 14px);width:2px;height:28px;margin-left:-1px}.point-zoom::after{top:50%;left:calc(50% - 14px);height:2px;width:28px;margin-top:-1px}
 .ascent-spans{font-size:.85rem;margin:.5rem 0 0;padding-left:1.1rem}
+.bottom-snapshot{margin:.4rem 0 1rem;max-width:420px}.bottom-snapshot img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #d7e1e7;background:#152129}.bottom-snapshot figcaption{font-size:.75rem;color:var(--muted);margin-top:.4rem;line-height:1.5}.bottom-snapshot a{font-weight:600;white-space:nowrap}.large-text .bottom-snapshot figcaption{font-size:.9em}
+.depth-result section>p{font-size:.8rem;color:#566770}

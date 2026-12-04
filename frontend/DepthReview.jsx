@@ -1,6 +1,7 @@
 // «Evaluar sentadilla» con un vídeo: envía el clip al clasificador local de profundidad y presenta el resultado
 // con prudencia (favorable solo si las comprobaciones cruzadas no lo contradicen; si no, dudoso o no evaluable).
 import {useEffect, useRef, useState} from 'react';
+import {BottomSnapshot, grabVideoFrame} from './BottomSnapshot.jsx';
 import {parseNumber, request} from './utils.js';
 import Icon from './Icon.jsx';
 import LiveSquat from './LiveSquat.jsx';
@@ -45,6 +46,7 @@ export default function DepthReview() {
   const [result, setResult] = useState(null);
   const [decisionMode, setDecisionMode] = useState('sequence');
   const [error, setError] = useState('');
+  const [bottomShot, setBottomShot] = useState('');
   const camera = useRef(null);
   const preview = useRef(null);
   const capture = useRef(null);
@@ -67,6 +69,14 @@ export default function DepthReview() {
     return () => URL.revokeObjectURL(preview);
   }, [file]);
   useEffect(() => {if (camera.current) camera.current.srcObject = stream;}, [stream]);
+  const bottomSeconds = result?.bottom?.timestamp_seconds;
+  useEffect(() => {
+    setBottomShot('');
+    if (!url || !Number.isFinite(bottomSeconds)) return;
+    let current = true;
+    grabVideoFrame(url, bottomSeconds).then(image => {if (current) setBottomShot(image);}).catch(() => {});
+    return () => {current = false;};
+  }, [url, bottomSeconds]);
   function choose(next) {
     setError(''); setResult(null); setConfirmed(false); setStart('0'); setEnd('');
     if (next.size > 100*1024*1024) {setError('El límite local es 100 MB. Recorta una sola repetición.'); return;}
@@ -158,7 +168,7 @@ export default function DepthReview() {
       {error && <p role="alert" className="notice danger">{error}</p>}
       {result && <section className={`depth-result ${positive ? 'result-positive' : 'result-review'}`} role="status"><p className="eyebrow">RESULTADO DEL ANÁLISIS</p><h3>{contradicted ? 'Lecturas contradictorias: revisa el punto más bajo' : depthTitle(result)}</h3><p>{result.status === 'No evaluable' ? result.reason : contradicted ? 'Los dos modelos locales se contradicen en este clip. Tómalo como dudoso y revisa el punto más bajo del vídeo.' : 'Estimación automática de profundidad. Confírmala revisando el punto más bajo del vídeo.'}</p>
         {aboveKnee && !contradicted && <p className="notice warning">Tómalo como dudoso: en el fondo observado, el centro de la cadera queda por encima del de la rodilla, y eso no encaja con una profundidad suficiente. Revisa el punto más bajo del vídeo.</p>}<button type="button" onClick={speak}>Escuchar resultado</button>
-        {Number.isFinite(result.bottom?.timestamp_seconds) && <section aria-label="Punto más bajo observado"><h4>Punto más bajo observado · {result.bottom.timestamp_seconds.toLocaleString('es-ES', {maximumFractionDigits: 2})} s</h4><p>Instante localizado por la posición de la cadera, con fotogramas vecinos para reducir el ruido.</p><button type="button" onClick={() => {if (preview.current) {preview.current.pause(); preview.current.currentTime = result.bottom.timestamp_seconds;}}}>Ir al punto más bajo</button>{!result.bottom.fully_observed_interior && <p>Hay pérdidas de seguimiento durante el movimiento; el fondo real podría no haberse observado.</p>}<small>{result.decision_basis === 'bottom_features' ? 'Esta valoración utiliza solo la postura del fondo. El resto del vídeo localiza el instante y comprueba el seguimiento.' : 'Este marcador localiza el fondo. La clasificación actual sigue usando el recorrido completo; los centros articulares no son las superficies anatómicas de la IPF.'}</small></section>}
+        {Number.isFinite(result.bottom?.timestamp_seconds) && <section aria-label="Punto más bajo observado"><h4>Punto más bajo observado · {result.bottom.timestamp_seconds.toLocaleString('es-ES', {maximumFractionDigits: 2})} s</h4><p>Instante localizado por la posición de la cadera, con fotogramas vecinos para reducir el ruido.</p><BottomSnapshot src={bottomShot} seconds={bottomSeconds}/><button type="button" onClick={() => {if (preview.current) {preview.current.pause(); preview.current.currentTime = result.bottom.timestamp_seconds;}}}>Ir al punto más bajo</button>{!result.bottom.fully_observed_interior && <p>Hay pérdidas de seguimiento durante el movimiento; el fondo real podría no haberse observado.</p>}<small>{result.decision_basis === 'bottom_features' ? 'Esta valoración utiliza solo la postura del fondo. El resto del vídeo localiza el instante y comprueba el seguimiento.' : 'Este marcador localiza el fondo. La clasificación actual sigue usando el recorrido completo; los centros articulares no son las superficies anatómicas de la IPF.'}</small></section>}
         {result.cross_check && <CrossCheck check={result.cross_check}/>}
         <details><summary>Datos del análisis y límites del modelo</summary><p>{result.status}</p><p>{result.reason}</p>{result.quality && <p>{result.task === 'bottom_standard_vs_shallow' ? 'Modelo del punto más bajo: postura estática en el fondo observado. Experimental.' : result.task === 'rehab26_correct_vs_explicit_shallow' ? 'Referencia REHAB26: sentadilla sin barra. Candidata experimental v5.' : result.quality.scale_normalized ? 'Modelo v4: escala del cuerpo normalizada.' : 'Modelo anterior: escala del cuerpo sin normalizar.'}</p>}<p>El modelo compara con etiquetas del conjunto de entrenamiento; no mide directamente las superficies anatómicas que especifica la IPF ni comprueba todos los criterios arbitrales.</p><p>Lado seguido: {result.quality?.visible_side === 'left' ? 'izquierdo' : result.quality?.visible_side === 'right' ? 'derecho' : 'No disponible'}.</p><p>No se ha guardado el vídeo ni añadido datos a la calibración del atleta.</p></details>
         {result.quality?.scale_normalized && !result.task && !result.comparison && <div className="comparison-entry"><p>Contrasta esta repetición con la candidata entrenada con las nuevas fuentes.</p><button type="button" disabled={busy} onClick={() => evaluate(true)}>Comparar con candidata nueva</button><small>Comparación experimental sobre la misma postura. No cambia el modelo principal.</small></div>}

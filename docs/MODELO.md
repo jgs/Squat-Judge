@@ -128,7 +128,7 @@ py -3.12 output/atletas-nuevos-20261023/verificar_control_pedro.py
 
 ### Valoración centrada en el punto más bajo · candidata estática v1
 
-La interfaz ofrece **«Método de valoración → Punto más bajo · experimental»**. El modo anterior continúa seleccionado por defecto para mantener la compatibilidad. Ambos métodos muestran, cuando puede localizarse, el instante del fondo observado y permiten saltar allí con **«Ir al punto más bajo»**. La aplicación distingue la base de decisión de cada resultado.
+La interfaz ofrece **«Método de valoración → Punto más bajo · experimental»**. El modo anterior continúa seleccionado por defecto para mantener la compatibilidad. Ambos métodos muestran, cuando puede localizarse, el instante del fondo observado y permiten saltar allí con **«Ir al punto más bajo»**. La aplicación distingue la base de decisión de cada resultado. Junto al instante del punto más bajo se muestra una **captura de ese fotograma**, tanto en el vídeo como tras cada repetición con la webcam, con un enlace «Guardar captura». La imagen se genera en el navegador y no se envía ni se guarda en el historial; sirve para revisar el fondo con calma y no acredita por sí sola la profundidad.
 
 El nuevo modo separa dos tareas. El clip completo se utiliza para confirmar movimiento, seleccionar un lado visible y comprobar el seguimiento. `depth_bottom.py` localiza el máximo descenso observado de la cadera en píxeles orientados, suavizado mediante cinco observaciones consecutivas fiables. El tiempo corresponde a un fotograma real; no se repite una fotografía para fabricar una secuencia. Si falta seguimiento en el interior del clip se indica que podría no haberse observado el fondo real.
 

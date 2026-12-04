@@ -1,6 +1,7 @@
 // Webcam en directo: envía fotogramas al detector local, dibuja las articulaciones, cuenta repeticiones con
 // reglas geométricas (liveSquat.js) y, al acabar cada una, pide una lectura experimental de profundidad.
 import {useEffect, useRef, useState} from 'react';
+import {BottomSnapshot} from './BottomSnapshot.jsx';
 import {request} from './utils.js';
 import {initialSquat, updateSquat, calibrateStanding} from './liveSquat.js';
 import {selectLiveBottom} from './liveBottom.js';
@@ -25,9 +26,11 @@ export default function LiveSquat() {
   const video = useRef(null), canvas = useRef(null), stream = useRef(null);
   const generation = useRef(0), timer = useRef(null), pending = useRef(null), movement = useRef(initialSquat());
   const frames = useRef([]), depthRequest = useRef(null), depthSequence = useRef(0);
-  const photos = useRef([]), photoTimer = useRef(null);
+  const photos = useRef([]), photoTimer = useRef(null), snapshotUrl = useRef(null);
+  // La captura del fondo vive solo en memoria del navegador; se libera al llegar la siguiente o al apagar.
+  function dropSnapshot() {if (snapshotUrl.current) URL.revokeObjectURL(snapshotUrl.current); snapshotUrl.current = null;}
 
-  function clearDepth() {frames.current=[];photos.current=[];depthSequence.current++;depthRequest.current?.abort();setJudgement(null);setEntries(cancelPending);}
+  function clearDepth() {dropSnapshot();frames.current=[];photos.current=[];depthSequence.current++;depthRequest.current?.abort();setJudgement(null);setEntries(cancelPending);}
   async function judge(window, rep, token, timing) {
     const sequence=++depthSequence.current;
     depthRequest.current?.abort();
@@ -41,15 +44,18 @@ export default function LiveSquat() {
     if(!window){const result={rep,reference_id,title:'No evaluable',verdict:'not_evaluable',reason:'No se ha conservado una vista suficiente del fondo observado. Mantén la cámara fija y la cadera visible.'};setJudgement(result);record(result);return;}
     const controller=new AbortController();depthRequest.current=controller;
     const timeout=setTimeout(()=>controller.abort(),30000);
-    const awaiting={rep,reference_id,title:'Valorando el punto más bajo…',verdict:'pending'};
+    dropSnapshot();
+    const middle=window[Math.floor(window.length/2)];
+    const snapshot=middle?.blob?URL.createObjectURL(middle.blob):null;snapshotUrl.current=snapshot;
+    const awaiting={rep,reference_id,snapshot,title:'Valorando el punto más bajo…',verdict:'pending'};
     setJudgement(awaiting);record(awaiting);
     try {
       const body=new FormData();window.forEach(f=>body.append('files',f.blob,'fondo.jpg'));
       body.append('timestamps',JSON.stringify(window.map(f=>f.seconds)));body.append('side',movement.current.side);
       const result=await request('/api/live/depth',{method:'POST',body,signal:controller.signal});
-      if(generation.current===token && depthSequence.current===sequence){const completed={...result,rep,reference_id};setJudgement(completed);record(completed);}
+      if(generation.current===token && depthSequence.current===sequence){const completed={...result,rep,reference_id,snapshot};setJudgement(completed);record(completed);}
     } catch(err) {
-      if(generation.current===token && depthSequence.current===sequence){const failed={rep,reference_id,title:'No evaluable',verdict:'not_evaluable',reason:err.name==='AbortError'?'La valoración ha tardado demasiado.':err.message};setJudgement(failed);record(failed);}
+      if(generation.current===token && depthSequence.current===sequence){const failed={rep,reference_id,snapshot,title:'No evaluable',verdict:'not_evaluable',reason:err.name==='AbortError'?'La valoración ha tardado demasiado.':err.message};setJudgement(failed);record(failed);}
     } finally {clearTimeout(timeout);}
   }
 
@@ -67,7 +73,7 @@ export default function LiveSquat() {
   }
   useEffect(() => {
     const media = stream, requestRef = pending, timeout = timer, token = generation, depth=depthRequest, buffer=frames, pictures=photos, captureTimeout=photoTimer;
-    function release() {token.current++; clearTimeout(timeout.current);clearTimeout(captureTimeout.current);pictures.current=[]; requestRef.current?.abort(); depth.current?.abort();buffer.current=[];media.current?.getTracks().forEach(track => track.stop()); media.current = null;}
+    function release() {if (snapshotUrl.current) URL.revokeObjectURL(snapshotUrl.current); snapshotUrl.current = null; token.current++; clearTimeout(timeout.current);clearTimeout(captureTimeout.current);pictures.current=[]; requestRef.current?.abort(); depth.current?.abort();buffer.current=[];media.current?.getTracks().forEach(track => track.stop()); media.current = null;}
     window.addEventListener('pagehide', release);
     return () => {window.removeEventListener('pagehide', release); release();};
   }, []);
@@ -194,7 +200,7 @@ export default function LiveSquat() {
     </div>
     <LiveCaptureFeedback quality={quality} running={running}/>
     <div className="live-readings"><div><small>Repeticiones detectadas</small><strong>{reading.count}</strong></div><div><small>Movimiento</small><strong role="status">{reading.message}</strong></div><div><small>Respuesta del equipo</small><strong>{running && ready && Number.isFinite(reading.latency) ? `${reading.latency} ms` : '—'}</strong></div></div>
-    {shownJudgement && <section aria-label="Profundidad de la última repetición" role="status" className={`depth-result ${shownJudgement.verdict==='sufficient'?'result-positive':shownJudgement.verdict==='insufficient'?'result-negative':'result-review'}`}><p className="eyebrow">REPETICIÓN {shownJudgement.rep} · PROFUNDIDAD</p><h3>{shownJudgement.title}</h3>{shownJudgement.verdict!=='pending' && <><p>{shownJudgement.reason}</p><details><summary>Cómo se valora</summary><p>El recorrido localiza el fondo. Cinco imágenes reales de ese instante se analizan con Holistic y el clasificador estático. La frecuencia de webcam difiere del entrenamiento: resultado experimental y revisable, sin certificación del intento IPF.</p>{shownJudgement.personalized && <p>La separación se ha ajustado con tus dos referencias. No es una validación independiente ni modifica los pesos del modelo.</p>}</details></>}</section>}
+    {shownJudgement && <section aria-label="Profundidad de la última repetición" role="status" className={`depth-result ${shownJudgement.verdict==='sufficient'?'result-positive':shownJudgement.verdict==='insufficient'?'result-negative':'result-review'}`}><p className="eyebrow">REPETICIÓN {shownJudgement.rep} · PROFUNDIDAD</p><h3>{shownJudgement.title}</h3><BottomSnapshot src={shownJudgement.snapshot} fileName={`punto-mas-bajo-repeticion-${shownJudgement.rep}.jpg`}/>{shownJudgement.verdict!=='pending' && <><p>{shownJudgement.reason}</p><details><summary>Cómo se valora</summary><p>El recorrido localiza el fondo. Cinco imágenes reales de ese instante se analizan con Holistic y el clasificador estático. La frecuencia de webcam difiere del entrenamiento: resultado experimental y revisable, sin certificación del intento IPF.</p>{shownJudgement.personalized && <p>La separación se ha ajustado con tus dos referencias. No es una validación independiente ni modifica los pesos del modelo.</p>}</details></>}</section>}
     <section className="live-depth-calibration" aria-label="Referencias de profundidad para esta sesión"><h3>Ajustar la profundidad a tu encuadre</h3><p>Usa como referencia suficiente la profundidad mínima que quieras aceptar y marca otra repetición claramente superficial. El criterio exigente pedirá acercarse a la referencia suficiente. Mantén fija la cámara.</p><div className="actions"><button disabled={!running || !Number.isFinite(judgement?.score_valid_reference)} onClick={()=>markReference('sufficient')}>Marcar última como suficiente</button><button disabled={!running || !Number.isFinite(judgement?.score_valid_reference)} onClick={()=>markReference('insufficient')}>Marcar última como superficial</button>{depthCalibration && <button onClick={()=>{setDepthCalibration(null);setCalibrationError('');}}>Borrar referencias</button>}</div><p role="status">{depthCalibration?.status==='conflict'?'Ajuste bloqueado: revisa o borra las referencias.':Number.isFinite(depthCalibration?.threshold)?'Criterio exigente activo. Compruébalo con nuevas repeticiones distintas de las referencias.':depthCalibration?.sufficient?'Referencia suficiente guardada en memoria. Falta una superficial.':depthCalibration?.insufficient?'Referencia superficial guardada en memoria. Falta una suficiente.':'Sin referencias: se utiliza el criterio general del modelo.'}</p>{calibrationError && <p role="alert" className="notice warning">{calibrationError}</p>}</section>
     {running && <p className="live-diagnostics">Rodilla: {Number.isFinite(reading.angle) ? `${Math.round(reading.angle)}°` : 'sin lectura'} · Referencia de pie: {Number.isFinite(reading.reference) ? `${Math.round(reading.reference)}°` : 'pendiente'}. {reading.phase === 'ascending' && Number.isFinite(reading.reference) ? `Vuelve al menos a ${Math.round(reading.reference-12)}° para cerrar la repetición.` : 'Si no aparece «De pie · listo», ponte de pie y pulsa Calibrar de pie.'}</p>}
     <div className="actions">{!running && !starting ? <button className="primary" onClick={start}>Activar webcam en directo</button> : <button onClick={stop}>{starting?'Cancelar apertura':'Detener webcam'}</button>}{running && <><button disabled={!Number.isFinite(reading.angle) || reading.angle < 135} onClick={()=>{const calibrated=calibrateStanding(movement.current);if(calibrated){movement.current=calibrated;setReading(calibrated);clearDepth();setDepthCalibration(null);setCalibrationError('');}}}>Calibrar de pie</button><button onClick={()=>{movement.current=initialSquat();clearDepth();setEntries([]);setStartedAt(new Date().toISOString());setReading({count:0,message:'Ponte de pie para comenzar'});}}>Reiniciar contador</button></>}</div>
